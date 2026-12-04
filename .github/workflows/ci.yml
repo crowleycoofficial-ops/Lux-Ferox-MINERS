@@ -21,7 +21,7 @@ jobs:
           python-version: "3.13"
       - working-directory: Lux_Ferox_MINERS_v22.0
         run: |
-          python -m pip install -r requirements.txt -r virtual_labs/requirements.txt 'jsonschema[format]>=4.22,<5'
+          python -m pip install -r requirements.txt -r virtual_labs/requirements.txt 'PyMuPDF>=1.26,<2' 'jsonschema[format]>=4.22,<5'
           python -m pip check
           python -m magnum_opus replay | tee ../replay.txt
           python -m unittest discover -s tests -v > ../tests.txt 2>&1
