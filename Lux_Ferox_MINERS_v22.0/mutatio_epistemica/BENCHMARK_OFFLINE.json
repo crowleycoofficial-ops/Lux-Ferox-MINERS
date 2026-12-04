@@ -1,0 +1,343 @@
+{
+  "history": [
+    {
+      "cumulative_cases": 8,
+      "hypotheses": {
+        "all_commute": {
+          "abstain": 0,
+          "agree": 8,
+          "first_counterexample": null,
+          "refute": 0,
+          "status": "COMPATIBLE_ON_TESTS"
+        },
+        "connected_sufficient": {
+          "abstain": 4,
+          "agree": 4,
+          "first_counterexample": null,
+          "refute": 0,
+          "status": "COMPATIBLE_ON_TESTS"
+        },
+        "cross_equitable_iff": {
+          "abstain": 0,
+          "agree": 8,
+          "first_counterexample": null,
+          "refute": 0,
+          "status": "COMPATIBLE_ON_TESTS"
+        },
+        "regular_necessary": {
+          "abstain": 8,
+          "agree": 0,
+          "first_counterexample": null,
+          "refute": 0,
+          "status": "UNTESTED"
+        }
+      },
+      "new_cases": 8,
+      "stage": "regular_only"
+    },
+    {
+      "cumulative_cases": 108,
+      "hypotheses": {
+        "all_commute": {
+          "abstain": 0,
+          "agree": 15,
+          "first_counterexample": {
+            "actual": false,
+            "defect": [
+              [
+                "-1/32",
+                "1/32",
+                "1/32",
+                "-1/32"
+              ],
+              [
+                "1/32",
+                "-1/32",
+                "-1/32",
+                "1/32"
+              ]
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "id": "4:002",
+            "n": 4,
+            "prediction": true
+          },
+          "refute": 93,
+          "status": "REFUTED"
+        },
+        "connected_sufficient": {
+          "abstain": 39,
+          "agree": 7,
+          "first_counterexample": {
+            "actual": false,
+            "defect": [
+              [
+                "-1/16",
+                "1/16",
+                "0",
+                "0"
+              ],
+              [
+                "1/16",
+                "-1/16",
+                "0",
+                "0"
+              ]
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "id": "4:003",
+            "n": 4,
+            "prediction": true
+          },
+          "refute": 62,
+          "status": "REFUTED"
+        },
+        "cross_equitable_iff": {
+          "abstain": 0,
+          "agree": 108,
+          "first_counterexample": null,
+          "refute": 0,
+          "status": "COMPATIBLE_ON_TESTS"
+        },
+        "regular_necessary": {
+          "abstain": 8,
+          "agree": 93,
+          "first_counterexample": {
+            "actual": true,
+            "defect": [
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ]
+            ],
+            "id": "4:001",
+            "n": 4,
+            "prediction": false
+          },
+          "refute": 7,
+          "status": "REFUTED"
+        }
+      },
+      "new_cases": 100,
+      "stage": "other_historical"
+    },
+    {
+      "cumulative_cases": 211,
+      "hypotheses": {
+        "all_commute": {
+          "abstain": 0,
+          "agree": 22,
+          "first_counterexample": {
+            "actual": false,
+            "defect": [
+              [
+                "-1/32",
+                "1/32",
+                "1/32",
+                "-1/32"
+              ],
+              [
+                "1/32",
+                "-1/32",
+                "-1/32",
+                "1/32"
+              ]
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "id": "4:002",
+            "n": 4,
+            "prediction": true
+          },
+          "refute": 189,
+          "status": "REFUTED"
+        },
+        "connected_sufficient": {
+          "abstain": 69,
+          "agree": 13,
+          "first_counterexample": {
+            "actual": false,
+            "defect": [
+              [
+                "-1/16",
+                "1/16",
+                "0",
+                "0"
+              ],
+              [
+                "1/16",
+                "-1/16",
+                "0",
+                "0"
+              ]
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "id": "4:003",
+            "n": 4,
+            "prediction": true
+          },
+          "refute": 129,
+          "status": "REFUTED"
+        },
+        "cross_equitable_iff": {
+          "abstain": 0,
+          "agree": 211,
+          "first_counterexample": null,
+          "refute": 0,
+          "status": "COMPATIBLE_ON_TESTS"
+        },
+        "regular_necessary": {
+          "abstain": 11,
+          "agree": 187,
+          "first_counterexample": {
+            "actual": true,
+            "defect": [
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "edges": [
+              [
+                0,
+                1
+              ]
+            ],
+            "id": "4:001",
+            "n": 4,
+            "prediction": false
+          },
+          "refute": 13,
+          "status": "REFUTED"
+        }
+      },
+      "new_cases": 103,
+      "stage": "new_perturbations"
+    }
+  ],
+  "residues": [
+    {
+      "detail": "A plateau in a finite corpus is not universal scientific stagnation.",
+      "kind": "finite_saturation"
+    },
+    {
+      "detail": "Identical coarse predictions do not identify a graph.",
+      "kind": "signature_collision"
+    },
+    {
+      "detail": "Regular-first stage suppresses tests of regularity necessity; abstention is not support.",
+      "kind": "selection_bias"
+    }
+  ],
+  "schema": "mutatio.fixed.v1",
+  "scope": "deliberately biased regular-first order; compatibility is not proof; refutation is not erased by later agreements",
+  "transitions": [
+    {
+      "after": "COMPATIBLE_ON_TESTS",
+      "before": "UNTESTED",
+      "case": "4:000",
+      "hypothesis": "all_commute",
+      "stage": "regular_only"
+    },
+    {
+      "after": "COMPATIBLE_ON_TESTS",
+      "before": "UNTESTED",
+      "case": "4:000",
+      "hypothesis": "cross_equitable_iff",
+      "stage": "regular_only"
+    },
+    {
+      "after": "COMPATIBLE_ON_TESTS",
+      "before": "UNTESTED",
+      "case": "4:006",
+      "hypothesis": "connected_sufficient",
+      "stage": "regular_only"
+    },
+    {
+      "after": "REFUTED",
+      "before": "UNTESTED",
+      "case": "4:001",
+      "hypothesis": "regular_necessary",
+      "stage": "other_historical"
+    },
+    {
+      "after": "REFUTED",
+      "before": "COMPATIBLE_ON_TESTS",
+      "case": "4:002",
+      "hypothesis": "all_commute",
+      "stage": "other_historical"
+    },
+    {
+      "after": "REFUTED",
+      "before": "COMPATIBLE_ON_TESTS",
+      "case": "4:003",
+      "hypothesis": "connected_sufficient",
+      "stage": "other_historical"
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "assumptions": {
+    "availability": {
+      "normal": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "primary_outage": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "shared_outage": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "initial_stock": 50,
+    "plans": {
+      "single": [
+        100,
+        0
+      ],
+      "split": [
+        60,
+        40
+      ]
+    },
+    "prices_eur": [
+      "8",
+      "9"
+    ],
+    "scope": "fixed fictional routes; no delayed catch-up receipts, actual sourcing or purchase",
+    "unit_mass_kg": 5,
+    "weekly_demand": 100
+  },
+  "physical_validation": false,
+  "rows": [
+    {
+      "closing_backlog": 0,
+      "closing_stock": 50,
+      "fill_fraction": "1",
+      "issued": 400,
+      "plan": "single",
+      "receipt_cost_eur": "3200",
+      "receipts": 400,
+      "received_mass_kg": 2000,
+      "rows": [
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "800",
+          "received": [
+            100,
+            0
+          ],
+          "week": 1
+        },
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "800",
+          "received": [
+            100,
+            0
+          ],
+          "week": 2
+        },
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "800",
+          "received": [
+            100,
+            0
+          ],
+          "week": 3
+        },
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "800",
+          "received": [
+            100,
+            0
+          ],
+          "week": 4
+        }
+      ],
+      "scenario": "normal"
+    },
+    {
+      "closing_backlog": 150,
+      "closing_stock": 0,
+      "fill_fraction": "5/8",
+      "issued": 250,
+      "plan": "single",
+      "receipt_cost_eur": "1600",
+      "receipts": 200,
+      "received_mass_kg": 1000,
+      "rows": [
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "800",
+          "received": [
+            100,
+            0
+          ],
+          "week": 1
+        },
+        {
+          "closing_backlog": 50,
+          "closing_stock": 0,
+          "issued": 50,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "0",
+          "received": [
+            0,
+            0
+          ],
+          "week": 2
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "issued": 0,
+          "opening_backlog": 50,
+          "opening_stock": 0,
+          "receipt_cost_eur": "0",
+          "received": [
+            0,
+            0
+          ],
+          "week": 3
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "issued": 100,
+          "opening_backlog": 150,
+          "opening_stock": 0,
+          "receipt_cost_eur": "800",
+          "received": [
+            100,
+            0
+          ],
+          "week": 4
+        }
+      ],
+      "scenario": "primary_outage"
+    },
+    {
+      "closing_backlog": 150,
+      "closing_stock": 0,
+      "fill_fraction": "5/8",
+      "issued": 250,
+      "plan": "single",
+      "receipt_cost_eur": "1600",
+      "receipts": 200,
+      "received_mass_kg": 1000,
+      "rows": [
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "800",
+          "received": [
+            100,
+            0
+          ],
+          "week": 1
+        },
+        {
+          "closing_backlog": 50,
+          "closing_stock": 0,
+          "issued": 50,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "0",
+          "received": [
+            0,
+            0
+          ],
+          "week": 2
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "issued": 0,
+          "opening_backlog": 50,
+          "opening_stock": 0,
+          "receipt_cost_eur": "0",
+          "received": [
+            0,
+            0
+          ],
+          "week": 3
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "issued": 100,
+          "opening_backlog": 150,
+          "opening_stock": 0,
+          "receipt_cost_eur": "800",
+          "received": [
+            100,
+            0
+          ],
+          "week": 4
+        }
+      ],
+      "scenario": "shared_outage"
+    },
+    {
+      "closing_backlog": 0,
+      "closing_stock": 50,
+      "fill_fraction": "1",
+      "issued": 400,
+      "plan": "split",
+      "receipt_cost_eur": "3360",
+      "receipts": 400,
+      "received_mass_kg": 2000,
+      "rows": [
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "840",
+          "received": [
+            60,
+            40
+          ],
+          "week": 1
+        },
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "840",
+          "received": [
+            60,
+            40
+          ],
+          "week": 2
+        },
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "840",
+          "received": [
+            60,
+            40
+          ],
+          "week": 3
+        },
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "840",
+          "received": [
+            60,
+            40
+          ],
+          "week": 4
+        }
+      ],
+      "scenario": "normal"
+    },
+    {
+      "closing_backlog": 70,
+      "closing_stock": 0,
+      "fill_fraction": "33/40",
+      "issued": 330,
+      "plan": "split",
+      "receipt_cost_eur": "2400",
+      "receipts": 280,
+      "received_mass_kg": 1400,
+      "rows": [
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "840",
+          "received": [
+            60,
+            40
+          ],
+          "week": 1
+        },
+        {
+          "closing_backlog": 10,
+          "closing_stock": 0,
+          "issued": 90,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "360",
+          "received": [
+            0,
+            40
+          ],
+          "week": 2
+        },
+        {
+          "closing_backlog": 70,
+          "closing_stock": 0,
+          "issued": 40,
+          "opening_backlog": 10,
+          "opening_stock": 0,
+          "receipt_cost_eur": "360",
+          "received": [
+            0,
+            40
+          ],
+          "week": 3
+        },
+        {
+          "closing_backlog": 70,
+          "closing_stock": 0,
+          "issued": 100,
+          "opening_backlog": 70,
+          "opening_stock": 0,
+          "receipt_cost_eur": "840",
+          "received": [
+            60,
+            40
+          ],
+          "week": 4
+        }
+      ],
+      "scenario": "primary_outage"
+    },
+    {
+      "closing_backlog": 150,
+      "closing_stock": 0,
+      "fill_fraction": "5/8",
+      "issued": 250,
+      "plan": "split",
+      "receipt_cost_eur": "1680",
+      "receipts": 200,
+      "received_mass_kg": 1000,
+      "rows": [
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "issued": 100,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "840",
+          "received": [
+            60,
+            40
+          ],
+          "week": 1
+        },
+        {
+          "closing_backlog": 50,
+          "closing_stock": 0,
+          "issued": 50,
+          "opening_backlog": 0,
+          "opening_stock": 50,
+          "receipt_cost_eur": "0",
+          "received": [
+            0,
+            0
+          ],
+          "week": 2
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "issued": 0,
+          "opening_backlog": 50,
+          "opening_stock": 0,
+          "receipt_cost_eur": "0",
+          "received": [
+            0,
+            0
+          ],
+          "week": 3
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "issued": 100,
+          "opening_backlog": 150,
+          "opening_stock": 0,
+          "receipt_cost_eur": "840",
+          "received": [
+            60,
+            40
+          ],
+          "week": 4
+        }
+      ],
+      "scenario": "shared_outage"
+    }
+  ],
+  "schema": "catena157.v1"
+}

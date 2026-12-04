@@ -1,0 +1,890 @@
+{
+  "schema": "analogia.benchmark.v1",
+  "receipt": {
+    "head": "36dfb127026dc2dabffb40d4566fceea0c8fa95625d1c1880707fdfa5e6ede12",
+    "report": "111a4f73e700c38e779db8a97f43d43f8795ada78371d2ad78b81d22e2b035d7",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat_receipt": {
+    "head": "36dfb127026dc2dabffb40d4566fceea0c8fa95625d1c1880707fdfa5e6ede12",
+    "report": "111a4f73e700c38e779db8a97f43d43f8795ada78371d2ad78b81d22e2b035d7",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "catalog": [
+      {
+        "method": "closed_form",
+        "origin": "thermal",
+        "resolution": 1
+      },
+      {
+        "method": "rk4",
+        "origin": "rc",
+        "resolution": 8
+      },
+      {
+        "method": "euler",
+        "origin": "abstract_decay",
+        "resolution": 32
+      }
+    ],
+    "comparisons": [
+      {
+        "local": true,
+        "max_error_ratio": 1.2428753672788363e-17,
+        "method": "closed_form",
+        "observations": [
+          {
+            "error_ratio": 6.593178415491414e-19,
+            "physical_value": 12.130613194252668,
+            "ratio": 0.6065306597126334,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "750",
+            "unit": "K",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.2428753672788363e-17,
+            "physical_value": 7.357588823428847,
+            "ratio": 0.36787944117144233,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "1500",
+            "unit": "K",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.042381423288669e-17,
+            "physical_value": 2.706705664732254,
+            "ratio": 0.1353352832366127,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "3000",
+            "unit": "K",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "thermal",
+        "resolution": 1,
+        "source_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "thermal",
+        "target_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": true
+      },
+      {
+        "local": false,
+        "max_error_ratio": 1.0858720519823382e-05,
+        "method": "rk4",
+        "observations": [
+          {
+            "error_ratio": 4.0625421138911054e-08,
+            "physical_value": 12.13061400676109,
+            "ratio": 0.6065307003380546,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "750",
+            "unit": "K",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 8.307505093409993e-07,
+            "physical_value": 7.357605438439033,
+            "ratio": 0.36788027192195166,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "1500",
+            "unit": "K",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.0858720519823382e-05,
+            "physical_value": 2.70692283914265,
+            "ratio": 0.13534614195713252,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "3000",
+            "unit": "K",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "rc",
+        "resolution": 8,
+        "source_assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "thermal",
+        "target_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": false
+      },
+      {
+        "local": false,
+        "max_error_ratio": 0.00854649685961233,
+        "method": "euler",
+        "observations": [
+          {
+            "error_ratio": 0.002389513750940652,
+            "physical_value": 12.082822919233855,
+            "ratio": 0.6041411459616928,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "750",
+            "unit": "K",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 0.005824151915125796,
+            "physical_value": 7.24110578512633,
+            "ratio": 0.3620552892563165,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "1500",
+            "unit": "K",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 0.00854649685961233,
+            "physical_value": 2.535775727540007,
+            "ratio": 0.12678878637700036,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "3000",
+            "unit": "K",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "abstract_decay",
+        "resolution": 32,
+        "source_assumptions": [
+          "S",
+          "k"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "thermal",
+        "target_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": false
+      },
+      {
+        "local": false,
+        "max_error_ratio": 1.2428753672788363e-17,
+        "method": "closed_form",
+        "observations": [
+          {
+            "error_ratio": 6.593178415491414e-19,
+            "physical_value": 7.278367916551601,
+            "ratio": 0.6065306597126334,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "5",
+            "unit": "V",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.2428753672788363e-17,
+            "physical_value": 4.414553294057308,
+            "ratio": 0.36787944117144233,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "10",
+            "unit": "V",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.042381423288669e-17,
+            "physical_value": 1.6240233988393524,
+            "ratio": 0.1353352832366127,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "20",
+            "unit": "V",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "thermal",
+        "resolution": 1,
+        "source_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "rc",
+        "target_assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": true
+      },
+      {
+        "local": true,
+        "max_error_ratio": 1.0858720519823382e-05,
+        "method": "rk4",
+        "observations": [
+          {
+            "error_ratio": 4.0625421138911054e-08,
+            "physical_value": 7.278368404056655,
+            "ratio": 0.6065307003380546,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "5",
+            "unit": "V",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 8.307505093409993e-07,
+            "physical_value": 4.41456326306342,
+            "ratio": 0.36788027192195166,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "10",
+            "unit": "V",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.0858720519823382e-05,
+            "physical_value": 1.6241537034855902,
+            "ratio": 0.13534614195713252,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "20",
+            "unit": "V",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "rc",
+        "resolution": 8,
+        "source_assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "rc",
+        "target_assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": false
+      },
+      {
+        "local": false,
+        "max_error_ratio": 0.00854649685961233,
+        "method": "euler",
+        "observations": [
+          {
+            "error_ratio": 0.002389513750940652,
+            "physical_value": 7.249693751540313,
+            "ratio": 0.6041411459616928,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "5",
+            "unit": "V",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 0.005824151915125796,
+            "physical_value": 4.3446634710757985,
+            "ratio": 0.3620552892563165,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "10",
+            "unit": "V",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 0.00854649685961233,
+            "physical_value": 1.5214654365240043,
+            "ratio": 0.12678878637700036,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "20",
+            "unit": "V",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "abstract_decay",
+        "resolution": 32,
+        "source_assumptions": [
+          "S",
+          "k"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "rc",
+        "target_assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": false
+      },
+      {
+        "local": false,
+        "max_error_ratio": 1.2428753672788363e-17,
+        "method": "closed_form",
+        "observations": [
+          {
+            "error_ratio": 6.593178415491414e-19,
+            "physical_value": 0.6065306597126334,
+            "ratio": 0.6065306597126334,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "30",
+            "unit": "1",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.2428753672788363e-17,
+            "physical_value": 0.36787944117144233,
+            "ratio": 0.36787944117144233,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "60",
+            "unit": "1",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.042381423288669e-17,
+            "physical_value": 0.1353352832366127,
+            "ratio": 0.1353352832366127,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "120",
+            "unit": "1",
+            "work": {
+              "exp_calls": 1,
+              "rhs_calls": 0,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "thermal",
+        "resolution": 1,
+        "source_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "abstract_decay",
+        "target_assumptions": [
+          "S",
+          "k"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": true
+      },
+      {
+        "local": false,
+        "max_error_ratio": 1.0858720519823382e-05,
+        "method": "rk4",
+        "observations": [
+          {
+            "error_ratio": 4.0625421138911054e-08,
+            "physical_value": 0.6065307003380546,
+            "ratio": 0.6065307003380546,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "30",
+            "unit": "1",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 8.307505093409993e-07,
+            "physical_value": 0.36788027192195166,
+            "ratio": 0.36788027192195166,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "60",
+            "unit": "1",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 1.0858720519823382e-05,
+            "physical_value": 0.13534614195713252,
+            "ratio": 0.13534614195713252,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "120",
+            "unit": "1",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "rc",
+        "resolution": 8,
+        "source_assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "abstract_decay",
+        "target_assumptions": [
+          "S",
+          "k"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": false
+      },
+      {
+        "local": true,
+        "max_error_ratio": 0.00854649685961233,
+        "method": "euler",
+        "observations": [
+          {
+            "error_ratio": 0.002389513750940652,
+            "physical_value": 0.6041411459616928,
+            "ratio": 0.6041411459616928,
+            "reference_ratio": "0.6065306597126334236037995349911804534419181354871869556828921587350565",
+            "tau": "1/2",
+            "time_s": "30",
+            "unit": "1",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 0.005824151915125796,
+            "physical_value": 0.3620552892563165,
+            "ratio": 0.3620552892563165,
+            "reference_ratio": "0.3678794411714423215955237701614608674458111310317678345078368016974615",
+            "tau": "1",
+            "time_s": "60",
+            "unit": "1",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          },
+          {
+            "error_ratio": 0.00854649685961233,
+            "physical_value": 0.12678878637700036,
+            "ratio": 0.12678878637700036,
+            "reference_ratio": "0.1353352832366126918939994949724844034076315459095758814681588726540734",
+            "tau": "2",
+            "time_s": "120",
+            "unit": "1",
+            "work": {
+              "exp_calls": 0,
+              "rhs_calls": 32,
+              "series_terms": 0
+            }
+          }
+        ],
+        "origin": "abstract_decay",
+        "resolution": 32,
+        "source_assumptions": [
+          "S",
+          "k"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL",
+        "target": "abstract_decay",
+        "target_assumptions": [
+          "S",
+          "k"
+        ],
+        "target_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "tolerance_met": false
+      },
+      {
+        "local": false,
+        "method": "closed_form",
+        "origin": "thermal",
+        "resolution": 1,
+        "source_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "DIFFERENT_NORMALIZED_RHS",
+        "target": "quadratic",
+        "target_assumptions": [
+          "S",
+          "k"
+        ],
+        "target_signature": "6e28327b09d7b47951318ae446ad1087c2dd626006ed370aca4f0cf39c8c0d0f"
+      },
+      {
+        "local": false,
+        "method": "rk4",
+        "origin": "rc",
+        "resolution": 8,
+        "source_assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "DIFFERENT_NORMALIZED_RHS",
+        "target": "quadratic",
+        "target_assumptions": [
+          "S",
+          "k"
+        ],
+        "target_signature": "6e28327b09d7b47951318ae446ad1087c2dd626006ed370aca4f0cf39c8c0d0f"
+      },
+      {
+        "local": false,
+        "method": "euler",
+        "origin": "abstract_decay",
+        "resolution": 32,
+        "source_assumptions": [
+          "S",
+          "k"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "DIFFERENT_NORMALIZED_RHS",
+        "target": "quadratic",
+        "target_assumptions": [
+          "S",
+          "k"
+        ],
+        "target_signature": "6e28327b09d7b47951318ae446ad1087c2dd626006ed370aca4f0cf39c8c0d0f"
+      },
+      {
+        "local": false,
+        "method": "closed_form",
+        "origin": "thermal",
+        "resolution": 1,
+        "source_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "DIFFERENT_NORMALIZED_RHS",
+        "target": "forced_thermal",
+        "target_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "target_signature": "5c9912c34cafd9de7f68be67afa4636a9253ba0d8e45229c98e70f0b91f6f83c"
+      },
+      {
+        "local": false,
+        "method": "rk4",
+        "origin": "rc",
+        "resolution": 8,
+        "source_assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "DIFFERENT_NORMALIZED_RHS",
+        "target": "forced_thermal",
+        "target_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "target_signature": "5c9912c34cafd9de7f68be67afa4636a9253ba0d8e45229c98e70f0b91f6f83c"
+      },
+      {
+        "local": false,
+        "method": "euler",
+        "origin": "abstract_decay",
+        "resolution": 32,
+        "source_assumptions": [
+          "S",
+          "k"
+        ],
+        "source_signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "DIFFERENT_NORMALIZED_RHS",
+        "target": "forced_thermal",
+        "target_assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "target_signature": "5c9912c34cafd9de7f68be67afa4636a9253ba0d8e45229c98e70f0b91f6f83c"
+      }
+    ],
+    "formalis_sha256": "1ddc41e96f86a9a56b56fca8e13e746d372525e2c1dc6b8df7d5e387e5e37a8f",
+    "metrics": {
+      "fragmented": {
+        "cross_domain_qualified": 0,
+        "eligible_pairs": 3,
+        "qualified_pairs": 1,
+        "targets_with_method": 3,
+        "targets_with_tolerance": 1,
+        "visible_pairs": 3
+      },
+      "shared": {
+        "cross_domain_qualified": 2,
+        "eligible_pairs": 9,
+        "qualified_pairs": 3,
+        "targets_with_method": 3,
+        "targets_with_tolerance": 3,
+        "visible_pairs": 15
+      }
+    },
+    "model": "analogia.fixed_public_decay.v1",
+    "parameters": {
+      "suite": "fixed_public_v1"
+    },
+    "physical_validation": false,
+    "residues": [
+      {
+        "kind": "DIFFERENT_RHS",
+        "method": "closed_form",
+        "origin": "thermal",
+        "target": "quadratic"
+      },
+      {
+        "kind": "DIFFERENT_RHS",
+        "method": "rk4",
+        "origin": "rc",
+        "target": "quadratic"
+      },
+      {
+        "kind": "DIFFERENT_RHS",
+        "method": "euler",
+        "origin": "abstract_decay",
+        "target": "quadratic"
+      },
+      {
+        "kind": "DIFFERENT_RHS",
+        "method": "closed_form",
+        "origin": "thermal",
+        "target": "forced_thermal"
+      },
+      {
+        "kind": "DIFFERENT_RHS",
+        "method": "rk4",
+        "origin": "rc",
+        "target": "forced_thermal"
+      },
+      {
+        "kind": "DIFFERENT_RHS",
+        "method": "euler",
+        "origin": "abstract_decay",
+        "target": "forced_thermal"
+      },
+      {
+        "error_ratio": 1.0858720519823382e-05,
+        "kind": "TOLERANCE_NOT_MET",
+        "origin": "rc",
+        "target": "thermal"
+      },
+      {
+        "error_ratio": 0.00854649685961233,
+        "kind": "TOLERANCE_NOT_MET",
+        "origin": "abstract_decay",
+        "target": "thermal"
+      },
+      {
+        "error_ratio": 1.0858720519823382e-05,
+        "kind": "TOLERANCE_NOT_MET",
+        "origin": "rc",
+        "target": "rc"
+      },
+      {
+        "error_ratio": 0.00854649685961233,
+        "kind": "TOLERANCE_NOT_MET",
+        "origin": "abstract_decay",
+        "target": "rc"
+      },
+      {
+        "error_ratio": 1.0858720519823382e-05,
+        "kind": "TOLERANCE_NOT_MET",
+        "origin": "rc",
+        "target": "abstract_decay"
+      },
+      {
+        "error_ratio": 0.00854649685961233,
+        "kind": "TOLERANCE_NOT_MET",
+        "origin": "abstract_decay",
+        "target": "abstract_decay"
+      },
+      {
+        "kind": "SCOPE",
+        "note": "Fixed synthetic public catalog; equivalence is normalized scalar RHS with declared substitutions, not physical identity. Qualification at three times only; no general error guarantee."
+      }
+    ],
+    "schema": "analogia.report.v1",
+    "tolerance_ratio": 1e-06
+  },
+  "integrity": {
+    "objects": 16,
+    "states": 2,
+    "branches": {
+      "main": "36dfb127026dc2dabffb40d4566fceea0c8fa95625d1c1880707fdfa5e6ede12"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 1,
+    "analogia_replay": "PASS"
+  }
+}

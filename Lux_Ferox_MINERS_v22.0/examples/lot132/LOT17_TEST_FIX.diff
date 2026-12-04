@@ -1,0 +1,11 @@
+--- v13.9/tests/test_physical_framework.py
++++ v14.2/tests/test_physical_framework.py
+@@ -9,7 +9,7 @@
+     def test_scale_series(self): self.assertAlmostEqual(m.effective(PANEL),1/7)
+     def test_scale_parallel(self): self.assertAlmostEqual(m.effective({**PANEL,'topology':'parallel'}),.175)
+     def test_coupled_balance(self):
+-        r=m.buffer(PANEL); o=r['observables']; self.assertTrue(r['check_passed']); self.assertLess(o['energy_residual'],1e-7); self.assertEqual(o['water_residual'],0)
++        r=m.buffer(PANEL); o=r['observables']; self.assertTrue(r['check_passed']); self.assertLess(o['energy_residual'],1e-7); self.assertLessEqual(abs(o['water_residual']),1e-12)
+         self.assertGreater(o['vapor_final'],PANEL['vapor_initial']); self.assertLess(o['T_final'],PANEL['T_initial'])
+     def test_closed_analytic(self):
+         o=m.buffer({**PANEL,'closed':True})['observables']; self.assertEqual(o['G'],0); self.assertLess(o['closed_reference_error_kg'],1e-8); self.assertLess(o['energy_residual'],1e-7)

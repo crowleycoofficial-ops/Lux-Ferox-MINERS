@@ -1,0 +1,3818 @@
+{
+  "groups": [
+    {
+      "budget": 4,
+      "distinct_cases": 83,
+      "distinct_evidence_pairs": 118,
+      "distinct_refuted_hypotheses": 3,
+      "evidence": [
+        {
+          "case": "4:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:005",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:010",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:003",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:026",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:026",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:027",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:049",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:052",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:053",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:054",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:056",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:062",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:062",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:064",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:067",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:072",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:073",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:075",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:076",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:077",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:078",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:080",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:082",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:083",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:084",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:085",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:086",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:087",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:088",
+          "hypothesis": "all_commute"
+        }
+      ],
+      "panels": 336,
+      "refutation_occurrences": 1224,
+      "repeated_cases": 1261,
+      "repeated_evidence_pairs": 1106,
+      "schedule": "unit",
+      "trial_occurrences": 1344
+    },
+    {
+      "budget": 8,
+      "distinct_cases": 104,
+      "distinct_evidence_pairs": 156,
+      "distinct_refuted_hypotheses": 3,
+      "evidence": [
+        {
+          "case": "4:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:005",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:010",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:003",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:009",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:014",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:015",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:019",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:019",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:024",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:024",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:026",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:026",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:027",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:034",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:034",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:035",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:035",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:036",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:036",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:040",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:040",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:042",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:042",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:046",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:046",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:049",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:050",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:050",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:052",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:053",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:054",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:056",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:060",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:062",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:062",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:064",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:065",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:065",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:066",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:066",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:067",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:068",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:068",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:069",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:070",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:071",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:071",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:072",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:073",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:075",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:076",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:077",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:078",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:080",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:081",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:082",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:083",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:084",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:085",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:086",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:087",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:088",
+          "hypothesis": "all_commute"
+        }
+      ],
+      "panels": 336,
+      "refutation_occurrences": 3001,
+      "repeated_cases": 2584,
+      "repeated_evidence_pairs": 2845,
+      "schedule": "unit",
+      "trial_occurrences": 2688
+    },
+    {
+      "budget": 12,
+      "distinct_cases": 107,
+      "distinct_evidence_pairs": 161,
+      "distinct_refuted_hypotheses": 3,
+      "evidence": [
+        {
+          "case": "4:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:005",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:010",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:003",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:009",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:014",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:015",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:019",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:019",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:023",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:023",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:024",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:024",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:026",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:026",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:027",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:034",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:034",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:035",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:035",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:036",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:036",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:040",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:040",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:042",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:042",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:046",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:046",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:049",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:050",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:050",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:052",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:053",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:054",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:056",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:060",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:061",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:062",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:062",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:063",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:063",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:064",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:065",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:065",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:066",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:066",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:067",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:068",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:068",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:069",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:070",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:071",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:071",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:072",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:073",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:075",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:076",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:077",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:078",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:080",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:081",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:082",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:083",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:084",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:085",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:086",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:087",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:088",
+          "hypothesis": "all_commute"
+        }
+      ],
+      "panels": 336,
+      "refutation_occurrences": 4883,
+      "repeated_cases": 3925,
+      "repeated_evidence_pairs": 4722,
+      "schedule": "unit",
+      "trial_occurrences": 4032
+    },
+    {
+      "budget": 16,
+      "distinct_cases": 108,
+      "distinct_evidence_pairs": 162,
+      "distinct_refuted_hypotheses": 3,
+      "evidence": [
+        {
+          "case": "4:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:005",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:010",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:003",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:009",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:014",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:015",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:019",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:019",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:023",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:023",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:024",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:024",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:026",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:026",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:027",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:034",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:034",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:035",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:035",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:036",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:036",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:040",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:040",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:042",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:042",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:046",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:046",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:049",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:050",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:050",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:052",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:053",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:054",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:056",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:059",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:060",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:061",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:062",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:062",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:063",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:063",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:064",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:065",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:065",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:066",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:066",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:067",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:068",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:068",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:069",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:070",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:071",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:071",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:072",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:073",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:075",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:076",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:077",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:078",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:080",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:081",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:082",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:083",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:084",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:085",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:086",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:087",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:088",
+          "hypothesis": "all_commute"
+        }
+      ],
+      "panels": 336,
+      "refutation_occurrences": 6624,
+      "repeated_cases": 5268,
+      "repeated_evidence_pairs": 6462,
+      "schedule": "unit",
+      "trial_occurrences": 5376
+    },
+    {
+      "budget": 4,
+      "distinct_cases": 37,
+      "distinct_evidence_pairs": 43,
+      "distinct_refuted_hypotheses": 3,
+      "evidence": [
+        {
+          "case": "4:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:005",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:010",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:027",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:053",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:054",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:056",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:073",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:080",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:082",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:086",
+          "hypothesis": "all_commute"
+        }
+      ],
+      "panels": 336,
+      "refutation_occurrences": 225,
+      "repeated_cases": 307,
+      "repeated_evidence_pairs": 182,
+      "schedule": "edge_weighted",
+      "trial_occurrences": 344
+    },
+    {
+      "budget": 8,
+      "distinct_cases": 54,
+      "distinct_evidence_pairs": 72,
+      "distinct_refuted_hypotheses": 3,
+      "evidence": [
+        {
+          "case": "4:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:005",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:010",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:027",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:052",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:053",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:054",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:056",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:072",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:073",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:080",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:082",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:085",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:086",
+          "hypothesis": "all_commute"
+        }
+      ],
+      "panels": 336,
+      "refutation_occurrences": 568,
+      "repeated_cases": 763,
+      "repeated_evidence_pairs": 496,
+      "schedule": "edge_weighted",
+      "trial_occurrences": 817
+    },
+    {
+      "budget": 12,
+      "distinct_cases": 71,
+      "distinct_evidence_pairs": 97,
+      "distinct_refuted_hypotheses": 3,
+      "evidence": [
+        {
+          "case": "4:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:005",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:010",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:027",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:052",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:053",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:054",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:056",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:067",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:072",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:073",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:075",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:076",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:077",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:078",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:080",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:082",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:083",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:084",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:085",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:086",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:087",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:088",
+          "hypothesis": "all_commute"
+        }
+      ],
+      "panels": 336,
+      "refutation_occurrences": 1045,
+      "repeated_cases": 1233,
+      "repeated_evidence_pairs": 948,
+      "schedule": "edge_weighted",
+      "trial_occurrences": 1304
+    },
+    {
+      "budget": 16,
+      "distinct_cases": 82,
+      "distinct_evidence_pairs": 116,
+      "distinct_refuted_hypotheses": 3,
+      "evidence": [
+        {
+          "case": "4:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:003",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:004",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:005",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:009",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:010",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "4:014",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:015",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "4:016",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:001",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:002",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:003",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:005",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:006",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:007",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:008",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:010",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:011",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:012",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:013",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:017",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:018",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:020",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:021",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:022",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:025",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:027",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:028",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:029",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:030",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:031",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:032",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:033",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:037",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:038",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:039",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:041",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:043",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:044",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:045",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:047",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:048",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:049",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:051",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:052",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:053",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:054",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:055",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:056",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:057",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:058",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:064",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:065",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:065",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:067",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:072",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:073",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:074",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:075",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:076",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:077",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:078",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:079",
+          "hypothesis": "connected_sufficient"
+        },
+        {
+          "case": "6:080",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:082",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:083",
+          "hypothesis": "regular_necessary"
+        },
+        {
+          "case": "6:084",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:085",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:086",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:087",
+          "hypothesis": "all_commute"
+        },
+        {
+          "case": "6:088",
+          "hypothesis": "all_commute"
+        }
+      ],
+      "panels": 336,
+      "refutation_occurrences": 1585,
+      "repeated_cases": 1682,
+      "repeated_evidence_pairs": 1469,
+      "schedule": "edge_weighted",
+      "trial_occurrences": 1764
+    }
+  ],
+  "schema": "anti_slop.fixed.v1",
+  "scope": "duplicate evidence is not independent evidence; repeated tests may still support reproducibility; no textual quality classifier"
+}

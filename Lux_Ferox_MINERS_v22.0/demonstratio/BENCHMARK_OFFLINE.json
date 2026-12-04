@@ -1,0 +1,570 @@
+{
+  "applications": 133,
+  "cases": [
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "path",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "historical",
+      "prior_applications": 2,
+      "prior_error": "214249/4194304",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "path",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "path",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "grid",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "grid",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "grid",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "three_rows",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "three_rows",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "three_rows",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "grid_2x3",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "grid_2x3",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "grid_2x3",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring_12",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring_12",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring_12",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 3,
+      "certificate": true,
+      "exact": true,
+      "geometry": "path_6",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 4,
+      "prior_error": "49737/2097152",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "path_6",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 3,
+      "certificate": true,
+      "exact": true,
+      "geometry": "path_6",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 4,
+      "prior_error": "14049/262144",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "path_5",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 4,
+      "prior_error": "264361/8388608",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "path_5",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "path_5",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 3,
+      "certificate": true,
+      "exact": true,
+      "geometry": "grid_2x4",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "grid_2x4",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "grid_2x4",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 3,
+      "certificate": true,
+      "exact": true,
+      "geometry": "path_7",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 2,
+      "prior_error": "35055/524288",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "path_7",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 3,
+      "certificate": true,
+      "exact": true,
+      "geometry": "path_7",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring_8",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "historical",
+      "prior_applications": 8,
+      "prior_error": "0",
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring_8",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "uniform"
+    },
+    {
+      "applications": 1,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring_8",
+      "invariants": true,
+      "kind": "component_mode",
+      "partition": "historical",
+      "prior_applications": 1,
+      "prior_error": "0",
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring_8",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "new",
+      "prior_applications": null,
+      "prior_error": null,
+      "profile": "impulse"
+    },
+    {
+      "applications": 2,
+      "certificate": true,
+      "exact": true,
+      "geometry": "ring_8",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "new",
+      "prior_applications": null,
+      "prior_error": null,
+      "profile": "mixed"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "ring_8",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "new",
+      "prior_applications": null,
+      "prior_error": null,
+      "profile": "irregular"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "new",
+      "prior_applications": null,
+      "prior_error": null,
+      "profile": "impulse"
+    },
+    {
+      "applications": 3,
+      "certificate": true,
+      "exact": true,
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "kind": "krylov",
+      "partition": "new",
+      "prior_applications": null,
+      "prior_error": null,
+      "profile": "mixed"
+    },
+    {
+      "applications": 8,
+      "certificate": null,
+      "exact": true,
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "kind": "reference_prefix",
+      "partition": "new",
+      "prior_applications": null,
+      "prior_error": null,
+      "profile": "irregular"
+    }
+  ],
+  "exact": 42,
+  "historical_applications": 96,
+  "methods": {
+    "component_mode": 17,
+    "krylov": 15,
+    "reference_prefix": 10
+  },
+  "physical_validation": false,
+  "prior_applications": 145,
+  "reference_applications": 336,
+  "residues": [
+    {
+      "cases": [
+        [
+          "path",
+          "gradient"
+        ],
+        [
+          "path",
+          "alternating"
+        ],
+        [
+          "ring",
+          "gradient"
+        ],
+        [
+          "ring",
+          "alternating"
+        ],
+        [
+          "ring_12",
+          "gradient"
+        ],
+        [
+          "ring_8",
+          "gradient"
+        ],
+        [
+          "ring_8",
+          "impulse"
+        ],
+        [
+          "ring_8",
+          "irregular"
+        ],
+        [
+          "grid_4x4",
+          "impulse"
+        ],
+        [
+          "grid_4x4",
+          "irregular"
+        ]
+      ],
+      "kind": "LOW_RANK_NOT_UNIVERSAL"
+    },
+    {
+      "kind": "PHYSICAL_VALIDATION_ABSENT"
+    }
+  ],
+  "schema": "demonstratio.fixed.v1"
+}

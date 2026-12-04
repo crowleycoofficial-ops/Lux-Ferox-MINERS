@@ -1,0 +1,7 @@
+# COGNITIO GEOMETRICA — lot 60 / v6.9
+
+Deux expériences : (1) réemploi des trois masques synthétiques RUPESTRIS VISION, canonisation sous les huit transformations du carré (rotations et réflexions), puis empreinte de la représentation canonique ; (2) énumération exhaustive des 495 sous-ensembles de quatre positions parmi douze sur un cercle discret. Les translations circulaires et réflexions définissent 29 classes géométriques, mais l'autocorrélation circulaire exacte n'en distingue que 28. Les motifs {0,1,4,6} et {0,1,3,7} constituent la paire homométrique : mêmes comptes de différences orientées, sans congruence diédrique.
+
+La représentation canonique concerne uniquement les transformations discrètes déclarées ; pas d'invariance générale à l'échelle, aux déformations ou à l'occlusion. L'empreinte indexe une représentation et ne remplace pas une preuve d'équivalence. Le contre-exemple d'autocorrélation implique aussi un spectre de puissance identique par transformée de Fourier discrète. Ni activité neuronale ni image archéologique réelle mesurée. Les conclusions historiques restent non établies.
+
+Campagne : `python -m cognitio_geometrica.campaign`. Les trois rapports sont enregistrés dans un rapport composite NIDUS, avec provenance du lot 57, résidus TERRIL, idempotence et rejeu. Le coût logique de 1 n'est pas une mesure de CPU ; le rejeu recalcule. Voir `../examples/lot60/REPORT.json`.

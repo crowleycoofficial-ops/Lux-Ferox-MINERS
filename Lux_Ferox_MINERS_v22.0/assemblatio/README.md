@@ -1,0 +1,2 @@
+# ASSEMBLATIO — lot 194 / v20.4
+Cinq opérations abstraites par gamme : fabrication de l'enveloppe, préparation, assemblage, contrôle dimensionnel, contrôle fonctionnel. Ordonnancement déterministe par début au plus tôt, une opération à la fois par station, dépendances obligatoires. Détecte équipement absent, dépendances invalides et cycles si les stations sont disponibles. Ne garantit pas l'optimum global. `engine.schedule(ops, stations)`.

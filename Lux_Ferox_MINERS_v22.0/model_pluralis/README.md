@@ -1,0 +1,4 @@
+# Lot 73 — MODEL PLURALIS (v8.2)
+Compare trois descriptions du modèle passif discret SYNTHESIS, sans nouvelles données physiques. Capacités 2 et 3 J/K, pas 1 s, 24 transitions, température en excès sur 293 K. Les quatre cas et deux profils sont ceux de SYNTHESIS. Le modèle couplé exact est contrôlé à chaque pas contre `synthesis.simulate`; le modèle réduit reconstruit deux températures égales à la moyenne pondérée, le découplé ignore le flux mutuel. Tous partagent le taux ambiant proportionnel aux capacités. Les 600 paires modèle/temps respectent exactement le même bilan global. Cette égalité ne valide pas les températures locales. Aucun gain de temps ni d'énergie mesuré, aucune calibration ni nouvelle acquisition.
+
+Exécution : `python -m metamodelis.campaign` depuis la racine. Benchmark : `BENCHMARK_OFFLINE.json`. Tests : `python -m unittest discover -s tests -p test_model_comparison.py -v`.

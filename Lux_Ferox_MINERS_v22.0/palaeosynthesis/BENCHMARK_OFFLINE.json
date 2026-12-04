@@ -1,0 +1,53 @@
+{
+  "schema": "palaeosynthesis.report.v1",
+  "historical_campaign_sha256": "4fa9383460271d51e6e9c415f81b53226d8f427aad411529f469234a11f29843",
+  "vision_sha256": "41247f511b2983619f3b7c617a15faea354eee9bcd8abdc8ef488d18e5bf19b0",
+  "cognition_sha256": "4938bdae19a150d7df22cc2f6374b781ac3ae6178a09b8a8204c0b683a1034e4",
+  "observations": {
+    "synthetic_correct": 12,
+    "synthetic_total": 12,
+    "negative_control_unclassified": true,
+    "real_images_analyzed": 0
+  },
+  "claims": [
+    {
+      "id": "PS57-01",
+      "status": "SUPPORTED",
+      "scope": "equal match rates in the toy distributions"
+    },
+    {
+      "id": "PS57-02",
+      "status": "CONTRADICTED",
+      "scope": "the two equal-rate models have identical full joint distributions"
+    },
+    {
+      "id": "PS57-03",
+      "status": "NOT_ESTABLISHED",
+      "scope": "historical cultural transmission or neural origin from geometric resemblance alone"
+    }
+  ],
+  "physical_validation": false,
+  "historical_validation": false,
+  "residues": [
+    {
+      "kind": "NO_REAL_IMAGE_BYTES",
+      "scope": "public sources indexed; binary download unavailable in build environment"
+    },
+    {
+      "kind": "SEGMENTATION_FALSE_POSITIVES",
+      "scope": "synthetic RGB background noise produces candidate pixels; classification accuracy does not imply perfect segmentation"
+    },
+    {
+      "kind": "COLOR_NOT_PIGMENT_IDENTITY",
+      "scope": "RGB segmentation is not chemical or archaeological authentication"
+    },
+    {
+      "kind": "MATCH_EVENT_NONIDENTIFIABLE",
+      "scope": "shared preferences and copying can have equal aggregate match rates"
+    },
+    {
+      "kind": "NO_NEURAL_DATA",
+      "scope": "shared bias is an illustrative mathematical assumption, not measured neural mechanism"
+    }
+  ]
+}

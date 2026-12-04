@@ -1,0 +1,255 @@
+{
+  "changed": 7,
+  "feasible": 14,
+  "infeasible": 4,
+  "residues": [
+    {
+      "kind": "SUPPORT_CONSTRAINT_CHANGES_SOLUTION",
+      "scope": "rectangular support constraints can change or exclude an optimum; no material validation"
+    }
+  ],
+  "rows": [
+    {
+      "area": 24,
+      "feasible_count": 3,
+      "perimeter": 20,
+      "same_as_unconstrained": true,
+      "shape": [
+        4,
+        6
+      ],
+      "support": [
+        12,
+        12
+      ]
+    },
+    {
+      "area": 36,
+      "feasible_count": 3,
+      "perimeter": 24,
+      "same_as_unconstrained": true,
+      "shape": [
+        6,
+        6
+      ],
+      "support": [
+        12,
+        12
+      ]
+    },
+    {
+      "area": 48,
+      "feasible_count": 2,
+      "perimeter": 28,
+      "same_as_unconstrained": true,
+      "shape": [
+        6,
+        8
+      ],
+      "support": [
+        12,
+        12
+      ]
+    },
+    {
+      "area": 60,
+      "feasible_count": 2,
+      "perimeter": 32,
+      "same_as_unconstrained": true,
+      "shape": [
+        6,
+        10
+      ],
+      "support": [
+        12,
+        12
+      ]
+    },
+    {
+      "area": 64,
+      "feasible_count": 1,
+      "perimeter": 32,
+      "same_as_unconstrained": true,
+      "shape": [
+        8,
+        8
+      ],
+      "support": [
+        12,
+        12
+      ]
+    },
+    {
+      "area": 72,
+      "feasible_count": 2,
+      "perimeter": 34,
+      "same_as_unconstrained": true,
+      "shape": [
+        8,
+        9
+      ],
+      "support": [
+        12,
+        12
+      ]
+    },
+    {
+      "area": 24,
+      "feasible_count": 4,
+      "perimeter": 20,
+      "same_as_unconstrained": true,
+      "shape": [
+        4,
+        6
+      ],
+      "support": [
+        4,
+        24
+      ]
+    },
+    {
+      "area": 36,
+      "feasible_count": 3,
+      "perimeter": 26,
+      "same_as_unconstrained": false,
+      "shape": [
+        4,
+        9
+      ],
+      "support": [
+        4,
+        24
+      ]
+    },
+    {
+      "area": 48,
+      "feasible_count": 3,
+      "perimeter": 32,
+      "same_as_unconstrained": false,
+      "shape": [
+        4,
+        12
+      ],
+      "support": [
+        4,
+        24
+      ]
+    },
+    {
+      "area": 60,
+      "feasible_count": 2,
+      "perimeter": 38,
+      "same_as_unconstrained": false,
+      "shape": [
+        4,
+        15
+      ],
+      "support": [
+        4,
+        24
+      ]
+    },
+    {
+      "area": 64,
+      "feasible_count": 1,
+      "perimeter": 40,
+      "same_as_unconstrained": false,
+      "shape": [
+        4,
+        16
+      ],
+      "support": [
+        4,
+        24
+      ]
+    },
+    {
+      "area": 72,
+      "feasible_count": 2,
+      "perimeter": 44,
+      "same_as_unconstrained": false,
+      "shape": [
+        4,
+        18
+      ],
+      "support": [
+        4,
+        24
+      ]
+    },
+    {
+      "area": 24,
+      "feasible_count": 2,
+      "perimeter": 22,
+      "same_as_unconstrained": false,
+      "shape": [
+        3,
+        8
+      ],
+      "support": [
+        3,
+        12
+      ]
+    },
+    {
+      "area": 36,
+      "feasible_count": 1,
+      "perimeter": 30,
+      "same_as_unconstrained": false,
+      "shape": [
+        3,
+        12
+      ],
+      "support": [
+        3,
+        12
+      ]
+    },
+    {
+      "area": 48,
+      "feasible_count": 0,
+      "perimeter": null,
+      "same_as_unconstrained": false,
+      "shape": null,
+      "support": [
+        3,
+        12
+      ]
+    },
+    {
+      "area": 60,
+      "feasible_count": 0,
+      "perimeter": null,
+      "same_as_unconstrained": false,
+      "shape": null,
+      "support": [
+        3,
+        12
+      ]
+    },
+    {
+      "area": 64,
+      "feasible_count": 0,
+      "perimeter": null,
+      "same_as_unconstrained": false,
+      "shape": null,
+      "support": [
+        3,
+        12
+      ]
+    },
+    {
+      "area": 72,
+      "feasible_count": 0,
+      "perimeter": null,
+      "same_as_unconstrained": false,
+      "shape": null,
+      "support": [
+        3,
+        12
+      ]
+    }
+  ],
+  "schema": "affordantia.report.v1",
+  "synthetic": true
+}

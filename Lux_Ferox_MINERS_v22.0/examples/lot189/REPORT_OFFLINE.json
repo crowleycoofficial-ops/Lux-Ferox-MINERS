@@ -1,0 +1,81 @@
+{
+  "schema": "experimentatio189.report.v1",
+  "design": {
+    "idle": {
+      "groups": {
+        "0": [
+          "nominal",
+          "restriction",
+          "motor_loss"
+        ],
+        "10": [
+          "sensor_bias"
+        ]
+      },
+      "worst_remaining": 3,
+      "separated_pairs": 3
+    },
+    "low": {
+      "groups": {
+        "40": [
+          "nominal"
+        ],
+        "20": [
+          "restriction",
+          "motor_loss"
+        ],
+        "50": [
+          "sensor_bias"
+        ]
+      },
+      "worst_remaining": 2,
+      "separated_pairs": 5
+    },
+    "high": {
+      "groups": {
+        "80": [
+          "nominal"
+        ],
+        "40": [
+          "restriction"
+        ],
+        "90": [
+          "sensor_bias"
+        ],
+        "20": [
+          "motor_loss"
+        ]
+      },
+      "worst_remaining": 1,
+      "separated_pairs": 6
+    },
+    "reference": {
+      "groups": {
+        "40": [
+          "nominal",
+          "sensor_bias"
+        ],
+        "20": [
+          "restriction",
+          "motor_loss"
+        ]
+      },
+      "worst_remaining": 2,
+      "separated_pairs": 4
+    }
+  },
+  "acquisitions": 16,
+  "sessions": 64,
+  "status_counts": {
+    "no_informative_feasible_experiment": 36,
+    "identified_in_model": 28
+  },
+  "experiment_counts": {
+    "low": 40,
+    "high": 8
+  },
+  "chains_valid": true,
+  "physical_validation": false,
+  "independent_selection_checks": 4455,
+  "nidus_integration": false
+}

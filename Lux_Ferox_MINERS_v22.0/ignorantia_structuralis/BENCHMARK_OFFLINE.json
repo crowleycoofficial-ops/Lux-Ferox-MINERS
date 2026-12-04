@@ -1,0 +1,89 @@
+{
+  "schema": "ignorantia135.v1",
+  "classes": [
+    [
+      "forward_xor",
+      "forward_monotone"
+    ],
+    [
+      "common_cause"
+    ],
+    [
+      "reverse_xor"
+    ]
+  ],
+  "class_masses": [
+    "1/2",
+    "1/4",
+    "1/4"
+  ],
+  "initial_entropy_bits": 2.0,
+  "minimum_expected_entropy_bits": 0.5,
+  "maximum_information_bits": 1.5,
+  "maximum_map_accuracy": "3/4",
+  "change_bounds": [
+    "1/2",
+    "1"
+  ],
+  "couplings": [
+    {
+      "joint": [
+        "0",
+        "3/4",
+        "1/4",
+        "0"
+      ],
+      "p_change": "1"
+    },
+    {
+      "joint": [
+        "1/16",
+        "11/16",
+        "3/16",
+        "1/16"
+      ],
+      "p_change": "7/8"
+    },
+    {
+      "joint": [
+        "1/8",
+        "5/8",
+        "1/8",
+        "1/8"
+      ],
+      "p_change": "3/4"
+    },
+    {
+      "joint": [
+        "3/16",
+        "9/16",
+        "1/16",
+        "3/16"
+      ],
+      "p_change": "5/8"
+    },
+    {
+      "joint": [
+        "1/4",
+        "1/2",
+        "0",
+        "1/4"
+      ],
+      "p_change": "1/2"
+    }
+  ],
+  "residues": [
+    {
+      "kind": "structural_nonidentifiability",
+      "detail": "Forward XOR and monotone have equal distributions under every available clamp; repeating independent experiments cannot distinguish them."
+    },
+    {
+      "kind": "finite_sample_uncertainty",
+      "detail": "Exact model laws are not available as an oracle in the finite-sample protocols."
+    },
+    {
+      "kind": "scope_limit",
+      "detail": "Four synthetic SCMs only; costs nominal, not measured."
+    }
+  ]
+}

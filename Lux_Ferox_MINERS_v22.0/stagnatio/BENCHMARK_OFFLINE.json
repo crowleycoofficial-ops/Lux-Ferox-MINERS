@@ -1,0 +1,46 @@
+{
+  "rows": [
+    {
+      "budget": 4,
+      "delta_cases": 83,
+      "delta_evidence": 118,
+      "delta_trials": 1344,
+      "distinct_cases": 83,
+      "distinct_evidence": 118,
+      "marginal_evidence_per_trial": "59/672",
+      "trial_occurrences": 1344
+    },
+    {
+      "budget": 8,
+      "delta_cases": 21,
+      "delta_evidence": 38,
+      "delta_trials": 1344,
+      "distinct_cases": 104,
+      "distinct_evidence": 156,
+      "marginal_evidence_per_trial": "19/672",
+      "trial_occurrences": 2688
+    },
+    {
+      "budget": 12,
+      "delta_cases": 3,
+      "delta_evidence": 5,
+      "delta_trials": 1344,
+      "distinct_cases": 107,
+      "distinct_evidence": 161,
+      "marginal_evidence_per_trial": "5/1344",
+      "trial_occurrences": 4032
+    },
+    {
+      "budget": 16,
+      "delta_cases": 1,
+      "delta_evidence": 1,
+      "delta_trials": 1344,
+      "distinct_cases": 108,
+      "distinct_evidence": 162,
+      "marginal_evidence_per_trial": "1/1344",
+      "trial_occurrences": 5376
+    }
+  ],
+  "schema": "stagnatio.fixed.v1",
+  "scope": "nested historical panels; differences are accounting increments, not independent samples or universal saturation"
+}

@@ -1,0 +1,4 @@
+# Lot 73 — MODEL PLURALIS (v8.2)
+Compares three descriptions of the discrete passive SYNTHESIS model, without new physical data. Capacities 2 and 3 J/K, 1 s step, 24 transitions, temperature excess above 293 K. Four cases and two profiles reuse SYNTHESIS. The exact coupled model is checked against `synthesis.simulate` at each step; the lumped model reconstructs both temperatures as the weighted mean, the uncoupled model omits mutual flux. All share the ambient rate proportional to capacities. All 600 model-time pairs have exactly the same global energy balance. Equality does not validate local temperatures. No measured time or energy savings, calibration or new acquisition.
+
+Run `python -m metamodelis.campaign` from the root. Benchmark: `BENCHMARK_OFFLINE.json`. Tests: `python -m unittest discover -s tests -p test_model_comparison.py -v`.

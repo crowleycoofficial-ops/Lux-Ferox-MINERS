@@ -1,0 +1,9 @@
+{
+  "schema":"forge.request.v1",
+  "purpose":"civil_building_insulation",
+  "conditions":"synthetic steady state fixture",
+  "area_m2":"1",
+  "thicknesses_m":["1/20","1/10","3/20"],
+  "max_u_panel_W_m2K":"3/2",
+  "max_mass_kg":"15"
+}

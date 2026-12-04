@@ -1,0 +1,4 @@
+# CIRCULUS VITAE — lot 165
+24 fixed scenarios: three aging regimes, four policies, two electricity prices (EUR 0.15 and 0.30/kWh). Twelve years, 1000 service hours demanded annually. Purchases at year start, electricity at year end, discount rate 4%. Total cost includes initial purchase, replacement and electricity. Unserved demand is reported separately. Mass balance includes retained equipment, with no terminal disposal or salvage credit. Failed unrepaired equipment provides no further service. No labor, taxes, financing, embodied energy, full LCA or real reliability data. Compare costs conditional on service, not just spending.
+
+Run `python -m unittest discover -s tests -p test_vita165_campaign.py -v`. `python -m circulus_vitae.campaign` replays the recent NIDUS chain in a temporary database. `crosscheck.py` compares all 288 annual ledgers to direct calendar formulas using shared parameters. No real equipment control.

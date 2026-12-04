@@ -1,0 +1,1113 @@
+{
+  "receipt": {
+    "head": "0584a8ebca7348eb555565e167b1486a42263c3d82da14f9330152f2d9376aa1",
+    "report": "5c46e7c266b6c247e8e68ec9c2ec81a7155bebfcc83a844efe8d8f9028b8a73b",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "0584a8ebca7348eb555565e167b1486a42263c3d82da14f9330152f2d9376aa1",
+    "report": "5c46e7c266b6c247e8e68ec9c2ec81a7155bebfcc83a844efe8d8f9028b8a73b",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "actual_approval": false,
+    "catena_industrialis": {
+      "assumptions": {
+        "availability": {
+          "normal": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "primary_outage": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "shared_outage": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "initial_stock": 50,
+        "plans": {
+          "single": [
+            100,
+            0
+          ],
+          "split": [
+            60,
+            40
+          ]
+        },
+        "prices_eur": [
+          "8",
+          "9"
+        ],
+        "scope": "fixed fictional routes; no delayed catch-up receipts, actual sourcing or purchase",
+        "unit_mass_kg": 5,
+        "weekly_demand": 100
+      },
+      "physical_validation": false,
+      "rows": [
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "fill_fraction": "1",
+          "issued": 400,
+          "plan": "single",
+          "receipt_cost_eur": "3200",
+          "receipts": 400,
+          "received_mass_kg": 2000,
+          "rows": [
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "800",
+              "received": [
+                100,
+                0
+              ],
+              "week": 1
+            },
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "800",
+              "received": [
+                100,
+                0
+              ],
+              "week": 2
+            },
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "800",
+              "received": [
+                100,
+                0
+              ],
+              "week": 3
+            },
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "800",
+              "received": [
+                100,
+                0
+              ],
+              "week": 4
+            }
+          ],
+          "scenario": "normal"
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "fill_fraction": "5/8",
+          "issued": 250,
+          "plan": "single",
+          "receipt_cost_eur": "1600",
+          "receipts": 200,
+          "received_mass_kg": 1000,
+          "rows": [
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "800",
+              "received": [
+                100,
+                0
+              ],
+              "week": 1
+            },
+            {
+              "closing_backlog": 50,
+              "closing_stock": 0,
+              "issued": 50,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "0",
+              "received": [
+                0,
+                0
+              ],
+              "week": 2
+            },
+            {
+              "closing_backlog": 150,
+              "closing_stock": 0,
+              "issued": 0,
+              "opening_backlog": 50,
+              "opening_stock": 0,
+              "receipt_cost_eur": "0",
+              "received": [
+                0,
+                0
+              ],
+              "week": 3
+            },
+            {
+              "closing_backlog": 150,
+              "closing_stock": 0,
+              "issued": 100,
+              "opening_backlog": 150,
+              "opening_stock": 0,
+              "receipt_cost_eur": "800",
+              "received": [
+                100,
+                0
+              ],
+              "week": 4
+            }
+          ],
+          "scenario": "primary_outage"
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "fill_fraction": "5/8",
+          "issued": 250,
+          "plan": "single",
+          "receipt_cost_eur": "1600",
+          "receipts": 200,
+          "received_mass_kg": 1000,
+          "rows": [
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "800",
+              "received": [
+                100,
+                0
+              ],
+              "week": 1
+            },
+            {
+              "closing_backlog": 50,
+              "closing_stock": 0,
+              "issued": 50,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "0",
+              "received": [
+                0,
+                0
+              ],
+              "week": 2
+            },
+            {
+              "closing_backlog": 150,
+              "closing_stock": 0,
+              "issued": 0,
+              "opening_backlog": 50,
+              "opening_stock": 0,
+              "receipt_cost_eur": "0",
+              "received": [
+                0,
+                0
+              ],
+              "week": 3
+            },
+            {
+              "closing_backlog": 150,
+              "closing_stock": 0,
+              "issued": 100,
+              "opening_backlog": 150,
+              "opening_stock": 0,
+              "receipt_cost_eur": "800",
+              "received": [
+                100,
+                0
+              ],
+              "week": 4
+            }
+          ],
+          "scenario": "shared_outage"
+        },
+        {
+          "closing_backlog": 0,
+          "closing_stock": 50,
+          "fill_fraction": "1",
+          "issued": 400,
+          "plan": "split",
+          "receipt_cost_eur": "3360",
+          "receipts": 400,
+          "received_mass_kg": 2000,
+          "rows": [
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "840",
+              "received": [
+                60,
+                40
+              ],
+              "week": 1
+            },
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "840",
+              "received": [
+                60,
+                40
+              ],
+              "week": 2
+            },
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "840",
+              "received": [
+                60,
+                40
+              ],
+              "week": 3
+            },
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "840",
+              "received": [
+                60,
+                40
+              ],
+              "week": 4
+            }
+          ],
+          "scenario": "normal"
+        },
+        {
+          "closing_backlog": 70,
+          "closing_stock": 0,
+          "fill_fraction": "33/40",
+          "issued": 330,
+          "plan": "split",
+          "receipt_cost_eur": "2400",
+          "receipts": 280,
+          "received_mass_kg": 1400,
+          "rows": [
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "840",
+              "received": [
+                60,
+                40
+              ],
+              "week": 1
+            },
+            {
+              "closing_backlog": 10,
+              "closing_stock": 0,
+              "issued": 90,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "360",
+              "received": [
+                0,
+                40
+              ],
+              "week": 2
+            },
+            {
+              "closing_backlog": 70,
+              "closing_stock": 0,
+              "issued": 40,
+              "opening_backlog": 10,
+              "opening_stock": 0,
+              "receipt_cost_eur": "360",
+              "received": [
+                0,
+                40
+              ],
+              "week": 3
+            },
+            {
+              "closing_backlog": 70,
+              "closing_stock": 0,
+              "issued": 100,
+              "opening_backlog": 70,
+              "opening_stock": 0,
+              "receipt_cost_eur": "840",
+              "received": [
+                60,
+                40
+              ],
+              "week": 4
+            }
+          ],
+          "scenario": "primary_outage"
+        },
+        {
+          "closing_backlog": 150,
+          "closing_stock": 0,
+          "fill_fraction": "5/8",
+          "issued": 250,
+          "plan": "split",
+          "receipt_cost_eur": "1680",
+          "receipts": 200,
+          "received_mass_kg": 1000,
+          "rows": [
+            {
+              "closing_backlog": 0,
+              "closing_stock": 50,
+              "issued": 100,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "840",
+              "received": [
+                60,
+                40
+              ],
+              "week": 1
+            },
+            {
+              "closing_backlog": 50,
+              "closing_stock": 0,
+              "issued": 50,
+              "opening_backlog": 0,
+              "opening_stock": 50,
+              "receipt_cost_eur": "0",
+              "received": [
+                0,
+                0
+              ],
+              "week": 2
+            },
+            {
+              "closing_backlog": 150,
+              "closing_stock": 0,
+              "issued": 0,
+              "opening_backlog": 50,
+              "opening_stock": 0,
+              "receipt_cost_eur": "0",
+              "received": [
+                0,
+                0
+              ],
+              "week": 3
+            },
+            {
+              "closing_backlog": 150,
+              "closing_stock": 0,
+              "issued": 100,
+              "opening_backlog": 150,
+              "opening_stock": 0,
+              "receipt_cost_eur": "840",
+              "received": [
+                60,
+                40
+              ],
+              "week": 4
+            }
+          ],
+          "scenario": "shared_outage"
+        }
+      ],
+      "schema": "catena157.v1"
+    },
+    "fabricabilitas": {
+      "assumptions": {
+        "blank_kg": 5,
+        "cut_recovery_fraction": "3/4",
+        "nominal_thickness_mm": 50,
+        "offsets": {
+          "series": [
+            0,
+            2,
+            -2,
+            4,
+            -4,
+            6,
+            -6,
+            8,
+            -8,
+            10,
+            -10,
+            1,
+            -1,
+            3,
+            -3,
+            5,
+            -5,
+            7,
+            12,
+            -12
+          ],
+          "volume": [
+            0,
+            2,
+            -2,
+            4,
+            -4,
+            6,
+            -6,
+            8,
+            -8,
+            10,
+            -10,
+            1,
+            -1,
+            3,
+            -3,
+            5,
+            -5,
+            7,
+            -7,
+            12
+          ],
+          "workshop": [
+            0,
+            4,
+            -3,
+            8,
+            -8,
+            10,
+            -10,
+            0,
+            3,
+            -4,
+            6,
+            -6,
+            9,
+            -9,
+            12,
+            -14,
+            16,
+            -18,
+            20,
+            -22
+          ]
+        },
+        "panel_kg": 4,
+        "rejected_recovery_fraction": "1/2",
+        "scope": "synthetic measurements; recovery candidates only, no demonstrated recycling or product certification",
+        "tolerance_tenths_mm": 10,
+        "uncertainty_tenths_mm": 2
+      },
+      "physical_validation": false,
+      "rows": [
+        {
+          "accepted_fraction": "1/2",
+          "counts": {
+            "accepted": 50,
+            "indeterminate": 25,
+            "rejected": 25
+          },
+          "good_kg": 200,
+          "input_kg": 500,
+          "mass_yield": "2/5",
+          "process": "workshop",
+          "quarantine_kg": 100,
+          "recovery_candidate_kg": "125",
+          "residue_kg": "75",
+          "starts": 100
+        },
+        {
+          "accepted_fraction": "4/5",
+          "counts": {
+            "accepted": 80,
+            "indeterminate": 20,
+            "rejected": 0
+          },
+          "good_kg": 320,
+          "input_kg": 500,
+          "mass_yield": "16/25",
+          "process": "series",
+          "quarantine_kg": 80,
+          "recovery_candidate_kg": "75",
+          "residue_kg": "25",
+          "starts": 100
+        },
+        {
+          "accepted_fraction": "17/20",
+          "counts": {
+            "accepted": 85,
+            "indeterminate": 15,
+            "rejected": 0
+          },
+          "good_kg": 340,
+          "input_kg": 500,
+          "mass_yield": "17/25",
+          "process": "volume",
+          "quarantine_kg": 60,
+          "recovery_candidate_kg": "75",
+          "residue_kg": "25",
+          "starts": 100
+        }
+      ],
+      "schema": "fabricabilitas158.v1"
+    },
+    "physical_validation": false,
+    "prior_report": "94a34eb36358ff6045027d3852abcd5f331ec754e55980f75d6029bd34863d37",
+    "prior_sha256": "e13531ce9e37a2c1c71f487963be66c90bb72ec02ae1a749af058d9600f940b5",
+    "residues": [
+      "Shared upstream outage defeats fictional route diversification.",
+      "Indeterminate measurements require quarantine; recovery candidates are not proven recycling.",
+      "Annual schedules and nominal unit costs do not establish actual demand or industrial readiness."
+    ],
+    "scalabilitas": {
+      "assumptions": {
+        "lines": {
+          "series": [
+            16000,
+            45000,
+            "12"
+          ],
+          "volume": [
+            40000,
+            130000,
+            "10"
+          ],
+          "workshop": [
+            4000,
+            12000,
+            "16"
+          ]
+        },
+        "sale_price_eur": "24",
+        "schedules": {
+          "large": [
+            30000,
+            25000
+          ],
+          "medium": [
+            10000,
+            8000
+          ],
+          "small": [
+            2000,
+            1500
+          ]
+        },
+        "scope": "fixed fictional annual schedules; all started units charged; no inventory valuation, salvage income, depreciation, taxes, financing or real market demand"
+      },
+      "physical_validation": false,
+      "rows": [
+        {
+          "accepted": 1000,
+          "annual_cost_eur": "44000",
+          "capacity": 4000,
+          "cost_per_accepted_eur": "44",
+          "cost_per_sold_eur": "44",
+          "demand": 1500,
+          "line": "workshop",
+          "manufacturing": {
+            "accepted_fraction": "1/2",
+            "counts": {
+              "accepted": 1000,
+              "indeterminate": 500,
+              "rejected": 500
+            },
+            "good_kg": 4000,
+            "input_kg": 10000,
+            "mass_yield": "2/5",
+            "process": "workshop",
+            "quarantine_kg": 2000,
+            "recovery_candidate_kg": "2500",
+            "residue_kg": "1500",
+            "starts": 2000
+          },
+          "operating_surplus_eur": "-20000",
+          "planned_starts": 2000,
+          "sales_eur": "24000",
+          "schedule": "small",
+          "sold": 1000,
+          "starts": 2000,
+          "unserved_demand": 500,
+          "unsold": 0,
+          "utilization": "1/2"
+        },
+        {
+          "accepted": 2000,
+          "annual_cost_eur": "76000",
+          "capacity": 4000,
+          "cost_per_accepted_eur": "38",
+          "cost_per_sold_eur": "38",
+          "demand": 8000,
+          "line": "workshop",
+          "manufacturing": {
+            "accepted_fraction": "1/2",
+            "counts": {
+              "accepted": 2000,
+              "indeterminate": 1000,
+              "rejected": 1000
+            },
+            "good_kg": 8000,
+            "input_kg": 20000,
+            "mass_yield": "2/5",
+            "process": "workshop",
+            "quarantine_kg": 4000,
+            "recovery_candidate_kg": "5000",
+            "residue_kg": "3000",
+            "starts": 4000
+          },
+          "operating_surplus_eur": "-28000",
+          "planned_starts": 10000,
+          "sales_eur": "48000",
+          "schedule": "medium",
+          "sold": 2000,
+          "starts": 4000,
+          "unserved_demand": 6000,
+          "unsold": 0,
+          "utilization": "1"
+        },
+        {
+          "accepted": 2000,
+          "annual_cost_eur": "76000",
+          "capacity": 4000,
+          "cost_per_accepted_eur": "38",
+          "cost_per_sold_eur": "38",
+          "demand": 25000,
+          "line": "workshop",
+          "manufacturing": {
+            "accepted_fraction": "1/2",
+            "counts": {
+              "accepted": 2000,
+              "indeterminate": 1000,
+              "rejected": 1000
+            },
+            "good_kg": 8000,
+            "input_kg": 20000,
+            "mass_yield": "2/5",
+            "process": "workshop",
+            "quarantine_kg": 4000,
+            "recovery_candidate_kg": "5000",
+            "residue_kg": "3000",
+            "starts": 4000
+          },
+          "operating_surplus_eur": "-28000",
+          "planned_starts": 30000,
+          "sales_eur": "48000",
+          "schedule": "large",
+          "sold": 2000,
+          "starts": 4000,
+          "unserved_demand": 23000,
+          "unsold": 0,
+          "utilization": "1"
+        },
+        {
+          "accepted": 1600,
+          "annual_cost_eur": "69000",
+          "capacity": 16000,
+          "cost_per_accepted_eur": "345/8",
+          "cost_per_sold_eur": "46",
+          "demand": 1500,
+          "line": "series",
+          "manufacturing": {
+            "accepted_fraction": "4/5",
+            "counts": {
+              "accepted": 1600,
+              "indeterminate": 400,
+              "rejected": 0
+            },
+            "good_kg": 6400,
+            "input_kg": 10000,
+            "mass_yield": "16/25",
+            "process": "series",
+            "quarantine_kg": 1600,
+            "recovery_candidate_kg": "1500",
+            "residue_kg": "500",
+            "starts": 2000
+          },
+          "operating_surplus_eur": "-33000",
+          "planned_starts": 2000,
+          "sales_eur": "36000",
+          "schedule": "small",
+          "sold": 1500,
+          "starts": 2000,
+          "unserved_demand": 0,
+          "unsold": 100,
+          "utilization": "1/8"
+        },
+        {
+          "accepted": 8000,
+          "annual_cost_eur": "165000",
+          "capacity": 16000,
+          "cost_per_accepted_eur": "165/8",
+          "cost_per_sold_eur": "165/8",
+          "demand": 8000,
+          "line": "series",
+          "manufacturing": {
+            "accepted_fraction": "4/5",
+            "counts": {
+              "accepted": 8000,
+              "indeterminate": 2000,
+              "rejected": 0
+            },
+            "good_kg": 32000,
+            "input_kg": 50000,
+            "mass_yield": "16/25",
+            "process": "series",
+            "quarantine_kg": 8000,
+            "recovery_candidate_kg": "7500",
+            "residue_kg": "2500",
+            "starts": 10000
+          },
+          "operating_surplus_eur": "27000",
+          "planned_starts": 10000,
+          "sales_eur": "192000",
+          "schedule": "medium",
+          "sold": 8000,
+          "starts": 10000,
+          "unserved_demand": 0,
+          "unsold": 0,
+          "utilization": "5/8"
+        },
+        {
+          "accepted": 12800,
+          "annual_cost_eur": "237000",
+          "capacity": 16000,
+          "cost_per_accepted_eur": "1185/64",
+          "cost_per_sold_eur": "1185/64",
+          "demand": 25000,
+          "line": "series",
+          "manufacturing": {
+            "accepted_fraction": "4/5",
+            "counts": {
+              "accepted": 12800,
+              "indeterminate": 3200,
+              "rejected": 0
+            },
+            "good_kg": 51200,
+            "input_kg": 80000,
+            "mass_yield": "16/25",
+            "process": "series",
+            "quarantine_kg": 12800,
+            "recovery_candidate_kg": "12000",
+            "residue_kg": "4000",
+            "starts": 16000
+          },
+          "operating_surplus_eur": "70200",
+          "planned_starts": 30000,
+          "sales_eur": "307200",
+          "schedule": "large",
+          "sold": 12800,
+          "starts": 16000,
+          "unserved_demand": 12200,
+          "unsold": 0,
+          "utilization": "1"
+        },
+        {
+          "accepted": 1700,
+          "annual_cost_eur": "150000",
+          "capacity": 40000,
+          "cost_per_accepted_eur": "1500/17",
+          "cost_per_sold_eur": "100",
+          "demand": 1500,
+          "line": "volume",
+          "manufacturing": {
+            "accepted_fraction": "17/20",
+            "counts": {
+              "accepted": 1700,
+              "indeterminate": 300,
+              "rejected": 0
+            },
+            "good_kg": 6800,
+            "input_kg": 10000,
+            "mass_yield": "17/25",
+            "process": "volume",
+            "quarantine_kg": 1200,
+            "recovery_candidate_kg": "1500",
+            "residue_kg": "500",
+            "starts": 2000
+          },
+          "operating_surplus_eur": "-114000",
+          "planned_starts": 2000,
+          "sales_eur": "36000",
+          "schedule": "small",
+          "sold": 1500,
+          "starts": 2000,
+          "unserved_demand": 0,
+          "unsold": 200,
+          "utilization": "1/20"
+        },
+        {
+          "accepted": 8500,
+          "annual_cost_eur": "230000",
+          "capacity": 40000,
+          "cost_per_accepted_eur": "460/17",
+          "cost_per_sold_eur": "115/4",
+          "demand": 8000,
+          "line": "volume",
+          "manufacturing": {
+            "accepted_fraction": "17/20",
+            "counts": {
+              "accepted": 8500,
+              "indeterminate": 1500,
+              "rejected": 0
+            },
+            "good_kg": 34000,
+            "input_kg": 50000,
+            "mass_yield": "17/25",
+            "process": "volume",
+            "quarantine_kg": 6000,
+            "recovery_candidate_kg": "7500",
+            "residue_kg": "2500",
+            "starts": 10000
+          },
+          "operating_surplus_eur": "-38000",
+          "planned_starts": 10000,
+          "sales_eur": "192000",
+          "schedule": "medium",
+          "sold": 8000,
+          "starts": 10000,
+          "unserved_demand": 0,
+          "unsold": 500,
+          "utilization": "1/4"
+        },
+        {
+          "accepted": 25500,
+          "annual_cost_eur": "430000",
+          "capacity": 40000,
+          "cost_per_accepted_eur": "860/51",
+          "cost_per_sold_eur": "86/5",
+          "demand": 25000,
+          "line": "volume",
+          "manufacturing": {
+            "accepted_fraction": "17/20",
+            "counts": {
+              "accepted": 25500,
+              "indeterminate": 4500,
+              "rejected": 0
+            },
+            "good_kg": 102000,
+            "input_kg": 150000,
+            "mass_yield": "17/25",
+            "process": "volume",
+            "quarantine_kg": 18000,
+            "recovery_candidate_kg": "22500",
+            "residue_kg": "7500",
+            "starts": 30000
+          },
+          "operating_surplus_eur": "170000",
+          "planned_starts": 30000,
+          "sales_eur": "600000",
+          "schedule": "large",
+          "sold": 25000,
+          "starts": 30000,
+          "unserved_demand": 0,
+          "unsold": 500,
+          "utilization": "3/4"
+        }
+      ],
+      "schema": "scalabilitas159.v1"
+    },
+    "schema": "industrialisatio.campaign159.v1"
+  },
+  "integrity": {
+    "objects": 158,
+    "states": 29,
+    "branches": {
+      "main": "0584a8ebca7348eb555565e167b1486a42263c3d82da14f9330152f2d9376aa1"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS",
+    "resolution_reports": 1,
+    "resolution_replay": "PASS",
+    "crucis_reports": 1,
+    "crucis_replay": "PASS",
+    "synthesis102_reports": 1,
+    "synthesis102_replay": "PASS",
+    "composita105_reports": 1,
+    "composita105_replay": "PASS",
+    "universitas108_reports": 1,
+    "universitas108_replay": "PASS",
+    "morphismus111_reports": 1,
+    "morphismus111_replay": "PASS",
+    "ignis114_reports": 1,
+    "ignis114_replay": "PASS",
+    "polyphonia117_reports": 1,
+    "polyphonia117_replay": "PASS",
+    "pressio120_reports": 1,
+    "pressio120_replay": "PASS",
+    "dynamica123_reports": 1,
+    "dynamica123_replay": "PASS",
+    "discontinuitas126_reports": 1,
+    "discontinuitas126_replay": "PASS",
+    "abductio129_reports": 1,
+    "abductio129_replay": "PASS",
+    "causal132_reports": 1,
+    "causal132_replay": "PASS",
+    "exploratio135_reports": 1,
+    "exploratio135_replay": "PASS",
+    "robustitas138_reports": 1,
+    "robustitas138_replay": "PASS",
+    "plasticitas141_reports": 1,
+    "plasticitas141_replay": "PASS",
+    "metacognitio144_reports": 1,
+    "metacognitio144_replay": "PASS",
+    "reflexiva147_reports": 1,
+    "reflexiva147_replay": "PASS",
+    "epistemologia150_reports": 1,
+    "epistemologia150_replay": "PASS",
+    "praxis153_reports": 1,
+    "praxis153_replay": "PASS",
+    "realisatio156_reports": 1,
+    "realisatio156_replay": "PASS",
+    "industrialisatio159_reports": 1,
+    "industrialisatio159_replay": "PASS"
+  }
+}

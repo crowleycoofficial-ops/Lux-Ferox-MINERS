@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "raw SHA-256, SQLite integrity/foreign keys, state/parent linkage, 36 persisted benchmarks vs archive, residues and budget delta; full inherited semantic verification interrupted",
+  "objects": 229,
+  "states": 36,
+  "branches": {
+    "main": "dde1ad3256955c844797865c401f0b044c677d4c48c4367d8b1cb12481afba8e"
+  },
+  "head": "dde1ad3256955c844797865c401f0b044c677d4c48c4367d8b1cb12481afba8e",
+  "report": "c9e89d5288b27b3cb0690e96aa97ffc39b96399ee7f81bfc684b201ab948f9f0",
+  "prior_report": "abdd6e9358be8034453cc62d787d26239296d9392e10424fda925e4350e8ae60",
+  "benchmarks": 36,
+  "terril": 110,
+  "physical_validations": 0,
+  "full_semantic_replay": "INTERRUPTED"
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "graphus.report.v1",
+  "graphs": {
+    "direct": {
+      "nodes": 408,
+      "edges": 708,
+      "multiplications": 354,
+      "depth": 33,
+      "outputs": 18,
+      "graph_sha256": "301e23773cadb4af4f6c8bd98edd07fafd922614d0e880fd3a50553b40b8c64e"
+    },
+    "shared": {
+      "nodes": 88,
+      "edges": 164,
+      "multiplications": 82,
+      "depth": 33,
+      "outputs": 18,
+      "graph_sha256": "2be6b8cf18692d14ce83dc47d518e91df8faed3349b376eca122b091cb59c90b"
+    }
+  }
+}

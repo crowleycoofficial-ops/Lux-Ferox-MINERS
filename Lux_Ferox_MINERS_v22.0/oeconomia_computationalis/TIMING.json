@@ -1,0 +1,265 @@
+{
+  "schema": "oeconomia.timing.v1",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "batches_per_sample": 300,
+  "samples_per_method": 11,
+  "trajectories_per_batch": 8,
+  "results": [
+    {
+      "method": "local",
+      "median_cpu_us": 25.559099999999997,
+      "median_wall_us": 25.564046666666666,
+      "samples": [
+        {
+          "cpu_ns_per_batch": 28282.043333333335,
+          "wall_ns_per_batch": 28304.453333333335
+        },
+        {
+          "cpu_ns_per_batch": 20459.196666666667,
+          "wall_ns_per_batch": 20462.793333333335
+        },
+        {
+          "cpu_ns_per_batch": 25559.1,
+          "wall_ns_per_batch": 25564.046666666665
+        },
+        {
+          "cpu_ns_per_batch": 23587.766666666666,
+          "wall_ns_per_batch": 23592.586666666666
+        },
+        {
+          "cpu_ns_per_batch": 29019.47,
+          "wall_ns_per_batch": 29024.646666666667
+        },
+        {
+          "cpu_ns_per_batch": 24656.363333333335,
+          "wall_ns_per_batch": 24662.863333333335
+        },
+        {
+          "cpu_ns_per_batch": 28823.083333333332,
+          "wall_ns_per_batch": 28829.386666666665
+        },
+        {
+          "cpu_ns_per_batch": 24080.87,
+          "wall_ns_per_batch": 24084.796666666665
+        },
+        {
+          "cpu_ns_per_batch": 31036.33,
+          "wall_ns_per_batch": 31090.626666666667
+        },
+        {
+          "cpu_ns_per_batch": 27648.66,
+          "wall_ns_per_batch": 27657.636666666665
+        },
+        {
+          "cpu_ns_per_batch": 25154.97333333333,
+          "wall_ns_per_batch": 25159.85
+        }
+      ]
+    },
+    {
+      "method": "modal",
+      "median_cpu_us": 20.08182,
+      "median_wall_us": 20.087623333333333,
+      "samples": [
+        {
+          "cpu_ns_per_batch": 21191.783333333333,
+          "wall_ns_per_batch": 21198.886666666665
+        },
+        {
+          "cpu_ns_per_batch": 20778.463333333333,
+          "wall_ns_per_batch": 20782.976666666666
+        },
+        {
+          "cpu_ns_per_batch": 18458.506666666668,
+          "wall_ns_per_batch": 18461.96
+        },
+        {
+          "cpu_ns_per_batch": 19179.726666666666,
+          "wall_ns_per_batch": 19185.126666666667
+        },
+        {
+          "cpu_ns_per_batch": 19405.623333333333,
+          "wall_ns_per_batch": 19409.02
+        },
+        {
+          "cpu_ns_per_batch": 18784.946666666667,
+          "wall_ns_per_batch": 18789.53
+        },
+        {
+          "cpu_ns_per_batch": 20081.82,
+          "wall_ns_per_batch": 20087.623333333333
+        },
+        {
+          "cpu_ns_per_batch": 20225.28,
+          "wall_ns_per_batch": 20229.733333333334
+        },
+        {
+          "cpu_ns_per_batch": 28294.716666666667,
+          "wall_ns_per_batch": 28303.55
+        },
+        {
+          "cpu_ns_per_batch": 23232.583333333332,
+          "wall_ns_per_batch": 23240.736666666668
+        },
+        {
+          "cpu_ns_per_batch": 17925.56,
+          "wall_ns_per_batch": 17930.306666666667
+        }
+      ]
+    },
+    {
+      "method": "mean",
+      "median_cpu_us": 10.42531,
+      "median_wall_us": 10.429503333333335,
+      "samples": [
+        {
+          "cpu_ns_per_batch": 10425.31,
+          "wall_ns_per_batch": 10429.503333333334
+        },
+        {
+          "cpu_ns_per_batch": 10763.49,
+          "wall_ns_per_batch": 10770.61
+        },
+        {
+          "cpu_ns_per_batch": 9920.906666666666,
+          "wall_ns_per_batch": 9924.356666666667
+        },
+        {
+          "cpu_ns_per_batch": 10184.193333333333,
+          "wall_ns_per_batch": 10236.08
+        },
+        {
+          "cpu_ns_per_batch": 15846.043333333333,
+          "wall_ns_per_batch": 15853.243333333334
+        },
+        {
+          "cpu_ns_per_batch": 10019.3,
+          "wall_ns_per_batch": 10021.98
+        },
+        {
+          "cpu_ns_per_batch": 10694.09,
+          "wall_ns_per_batch": 10698.8
+        },
+        {
+          "cpu_ns_per_batch": 15329.383333333333,
+          "wall_ns_per_batch": 15338.606666666667
+        },
+        {
+          "cpu_ns_per_batch": 18312.51,
+          "wall_ns_per_batch": 18325.906666666666
+        },
+        {
+          "cpu_ns_per_batch": 9271.34,
+          "wall_ns_per_batch": 9275.116666666667
+        },
+        {
+          "cpu_ns_per_batch": 9579.986666666666,
+          "wall_ns_per_batch": 9585.163333333334
+        }
+      ]
+    },
+    {
+      "method": "switch_1K",
+      "median_cpu_us": 20.15923,
+      "median_wall_us": 20.163596666666667,
+      "samples": [
+        {
+          "cpu_ns_per_batch": 20159.23,
+          "wall_ns_per_batch": 20163.596666666668
+        },
+        {
+          "cpu_ns_per_batch": 17130.03,
+          "wall_ns_per_batch": 17132.426666666666
+        },
+        {
+          "cpu_ns_per_batch": 21407.486666666668,
+          "wall_ns_per_batch": 21414.976666666666
+        },
+        {
+          "cpu_ns_per_batch": 26476.77,
+          "wall_ns_per_batch": 26484.336666666666
+        },
+        {
+          "cpu_ns_per_batch": 19092.2,
+          "wall_ns_per_batch": 19097.45
+        },
+        {
+          "cpu_ns_per_batch": 23112.94,
+          "wall_ns_per_batch": 23121.3
+        },
+        {
+          "cpu_ns_per_batch": 19231.67,
+          "wall_ns_per_batch": 19235.806666666667
+        },
+        {
+          "cpu_ns_per_batch": 19184.733333333334,
+          "wall_ns_per_batch": 19190.623333333333
+        },
+        {
+          "cpu_ns_per_batch": 20745.993333333332,
+          "wall_ns_per_batch": 20750.796666666665
+        },
+        {
+          "cpu_ns_per_batch": 18531.423333333332,
+          "wall_ns_per_batch": 18535.166666666668
+        },
+        {
+          "cpu_ns_per_batch": 22812.373333333333,
+          "wall_ns_per_batch": 22817.036666666667
+        }
+      ]
+    },
+    {
+      "method": "switch_0_1K",
+      "median_cpu_us": 22.44014,
+      "median_wall_us": 22.443740000000002,
+      "samples": [
+        {
+          "cpu_ns_per_batch": 22440.14,
+          "wall_ns_per_batch": 22443.74
+        },
+        {
+          "cpu_ns_per_batch": 20008.466666666667,
+          "wall_ns_per_batch": 20011.363333333335
+        },
+        {
+          "cpu_ns_per_batch": 22702.48,
+          "wall_ns_per_batch": 22711.586666666666
+        },
+        {
+          "cpu_ns_per_batch": 19452.843333333334,
+          "wall_ns_per_batch": 19456.536666666667
+        },
+        {
+          "cpu_ns_per_batch": 19783.103333333333,
+          "wall_ns_per_batch": 19785.513333333332
+        },
+        {
+          "cpu_ns_per_batch": 20848.87,
+          "wall_ns_per_batch": 20853.693333333333
+        },
+        {
+          "cpu_ns_per_batch": 23403.15,
+          "wall_ns_per_batch": 23410.073333333334
+        },
+        {
+          "cpu_ns_per_batch": 18542.36,
+          "wall_ns_per_batch": 18545.27
+        },
+        {
+          "cpu_ns_per_batch": 33387.03333333333,
+          "wall_ns_per_batch": 33396.57
+        },
+        {
+          "cpu_ns_per_batch": 29427.616666666665,
+          "wall_ns_per_batch": 29438.036666666667
+        },
+        {
+          "cpu_ns_per_batch": 22807.55,
+          "wall_ns_per_batch": 22813.116666666665
+        }
+      ]
+    }
+  ]
+}

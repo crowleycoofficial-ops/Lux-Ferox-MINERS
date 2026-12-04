@@ -1,0 +1,64 @@
+{
+  "high": {
+    "groups": {
+      "20": [
+        "motor_loss"
+      ],
+      "40": [
+        "restriction"
+      ],
+      "80": [
+        "nominal"
+      ],
+      "90": [
+        "sensor_bias"
+      ]
+    },
+    "separated_pairs": 6,
+    "worst_remaining": 1
+  },
+  "idle": {
+    "groups": {
+      "0": [
+        "nominal",
+        "restriction",
+        "motor_loss"
+      ],
+      "10": [
+        "sensor_bias"
+      ]
+    },
+    "separated_pairs": 3,
+    "worst_remaining": 3
+  },
+  "low": {
+    "groups": {
+      "20": [
+        "restriction",
+        "motor_loss"
+      ],
+      "40": [
+        "nominal"
+      ],
+      "50": [
+        "sensor_bias"
+      ]
+    },
+    "separated_pairs": 5,
+    "worst_remaining": 2
+  },
+  "reference": {
+    "groups": {
+      "20": [
+        "restriction",
+        "motor_loss"
+      ],
+      "40": [
+        "nominal",
+        "sensor_bias"
+      ]
+    },
+    "separated_pairs": 4,
+    "worst_remaining": 2
+  }
+}

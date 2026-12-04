@@ -1,0 +1,23 @@
+test_actions (test_plasticitas141_campaign.Plasticitas141Tests.test_actions) ... ok
+test_anchor (test_plasticitas141_campaign.Plasticitas141Tests.test_anchor) ... ok
+test_asymmetry (test_plasticitas141_campaign.Plasticitas141Tests.test_asymmetry) ... ok
+test_bayes (test_plasticitas141_campaign.Plasticitas141Tests.test_bayes) ... ok
+test_copy (test_plasticitas141_campaign.Plasticitas141Tests.test_copy) ... ok
+test_counts (test_plasticitas141_campaign.Plasticitas141Tests.test_counts) ... ok
+test_hazard (test_plasticitas141_campaign.Plasticitas141Tests.test_hazard) ... ok
+test_invalid (test_plasticitas141_campaign.Plasticitas141Tests.test_invalid) ... ok
+test_memoryless (test_plasticitas141_campaign.Plasticitas141Tests.test_memoryless) ... ok
+test_memoryless_accuracy (test_plasticitas141_campaign.Plasticitas141Tests.test_memoryless_accuracy) ... ok
+test_metrics (test_plasticitas141_campaign.Plasticitas141Tests.test_metrics) ... ok
+test_mirror (test_plasticitas141_campaign.Plasticitas141Tests.test_mirror) ... ok
+test_no_future (test_plasticitas141_campaign.Plasticitas141Tests.test_no_future) ... ok
+test_serialization (test_plasticitas141_campaign.Plasticitas141Tests.test_serialization) ... ok
+test_switch_cost (test_plasticitas141_campaign.Plasticitas141Tests.test_switch_cost) ... ok
+test_tie (test_plasticitas141_campaign.Plasticitas141Tests.test_tie) ... ok
+test_tie_switch (test_plasticitas141_campaign.Plasticitas141Tests.test_tie_switch) ... ok
+test_weights (test_plasticitas141_campaign.Plasticitas141Tests.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.256s
+
+OK

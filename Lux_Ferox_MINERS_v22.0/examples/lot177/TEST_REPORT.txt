@@ -1,0 +1,20 @@
+test_aggregate (test_stabilitas177_campaign.StabilityTests.test_aggregate) ... ok
+test_bad_trace (test_stabilitas177_campaign.StabilityTests.test_bad_trace) ... ok
+test_boundary (test_stabilitas177_campaign.StabilityTests.test_boundary) ... ok
+test_closed_form (test_stabilitas177_campaign.StabilityTests.test_closed_form) ... ok
+test_common (test_stabilitas177_campaign.StabilityTests.test_common) ... ok
+test_counts (test_stabilitas177_campaign.StabilityTests.test_counts) ... ok
+test_degraded (test_stabilitas177_campaign.StabilityTests.test_degraded) ... ok
+test_integration_count (test_stabilitas177_campaign.StabilityTests.test_integration_count) ... ok
+test_partition (test_stabilitas177_campaign.StabilityTests.test_partition) ... ok
+test_propagation (test_stabilitas177_campaign.StabilityTests.test_propagation) ... ok
+test_redundant (test_stabilitas177_campaign.StabilityTests.test_redundant) ... ok
+test_restore (test_stabilitas177_campaign.StabilityTests.test_restore) ... ok
+test_stable (test_stabilitas177_campaign.StabilityTests.test_stable) ... ok
+test_unknown (test_stabilitas177_campaign.StabilityTests.test_unknown) ... ok
+test_unstable (test_stabilitas177_campaign.StabilityTests.test_unstable) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.005s
+
+OK

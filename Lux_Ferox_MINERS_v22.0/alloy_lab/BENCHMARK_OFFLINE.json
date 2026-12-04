@@ -1,0 +1,107 @@
+{
+  "corpus": "synthetic",
+  "metrics": {
+    "composition_candidates": 1,
+    "studies": 1,
+    "variants": 6,
+    "model_feasible": 3,
+    "pareto_candidates": 2,
+    "residues": 8,
+    "scientifically_validated": 0
+  },
+  "outbox_first": 8,
+  "outbox_replay": 0,
+  "verified_replay": true,
+  "variants": [
+    {
+      "phase_1_fraction": "1/4",
+      "topology": "parallel",
+      "prediction": {
+        "conductivity_W_mK": [
+          "13/80",
+          "17/80"
+        ],
+        "density_kg_m3": [
+          "40",
+          "60"
+        ]
+      },
+      "state": "MODEL_REJECTED"
+    },
+    {
+      "phase_1_fraction": "1/4",
+      "topology": "series",
+      "prediction": {
+        "conductivity_W_mK": [
+          "4/35",
+          "2/11"
+        ],
+        "density_kg_m3": [
+          "40",
+          "60"
+        ]
+      },
+      "state": "MODEL_REJECTED"
+    },
+    {
+      "phase_1_fraction": "1/2",
+      "topology": "parallel",
+      "prediction": {
+        "conductivity_W_mK": [
+          "1/8",
+          "7/40"
+        ],
+        "density_kg_m3": [
+          "60",
+          "90"
+        ]
+      },
+      "state": "MODEL_REJECTED"
+    },
+    {
+      "phase_1_fraction": "1/2",
+      "topology": "series",
+      "prediction": {
+        "conductivity_W_mK": [
+          "2/25",
+          "1/7"
+        ],
+        "density_kg_m3": [
+          "60",
+          "90"
+        ]
+      },
+      "state": "MODEL_FEASIBLE_UNVERIFIED"
+    },
+    {
+      "phase_1_fraction": "3/4",
+      "topology": "parallel",
+      "prediction": {
+        "conductivity_W_mK": [
+          "7/80",
+          "11/80"
+        ],
+        "density_kg_m3": [
+          "80",
+          "120"
+        ]
+      },
+      "state": "MODEL_FEASIBLE_UNVERIFIED"
+    },
+    {
+      "phase_1_fraction": "3/4",
+      "topology": "series",
+      "prediction": {
+        "conductivity_W_mK": [
+          "4/65",
+          "2/17"
+        ],
+        "density_kg_m3": [
+          "80",
+          "120"
+        ]
+      },
+      "state": "MODEL_FEASIBLE_UNVERIFIED"
+    }
+  ]
+}

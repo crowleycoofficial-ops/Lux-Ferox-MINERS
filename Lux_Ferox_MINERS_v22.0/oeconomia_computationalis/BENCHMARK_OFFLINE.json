@@ -1,0 +1,46 @@
+{
+  "comparisons": [
+    {
+      "max_energy_error_J": 7.105427357601002e-15,
+      "max_implementation_error_K": 1.7763568394002505e-15,
+      "max_local_error_K": 1.7763568394002505e-15,
+      "method": "local",
+      "output_pairs": 200
+    },
+    {
+      "max_energy_error_J": 4.440892098500626e-16,
+      "max_implementation_error_K": 1.7763568394002505e-15,
+      "max_local_error_K": 1.7763568394002505e-15,
+      "method": "modal",
+      "output_pairs": 200
+    },
+    {
+      "max_energy_error_J": 4.440892098500626e-16,
+      "max_implementation_error_K": 5.551115123125783e-17,
+      "max_local_error_K": 12.0,
+      "method": "mean",
+      "output_pairs": 200
+    },
+    {
+      "max_energy_error_J": 4.440892098500626e-16,
+      "max_implementation_error_K": 1.7763568394002505e-15,
+      "max_local_error_K": 0.9491486917567578,
+      "method": "switch_1K",
+      "output_pairs": 200
+    },
+    {
+      "max_energy_error_J": 4.440892098500626e-16,
+      "max_implementation_error_K": 1.7763568394002505e-15,
+      "max_local_error_K": 0.09248815955110734,
+      "method": "switch_0_1K",
+      "output_pairs": 200
+    }
+  ],
+  "residues": [
+    {
+      "kind": "TIMING_SCOPE",
+      "note": "Runtime is measured separately; deterministic replay excludes timing. No energy measurement or physical calibration."
+    }
+  ],
+  "schema": "oeconomia.report.v1"
+}

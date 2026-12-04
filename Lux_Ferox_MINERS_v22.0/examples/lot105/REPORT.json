@@ -1,0 +1,1902 @@
+{
+  "receipt": {
+    "head": "61c629a4641994f7ab2712c57e12db74113794b006062b019508c0bc80d135a8",
+    "report": "630eb794320d86c212bed80d7ff07d367830300e4404d15714d83d85345fa743",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "61c629a4641994f7ab2712c57e12db74113794b006062b019508c0bc80d135a8",
+    "report": "630eb794320d86c212bed80d7ff07d367830300e4404d15714d83d85345fa743",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "combinatoria": {
+      "cases": [
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "path",
+          "kind": "reference_prefix",
+          "profile": "gradient",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "path",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "path",
+          "kind": "reference_prefix",
+          "profile": "alternating",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "ring",
+          "kind": "reference_prefix",
+          "profile": "gradient",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "ring",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "ring",
+          "kind": "reference_prefix",
+          "profile": "alternating",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "1"
+          ],
+          "geometry": "grid",
+          "kind": "component_mode",
+          "profile": "gradient",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "grid",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "grid",
+          "kind": "krylov",
+          "profile": "alternating",
+          "relation": [
+            "-18",
+            "9"
+          ]
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "1",
+            "1",
+            "1"
+          ],
+          "geometry": "three_rows",
+          "kind": "component_mode",
+          "profile": "gradient",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0",
+            "0",
+            "0"
+          ],
+          "geometry": "three_rows",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "3",
+            "3",
+            "3"
+          ],
+          "geometry": "three_rows",
+          "kind": "component_mode",
+          "profile": "alternating",
+          "relation": []
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "grid_2x3",
+          "kind": "krylov",
+          "profile": "gradient",
+          "relation": [
+            "-2",
+            "3"
+          ]
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "grid_2x3",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "grid_2x3",
+          "kind": "krylov",
+          "profile": "alternating",
+          "relation": [
+            "-10",
+            "7"
+          ]
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "ring_12",
+          "kind": "reference_prefix",
+          "profile": "gradient",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "ring_12",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "4"
+          ],
+          "geometry": "ring_12",
+          "kind": "component_mode",
+          "profile": "alternating",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "path_6",
+          "kind": "krylov",
+          "profile": "gradient",
+          "relation": [
+            "2",
+            "-9",
+            "6"
+          ]
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "path_6",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "path_6",
+          "kind": "krylov",
+          "profile": "alternating",
+          "relation": [
+            "2",
+            "-9",
+            "6"
+          ]
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "grid_4x4",
+          "kind": "krylov",
+          "profile": "gradient",
+          "relation": [
+            "-2",
+            "4"
+          ]
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "grid_4x4",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "grid_4x4",
+          "kind": "krylov",
+          "profile": "alternating",
+          "relation": [
+            "-2",
+            "4"
+          ]
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "path_5",
+          "kind": "krylov",
+          "profile": "gradient",
+          "relation": [
+            "-1",
+            "3"
+          ]
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "path_5",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "path_5",
+          "kind": "krylov",
+          "profile": "alternating",
+          "relation": [
+            "-5",
+            "5"
+          ]
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "grid_2x4",
+          "kind": "krylov",
+          "profile": "gradient",
+          "relation": [
+            "4",
+            "-10",
+            "6"
+          ]
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "grid_2x4",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "grid_2x4",
+          "kind": "krylov",
+          "profile": "alternating",
+          "relation": [
+            "-2",
+            "4"
+          ]
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "path_7",
+          "kind": "krylov",
+          "profile": "gradient",
+          "relation": [
+            "1",
+            "-6",
+            "5"
+          ]
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "path_7",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "path_7",
+          "kind": "krylov",
+          "profile": "alternating",
+          "relation": [
+            "7",
+            "-14",
+            "7"
+          ]
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "ring_8",
+          "kind": "reference_prefix",
+          "profile": "gradient",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "0"
+          ],
+          "geometry": "ring_8",
+          "kind": "component_mode",
+          "profile": "uniform",
+          "relation": []
+        },
+        {
+          "discovery_applications": 1,
+          "eigenvalues": [
+            "4"
+          ],
+          "geometry": "ring_8",
+          "kind": "component_mode",
+          "profile": "alternating",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "ring_8",
+          "kind": "reference_prefix",
+          "profile": "impulse",
+          "relation": []
+        },
+        {
+          "discovery_applications": 2,
+          "eigenvalues": [],
+          "geometry": "ring_8",
+          "kind": "krylov",
+          "profile": "mixed",
+          "relation": [
+            "-8",
+            "6"
+          ]
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "ring_8",
+          "kind": "reference_prefix",
+          "profile": "irregular",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "grid_4x4",
+          "kind": "reference_prefix",
+          "profile": "impulse",
+          "relation": []
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "grid_4x4",
+          "kind": "krylov",
+          "profile": "mixed",
+          "relation": [
+            "4",
+            "-10",
+            "6"
+          ]
+        },
+        {
+          "discovery_applications": 3,
+          "eigenvalues": [],
+          "geometry": "grid_4x4",
+          "kind": "reference_prefix",
+          "profile": "irregular",
+          "relation": []
+        }
+      ],
+      "physical_validation": false,
+      "schema": "combinatoria.fixed.v1",
+      "scope": "42 fixed thermal fixtures; exact relation L^k w=sum a_j L^j w, k<=3; component mode retained"
+    },
+    "demonstratio": {
+      "applications": 133,
+      "cases": [
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "path",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "historical",
+          "prior_applications": 2,
+          "prior_error": "214249/4194304",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "path",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "path",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "grid",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "grid",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "grid",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "three_rows",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "three_rows",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "three_rows",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "grid_2x3",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "grid_2x3",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "grid_2x3",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring_12",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring_12",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring_12",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 3,
+          "certificate": true,
+          "exact": true,
+          "geometry": "path_6",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 4,
+          "prior_error": "49737/2097152",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "path_6",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 3,
+          "certificate": true,
+          "exact": true,
+          "geometry": "path_6",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "grid_4x4",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 4,
+          "prior_error": "14049/262144",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "grid_4x4",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "grid_4x4",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "path_5",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 4,
+          "prior_error": "264361/8388608",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "path_5",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "path_5",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 3,
+          "certificate": true,
+          "exact": true,
+          "geometry": "grid_2x4",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "grid_2x4",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "grid_2x4",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 3,
+          "certificate": true,
+          "exact": true,
+          "geometry": "path_7",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 2,
+          "prior_error": "35055/524288",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "path_7",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 3,
+          "certificate": true,
+          "exact": true,
+          "geometry": "path_7",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring_8",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "historical",
+          "prior_applications": 8,
+          "prior_error": "0",
+          "profile": "gradient"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring_8",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "uniform"
+        },
+        {
+          "applications": 1,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring_8",
+          "invariants": true,
+          "kind": "component_mode",
+          "partition": "historical",
+          "prior_applications": 1,
+          "prior_error": "0",
+          "profile": "alternating"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring_8",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "new",
+          "prior_applications": null,
+          "prior_error": null,
+          "profile": "impulse"
+        },
+        {
+          "applications": 2,
+          "certificate": true,
+          "exact": true,
+          "geometry": "ring_8",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "new",
+          "prior_applications": null,
+          "prior_error": null,
+          "profile": "mixed"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "ring_8",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "new",
+          "prior_applications": null,
+          "prior_error": null,
+          "profile": "irregular"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "grid_4x4",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "new",
+          "prior_applications": null,
+          "prior_error": null,
+          "profile": "impulse"
+        },
+        {
+          "applications": 3,
+          "certificate": true,
+          "exact": true,
+          "geometry": "grid_4x4",
+          "invariants": true,
+          "kind": "krylov",
+          "partition": "new",
+          "prior_applications": null,
+          "prior_error": null,
+          "profile": "mixed"
+        },
+        {
+          "applications": 8,
+          "certificate": null,
+          "exact": true,
+          "geometry": "grid_4x4",
+          "invariants": true,
+          "kind": "reference_prefix",
+          "partition": "new",
+          "prior_applications": null,
+          "prior_error": null,
+          "profile": "irregular"
+        }
+      ],
+      "exact": 42,
+      "historical_applications": 96,
+      "methods": {
+        "component_mode": 17,
+        "krylov": 15,
+        "reference_prefix": 10
+      },
+      "physical_validation": false,
+      "prior_applications": 145,
+      "reference_applications": 336,
+      "residues": [
+        {
+          "cases": [
+            [
+              "path",
+              "gradient"
+            ],
+            [
+              "path",
+              "alternating"
+            ],
+            [
+              "ring",
+              "gradient"
+            ],
+            [
+              "ring",
+              "alternating"
+            ],
+            [
+              "ring_12",
+              "gradient"
+            ],
+            [
+              "ring_8",
+              "gradient"
+            ],
+            [
+              "ring_8",
+              "impulse"
+            ],
+            [
+              "ring_8",
+              "irregular"
+            ],
+            [
+              "grid_4x4",
+              "impulse"
+            ],
+            [
+              "grid_4x4",
+              "irregular"
+            ]
+          ],
+          "kind": "LOW_RANK_NOT_UNIVERSAL"
+        },
+        {
+          "kind": "PHYSICAL_VALIDATION_ABSENT"
+        }
+      ],
+      "schema": "demonstratio.fixed.v1"
+    },
+    "physical_validation": false,
+    "prior_emergentia_sha256": "00080fe13f87cbdb05e22950877b6a232f8196f0b6012f66d60088936e360448",
+    "prior_report": "29d8034cbfba45f3136e1c3303e90b85472baea364b995070a68c6e59e3b1151",
+    "schema": "composita.campaign105.v1",
+    "transformatio": {
+      "cases": [
+        {
+          "applications": 8,
+          "geometry": "path",
+          "output": [
+            "12007763/16777216",
+            "2566645/2097152",
+            "8602857/4194304",
+            "3154375/1048576",
+            "4",
+            "5234233/1048576",
+            "24951575/4194304",
+            "14210571/2097152",
+            "122209965/16777216"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "path",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 8,
+          "geometry": "path",
+          "output": [
+            "5960157/2097152",
+            "3574281/1048576",
+            "3972091/1048576",
+            "4167537/1048576",
+            "4166457/1048576",
+            "4167537/1048576",
+            "3972091/1048576",
+            "3574281/1048576",
+            "5960157/2097152"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 8,
+          "geometry": "ring",
+          "output": [
+            "53641413/16777216",
+            "9350539/4194304",
+            "9754781/4194304",
+            "12828675/4194304",
+            "4",
+            "20725757/4194304",
+            "23799651/4194304",
+            "24203893/4194304",
+            "80576315/16777216"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "ring",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 8,
+          "geometry": "ring",
+          "output": [
+            "5960157/2097152",
+            "3574281/1048576",
+            "3972091/1048576",
+            "4167537/1048576",
+            "4166457/1048576",
+            "4167537/1048576",
+            "3972091/1048576",
+            "3574281/1048576",
+            "5960157/2097152"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "grid",
+          "output": [
+            "11012415/4194304",
+            "49814461/16777216",
+            "27789631/8388608",
+            "61344063/16777216",
+            "4",
+            "72873665/16777216",
+            "39319233/8388608",
+            "84403267/16777216",
+            "22542017/4194304"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "grid",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 2,
+          "geometry": "grid",
+          "output": [
+            "3684839/1048576",
+            "7500057/2097152",
+            "3684839/1048576",
+            "7500057/2097152",
+            "1907481/524288",
+            "7500057/2097152",
+            "3684839/1048576",
+            "7500057/2097152",
+            "3684839/1048576"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": [
+            "390497/8388608",
+            "-130123/16777216"
+          ]
+        },
+        {
+          "applications": 1,
+          "geometry": "three_rows",
+          "output": [
+            "11012415/16777216",
+            "1",
+            "22542017/16777216",
+            "61344063/16777216",
+            "4",
+            "72873665/16777216",
+            "111675711/16777216",
+            "7",
+            "123205313/16777216"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "three_rows",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "three_rows",
+          "output": [
+            "5462197/2097152",
+            "2926411/1048576",
+            "5462197/2097152",
+            "11315019/2097152",
+            "5462197/1048576",
+            "11315019/2097152",
+            "5462197/2097152",
+            "2926411/1048576",
+            "5462197/2097152"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 2,
+          "geometry": "grid_2x3",
+          "output": [
+            "6731763/2097152",
+            "307997/81920",
+            "45188417/10485760",
+            "38697663/10485760",
+            "347363/81920",
+            "10045453/2097152"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": [
+            "4924993/8388608",
+            "-4085185/16777216"
+          ]
+        },
+        {
+          "applications": 1,
+          "geometry": "grid_2x3",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 2,
+          "geometry": "grid_2x3",
+          "output": [
+            "8106485/2097152",
+            "4056523/1048576",
+            "8106485/2097152",
+            "8670731/2097152",
+            "4332085/1048576",
+            "8670731/2097152"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": [
+            "1397493/8388608",
+            "-557685/16777216"
+          ]
+        },
+        {
+          "applications": 8,
+          "geometry": "ring_12",
+          "output": [
+            "17880471/5767168",
+            "11069287/5767168",
+            "10210319/5767168",
+            "1173981/524288",
+            "2102213/720896",
+            "2621821/720896",
+            "3145347/720896",
+            "3664955/720896",
+            "3020323/524288",
+            "35927025/5767168",
+            "35068057/5767168",
+            "28256873/5767168"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "ring_12",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "ring_12",
+          "output": [
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 3,
+          "geometry": "path_6",
+          "output": [
+            "12006547/10485760",
+            "20517433/10485760",
+            "17135981/5242880",
+            "24807059/5242880",
+            "63368647/10485760",
+            "71879533/10485760"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": [
+            "3835539/4194304",
+            "-2501631/4194304",
+            "1587627/16777216"
+          ]
+        },
+        {
+          "applications": 1,
+          "geometry": "path_6",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 3,
+          "geometry": "path_6",
+          "output": [
+            "5961173/2097152",
+            "7160027/2097152",
+            "4014781/1048576",
+            "4373827/1048576",
+            "9617189/2097152",
+            "10816043/2097152"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": [
+            "3835539/4194304",
+            "-2501631/4194304",
+            "1587627/16777216"
+          ]
+        },
+        {
+          "applications": 2,
+          "geometry": "grid_4x4",
+          "output": [
+            "493855/262144",
+            "1677127/786432",
+            "9758341/3932160",
+            "3578717/1310720",
+            "2263813/786432",
+            "2459375/786432",
+            "4556527/1310720",
+            "14647391/3932160",
+            "16809889/3932160",
+            "5929233/1310720",
+            "3832081/786432",
+            "4027643/786432",
+            "6907043/1310720",
+            "21698939/3932160",
+            "4614329/786432",
+            "1603297/262144"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": [
+            "686353/1048576",
+            "-24681/131072"
+          ]
+        },
+        {
+          "applications": 1,
+          "geometry": "grid_4x4",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 2,
+          "geometry": "grid_4x4",
+          "output": [
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": [
+            "686353/1048576",
+            "-24681/131072"
+          ]
+        },
+        {
+          "applications": 2,
+          "geometry": "path_5",
+          "output": [
+            "11990871/8388608",
+            "20393593/8388608",
+            "4",
+            "46715271/8388608",
+            "55117993/8388608"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": [
+            "13160839/16777216",
+            "-4758117/16777216"
+          ]
+        },
+        {
+          "applications": 1,
+          "geometry": "path_5",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 2,
+          "geometry": "path_5",
+          "output": [
+            "5947725/2097152",
+            "7063183/2097152",
+            "941577/262144",
+            "7063183/2097152",
+            "5947725/2097152"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": [
+            "5870131/16777216",
+            "-1584891/16777216"
+          ]
+        },
+        {
+          "applications": 3,
+          "geometry": "grid_2x4",
+          "output": [
+            "5255965/1835008",
+            "6233775/1835008",
+            "7606481/1835008",
+            "8584291/1835008",
+            "6095773/1835008",
+            "7073583/1835008",
+            "8446289/1835008",
+            "9424099/1835008"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": [
+            "436417/524288",
+            "-285205/524288",
+            "186481/2097152"
+          ]
+        },
+        {
+          "applications": 1,
+          "geometry": "grid_2x4",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 2,
+          "geometry": "grid_2x4",
+          "output": [
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": [
+            "686353/1048576",
+            "-24681/131072"
+          ]
+        },
+        {
+          "applications": 3,
+          "geometry": "path_7",
+          "output": [
+            "12007711/12582912",
+            "5132999/3145728",
+            "4299469/1572864",
+            "4",
+            "8283443/1572864",
+            "20032825/3145728",
+            "88655585/12582912"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": [
+            "1991987/2097152",
+            "-11555891/16777216",
+            "518035/4194304"
+          ]
+        },
+        {
+          "applications": 1,
+          "geometry": "path_7",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 3,
+          "geometry": "path_7",
+          "output": [
+            "5960109/2097152",
+            "3573797/1048576",
+            "3966383/1048576",
+            "4125355/1048576",
+            "3966383/1048576",
+            "3573797/1048576",
+            "5960109/2097152"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": [
+            "3155259/4194304",
+            "-7488237/16777216",
+            "275779/4194304"
+          ]
+        },
+        {
+          "applications": 8,
+          "geometry": "ring_8",
+          "output": [
+            "1490039/458752",
+            "1097191/458752",
+            "1200119/458752",
+            "1597063/458752",
+            "2072953/458752",
+            "2469897/458752",
+            "2572825/458752",
+            "2179977/458752"
+          ],
+          "profile": "gradient",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "ring_8",
+          "output": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "profile": "uniform",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 1,
+          "geometry": "ring_8",
+          "output": [
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64"
+          ],
+          "profile": "alternating",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 8,
+          "geometry": "ring_8",
+          "output": [
+            "607113/262144",
+            "57321/32768",
+            "26335/32768",
+            "7959/32768",
+            "24199/262144",
+            "7959/32768",
+            "26335/32768",
+            "57321/32768"
+          ],
+          "profile": "impulse",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 2,
+          "geometry": "ring_8",
+          "output": [
+            "269217/65536",
+            "511/128",
+            "256095/65536",
+            "511/128",
+            "269217/65536",
+            "511/128",
+            "256095/65536",
+            "511/128"
+          ],
+          "profile": "mixed",
+          "reduced_coordinates": [
+            "6433/32768",
+            "-6305/131072"
+          ]
+        },
+        {
+          "applications": 8,
+          "geometry": "ring_8",
+          "output": [
+            "7630967/2097152",
+            "827425/262144",
+            "5449609/2097152",
+            "4869121/2097152",
+            "5449609/2097152",
+            "827425/262144",
+            "7630967/2097152",
+            "8159727/2097152"
+          ],
+          "profile": "irregular",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 8,
+          "geometry": "grid_4x4",
+          "output": [
+            "530113/262144",
+            "85107/65536",
+            "4545/8192",
+            "12425/65536",
+            "85107/65536",
+            "26735/32768",
+            "21847/65536",
+            "861/8192",
+            "4545/8192",
+            "21847/65536",
+            "511/4096",
+            "2205/65536",
+            "12425/65536",
+            "861/8192",
+            "2205/65536",
+            "1799/262144"
+          ],
+          "profile": "impulse",
+          "reduced_coordinates": []
+        },
+        {
+          "applications": 3,
+          "geometry": "grid_4x4",
+          "output": [
+            "10345765/2097152",
+            "8988845/2097152",
+            "7578419/2097152",
+            "6641403/2097152",
+            "10345765/2097152",
+            "8988845/2097152",
+            "7578419/2097152",
+            "6641403/2097152",
+            "10345765/2097152",
+            "8988845/2097152",
+            "7578419/2097152",
+            "6641403/2097152",
+            "10345765/2097152",
+            "8988845/2097152",
+            "7578419/2097152",
+            "6641403/2097152"
+          ],
+          "profile": "mixed",
+          "reduced_coordinates": [
+            "436417/524288",
+            "-285205/524288",
+            "186481/2097152"
+          ]
+        },
+        {
+          "applications": 8,
+          "geometry": "grid_4x4",
+          "output": [
+            "194177/65536",
+            "796901/262144",
+            "804437/262144",
+            "201725/65536",
+            "831659/262144",
+            "210463/65536",
+            "211683/65536",
+            "848411/262144",
+            "848411/262144",
+            "211683/65536",
+            "210463/65536",
+            "831659/262144",
+            "201725/65536",
+            "804437/262144",
+            "796901/262144",
+            "194177/65536"
+          ],
+          "profile": "irregular",
+          "reduced_coordinates": []
+        }
+      ],
+      "physical_validation": false,
+      "proof": "If L^k w=sum a_j L^j w, the span of w,...,L^(k-1)w is invariant under L. Multiplying by I-L/8 in this basis yields the exact discrete solution. If no relation is found, the binomial expansion of A^3 reuses the computed powers before completing five steps.",
+      "schema": "transformatio.fixed.v1"
+    }
+  },
+  "integrity": {
+    "objects": 64,
+    "states": 11,
+    "branches": {
+      "main": "61c629a4641994f7ab2712c57e12db74113794b006062b019508c0bc80d135a8"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS",
+    "resolution_reports": 1,
+    "resolution_replay": "PASS",
+    "crucis_reports": 1,
+    "crucis_replay": "PASS",
+    "synthesis102_reports": 1,
+    "synthesis102_replay": "PASS",
+    "composita105_reports": 1,
+    "composita105_replay": "PASS"
+  }
+}

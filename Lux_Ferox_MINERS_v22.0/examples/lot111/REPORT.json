@@ -1,0 +1,3822 @@
+{
+  "receipt": {
+    "head": "c00dbaff89aade4830c60dd4e6ff6732fe60d736f5ad75f842cdc8a700982291",
+    "report": "e36dca955bad5298860be0861f037175033171b18b2cd3c39c13fe8e1533e5ad",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "c00dbaff89aade4830c60dd4e6ff6732fe60d736f5ad75f842cdc8a700982291",
+    "report": "e36dca955bad5298860be0861f037175033171b18b2cd3c39c13fe8e1533e5ad",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "commutativitas": {
+      "accidental_agreements": 2,
+      "cases": [
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "adjacent",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "adjacent",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "adjacent",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "adjacent",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "alternating",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "alternating",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "alternating",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "alternating",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "ends",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "ends",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "ends",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "cycle",
+          "partition": "ends",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": true,
+          "commutes": false,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "path",
+          "partition": "adjacent",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": false,
+          "errors": [
+            "1/8",
+            "3637263/8388608"
+          ],
+          "graph": "path",
+          "partition": "adjacent",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": false,
+          "errors": [
+            "1/2",
+            "24681/32768"
+          ],
+          "graph": "path",
+          "partition": "adjacent",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": false,
+          "errors": [
+            "1/4",
+            "5216847/8388608"
+          ],
+          "graph": "path",
+          "partition": "adjacent",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": true,
+          "commutes": false,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "path",
+          "partition": "alternating",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": false,
+          "errors": [
+            "1/4",
+            "7431855/16777216"
+          ],
+          "graph": "path",
+          "partition": "alternating",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": false,
+          "errors": [
+            "0",
+            "1113519/4194304"
+          ],
+          "graph": "path",
+          "partition": "alternating",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": false,
+          "errors": [
+            "1/4",
+            "4272687/8388608"
+          ],
+          "graph": "path",
+          "partition": "alternating",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "path",
+          "partition": "ends",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "path",
+          "partition": "ends",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "path",
+          "partition": "ends",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "path",
+          "partition": "ends",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "adjacent",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "adjacent",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "adjacent",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "adjacent",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "alternating",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "alternating",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "alternating",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "alternating",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "ends",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "ends",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "ends",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "complete",
+          "partition": "ends",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "adjacent",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "adjacent",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "adjacent",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "adjacent",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "alternating",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "alternating",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "alternating",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "alternating",
+          "profile": "impulse"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "ends",
+          "profile": "uniform"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "ends",
+          "profile": "gradient"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "ends",
+          "profile": "alternating"
+        },
+        {
+          "accidental_agreement": false,
+          "commutes": true,
+          "errors": [
+            "0",
+            "0"
+          ],
+          "graph": "matching",
+          "partition": "ends",
+          "profile": "impulse"
+        }
+      ],
+      "nonzero_checks": 11,
+      "physical_validation": false,
+      "residues": [
+        {
+          "graph": "path",
+          "kind": "noncommuting_projection",
+          "partition": "adjacent",
+          "witness": {
+            "basis_index": 0,
+            "defect": [
+              "1/32",
+              "-1/32"
+            ]
+          }
+        },
+        {
+          "graph": "path",
+          "kind": "noncommuting_projection",
+          "partition": "alternating",
+          "witness": {
+            "basis_index": 0,
+            "defect": [
+              "1/32",
+              "-1/32"
+            ]
+          }
+        },
+        {
+          "kind": "nonintegrable_edge_circulation",
+          "source": "dualitas"
+        },
+        {
+          "kind": "finite_agreement_not_identity"
+        }
+      ],
+      "schema": "commutativitas.fixed.v1",
+      "trajectory_checks": 96
+    },
+    "dualitas": {
+      "cases": [
+        {
+          "checks": [
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 8
+            }
+          ],
+          "graph": "cycle",
+          "profile": "uniform"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "2",
+                "2",
+                "2",
+                "6"
+              ],
+              "quadratic": "48",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "1",
+                "2",
+                "1",
+                "4"
+              ],
+              "quadratic": "22",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "1/128",
+                "6433/16384",
+                "1/128",
+                "6689/16384"
+              ],
+              "quadratic": "43079489/134217728",
+              "step": 8
+            }
+          ],
+          "graph": "cycle",
+          "profile": "gradient"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "8",
+                "-8",
+                "8",
+                "8"
+              ],
+              "quadratic": "256",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "4",
+                "-4",
+                "4",
+                "4"
+              ],
+              "quadratic": "64",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "1/32",
+                "-1/32",
+                "1/32",
+                "1/32"
+              ],
+              "quadratic": "1/256",
+              "step": 8
+            }
+          ],
+          "graph": "cycle",
+          "profile": "alternating"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "-8",
+                "0",
+                "0",
+                "-8"
+              ],
+              "quadratic": "128",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "-5",
+                "-1",
+                "1",
+                "-5"
+              ],
+              "quadratic": "52",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "-6817/16384",
+                "-6305/16384",
+                "6305/16384",
+                "-6817/16384"
+              ],
+              "quadratic": "43112257/67108864",
+              "step": 8
+            }
+          ],
+          "graph": "cycle",
+          "profile": "impulse"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 8
+            }
+          ],
+          "graph": "path",
+          "profile": "uniform"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "2",
+                "2",
+                "2"
+              ],
+              "quadratic": "12",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "7/4",
+                "2",
+                "7/4"
+              ],
+              "quadratic": "81/8",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "488905/524288",
+                "686353/524288",
+                "488905/524288"
+              ],
+              "quadratic": "949136638659/274877906944",
+              "step": 8
+            }
+          ],
+          "graph": "path",
+          "profile": "gradient"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "8",
+                "-8",
+                "8"
+              ],
+              "quadratic": "192",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "5",
+                "-4",
+                "5"
+              ],
+              "quadratic": "66",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "94009/131072",
+                "103439/131072",
+                "94009/131072"
+              ],
+              "quadratic": "28375010883/17179869184",
+              "step": 8
+            }
+          ],
+          "graph": "path",
+          "profile": "alternating"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "-8",
+                "0",
+                "0"
+              ],
+              "quadratic": "64",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "-6",
+                "-1",
+                "0"
+              ],
+              "quadratic": "37",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "-396433/262144",
+                "-24681/16384",
+                "-186481/262144"
+              ],
+              "quadratic": "173938568833/34359738368",
+              "step": 8
+            }
+          ],
+          "graph": "path",
+          "profile": "impulse"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 8
+            }
+          ],
+          "graph": "complete",
+          "profile": "uniform"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "2",
+                "4",
+                "6",
+                "2",
+                "4",
+                "2"
+              ],
+              "quadratic": "80",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "1",
+                "2",
+                "3",
+                "1",
+                "2",
+                "1"
+              ],
+              "quadratic": "20",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "1/128",
+                "1/64",
+                "3/128",
+                "1/128",
+                "1/64",
+                "1/128"
+              ],
+              "quadratic": "5/4096",
+              "step": 8
+            }
+          ],
+          "graph": "complete",
+          "profile": "gradient"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "8",
+                "0",
+                "8",
+                "-8",
+                "0",
+                "8"
+              ],
+              "quadratic": "256",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "4",
+                "0",
+                "4",
+                "-4",
+                "0",
+                "4"
+              ],
+              "quadratic": "64",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "1/32",
+                "0",
+                "1/32",
+                "-1/32",
+                "0",
+                "1/32"
+              ],
+              "quadratic": "1/256",
+              "step": 8
+            }
+          ],
+          "graph": "complete",
+          "profile": "alternating"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "-8",
+                "-8",
+                "-8",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "192",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "-4",
+                "-4",
+                "-4",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "48",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "-1/32",
+                "-1/32",
+                "-1/32",
+                "0",
+                "0",
+                "0"
+              ],
+              "quadratic": "3/1024",
+              "step": 8
+            }
+          ],
+          "graph": "complete",
+          "profile": "impulse"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "0",
+                "0"
+              ],
+              "quadratic": "0",
+              "step": 8
+            }
+          ],
+          "graph": "matching",
+          "profile": "uniform"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "2",
+                "2"
+              ],
+              "quadratic": "8",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "3/2",
+                "3/2"
+              ],
+              "quadratic": "9/2",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "6561/32768",
+                "6561/32768"
+              ],
+              "quadratic": "43046721/536870912",
+              "step": 8
+            }
+          ],
+          "graph": "matching",
+          "profile": "gradient"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "8",
+                "8"
+              ],
+              "quadratic": "128",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "6",
+                "6"
+              ],
+              "quadratic": "72",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "6561/8192",
+                "6561/8192"
+              ],
+              "quadratic": "43046721/33554432",
+              "step": 8
+            }
+          ],
+          "graph": "matching",
+          "profile": "alternating"
+        },
+        {
+          "checks": [
+            {
+              "gradient": [
+                "-8",
+                "0"
+              ],
+              "quadratic": "64",
+              "step": 0
+            },
+            {
+              "gradient": [
+                "-6",
+                "0"
+              ],
+              "quadratic": "36",
+              "step": 1
+            },
+            {
+              "gradient": [
+                "-6561/8192",
+                "0"
+              ],
+              "quadratic": "43046721/67108864",
+              "step": 8
+            }
+          ],
+          "graph": "matching",
+          "profile": "impulse"
+        }
+      ],
+      "constant_kernel": true,
+      "cycle_counterexample": {
+        "circulation": "4",
+        "edge_values": [
+          "1",
+          "1",
+          "1",
+          "-1"
+        ]
+      },
+      "exact_checks": 48,
+      "physical_validation": false,
+      "schema": "dualitas.fixed.v1"
+    },
+    "morphismus": {
+      "cases": [
+        {
+          "coarse": [
+            [
+              "7/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "3/4",
+              "1/8",
+              "0",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "3/4",
+              "1/8",
+              "0"
+            ],
+            [
+              "0",
+              "1/8",
+              "3/4",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "0",
+              "1/8",
+              "3/4"
+            ]
+          ],
+          "graph": "cycle",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "partition": "adjacent",
+          "projection": [
+            [
+              "1/2",
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "3/4",
+              "1/4"
+            ],
+            [
+              "1/4",
+              "3/4"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "3/4",
+              "1/8",
+              "0",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "3/4",
+              "1/8",
+              "0"
+            ],
+            [
+              "0",
+              "1/8",
+              "3/4",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "0",
+              "1/8",
+              "3/4"
+            ]
+          ],
+          "graph": "cycle",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "partition": "alternating",
+          "projection": [
+            [
+              "1/2",
+              "0",
+              "1/2",
+              "0"
+            ],
+            [
+              "0",
+              "1/2",
+              "0",
+              "1/2"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "7/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "3/4",
+              "1/8",
+              "0",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "3/4",
+              "1/8",
+              "0"
+            ],
+            [
+              "0",
+              "1/8",
+              "3/4",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "0",
+              "1/8",
+              "3/4"
+            ]
+          ],
+          "graph": "cycle",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0"
+            ]
+          ],
+          "partition": "ends",
+          "projection": [
+            [
+              "1/2",
+              "0",
+              "0",
+              "1/2"
+            ],
+            [
+              "0",
+              "1/2",
+              "1/2",
+              "0"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "15/16",
+              "1/16"
+            ],
+            [
+              "1/16",
+              "15/16"
+            ]
+          ],
+          "commutes": false,
+          "defect": [
+            [
+              "1/32",
+              "-1/32",
+              "1/32",
+              "-1/32"
+            ],
+            [
+              "-1/32",
+              "1/32",
+              "-1/32",
+              "1/32"
+            ]
+          ],
+          "fine": [
+            [
+              "7/8",
+              "1/8",
+              "0",
+              "0"
+            ],
+            [
+              "1/8",
+              "3/4",
+              "1/8",
+              "0"
+            ],
+            [
+              "0",
+              "1/8",
+              "3/4",
+              "1/8"
+            ],
+            [
+              "0",
+              "0",
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "graph": "path",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "partition": "adjacent",
+          "projection": [
+            [
+              "1/2",
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "witness": {
+            "basis_index": 0,
+            "defect": [
+              "1/32",
+              "-1/32"
+            ]
+          }
+        },
+        {
+          "coarse": [
+            [
+              "13/16",
+              "3/16"
+            ],
+            [
+              "3/16",
+              "13/16"
+            ]
+          ],
+          "commutes": false,
+          "defect": [
+            [
+              "1/32",
+              "1/32",
+              "-1/32",
+              "-1/32"
+            ],
+            [
+              "-1/32",
+              "-1/32",
+              "1/32",
+              "1/32"
+            ]
+          ],
+          "fine": [
+            [
+              "7/8",
+              "1/8",
+              "0",
+              "0"
+            ],
+            [
+              "1/8",
+              "3/4",
+              "1/8",
+              "0"
+            ],
+            [
+              "0",
+              "1/8",
+              "3/4",
+              "1/8"
+            ],
+            [
+              "0",
+              "0",
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "graph": "path",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "partition": "alternating",
+          "projection": [
+            [
+              "1/2",
+              "0",
+              "1/2",
+              "0"
+            ],
+            [
+              "0",
+              "1/2",
+              "0",
+              "1/2"
+            ]
+          ],
+          "witness": {
+            "basis_index": 0,
+            "defect": [
+              "1/32",
+              "-1/32"
+            ]
+          }
+        },
+        {
+          "coarse": [
+            [
+              "7/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "7/8",
+              "1/8",
+              "0",
+              "0"
+            ],
+            [
+              "1/8",
+              "3/4",
+              "1/8",
+              "0"
+            ],
+            [
+              "0",
+              "1/8",
+              "3/4",
+              "1/8"
+            ],
+            [
+              "0",
+              "0",
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "graph": "path",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0"
+            ]
+          ],
+          "partition": "ends",
+          "projection": [
+            [
+              "1/2",
+              "0",
+              "0",
+              "1/2"
+            ],
+            [
+              "0",
+              "1/2",
+              "1/2",
+              "0"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "3/4",
+              "1/4"
+            ],
+            [
+              "1/4",
+              "3/4"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "5/8",
+              "1/8",
+              "1/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "5/8",
+              "1/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "1/8",
+              "5/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "1/8",
+              "1/8",
+              "5/8"
+            ]
+          ],
+          "graph": "complete",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "partition": "adjacent",
+          "projection": [
+            [
+              "1/2",
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "3/4",
+              "1/4"
+            ],
+            [
+              "1/4",
+              "3/4"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "5/8",
+              "1/8",
+              "1/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "5/8",
+              "1/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "1/8",
+              "5/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "1/8",
+              "1/8",
+              "5/8"
+            ]
+          ],
+          "graph": "complete",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "partition": "alternating",
+          "projection": [
+            [
+              "1/2",
+              "0",
+              "1/2",
+              "0"
+            ],
+            [
+              "0",
+              "1/2",
+              "0",
+              "1/2"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "3/4",
+              "1/4"
+            ],
+            [
+              "1/4",
+              "3/4"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "5/8",
+              "1/8",
+              "1/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "5/8",
+              "1/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "1/8",
+              "5/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "1/8",
+              "1/8",
+              "5/8"
+            ]
+          ],
+          "graph": "complete",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0"
+            ]
+          ],
+          "partition": "ends",
+          "projection": [
+            [
+              "1/2",
+              "0",
+              "0",
+              "1/2"
+            ],
+            [
+              "0",
+              "1/2",
+              "1/2",
+              "0"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "7/8",
+              "1/8",
+              "0",
+              "0"
+            ],
+            [
+              "1/8",
+              "7/8",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "7/8",
+              "1/8"
+            ],
+            [
+              "0",
+              "0",
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "graph": "matching",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "partition": "adjacent",
+          "projection": [
+            [
+              "1/2",
+              "1/2",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1/2",
+              "1/2"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "7/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "7/8",
+              "1/8",
+              "0",
+              "0"
+            ],
+            [
+              "1/8",
+              "7/8",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "7/8",
+              "1/8"
+            ],
+            [
+              "0",
+              "0",
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "graph": "matching",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "partition": "alternating",
+          "projection": [
+            [
+              "1/2",
+              "0",
+              "1/2",
+              "0"
+            ],
+            [
+              "0",
+              "1/2",
+              "0",
+              "1/2"
+            ]
+          ],
+          "witness": null
+        },
+        {
+          "coarse": [
+            [
+              "7/8",
+              "1/8"
+            ],
+            [
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "commutes": true,
+          "defect": [
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "0",
+              "0"
+            ]
+          ],
+          "fine": [
+            [
+              "7/8",
+              "1/8",
+              "0",
+              "0"
+            ],
+            [
+              "1/8",
+              "7/8",
+              "0",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "7/8",
+              "1/8"
+            ],
+            [
+              "0",
+              "0",
+              "1/8",
+              "7/8"
+            ]
+          ],
+          "graph": "matching",
+          "lift": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1"
+            ],
+            [
+              "1",
+              "0"
+            ]
+          ],
+          "partition": "ends",
+          "projection": [
+            [
+              "1/2",
+              "0",
+              "0",
+              "1/2"
+            ],
+            [
+              "0",
+              "1/2",
+              "1/2",
+              "0"
+            ]
+          ],
+          "witness": null
+        }
+      ],
+      "exact_maps": 10,
+      "noncommuting_maps": 2,
+      "physical_validation": false,
+      "schema": "morphismus.fixed.v1"
+    },
+    "oxygena_scientifica": {
+      "physical_validation": false,
+      "profiles": [
+        {
+          "cases": [
+            {
+              "coarse": [
+                [
+                  "7/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "3/4",
+                  "1/8",
+                  "0",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "0",
+                  "1/8",
+                  "3/4"
+                ]
+              ],
+              "graph": "cycle",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            },
+            {
+              "coarse": [
+                [
+                  "3/4",
+                  "1/4"
+                ],
+                [
+                  "1/4",
+                  "3/4"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "3/4",
+                  "1/8",
+                  "0",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "0",
+                  "1/8",
+                  "3/4"
+                ]
+              ],
+              "graph": "cycle",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "alternating",
+              "projection": [
+                [
+                  "1/2",
+                  "0",
+                  "1/2",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/2",
+                  "0",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            },
+            {
+              "coarse": [
+                [
+                  "3/4",
+                  "1/4"
+                ],
+                [
+                  "1/4",
+                  "3/4"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "5/8",
+                  "1/8",
+                  "1/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "5/8",
+                  "1/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "1/8",
+                  "5/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "1/8",
+                  "1/8",
+                  "5/8"
+                ]
+              ],
+              "graph": "complete",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            },
+            {
+              "coarse": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "7/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "7/8",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "matching",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            }
+          ],
+          "checks": 4,
+          "counterexamples": 0,
+          "exact": 4,
+          "profile": "classicus"
+        },
+        {
+          "cases": [
+            {
+              "coarse": [
+                [
+                  "15/16",
+                  "1/16"
+                ],
+                [
+                  "1/16",
+                  "15/16"
+                ]
+              ],
+              "commutes": false,
+              "defect": [
+                [
+                  "1/32",
+                  "-1/32",
+                  "1/32",
+                  "-1/32"
+                ],
+                [
+                  "-1/32",
+                  "1/32",
+                  "-1/32",
+                  "1/32"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "path",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": {
+                "basis_index": 0,
+                "defect": [
+                  "1/32",
+                  "-1/32"
+                ]
+              }
+            },
+            {
+              "coarse": [
+                [
+                  "13/16",
+                  "3/16"
+                ],
+                [
+                  "3/16",
+                  "13/16"
+                ]
+              ],
+              "commutes": false,
+              "defect": [
+                [
+                  "1/32",
+                  "1/32",
+                  "-1/32",
+                  "-1/32"
+                ],
+                [
+                  "-1/32",
+                  "-1/32",
+                  "1/32",
+                  "1/32"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "path",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "alternating",
+              "projection": [
+                [
+                  "1/2",
+                  "0",
+                  "1/2",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/2",
+                  "0",
+                  "1/2"
+                ]
+              ],
+              "witness": {
+                "basis_index": 0,
+                "defect": [
+                  "1/32",
+                  "-1/32"
+                ]
+              }
+            },
+            {
+              "coarse": [
+                [
+                  "7/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "path",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ],
+              "partition": "ends",
+              "projection": [
+                [
+                  "1/2",
+                  "0",
+                  "0",
+                  "1/2"
+                ],
+                [
+                  "0",
+                  "1/2",
+                  "1/2",
+                  "0"
+                ]
+              ],
+              "witness": null
+            },
+            {
+              "coarse": [
+                [
+                  "7/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "7/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "7/8",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "matching",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "alternating",
+              "projection": [
+                [
+                  "1/2",
+                  "0",
+                  "1/2",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/2",
+                  "0",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            }
+          ],
+          "checks": 4,
+          "counterexamples": 2,
+          "exact": 2,
+          "profile": "mad_scientist"
+        },
+        {
+          "cases": [
+            {
+              "coarse": [
+                [
+                  "7/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "3/4",
+                  "1/8",
+                  "0",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "0",
+                  "1/8",
+                  "3/4"
+                ]
+              ],
+              "graph": "cycle",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            },
+            {
+              "coarse": [
+                [
+                  "15/16",
+                  "1/16"
+                ],
+                [
+                  "1/16",
+                  "15/16"
+                ]
+              ],
+              "commutes": false,
+              "defect": [
+                [
+                  "1/32",
+                  "-1/32",
+                  "1/32",
+                  "-1/32"
+                ],
+                [
+                  "-1/32",
+                  "1/32",
+                  "-1/32",
+                  "1/32"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "path",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": {
+                "basis_index": 0,
+                "defect": [
+                  "1/32",
+                  "-1/32"
+                ]
+              }
+            },
+            {
+              "coarse": [
+                [
+                  "3/4",
+                  "1/4"
+                ],
+                [
+                  "1/4",
+                  "3/4"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "5/8",
+                  "1/8",
+                  "1/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "5/8",
+                  "1/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "1/8",
+                  "5/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "1/8",
+                  "1/8",
+                  "5/8"
+                ]
+              ],
+              "graph": "complete",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            },
+            {
+              "coarse": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "7/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "7/8",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "matching",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            }
+          ],
+          "checks": 4,
+          "counterexamples": 1,
+          "exact": 3,
+          "profile": "transversalis"
+        },
+        {
+          "cases": [
+            {
+              "coarse": [
+                [
+                  "15/16",
+                  "1/16"
+                ],
+                [
+                  "1/16",
+                  "15/16"
+                ]
+              ],
+              "commutes": false,
+              "defect": [
+                [
+                  "1/32",
+                  "-1/32",
+                  "1/32",
+                  "-1/32"
+                ],
+                [
+                  "-1/32",
+                  "1/32",
+                  "-1/32",
+                  "1/32"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "path",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "adjacent",
+              "projection": [
+                [
+                  "1/2",
+                  "1/2",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/2",
+                  "1/2"
+                ]
+              ],
+              "witness": {
+                "basis_index": 0,
+                "defect": [
+                  "1/32",
+                  "-1/32"
+                ]
+              }
+            },
+            {
+              "coarse": [
+                [
+                  "3/4",
+                  "1/4"
+                ],
+                [
+                  "1/4",
+                  "3/4"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "3/4",
+                  "1/8",
+                  "0",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "0",
+                  "1/8",
+                  "3/4"
+                ]
+              ],
+              "graph": "cycle",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ]
+              ],
+              "partition": "alternating",
+              "projection": [
+                [
+                  "1/2",
+                  "0",
+                  "1/2",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/2",
+                  "0",
+                  "1/2"
+                ]
+              ],
+              "witness": null
+            },
+            {
+              "coarse": [
+                [
+                  "7/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "7/8",
+                  "1/8",
+                  "0",
+                  "0"
+                ],
+                [
+                  "1/8",
+                  "3/4",
+                  "1/8",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1/8",
+                  "3/4",
+                  "1/8"
+                ],
+                [
+                  "0",
+                  "0",
+                  "1/8",
+                  "7/8"
+                ]
+              ],
+              "graph": "path",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ],
+              "partition": "ends",
+              "projection": [
+                [
+                  "1/2",
+                  "0",
+                  "0",
+                  "1/2"
+                ],
+                [
+                  "0",
+                  "1/2",
+                  "1/2",
+                  "0"
+                ]
+              ],
+              "witness": null
+            },
+            {
+              "coarse": [
+                [
+                  "3/4",
+                  "1/4"
+                ],
+                [
+                  "1/4",
+                  "3/4"
+                ]
+              ],
+              "commutes": true,
+              "defect": [
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ],
+                [
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              ],
+              "fine": [
+                [
+                  "5/8",
+                  "1/8",
+                  "1/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "5/8",
+                  "1/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "1/8",
+                  "5/8",
+                  "1/8"
+                ],
+                [
+                  "1/8",
+                  "1/8",
+                  "1/8",
+                  "5/8"
+                ]
+              ],
+              "graph": "complete",
+              "lift": [
+                [
+                  "1",
+                  "0"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "1",
+                  "0"
+                ]
+              ],
+              "partition": "ends",
+              "projection": [
+                [
+                  "1/2",
+                  "0",
+                  "0",
+                  "1/2"
+                ],
+                [
+                  "0",
+                  "1/2",
+                  "1/2",
+                  "0"
+                ]
+              ],
+              "witness": null
+            }
+          ],
+          "checks": 4,
+          "counterexamples": 1,
+          "exact": 3,
+          "profile": "falsificator"
+        }
+      ],
+      "schema": "oxygena.fixed_profiles.v1",
+      "scope": "manual fixed panels, no LLM, autonomous search, network or execution of external code",
+      "selection_bias": "Panels deliberately chosen, not a randomized evaluation of profile performance."
+    },
+    "physical_validation": false,
+    "prior_report": "291e080ff78d6e0e88f5bbacc24f93c468022d172ac3bcced9e5c8ac248e5121",
+    "schema": "morphismus.campaign111.v1"
+  },
+  "integrity": {
+    "objects": 75,
+    "states": 13,
+    "branches": {
+      "main": "c00dbaff89aade4830c60dd4e6ff6732fe60d736f5ad75f842cdc8a700982291"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS",
+    "resolution_reports": 1,
+    "resolution_replay": "PASS",
+    "crucis_reports": 1,
+    "crucis_replay": "PASS",
+    "synthesis102_reports": 1,
+    "synthesis102_replay": "PASS",
+    "composita105_reports": 1,
+    "composita105_replay": "PASS",
+    "universitas108_reports": 1,
+    "universitas108_replay": "PASS",
+    "morphismus111_reports": 1,
+    "morphismus111_replay": "PASS"
+  }
+}

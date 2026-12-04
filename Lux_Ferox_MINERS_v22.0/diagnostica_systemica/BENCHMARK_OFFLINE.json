@@ -1,0 +1,4488 @@
+{
+  "physical_validation": false,
+  "rows": [
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 120
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 120
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "total": 120
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          1,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "total": 180
+      },
+      "possible": [
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          -60
+        ]
+      ],
+      "certain": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "observation": {
+        "supply": 1,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -60
+        ],
+        [
+          1,
+          0,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          60
+        ],
+        [
+          1,
+          0,
+          1,
+          60
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          1,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "supply": 1,
+        "total": 180
+      },
+      "possible": [
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [
+        "drive_a",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [
+        "drive_a"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 60
+      },
+      "possible": [
+        "drive_a"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "drive_a",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 120
+      },
+      "possible": [
+        "drive_a",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          0,
+          1,
+          -60
+        ]
+      ],
+      "certain": [
+        "drive_b",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "certain": [
+        "drive_b"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_b"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          0,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "drive_b",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 120
+      },
+      "possible": [
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          0,
+          1,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          0,
+          1,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 60
+      },
+      "possible": [
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 120
+      },
+      "possible": [],
+      "status": "identified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          1,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 180
+      },
+      "possible": [
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          -60
+        ]
+      ],
+      "certain": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "certain": [
+        "drive_a",
+        "drive_b"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [
+        "drive_a",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [
+        "drive_a"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "possible": [
+        "drive_a"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          1,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "drive_a",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "possible": [
+        "drive_a",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          0,
+          1,
+          -60
+        ]
+      ],
+      "certain": [
+        "drive_b",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "possible": [
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "certain": [
+        "drive_b"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "possible": [
+        "drive_b"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          0,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "drive_b",
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 120
+      },
+      "possible": [
+        "drive_b",
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          -60
+        ],
+        [
+          0,
+          1,
+          0,
+          -60
+        ],
+        [
+          1,
+          0,
+          0,
+          -60
+        ],
+        [
+          1,
+          1,
+          0,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "certain": [
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          0,
+          0,
+          0,
+          60
+        ],
+        [
+          0,
+          1,
+          0,
+          60
+        ],
+        [
+          1,
+          0,
+          0,
+          60
+        ],
+        [
+          1,
+          1,
+          0,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias",
+        "supply"
+      ],
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "possible": [
+        "drive_a",
+        "drive_b",
+        "meter_bias",
+        "supply"
+      ],
+      "status": "ambiguous",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          1,
+          1,
+          -60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "possible": [
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "certain": [],
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "possible": [],
+      "status": "identified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "candidates": [
+        [
+          1,
+          1,
+          1,
+          60
+        ]
+      ],
+      "certain": [
+        "meter_bias"
+      ],
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 180
+      },
+      "possible": [
+        "meter_bias"
+      ],
+      "status": "identified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    }
+  ],
+  "schema": "diagnostica179.v1"
+}

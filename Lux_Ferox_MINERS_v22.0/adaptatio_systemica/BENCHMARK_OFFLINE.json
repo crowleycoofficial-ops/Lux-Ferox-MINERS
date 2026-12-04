@@ -1,0 +1,7111 @@
+{
+  "actual_approval": false,
+  "physical_validation": false,
+  "rows": [
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 0,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        0,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 0
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "a",
+      "observation": {
+        "a": 60,
+        "b": 0,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        0,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": -60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 0
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "a": 0,
+        "b": 0,
+        "supply": 0,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        0,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 120,
+      "mode": "both",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 60
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 120,
+      "mode": "both",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 60
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        -60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 0,
+      "mode": "off",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 0,
+      "status": "no_guaranteed_service",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "both",
+      "observation": {
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 120,
+      "mode": "both",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 120,
+      "mode": "both",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 120
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 120,
+      "mode": "both",
+      "observation": {
+        "total": 180
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "supply": 1,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "supply": 1,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "supply": 1,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 120,
+      "mode": "both",
+      "observation": {
+        "supply": 1,
+        "total": 180
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 120,
+      "mode": "both",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "total": 180
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 60,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 40,
+      "demand": 120,
+      "guaranteed_flow": 60,
+      "mode": "b",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 180
+      },
+      "power_w": 40,
+      "status": "degraded",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    },
+    {
+      "budget": 80,
+      "demand": 120,
+      "guaranteed_flow": 120,
+      "mode": "both",
+      "observation": {
+        "a": 60,
+        "b": 60,
+        "supply": 1,
+        "total": 180
+      },
+      "power_w": 80,
+      "status": "qualified",
+      "truth": [
+        1,
+        1,
+        1,
+        60
+      ]
+    }
+  ],
+  "schema": "adaptatio180.v1"
+}

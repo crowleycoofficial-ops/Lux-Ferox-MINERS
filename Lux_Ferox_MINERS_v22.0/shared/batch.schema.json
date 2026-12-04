@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "miner.batch.v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "miner",
+    "query",
+    "records",
+    "issues"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "miner.batch.v1"
+    },
+    "miner": {
+      "enum": [
+        "tech-miner",
+        "science-miner",
+        "code-miner",
+        "patent-miner",
+        "legacy-miner",
+        "failure-miner",
+        "math-miner",
+        "material-miner",
+        "energy-miner",
+        "bio-miner",
+        "process-miner",
+        "robotics-miner",
+        "frontier-miner",
+        "resource-miner",
+        "data-miner"
+      ]
+    },
+    "query": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "$defs": {
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "claim",
+        "evidence_status",
+        "route",
+        "route_reason",
+        "functions",
+        "constraints",
+        "next_checks"
+      ],
+      "properties": {
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "locator",
+            "title",
+            "accessed_at",
+            "pointer",
+            "license"
+          ],
+          "properties": {
+            "locator": {
+              "type": "string",
+              "minLength": 1
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "accessed_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "pointer": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license": {
+              "type": "string",
+              "minLength": 1
+            },
+            "version": {
+              "type": "string"
+            },
+            "snapshot_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          }
+        },
+        "claim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_status": {
+          "enum": [
+            "observed",
+            "inferred",
+            "hypothesis",
+            "refuted",
+            "unverified"
+          ]
+        },
+        "route": {
+          "enum": [
+            "candidate",
+            "residue",
+            "quarantine"
+          ]
+        },
+        "route_reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "functions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "next_checks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "related_locators": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "measurements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "quantity",
+              "value",
+              "unit",
+              "conditions"
+            ],
+            "properties": {
+              "quantity": {
+                "type": "string"
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "string"
+                ]
+              },
+              "unit": {
+                "type": "string"
+              },
+              "conditions": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

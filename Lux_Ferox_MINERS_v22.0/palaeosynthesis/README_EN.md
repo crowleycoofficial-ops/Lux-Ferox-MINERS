@@ -1,0 +1,3 @@
+# PALAEOSYNTHESIS — lot 57 (v6.6)
+
+Connects reports from lots 54, 55 and 56 using hashes and replay. Synthetic visual results and exact probabilities remain distinct from historical conclusions. Three claims: equal aggregate match probabilities supported; identical joint distributions contradicted; biological origins or historical transmission not established. Five residues preserved. The report persists in PalaeoWorld with idempotent reuse and replay. `python -m palaeosynthesis.campaign` runs the temporary offline demo. No deployment, historical or physical validation. Real ancient data acquisition remains open. Source reports remain in their respective benchmarks; synthesis stores hashes, not binary files. One NIDUS accounting unit is not a CPU cost.

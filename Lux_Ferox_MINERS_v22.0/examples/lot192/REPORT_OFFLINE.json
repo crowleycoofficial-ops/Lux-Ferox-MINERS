@@ -1,0 +1,35 @@
+{
+  "by_profile": {
+    "limited": {
+      "meets_model_demand": 6,
+      "partial_model_service": 6
+    },
+    "stocked": {
+      "meets_model_demand": 7,
+      "partial_model_service": 5
+    },
+    "unmeasured": {
+      "no_candidate": 12
+    }
+  },
+  "compatible": 21,
+  "concepts": 54,
+  "decisions": {
+    "meets_model_demand": 13,
+    "no_candidate": 12,
+    "partial_model_service": 11
+  },
+  "front_sizes": {
+    "120": 3,
+    "180": 6,
+    "60": 1
+  },
+  "independent_admissibility_checks": 1944,
+  "independent_scenario_front_checks": 36,
+  "nidus_persistence": false,
+  "physical_validation": false,
+  "scenarios": 36,
+  "schema": "generatio192.report.v1",
+  "source_sha256": "74e42a18e0a5c7af67dffe4b45d2be838e599e907103236f35e07f90d9e2dc8e",
+  "targeted_tests_passed": 84
+}

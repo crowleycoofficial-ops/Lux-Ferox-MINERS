@@ -1,0 +1,194 @@
+{
+  "issues": [],
+  "miner": "science-miner",
+  "query": "SYNTHETIC",
+  "records": [
+    {
+      "claim": "A synthetic test of heat storage capacity",
+      "constraints": [
+        "fixture"
+      ],
+      "evidence_status": "unverified",
+      "functions": [
+        "storage",
+        "conversion"
+      ],
+      "measurements": [
+        {
+          "conditions": "fixture 20 C",
+          "quantity": "power",
+          "unit": "kW",
+          "value": 1
+        }
+      ],
+      "next_checks": [
+        "verify"
+      ],
+      "route": "candidate",
+      "route_reason": "synthetic",
+      "source": {
+        "accessed_at": "2026-12-02T00:00:00Z",
+        "license": "not-applicable",
+        "locator": "urn:fixture:a",
+        "pointer": "p1",
+        "title": "Synthetic fixture"
+      }
+    },
+    {
+      "claim": "A synthetic test of heat storage capacity",
+      "constraints": [
+        "fixture"
+      ],
+      "evidence_status": "unverified",
+      "functions": [
+        "storage",
+        "conversion"
+      ],
+      "measurements": [
+        {
+          "conditions": "fixture 20 C",
+          "quantity": "power",
+          "unit": "W",
+          "value": 1000
+        }
+      ],
+      "next_checks": [
+        "verify"
+      ],
+      "route": "candidate",
+      "route_reason": "synthetic",
+      "source": {
+        "accessed_at": "2026-12-02T00:00:00Z",
+        "license": "not-applicable",
+        "locator": "urn:fixture:b",
+        "pointer": "p1",
+        "title": "Synthetic fixture"
+      }
+    },
+    {
+      "claim": "A synthetic test of heat storage capacity",
+      "constraints": [
+        "fixture"
+      ],
+      "evidence_status": "unverified",
+      "functions": [
+        "storage",
+        "conversion"
+      ],
+      "measurements": [
+        {
+          "conditions": "fixture 20 C",
+          "quantity": "power",
+          "unit": "kW",
+          "value": 2
+        }
+      ],
+      "next_checks": [
+        "verify"
+      ],
+      "route": "candidate",
+      "route_reason": "synthetic",
+      "source": {
+        "accessed_at": "2026-12-02T00:00:00Z",
+        "license": "not-applicable",
+        "locator": "urn:fixture:c",
+        "pointer": "p1",
+        "title": "Synthetic fixture"
+      }
+    },
+    {
+      "claim": "A synthetic test of heat storage capacity under load",
+      "constraints": [
+        "fixture"
+      ],
+      "evidence_status": "unverified",
+      "functions": [
+        "storage",
+        "conversion"
+      ],
+      "measurements": [
+        {
+          "conditions": "fixture 20 C",
+          "quantity": "power",
+          "unit": "unknown",
+          "value": 1
+        }
+      ],
+      "next_checks": [
+        "verify"
+      ],
+      "route": "candidate",
+      "route_reason": "synthetic",
+      "source": {
+        "accessed_at": "2026-12-02T00:00:00Z",
+        "license": "not-applicable",
+        "locator": "urn:fixture:d",
+        "pointer": "p1",
+        "title": "Synthetic fixture"
+      }
+    },
+    {
+      "claim": "A synthetic test of heat storage capacity",
+      "constraints": [
+        "fixture"
+      ],
+      "evidence_status": "refuted",
+      "functions": [
+        "storage",
+        "conversion"
+      ],
+      "measurements": [
+        {
+          "conditions": "fixture 20 C",
+          "quantity": "power",
+          "unit": "kW",
+          "value": 1
+        }
+      ],
+      "next_checks": [
+        "verify"
+      ],
+      "route": "residue",
+      "route_reason": "synthetic",
+      "source": {
+        "accessed_at": "2026-12-02T00:00:00Z",
+        "license": "not-applicable",
+        "locator": "urn:fixture:e",
+        "pointer": "p1",
+        "title": "Synthetic fixture"
+      }
+    },
+    {
+      "claim": "A synthetic test of heat storage capacity",
+      "constraints": [
+        "fixture"
+      ],
+      "evidence_status": "unverified",
+      "functions": [
+        "storage",
+        "conversion"
+      ],
+      "measurements": [
+        {
+          "conditions": "fixture 20 C",
+          "quantity": "power",
+          "unit": "kW",
+          "value": 1
+        }
+      ],
+      "next_checks": [
+        "verify"
+      ],
+      "route": "quarantine",
+      "route_reason": "synthetic",
+      "source": {
+        "accessed_at": "2026-12-02T00:00:00Z",
+        "license": "not-applicable",
+        "locator": "urn:fixture:f",
+        "pointer": "p1",
+        "title": "Synthetic fixture"
+      }
+    }
+  ],
+  "schema_version": "miner.batch.v1"
+}

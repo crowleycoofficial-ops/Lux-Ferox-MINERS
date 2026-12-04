@@ -1,0 +1,2 @@
+# optional PDF feature; verify AGPL/commercial licensing for deployment
+PyMuPDF>=1.26,<2

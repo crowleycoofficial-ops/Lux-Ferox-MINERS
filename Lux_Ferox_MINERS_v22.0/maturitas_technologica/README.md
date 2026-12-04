@@ -1,0 +1,7 @@
+# MATURITAS TECHNOLOGICA — Lot 153
+
+Dossier structuré par variante, avec preuves disponibles, questions à résoudre, sources hachées et cinq critères distincts: numérique, physique, juridique, financier, décision du maître d'ouvrage. PASS/FAIL/UNKNOWN; une défaillance n'est pas compensée par un bon ROI; une preuve absente demeure inconnue. Tous les dossiers actuels sont EVIDENCE_MISSING. Même cinq PASS ne constituent pas une autorisation. Dix contrôles négatifs changent un critère à FAIL ou UNKNOWN. Aucune demande de permis, de prêt ou d'approbation n'est soumise. Les conclusions scientifiques ne sont pas ajustées aux contraintes de réalisation.
+
+Maturité interne: proposition définie, vérification numérique effectuée, validation physique non effectuée, faisabilité sur site non établie, mise en service non réalisée. Pas de TRL officiel attribué. Les conditions de financement et les coûts sont hypothétiques; le registre juridique identifie des textes candidats, sans conclure à leur applicabilité. Pour un projet réel, relever produit, usage, lieu, catégorie de bâtiment, dates, dispositions transitoires, normes applicables et preuves documentaires, puis faire vérifier par les acteurs compétents. Voir `examples/lot153/DECISION_BRIEF.md` pour le cadre de présentation.
+
+`python -m maturitas_technologica.campaign` rejoue la chaîne récente depuis ACTUM avec persistance, réouverture et contrôle des résidus TERRIL. Aucun déploiement matériel, contact institutionnel ou automatisation de crédit.

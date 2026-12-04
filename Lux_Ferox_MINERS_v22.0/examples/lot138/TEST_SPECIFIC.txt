@@ -1,0 +1,22 @@
+test_asymmetry (test_robustitas138_campaign.Robustitas138Tests.test_asymmetry) ... ok
+test_bayes (test_robustitas138_campaign.Robustitas138Tests.test_bayes) ... ok
+test_brier_bounds (test_robustitas138_campaign.Robustitas138Tests.test_brier_bounds) ... ok
+test_data_processing (test_robustitas138_campaign.Robustitas138Tests.test_data_processing) ... ok
+test_defensive_copy (test_robustitas138_campaign.Robustitas138Tests.test_defensive_copy) ... ok
+test_invalid_channel (test_robustitas138_campaign.Robustitas138Tests.test_invalid_channel) ... ok
+test_label_erasure (test_robustitas138_campaign.Robustitas138Tests.test_label_erasure) ... ok
+test_path_counts (test_robustitas138_campaign.Robustitas138Tests.test_path_counts) ... ok
+test_prior_effect (test_robustitas138_campaign.Robustitas138Tests.test_prior_effect) ... ok
+test_prior_fort (test_robustitas138_campaign.Robustitas138Tests.test_prior_fort) ... ok
+test_priors (test_robustitas138_campaign.Robustitas138Tests.test_priors) ... ok
+test_prob (test_robustitas138_campaign.Robustitas138Tests.test_prob) ... ok
+test_protocol_cost (test_robustitas138_campaign.Robustitas138Tests.test_protocol_cost) ... ok
+test_protocol_counts (test_robustitas138_campaign.Robustitas138Tests.test_protocol_counts) ... ok
+test_reset (test_robustitas138_campaign.Robustitas138Tests.test_reset) ... ok
+test_serialization (test_robustitas138_campaign.Robustitas138Tests.test_serialization) ... ok
+test_uniform_present (test_robustitas138_campaign.Robustitas138Tests.test_uniform_present) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.856s
+
+OK

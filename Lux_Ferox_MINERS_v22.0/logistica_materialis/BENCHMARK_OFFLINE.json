@@ -1,0 +1,102 @@
+[
+  {
+    "state": "initial",
+    "stock": {
+      "controller_c24small": {
+        "available": 2,
+        "on_hand": 2,
+        "reserved": 0
+      },
+      "fan_A": {
+        "available": 2,
+        "on_hand": 2,
+        "reserved": 0
+      },
+      "fan_B": {
+        "available": 2,
+        "on_hand": 2,
+        "reserved": 0
+      },
+      "raw_g": {
+        "available": 2800,
+        "on_hand": 2800,
+        "reserved": 0
+      }
+    }
+  },
+  {
+    "state": "reserved",
+    "stock": {
+      "controller_c24small": {
+        "available": 0,
+        "on_hand": 2,
+        "reserved": 2
+      },
+      "fan_A": {
+        "available": 0,
+        "on_hand": 2,
+        "reserved": 2
+      },
+      "fan_B": {
+        "available": 0,
+        "on_hand": 2,
+        "reserved": 2
+      },
+      "raw_g": {
+        "available": 21,
+        "on_hand": 2800,
+        "reserved": 2779
+      }
+    }
+  },
+  {
+    "state": "insufficient",
+    "stock": {
+      "controller_c24small": {
+        "available": 0,
+        "on_hand": 2,
+        "reserved": 2
+      },
+      "fan_A": {
+        "available": 0,
+        "on_hand": 2,
+        "reserved": 2
+      },
+      "fan_B": {
+        "available": 0,
+        "on_hand": 2,
+        "reserved": 2
+      },
+      "raw_g": {
+        "available": 21,
+        "on_hand": 2800,
+        "reserved": 2779
+      }
+    }
+  },
+  {
+    "state": "released",
+    "stock": {
+      "controller_c24small": {
+        "available": 2,
+        "on_hand": 2,
+        "reserved": 0
+      },
+      "fan_A": {
+        "available": 2,
+        "on_hand": 2,
+        "reserved": 0
+      },
+      "fan_B": {
+        "available": 2,
+        "on_hand": 2,
+        "reserved": 0
+      },
+      "raw_g": {
+        "available": 2800,
+        "on_hand": 2800,
+        "reserved": 0
+      }
+    }
+  }
+]

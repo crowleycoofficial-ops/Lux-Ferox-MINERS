@@ -1,0 +1,20 @@
+test_budget (test_exploratio135_campaign.ExploratioTests.test_budget) ... ok
+test_classes (test_exploratio135_campaign.ExploratioTests.test_classes) ... ok
+test_complements (test_exploratio135_campaign.ExploratioTests.test_complements) ... ok
+test_counts (test_exploratio135_campaign.ExploratioTests.test_counts) ... ok
+test_couplings (test_exploratio135_campaign.ExploratioTests.test_couplings) ... ok
+test_empty (test_exploratio135_campaign.ExploratioTests.test_empty) ... ok
+test_impossible (test_exploratio135_campaign.ExploratioTests.test_impossible) ... ok
+test_invalid (test_exploratio135_campaign.ExploratioTests.test_invalid) ... ok
+test_laws (test_exploratio135_campaign.ExploratioTests.test_laws) ... ok
+test_limit (test_exploratio135_campaign.ExploratioTests.test_limit) ... ok
+test_observation (test_exploratio135_campaign.ExploratioTests.test_observation) ... ok
+test_one_draw (test_exploratio135_campaign.ExploratioTests.test_one_draw) ... ok
+test_priors (test_exploratio135_campaign.ExploratioTests.test_priors) ... ok
+test_serializable (test_exploratio135_campaign.ExploratioTests.test_serializable) ... ok
+test_update (test_exploratio135_campaign.ExploratioTests.test_update) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.749s
+
+OK

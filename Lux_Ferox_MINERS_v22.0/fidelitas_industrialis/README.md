@@ -1,0 +1,3 @@
+# FIDELITAS INDUSTRIALIS — lot 161 / v17.1
+
+Quatre calendriers de capacité prédéfinis : nominal (800), réactif (600), planifié (760), planifié avec panne résiduelle (560). Les interruptions planifiées réduisent de 20 unités les semaines 2 et 5 ; les pannes arrêtent les semaines 3 et 4. Le coût hypothétique est 100 € par semaine d'intervention. Disponibilité capacitaire = somme des capacités / 800. Cette grandeur n'est ni une mesure temporelle de disponibilité, ni une estimation de MTBF/MTTR. Les effets de la maintenance sont supposés, non inférés. Les interactions avec les livraisons sont visibles dans FLUXUS. Aucun pilotage d'équipements.

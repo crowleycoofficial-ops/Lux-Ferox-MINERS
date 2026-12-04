@@ -1,0 +1,85 @@
+{
+  "rows": [
+    {
+      "available_starts": 800,
+      "capacity": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "capacity_fraction": "1",
+      "lost_capacity": 0,
+      "maintenance_weeks": [],
+      "name": "nominal"
+    },
+    {
+      "available_starts": 600,
+      "capacity": [
+        100,
+        100,
+        0,
+        0,
+        100,
+        100,
+        100,
+        100
+      ],
+      "capacity_fraction": "3/4",
+      "lost_capacity": 200,
+      "maintenance_weeks": [
+        3,
+        4
+      ],
+      "name": "reactive"
+    },
+    {
+      "available_starts": 760,
+      "capacity": [
+        100,
+        80,
+        100,
+        100,
+        80,
+        100,
+        100,
+        100
+      ],
+      "capacity_fraction": "19/20",
+      "lost_capacity": 40,
+      "maintenance_weeks": [
+        2,
+        5
+      ],
+      "name": "planned"
+    },
+    {
+      "available_starts": 560,
+      "capacity": [
+        100,
+        80,
+        0,
+        0,
+        80,
+        100,
+        100,
+        100
+      ],
+      "capacity_fraction": "7/10",
+      "lost_capacity": 240,
+      "maintenance_weeks": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "name": "planned_residual_fault"
+    }
+  ],
+  "schema": "fidelitas161.v1",
+  "scope": "Prescribed alternative capacity calendars; maintenance effects assumed, not estimated. No MTBF, lifetime or actual reliability inferred."
+}

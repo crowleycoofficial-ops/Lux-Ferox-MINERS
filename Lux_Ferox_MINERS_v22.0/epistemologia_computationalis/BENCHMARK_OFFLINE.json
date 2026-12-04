@@ -1,0 +1,171 @@
+{
+  "schema": "epistemologia150.v1",
+  "claims": [
+    {
+      "initial": {
+        "id": "C150-01",
+        "revision": 0,
+        "predicate": "LINEAR fits imply exact future",
+        "status": "HYPOTHESIS"
+      },
+      "revision": {
+        "id": "C150-01",
+        "revision": 1,
+        "previous_sha256": "cf1e02869a743f0e1e345b9ef7e1164061a56bb4823fc73cd7a2b1a601f00270",
+        "status": "REFUTED",
+        "scope": [
+          "constant",
+          "mixture_equal",
+          "mixture_other_rates",
+          "mixture_quarter",
+          "mono_five_eighths",
+          "mono_half",
+          "mono_seven_eighths",
+          "mono_three_quarters"
+        ],
+        "corpus_sha256": "ca9edf33e8bcbdeab6972f533d443758b4b9f2da775dc93ad9c729b4deee0f44",
+        "witnesses": [
+          {
+            "case": "mixture_equal",
+            "row_sha256": "c3ecba6914341244f38dfb7e91c1d7bca1e97d00ae0ae562de7dcaabd375befa"
+          },
+          {
+            "case": "mixture_other_rates",
+            "row_sha256": "6be8b01ef496c18829c16b85679716b9bd99a3dfd1ece9d5eac95181bfec9ec8"
+          },
+          {
+            "case": "mixture_quarter",
+            "row_sha256": "e2d895cc36d4f33d297d31f07b0dd1d6e758b52280c496a131bb059308424878"
+          },
+          {
+            "case": "mono_five_eighths",
+            "row_sha256": "ed79c1e90fe794fa5cd17fa2e0125fdc1a390c7239eca9b79ccfe9af6084824e"
+          },
+          {
+            "case": "mono_half",
+            "row_sha256": "985af725953d1bf551d66c4809c7fa01635a17b0fcd68e024c626013fc478abb"
+          },
+          {
+            "case": "mono_seven_eighths",
+            "row_sha256": "c4c4f12fa95e3e1d36488b7006461848ee51ef9d2b6b04c9adc0b3d2d8496f0d"
+          },
+          {
+            "case": "mono_three_quarters",
+            "row_sha256": "3302dce7c832ca9ea564fc81ecfe58fff84705d6f36688adb3adb8b9705da245"
+          }
+        ]
+      },
+      "revision_sha256": "43ea18df915c68905bc118bcea174f313ed84313a1d18dfb3f3c2ba0ec7e74f1"
+    },
+    {
+      "initial": {
+        "id": "C150-02",
+        "revision": 0,
+        "predicate": "GEOMETRIC fits imply exact future",
+        "status": "HYPOTHESIS"
+      },
+      "revision": {
+        "id": "C150-02",
+        "revision": 1,
+        "previous_sha256": "9f6cde27c0c47bf923ce3bc1e990ff0b4e367426ef2d9fedfbd20607daca1dd6",
+        "status": "REFUTED",
+        "scope": [
+          "constant",
+          "mixture_equal",
+          "mixture_other_rates",
+          "mixture_quarter",
+          "mono_five_eighths",
+          "mono_half",
+          "mono_seven_eighths",
+          "mono_three_quarters"
+        ],
+        "corpus_sha256": "ca9edf33e8bcbdeab6972f533d443758b4b9f2da775dc93ad9c729b4deee0f44",
+        "witnesses": [
+          {
+            "case": "mixture_equal",
+            "row_sha256": "c3ecba6914341244f38dfb7e91c1d7bca1e97d00ae0ae562de7dcaabd375befa"
+          },
+          {
+            "case": "mixture_other_rates",
+            "row_sha256": "6be8b01ef496c18829c16b85679716b9bd99a3dfd1ece9d5eac95181bfec9ec8"
+          },
+          {
+            "case": "mixture_quarter",
+            "row_sha256": "e2d895cc36d4f33d297d31f07b0dd1d6e758b52280c496a131bb059308424878"
+          }
+        ]
+      },
+      "revision_sha256": "84b0404f5f874d2323508fdd9c4a3cdb6dd8f74a43760f1cc1a576bc6e02cb3b"
+    },
+    {
+      "initial": {
+        "id": "C150-03",
+        "revision": 0,
+        "predicate": "GEOMETRIC predictions satisfy passive bounds",
+        "status": "HYPOTHESIS"
+      },
+      "revision": {
+        "id": "C150-03",
+        "revision": 1,
+        "previous_sha256": "9f86c6bf2ec4b1b38c94f6920caf847928e524278f1f123b1d3bacc1d879f99e",
+        "status": "NOT_REFUTED_ON_CORPUS",
+        "scope": [
+          "constant",
+          "mixture_equal",
+          "mixture_other_rates",
+          "mixture_quarter",
+          "mono_five_eighths",
+          "mono_half",
+          "mono_seven_eighths",
+          "mono_three_quarters"
+        ],
+        "corpus_sha256": "ca9edf33e8bcbdeab6972f533d443758b4b9f2da775dc93ad9c729b4deee0f44",
+        "witnesses": []
+      },
+      "revision_sha256": "86a2f131a4583fddf73a3eb9e64391b9acb3e6065d739f8d15ad338e9265d2db"
+    },
+    {
+      "initial": {
+        "id": "C150-04",
+        "revision": 0,
+        "predicate": "TWO_MODES exact whenever applicable",
+        "status": "HYPOTHESIS"
+      },
+      "revision": {
+        "id": "C150-04",
+        "revision": 1,
+        "previous_sha256": "b262b61c4776fce355618192c2d28eab84105104b05fd3c6d3cea048e7a673e2",
+        "status": "REFUTED",
+        "scope": [
+          "mixture_equal",
+          "mixture_other_rates",
+          "mixture_quarter",
+          "mono_five_eighths",
+          "mono_half",
+          "mono_three_quarters"
+        ],
+        "corpus_sha256": "ca9edf33e8bcbdeab6972f533d443758b4b9f2da775dc93ad9c729b4deee0f44",
+        "witnesses": [
+          {
+            "case": "mixture_other_rates",
+            "row_sha256": "6be8b01ef496c18829c16b85679716b9bd99a3dfd1ece9d5eac95181bfec9ec8"
+          },
+          {
+            "case": "mono_five_eighths",
+            "row_sha256": "ed79c1e90fe794fa5cd17fa2e0125fdc1a390c7239eca9b79ccfe9af6084824e"
+          }
+        ]
+      },
+      "revision_sha256": "536a02e7c2685df512306487566c5bb02c442d4ad33f77d264f0f9a58acf75ec"
+    }
+  ],
+  "refuted": 3,
+  "internal_audit_sha256": "184d214b3eb5e3244e7028b281f6aa98d7f68b250e1fac28ac3fd22178360a33",
+  "external_benchmark_sha256": "2b881c08acee530b28037678e30e615ac4b9fb08b8e140a1edf1b8cc2c27ecb1",
+  "physical_validation": false,
+  "residues": [
+    "Exact fit on two times does not identify a future thermal curve.",
+    "Passive bounds alone do not ensure correct extrapolation.",
+    "A restricted model must abstain outside its declared domain; scores on unequal coverage are not directly comparable."
+  ]
+}

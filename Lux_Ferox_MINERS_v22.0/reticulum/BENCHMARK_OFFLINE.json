@@ -1,0 +1,3051 @@
+{
+  "schema": "reticulum.benchmark.v1",
+  "variants": {
+    "isolated_normal": {
+      "receipt": {
+        "head": "7788c802c2048639a143ee2cc830be53fa199a57cf16a7cb0be43c1aa2950f84",
+        "report": "bce1c79b64abfc59528c0f337348d3538a29cdda7da98a5bde012e9b3cefc40e",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 1,
+          "persistent_hits_unique": 0,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 6651358,
+            "process_cpu_ns": 3639987
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 92160,
+          "backup_J": 78960,
+          "boundary_balance_J": 0,
+          "delivered_J": 78960,
+          "demand_J": 78960,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "final_store_J": 0,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 0,
+          "storage_loss_J": 0,
+          "total_electric_J": 6121298.489262632,
+          "transfer_loss_J": 0,
+          "unmet_J": 0
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "normal",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "isolated"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 0,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 0,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 92160,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": true,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 40000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 12000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 8960,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 18000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          }
+        ]
+      }
+    },
+    "direct_normal": {
+      "receipt": {
+        "head": "3e369746dfa5378f295215ed6ae4175f8d1a5f7c4743e3b2c7cad3892050bf1c",
+        "report": "f3184a4d12a201fe8a0c4da18cae0ae97438806fcb351929a8dc7c2870a8538b",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 1365536,
+            "process_cpu_ns": 1364813
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 40160,
+          "backup_J": 26960,
+          "boundary_balance_J": 0,
+          "delivered_J": 78960,
+          "demand_J": 78960,
+          "direct_J": 52000,
+          "discharge_J": 0,
+          "final_store_J": 0,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 52000,
+          "storage_loss_J": 0,
+          "total_electric_J": 6069298.489262632,
+          "transfer_loss_J": 4608,
+          "unmet_J": 0
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "normal",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "direct"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 0,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 0,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 40160,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": true,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 4608,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 87552,
+                "kind": "heat",
+                "source": "collector",
+                "target": "bus"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_a"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_b"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              },
+              {
+                "J": 35552,
+                "kind": "heat",
+                "source": "bus",
+                "target": "ambient"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 4608,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 8960,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 18000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          }
+        ]
+      }
+    },
+    "buffered_normal": {
+      "receipt": {
+        "head": "551ff529e2fe668eeccf2d0436d0bec6be638e605d2d46ba4a135a2b891fa00c",
+        "report": "ff353d4fde9ced6ee0dfc3e7c672aab1d610acc15dea478856db916169ee60d1",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 1659237,
+            "process_cpu_ns": 1659940
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 10760,
+          "backup_J": 0,
+          "boundary_balance_J": 0,
+          "delivered_J": 78960,
+          "demand_J": 78960,
+          "direct_J": 52000,
+          "discharge_J": 26960,
+          "final_store_J": 2440,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 78960,
+          "storage_loss_J": 600,
+          "total_electric_J": 6042338.489262632,
+          "transfer_loss_J": 4608,
+          "unmet_J": 0
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "normal",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "buffered"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 2440,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 0,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 10760,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": true,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": true,
+            "charge_J": 30000,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 4608,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 87552,
+                "kind": "heat",
+                "source": "collector",
+                "target": "bus"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_a"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_b"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              },
+              {
+                "J": 30000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "buffer"
+              },
+              {
+                "J": 5552,
+                "kind": "heat",
+                "source": "bus",
+                "target": "ambient"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 30000,
+            "transfer_loss_J": 4608,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": true,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "edges": [
+              {
+                "J": 600,
+                "kind": "heat",
+                "source": "buffer",
+                "target": "ambient"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "buffer",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "buffer",
+                "target": "service_b"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 600,
+            "store_J": 2440,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          }
+        ]
+      }
+    },
+    "isolated_buffer_outage": {
+      "receipt": {
+        "head": "7e7b986adae60cb06b8d61b4d03ac9a1f0a2a111915ed8537b2352689f6ef4bb",
+        "report": "0b45dd12b7ec4e746fb8fe3b01ec402efa0cc4be8eb812d42a485ddcdf059a90",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 1234849,
+            "process_cpu_ns": 1234229
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 92160,
+          "backup_J": 78960,
+          "boundary_balance_J": 0,
+          "delivered_J": 78960,
+          "demand_J": 78960,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "final_store_J": 0,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 0,
+          "storage_loss_J": 0,
+          "total_electric_J": 6121298.489262632,
+          "transfer_loss_J": 0,
+          "unmet_J": 0
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "buffer_outage",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "isolated"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 0,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 0,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 92160,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": true,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 40000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 12000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 8960,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 18000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          }
+        ]
+      }
+    },
+    "direct_buffer_outage": {
+      "receipt": {
+        "head": "6c63bb29aa39eac213614688032f6e47a650e19ef993e9c0e9f9b46ec0810794",
+        "report": "43d5cc8d7fe62f7d16eb140b4a69dd28618886ee8492ea52b139e32f8ad95402",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 1288740,
+            "process_cpu_ns": 1288710
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 40160,
+          "backup_J": 26960,
+          "boundary_balance_J": 0,
+          "delivered_J": 78960,
+          "demand_J": 78960,
+          "direct_J": 52000,
+          "discharge_J": 0,
+          "final_store_J": 0,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 52000,
+          "storage_loss_J": 0,
+          "total_electric_J": 6069298.489262632,
+          "transfer_loss_J": 4608,
+          "unmet_J": 0
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "buffer_outage",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "direct"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 0,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 0,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 40160,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": true,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 4608,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 87552,
+                "kind": "heat",
+                "source": "collector",
+                "target": "bus"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_a"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_b"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              },
+              {
+                "J": 35552,
+                "kind": "heat",
+                "source": "bus",
+                "target": "ambient"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 4608,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 8960,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 18000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          }
+        ]
+      }
+    },
+    "buffered_buffer_outage": {
+      "receipt": {
+        "head": "25bff7e17afe20d40770cdc56c3fbb4b9f075c4322522335696f9a148598558f",
+        "report": "dad6def1faf19843004112642ee0d9a590abf6b54f7c48985c1e6781988073fe",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 1720019,
+            "process_cpu_ns": 1718617
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 10760,
+          "backup_J": 26960,
+          "boundary_balance_J": 0,
+          "delivered_J": 78960,
+          "demand_J": 78960,
+          "direct_J": 52000,
+          "discharge_J": 0,
+          "final_store_J": 29400,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 52000,
+          "storage_loss_J": 600,
+          "total_electric_J": 6069298.489262632,
+          "transfer_loss_J": 4608,
+          "unmet_J": 0
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "buffer_outage",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "buffered"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 29400,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 0,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 10760,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": true,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": true,
+            "charge_J": 30000,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 4608,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 87552,
+                "kind": "heat",
+                "source": "collector",
+                "target": "bus"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_a"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_b"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              },
+              {
+                "J": 30000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "buffer"
+              },
+              {
+                "J": 5552,
+                "kind": "heat",
+                "source": "bus",
+                "target": "ambient"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 30000,
+            "transfer_loss_J": 4608,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 600,
+                "kind": "heat",
+                "source": "buffer",
+                "target": "ambient"
+              },
+              {
+                "J": 8960,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 18000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 600,
+            "store_J": 29400,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          }
+        ]
+      }
+    },
+    "isolated_limited_backup": {
+      "receipt": {
+        "head": "865b4851e84917ab361f2b483b981465b7dc57487b565aff8dc1b4d4dafca4de",
+        "report": "732440961573fe7f4cd5de8ed2676f8e5357d6af5e9f5296c13b90afa6ec8203",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 1288570,
+            "process_cpu_ns": 1288840
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 92160,
+          "backup_J": 20000,
+          "boundary_balance_J": 0,
+          "delivered_J": 20000,
+          "demand_J": 78960,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "final_store_J": 0,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 0,
+          "storage_loss_J": 0,
+          "total_electric_J": 6062338.489262632,
+          "transfer_loss_J": 0,
+          "unmet_J": 58960
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "limited_backup",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "isolated"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 0,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 58960,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 92160,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": false,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 10000,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 10000,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 10000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 30000,
+              "service_b": 12000
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 8960,
+              "service_b": 1040
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 8960,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 1040,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 1040,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 16960
+            }
+          }
+        ]
+      }
+    },
+    "direct_limited_backup": {
+      "receipt": {
+        "head": "37d2e05e809de831767ee041d9b6c5e1f2b4b868643b7e209193a89303198c0b",
+        "report": "0259321439fe5f8c7cc239f65702addc89d8bd7f3013618738d699bebebcfec2",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 1239926,
+            "process_cpu_ns": 1239226
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 40160,
+          "backup_J": 10000,
+          "boundary_balance_J": 0,
+          "delivered_J": 62000,
+          "demand_J": 78960,
+          "direct_J": 52000,
+          "discharge_J": 0,
+          "final_store_J": 0,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 52000,
+          "storage_loss_J": 0,
+          "total_electric_J": 6052338.489262632,
+          "transfer_loss_J": 4608,
+          "unmet_J": 16960
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "limited_backup",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "direct"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 0,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 16960,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 40160,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": false,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 4608,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 87552,
+                "kind": "heat",
+                "source": "collector",
+                "target": "bus"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_a"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_b"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              },
+              {
+                "J": 35552,
+                "kind": "heat",
+                "source": "bus",
+                "target": "ambient"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 4608,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 8960,
+              "service_b": 1040
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": false,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 8960,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 1040,
+                "kind": "ideal_resistive_conversion",
+                "source": "electric_boundary",
+                "target": "service_b"
+              },
+              {
+                "J": 1040,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 16960
+            }
+          }
+        ]
+      }
+    },
+    "buffered_limited_backup": {
+      "receipt": {
+        "head": "61ed6bb824e1e2f467ddb6d46d032f5317d643fb1920941f757b250c53590d66",
+        "report": "c11cef95ba4cd7d85277f77a10e42ddadc2dde77da4f916b1d627e3b2951f881",
+        "reused": false,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 1,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 0,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 1213717,
+            "process_cpu_ns": 1213809
+          }
+        }
+      },
+      "report": {
+        "assumptions": {
+          "buffer_capacity_J": 30000,
+          "buffer_loss_permille": 20,
+          "buffer_temperature_K": 283,
+          "fixed_service_order": [
+            "service_a",
+            "service_b"
+          ],
+          "second_load_J": [
+            12000,
+            18000
+          ],
+          "second_load_K": 280,
+          "transfer_loss_permille": 50
+        },
+        "check_passed": true,
+        "metrics": {
+          "ambient_J": 10760,
+          "backup_J": 0,
+          "boundary_balance_J": 0,
+          "delivered_J": 78960,
+          "demand_J": 78960,
+          "direct_J": 52000,
+          "discharge_J": 26960,
+          "final_store_J": 2440,
+          "global_thermal_balance_J": -9.313225746154785e-10,
+          "offered_J": 92160,
+          "recovered_J": 78960,
+          "storage_loss_J": 600,
+          "total_electric_J": 6042338.489262632,
+          "transfer_loss_J": 4608,
+          "unmet_J": 0
+        },
+        "model": "reticulum.civil_heat_network.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "symbiosis": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "scenario": "limited_backup",
+          "symbiosis": {
+            "collection_permille": [
+              40,
+              0
+            ],
+            "organum": {
+              "codecs": [
+                "raw",
+                "lossless",
+                "quantized",
+                "erasure"
+              ],
+              "electric_budget_J": 9000000,
+              "erasure_permille": 200,
+              "material": {
+                "feed_g": {
+                  "glass": 300,
+                  "other": 100,
+                  "paper": 600
+                },
+                "heat": {
+                  "capacity_J": 20000,
+                  "demand_J": [
+                    0,
+                    0
+                  ],
+                  "demand_K": 283,
+                  "electricity_limit_J": 60000,
+                  "initial_J": 0,
+                  "loss_permille": 20,
+                  "policy": "baseline",
+                  "recovery_limit_J": 60000,
+                  "reference_K": 273,
+                  "source_J": [
+                    0,
+                    0
+                  ],
+                  "source_K": 288,
+                  "step_seconds": 3600
+                },
+                "heat_J_per_g": 40,
+                "policy": "recirculate",
+                "routing_permille": {
+                  "glass": {
+                    "glass_bin": 850,
+                    "paper_bin": 30
+                  },
+                  "other": {
+                    "glass_bin": 100,
+                    "paper_bin": 100
+                  },
+                  "paper": {
+                    "glass_bin": 20,
+                    "paper_bin": 800
+                  }
+                },
+                "sorting_J_per_g": 12,
+                "sorting_budget_J": 20000
+              },
+              "quantum_mK": 250,
+              "seed": 26,
+              "thermal": {
+                "ambient": 12,
+                "capacity": 120000,
+                "cold_ambient": 5,
+                "conductance": 80,
+                "initial": 20,
+                "policy": "pi",
+                "power_limit": 1800,
+                "shock_end": 120,
+                "shock_start": 60,
+                "step_seconds": 60,
+                "steps": 120,
+                "target": 20
+              }
+            }
+          },
+          "topology": "buffered"
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "J": 2440,
+            "kind": "remaining_buffer_heat"
+          },
+          {
+            "J": 0,
+            "kind": "unserved_demand"
+          },
+          {
+            "J": 10760,
+            "kind": "ambient_exchange_not_available_as_stock"
+          }
+        ],
+        "resource_feasible": true,
+        "schema": "reticulum.report.v1",
+        "scope": "fixed offline educational network; boundary heat prescribed; ideal heat delivery and backup; fictitious second load and transfer losses; no physical feedback, equipment sizing, automated topology generation or control",
+        "windows": [
+          {
+            "backup_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": true,
+            "charge_J": 30000,
+            "demand_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "direct_J": {
+              "service_a": 40000,
+              "service_b": 12000
+            },
+            "discharge_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "edges": [
+              {
+                "J": 92160,
+                "kind": "heat",
+                "source": "boundary",
+                "target": "collector"
+              },
+              {
+                "J": 4608,
+                "kind": "heat",
+                "source": "collector",
+                "target": "ambient"
+              },
+              {
+                "J": 87552,
+                "kind": "heat",
+                "source": "collector",
+                "target": "bus"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_a"
+              },
+              {
+                "J": 40000,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "service_b"
+              },
+              {
+                "J": 12000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              },
+              {
+                "J": 30000,
+                "kind": "heat",
+                "source": "bus",
+                "target": "buffer"
+              },
+              {
+                "J": 5552,
+                "kind": "heat",
+                "source": "bus",
+                "target": "ambient"
+              }
+            ],
+            "end_s": 3600,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 92160,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 30000,
+            "transfer_loss_J": 4608,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          },
+          {
+            "backup_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "boundary_balance_J": 0,
+            "buffer_online": true,
+            "charge_J": 0,
+            "demand_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "direct_J": {
+              "service_a": 0,
+              "service_b": 0
+            },
+            "discharge_J": {
+              "service_a": 8960,
+              "service_b": 18000
+            },
+            "edges": [
+              {
+                "J": 600,
+                "kind": "heat",
+                "source": "buffer",
+                "target": "ambient"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "buffer",
+                "target": "service_a"
+              },
+              {
+                "J": 8960,
+                "kind": "heat",
+                "source": "service_a",
+                "target": "useful_heat"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "buffer",
+                "target": "service_b"
+              },
+              {
+                "J": 18000,
+                "kind": "heat",
+                "source": "service_b",
+                "target": "useful_heat"
+              }
+            ],
+            "end_s": 7200,
+            "node_balance_J": {
+              "buffer": 0,
+              "bus": 0,
+              "collector": 0,
+              "service_a": 0,
+              "service_b": 0
+            },
+            "offered_J": 0,
+            "start_s": 3600,
+            "storage_loss_J": 600,
+            "store_J": 2440,
+            "transfer_loss_J": 0,
+            "unmet_J": {
+              "service_a": 0,
+              "service_b": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "normal": {
+      "criteria_min": [
+        "backup_J",
+        "unmet_J",
+        "buffer_capacity_J"
+      ],
+      "vectors": {
+        "isolated": [
+          78960,
+          0,
+          0
+        ],
+        "direct": [
+          26960,
+          0,
+          0
+        ],
+        "buffered": [
+          0,
+          0,
+          30000
+        ]
+      },
+      "nondominated": [
+        "direct",
+        "buffered"
+      ]
+    },
+    "buffer_outage": {
+      "criteria_min": [
+        "backup_J",
+        "unmet_J",
+        "buffer_capacity_J"
+      ],
+      "vectors": {
+        "isolated": [
+          78960,
+          0,
+          0
+        ],
+        "direct": [
+          26960,
+          0,
+          0
+        ],
+        "buffered": [
+          26960,
+          0,
+          30000
+        ]
+      },
+      "nondominated": [
+        "direct"
+      ]
+    },
+    "limited_backup": {
+      "criteria_min": [
+        "backup_J",
+        "unmet_J",
+        "buffer_capacity_J"
+      ],
+      "vectors": {
+        "isolated": [
+          20000,
+          58960,
+          0
+        ],
+        "direct": [
+          10000,
+          16960,
+          0
+        ],
+        "buffered": [
+          0,
+          0,
+          30000
+        ]
+      },
+      "nondominated": [
+        "direct",
+        "buffered"
+      ]
+    }
+  },
+  "integrity": {
+    "objects": 55,
+    "states": 10,
+    "branches": {
+      "main": "7788c802c2048639a143ee2cc830be53fa199a57cf16a7cb0be43c1aa2950f84",
+      "direct_normal": "3e369746dfa5378f295215ed6ae4175f8d1a5f7c4743e3b2c7cad3892050bf1c",
+      "buffered_normal": "551ff529e2fe668eeccf2d0436d0bec6be638e605d2d46ba4a135a2b891fa00c",
+      "isolated_buffer_outage": "7e7b986adae60cb06b8d61b4d03ac9a1f0a2a111915ed8537b2352689f6ef4bb",
+      "direct_buffer_outage": "6c63bb29aa39eac213614688032f6e47a650e19ef993e9c0e9f9b46ec0810794",
+      "buffered_buffer_outage": "25bff7e17afe20d40770cdc56c3fbb4b9f075c4322522335696f9a148598558f",
+      "isolated_limited_backup": "865b4851e84917ab361f2b483b981465b7dc57487b565aff8dc1b4d4dafca4de",
+      "direct_limited_backup": "37d2e05e809de831767ee041d9b6c5e1f2b4b868643b7e209193a89303198c0b",
+      "buffered_limited_backup": "61ed6bb824e1e2f467ddb6d46d032f5317d643fb1920941f757b250c53590d66"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 1,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 9,
+    "reticulum_replay": "PASS"
+  },
+  "replay": {
+    "head": "7788c802c2048639a143ee2cc830be53fa199a57cf16a7cb0be43c1aa2950f84",
+    "report": "bce1c79b64abfc59528c0f337348d3538a29cdda7da98a5bde012e9b3cefc40e",
+    "reused": true,
+    "compute_receipt": null
+  },
+  "cache_entries": 1
+}

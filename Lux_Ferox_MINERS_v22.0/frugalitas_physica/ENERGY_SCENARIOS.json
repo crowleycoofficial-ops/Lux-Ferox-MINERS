@@ -1,0 +1,108 @@
+{
+  "schema": "frugalitas.scenarios.v1",
+  "status": "HYPOTHETICAL_NOT_MEASURED",
+  "methods": {
+    "exact_power": [
+      {
+        "assumed_watts": 5,
+        "illustrative_batch_mJ": 0.29940066666666665,
+        "illustrative_mJ_per_qualified_output": 0.016633370370370368
+      },
+      {
+        "assumed_watts": 20,
+        "illustrative_batch_mJ": 1.1976026666666666,
+        "illustrative_mJ_per_qualified_output": 0.06653348148148147
+      },
+      {
+        "assumed_watts": 50,
+        "illustrative_batch_mJ": 2.9940066666666665,
+        "illustrative_mJ_per_qualified_output": 0.1663337037037037
+      }
+    ],
+    "scalar64": [
+      {
+        "assumed_watts": 5,
+        "illustrative_batch_mJ": 0.021526999999999998,
+        "illustrative_mJ_per_qualified_output": 0.0011959444444444444
+      },
+      {
+        "assumed_watts": 20,
+        "illustrative_batch_mJ": 0.08610799999999999,
+        "illustrative_mJ_per_qualified_output": 0.004783777777777777
+      },
+      {
+        "assumed_watts": 50,
+        "illustrative_batch_mJ": 0.21527,
+        "illustrative_mJ_per_qualified_output": 0.011959444444444444
+      }
+    ],
+    "numpy64": [
+      {
+        "assumed_watts": 5,
+        "illustrative_batch_mJ": 0.3709201666666667,
+        "illustrative_mJ_per_qualified_output": 0.020606675925925928
+      },
+      {
+        "assumed_watts": 20,
+        "illustrative_batch_mJ": 1.4836806666666669,
+        "illustrative_mJ_per_qualified_output": 0.08242670370370371
+      },
+      {
+        "assumed_watts": 50,
+        "illustrative_batch_mJ": 3.7092016666666674,
+        "illustrative_mJ_per_qualified_output": 0.2060667592592593
+      }
+    ],
+    "numpy32": [
+      {
+        "assumed_watts": 5,
+        "illustrative_batch_mJ": 0.3668026666666667,
+        "illustrative_mJ_per_qualified_output": 0.020377925925925928
+      },
+      {
+        "assumed_watts": 20,
+        "illustrative_batch_mJ": 1.4672106666666669,
+        "illustrative_mJ_per_qualified_output": 0.08151170370370371
+      },
+      {
+        "assumed_watts": 50,
+        "illustrative_batch_mJ": 3.6680266666666665,
+        "illustrative_mJ_per_qualified_output": 0.20377925925925924
+      }
+    ],
+    "fixed8": [
+      {
+        "assumed_watts": 5,
+        "illustrative_batch_mJ": 0.4488698333333333,
+        "illustrative_mJ_per_qualified_output": 0.14962327777777776
+      },
+      {
+        "assumed_watts": 20,
+        "illustrative_batch_mJ": 1.7954793333333332,
+        "illustrative_mJ_per_qualified_output": 0.598493111111111
+      },
+      {
+        "assumed_watts": 50,
+        "illustrative_batch_mJ": 4.488698333333334,
+        "illustrative_mJ_per_qualified_output": 1.496232777777778
+      }
+    ],
+    "fixed16": [
+      {
+        "assumed_watts": 5,
+        "illustrative_batch_mJ": 0.5134176666666668,
+        "illustrative_mJ_per_qualified_output": 0.02852320370370371
+      },
+      {
+        "assumed_watts": 20,
+        "illustrative_batch_mJ": 2.053670666666667,
+        "illustrative_mJ_per_qualified_output": 0.11409281481481484
+      },
+      {
+        "assumed_watts": 50,
+        "illustrative_batch_mJ": 5.134176666666667,
+        "illustrative_mJ_per_qualified_output": 0.28523203703703703
+      }
+    ]
+  }
+}

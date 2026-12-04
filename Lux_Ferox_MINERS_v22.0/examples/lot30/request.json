@@ -1,0 +1,81 @@
+{
+  "symbiosis": {
+    "organum": {
+      "material": {
+        "policy": "recirculate",
+        "feed_g": {
+          "paper": 600,
+          "glass": 300,
+          "other": 100
+        },
+        "routing_permille": {
+          "paper": {
+            "paper_bin": 800,
+            "glass_bin": 20
+          },
+          "glass": {
+            "paper_bin": 30,
+            "glass_bin": 850
+          },
+          "other": {
+            "paper_bin": 100,
+            "glass_bin": 100
+          }
+        },
+        "sorting_J_per_g": 12,
+        "sorting_budget_J": 20000,
+        "heat_J_per_g": 40,
+        "heat": {
+          "policy": "baseline",
+          "step_seconds": 3600,
+          "reference_K": 273,
+          "source_K": 288,
+          "demand_K": 283,
+          "capacity_J": 20000,
+          "initial_J": 0,
+          "loss_permille": 20,
+          "recovery_limit_J": 60000,
+          "electricity_limit_J": 60000,
+          "source_J": [
+            0,
+            0
+          ],
+          "demand_J": [
+            0,
+            0
+          ]
+        }
+      },
+      "thermal": {
+        "policy": "pi",
+        "capacity": 120000,
+        "conductance": 80,
+        "power_limit": 1800,
+        "target": 20,
+        "initial": 20,
+        "ambient": 12,
+        "cold_ambient": 5,
+        "step_seconds": 60,
+        "steps": 120,
+        "shock_start": 60,
+        "shock_end": 120
+      },
+      "codecs": [
+        "raw",
+        "lossless",
+        "quantized",
+        "erasure"
+      ],
+      "quantum_mK": 250,
+      "erasure_permille": 200,
+      "seed": 26,
+      "electric_budget_J": 9000000
+    },
+    "collection_permille": [
+      40,
+      0
+    ]
+  },
+  "topology": "buffered",
+  "scenario": "normal"
+}

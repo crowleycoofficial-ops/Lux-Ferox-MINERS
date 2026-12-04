@@ -1,0 +1,308 @@
+{
+  "candidate_evaluations": 3024,
+  "examples": [
+    {
+      "admissible_count": 42,
+      "budget": 500,
+      "candidate_count": 42,
+      "deadline": 100,
+      "demand": 180,
+      "physical_execution": false,
+      "power": 200,
+      "profile": "equipped",
+      "qualification": "not_performed",
+      "selected": {
+        "admissible": true,
+        "concept": {
+          "compatible": true,
+          "controller": "c24small",
+          "cost_eur": 290,
+          "count": 2,
+          "fan": "B",
+          "flow_m3h": 180,
+          "housing": "wide",
+          "housing_material_g": 1500,
+          "id": "B-2-c24small-wide",
+          "interface_rejections": [],
+          "mass_g": 3100,
+          "power_w": 115,
+          "repairable_in_model": true,
+          "replacement_mass_g": 700,
+          "tools": [
+            "driver"
+          ],
+          "verification_plan": [
+            "flow",
+            "power",
+            "mounting",
+            "replacement"
+          ]
+        },
+        "cost_eur": 304,
+        "physical_execution": false,
+        "process": {
+          "concept_id": "B-2-c24small-wide",
+          "energy_wh": 90,
+          "equipment": "forming_station",
+          "fabrication_min": 36,
+          "gross_g": 1875,
+          "net_g": 1500,
+          "process_cost_eur": 75,
+          "recovery_credit_eur": 0,
+          "residue_g": 375,
+          "route": "standard"
+        },
+        "reasons": [],
+        "residue_status": "projected_terril_candidate",
+        "schedule": {
+          "duration_min": 67,
+          "missing": [],
+          "status": "scheduled",
+          "timeline": [
+            {
+              "deps": [],
+              "end": 36,
+              "id": "housing",
+              "minutes": 36,
+              "start": 0,
+              "station": "forming_station"
+            },
+            {
+              "deps": [],
+              "end": 10,
+              "id": "prepare",
+              "minutes": 10,
+              "start": 0,
+              "station": "bench"
+            },
+            {
+              "deps": [
+                "housing",
+                "prepare"
+              ],
+              "end": 52,
+              "id": "assemble",
+              "minutes": 16,
+              "start": 36,
+              "station": "bench"
+            },
+            {
+              "deps": [
+                "assemble"
+              ],
+              "end": 57,
+              "id": "dimensional",
+              "minutes": 5,
+              "start": 52,
+              "station": "metrology"
+            },
+            {
+              "deps": [
+                "dimensional"
+              ],
+              "end": 67,
+              "id": "functional",
+              "minutes": 10,
+              "start": 57,
+              "station": "testbench"
+            }
+          ]
+        }
+      },
+      "status": "full_model_service"
+    },
+    {
+      "admissible_count": 3,
+      "budget": 500,
+      "candidate_count": 42,
+      "deadline": 100,
+      "demand": 180,
+      "physical_execution": false,
+      "power": 200,
+      "profile": "limited",
+      "qualification": "not_performed",
+      "selected": {
+        "admissible": true,
+        "concept": {
+          "compatible": true,
+          "controller": "c24small",
+          "cost_eur": 210,
+          "count": 2,
+          "fan": "A",
+          "flow_m3h": 120,
+          "housing": "compact",
+          "housing_material_g": 1000,
+          "id": "A-2-c24small-compact",
+          "interface_rejections": [],
+          "mass_g": 2200,
+          "power_w": 85,
+          "repairable_in_model": true,
+          "replacement_mass_g": 500,
+          "tools": [
+            "driver"
+          ],
+          "verification_plan": [
+            "flow",
+            "power",
+            "mounting",
+            "replacement"
+          ]
+        },
+        "cost_eur": 252,
+        "physical_execution": false,
+        "process": {
+          "concept_id": "A-2-c24small-compact",
+          "energy_wh": 40,
+          "equipment": "precision_station",
+          "fabrication_min": 36,
+          "gross_g": 1112,
+          "net_g": 1000,
+          "process_cost_eur": 80,
+          "recovery_credit_eur": 0,
+          "residue_g": 112,
+          "route": "efficient"
+        },
+        "reasons": [],
+        "residue_status": "projected_terril_candidate",
+        "schedule": {
+          "duration_min": 67,
+          "missing": [],
+          "status": "scheduled",
+          "timeline": [
+            {
+              "deps": [],
+              "end": 36,
+              "id": "housing",
+              "minutes": 36,
+              "start": 0,
+              "station": "precision_station"
+            },
+            {
+              "deps": [],
+              "end": 10,
+              "id": "prepare",
+              "minutes": 10,
+              "start": 0,
+              "station": "bench"
+            },
+            {
+              "deps": [
+                "housing",
+                "prepare"
+              ],
+              "end": 52,
+              "id": "assemble",
+              "minutes": 16,
+              "start": 36,
+              "station": "bench"
+            },
+            {
+              "deps": [
+                "assemble"
+              ],
+              "end": 57,
+              "id": "dimensional",
+              "minutes": 5,
+              "start": 52,
+              "station": "metrology"
+            },
+            {
+              "deps": [
+                "dimensional"
+              ],
+              "end": 67,
+              "id": "functional",
+              "minutes": 10,
+              "start": 57,
+              "station": "testbench"
+            }
+          ]
+        }
+      },
+      "status": "partial_model_service"
+    },
+    {
+      "admissible_count": 0,
+      "budget": 500,
+      "candidate_count": 42,
+      "deadline": 100,
+      "demand": 180,
+      "physical_execution": false,
+      "power": 200,
+      "profile": "no_test",
+      "qualification": "not_performed",
+      "selected": null,
+      "status": "no_plan"
+    }
+  ],
+  "inspection_examples": [
+    {
+      "lower": 98,
+      "measurement": 95,
+      "status": "nonconforming_in_model",
+      "uncertainty": 1,
+      "upper": 102
+    },
+    {
+      "lower": 98,
+      "measurement": 97,
+      "status": "indeterminate",
+      "uncertainty": 1,
+      "upper": 102
+    },
+    {
+      "lower": 98,
+      "measurement": 99,
+      "status": "conforming_in_model",
+      "uncertainty": 1,
+      "upper": 102
+    },
+    {
+      "lower": 98,
+      "measurement": 100,
+      "status": "conforming_in_model",
+      "uncertainty": 1,
+      "upper": 102
+    },
+    {
+      "lower": 98,
+      "measurement": 102,
+      "status": "indeterminate",
+      "uncertainty": 1,
+      "upper": 102
+    },
+    {
+      "lower": 98,
+      "measurement": 105,
+      "status": "nonconforming_in_model",
+      "uncertainty": 1,
+      "upper": 102
+    }
+  ],
+  "plans": 42,
+  "profiles": {
+    "equipped": {
+      "full_model_service": 9,
+      "no_plan": 12,
+      "partial_model_service": 3
+    },
+    "limited": {
+      "full_model_service": 6,
+      "no_plan": 12,
+      "partial_model_service": 6
+    },
+    "no_test": {
+      "no_plan": 24
+    }
+  },
+  "routes": {
+    "efficient": 12,
+    "standard": 12
+  },
+  "scenarios": 72,
+  "statuses": {
+    "full_model_service": 15,
+    "no_plan": 48,
+    "partial_model_service": 9
+  }
+}

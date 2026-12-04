@@ -1,0 +1,24 @@
+test_bins (test_metacognitio144_campaign.Meta144Tests.test_bins) ... ok
+test_confusion (test_metacognitio144_campaign.Meta144Tests.test_confusion) ... ok
+test_copy (test_metacognitio144_campaign.Meta144Tests.test_copy) ... ok
+test_gap (test_metacognitio144_campaign.Meta144Tests.test_gap) ... ok
+test_invalid (test_metacognitio144_campaign.Meta144Tests.test_invalid) ... ok
+test_memoryless (test_metacognitio144_campaign.Meta144Tests.test_memoryless) ... ok
+test_metrics (test_metacognitio144_campaign.Meta144Tests.test_metrics) ... ok
+test_mirror (test_metacognitio144_campaign.Meta144Tests.test_mirror) ... ok
+test_mix_initial (test_metacognitio144_campaign.Meta144Tests.test_mix_initial) ... ok
+test_mixture_bruteforce (test_metacognitio144_campaign.Meta144Tests.test_mixture_bruteforce) ... ok
+test_no_future (test_metacognitio144_campaign.Meta144Tests.test_no_future) ... ok
+test_overlap (test_metacognitio144_campaign.Meta144Tests.test_overlap) ... ok
+test_serial (test_metacognitio144_campaign.Meta144Tests.test_serial) ... ok
+test_stable_calibration (test_metacognitio144_campaign.Meta144Tests.test_stable_calibration) ... ok
+test_threshold (test_metacognitio144_campaign.Meta144Tests.test_threshold) ... ok
+test_uninformative (test_metacognitio144_campaign.Meta144Tests.test_uninformative) ... ok
+test_update (test_metacognitio144_campaign.Meta144Tests.test_update) ... ok
+test_weights (test_metacognitio144_campaign.Meta144Tests.test_weights) ... ok
+test_window (test_metacognitio144_campaign.Meta144Tests.test_window) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 4.220s
+
+OK

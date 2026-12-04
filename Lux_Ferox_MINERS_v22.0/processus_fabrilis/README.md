@@ -1,0 +1,2 @@
+# PROCESSUS FABRILIS — lot 193 / v20.3
+Génère deux routes synthétiques par concept compatible du lot 190. Rendements nominaux 80 % et 90 %, arrondi supérieur de la matière brute au gramme, bilan matière exact. Les résidus sont des candidats TERRIL sans crédit. Coûts, durées et énergie de fabrication de l'enveloppe sont fictifs. Pas de paramètres réels de machines ni de gamme qualifiée. `engine.plans(concept)` ; benchmark JSON local.

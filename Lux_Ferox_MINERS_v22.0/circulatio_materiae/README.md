@@ -1,0 +1,3 @@
+# CIRCULATIO MATERIAE — lot 202 / v21.2
+
+Bilan entier en grammes de l'enveloppe civile du lot 199. Seuls les résidus de périodes antérieures sont disponibles. Récupération à rendement 4/5 arrondi vers le bas, capacité 1000 g/période, qualification déclarative obligatoire; matière récupérée intégralement incorporée, pas de crédit financier de récupération non réalisée. Les rejets du traitement sortent de la boucle modélisée; les résidus en attente restent inventoriés. Énergie auxiliaire : 1 Wh par tranche de 20 g traités. Coût hypothétique : 0,5 centime/g traité, arrondi inférieur. Aucun procédé réel ni qualification matérielle. Voir `BENCHMARK_OFFLINE.json` et `examples/lot204/`.

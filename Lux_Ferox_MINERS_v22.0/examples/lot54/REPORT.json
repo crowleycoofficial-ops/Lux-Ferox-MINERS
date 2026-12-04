@@ -1,0 +1,1094 @@
+{
+  "receipt": {
+    "head": "2d53ed49ee9296846a8f05df4c5140f17663f90e7303697d44f54ad36bfc3769",
+    "report": "4fa9383460271d51e6e9c415f81b53226d8f427aad411529f469234a11f29843",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "2d53ed49ee9296846a8f05df4c5140f17663f90e7303697d44f54ad36bfc3769",
+    "report": "4fa9383460271d51e6e9c415f81b53226d8f427aad411529f469234a11f29843",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "historical_validation": false,
+    "parameters": {
+      "suite": "fixed_synthetic_historical_v1"
+    },
+    "physical_validation": false,
+    "reports": [
+      {
+        "conditional_ancestral_sets": [
+          {
+            "assumption": "hypothetical common ancestor; arbitrary losses; additions bounded independently per witness; not a transmission-tree fit",
+            "candidate_ancestors": [
+              [
+                "dot_group",
+                "grid_decoration",
+                "repeated_band",
+                "spiral_decoration"
+              ]
+            ],
+            "count": 1,
+            "max_additions_per_witness": 0
+          },
+          {
+            "assumption": "hypothetical common ancestor; arbitrary losses; additions bounded independently per witness; not a transmission-tree fit",
+            "candidate_ancestors": [
+              [
+                "dot_group",
+                "grid_decoration",
+                "spiral_decoration"
+              ],
+              [
+                "grid_decoration",
+                "repeated_band"
+              ],
+              [
+                "grid_decoration",
+                "repeated_band",
+                "spiral_decoration"
+              ],
+              [
+                "dot_group",
+                "repeated_band"
+              ],
+              [
+                "dot_group",
+                "repeated_band",
+                "spiral_decoration"
+              ],
+              [
+                "dot_group",
+                "grid_decoration",
+                "repeated_band"
+              ],
+              [
+                "dot_group",
+                "grid_decoration",
+                "repeated_band",
+                "spiral_decoration"
+              ]
+            ],
+            "count": 7,
+            "max_additions_per_witness": 1
+          },
+          {
+            "assumption": "hypothetical common ancestor; arbitrary losses; additions bounded independently per witness; not a transmission-tree fit",
+            "candidate_ancestors": [
+              [],
+              [
+                "spiral_decoration"
+              ],
+              [
+                "grid_decoration"
+              ],
+              [
+                "grid_decoration",
+                "spiral_decoration"
+              ],
+              [
+                "dot_group"
+              ],
+              [
+                "dot_group",
+                "spiral_decoration"
+              ],
+              [
+                "dot_group",
+                "grid_decoration"
+              ],
+              [
+                "dot_group",
+                "grid_decoration",
+                "spiral_decoration"
+              ],
+              [
+                "repeated_band"
+              ],
+              [
+                "repeated_band",
+                "spiral_decoration"
+              ],
+              [
+                "grid_decoration",
+                "repeated_band"
+              ],
+              [
+                "grid_decoration",
+                "repeated_band",
+                "spiral_decoration"
+              ],
+              [
+                "dot_group",
+                "repeated_band"
+              ],
+              [
+                "dot_group",
+                "repeated_band",
+                "spiral_decoration"
+              ],
+              [
+                "dot_group",
+                "grid_decoration",
+                "repeated_band"
+              ],
+              [
+                "dot_group",
+                "grid_decoration",
+                "repeated_band",
+                "spiral_decoration"
+              ]
+            ],
+            "count": 16,
+            "max_additions_per_witness": 4
+          }
+        ],
+        "features": [
+          {
+            "documentary_roots_not_feature_origins": [
+              "object_D",
+              "oral_C",
+              "text_A"
+            ],
+            "earliest_witness": {
+              "id": "object_D",
+              "interval": [
+                -1500,
+                -1400
+              ]
+            },
+            "feature": "repeated_band",
+            "independence": "NOT_ESTABLISHED",
+            "negative": [],
+            "origin": "UNKNOWN",
+            "positive": [
+              "text_A",
+              "text_B",
+              "oral_C",
+              "object_D"
+            ],
+            "roots_attesting_feature": [
+              "text_A",
+              "oral_C",
+              "object_D"
+            ],
+            "unknown": []
+          },
+          {
+            "documentary_roots_not_feature_origins": [
+              "text_A"
+            ],
+            "earliest_witness": {
+              "id": "text_A",
+              "interval": [
+                -900,
+                -800
+              ]
+            },
+            "feature": "dot_group",
+            "independence": "NOT_ESTABLISHED",
+            "negative": [],
+            "origin": "UNKNOWN",
+            "positive": [
+              "text_A",
+              "text_B"
+            ],
+            "roots_attesting_feature": [
+              "text_A"
+            ],
+            "unknown": [
+              "oral_C",
+              "object_D"
+            ]
+          },
+          {
+            "documentary_roots_not_feature_origins": [
+              "text_A"
+            ],
+            "earliest_witness": {
+              "id": "text_B",
+              "interval": [
+                -400,
+                -300
+              ]
+            },
+            "feature": "grid_decoration",
+            "independence": "NOT_ESTABLISHED",
+            "negative": [],
+            "origin": "UNKNOWN",
+            "positive": [
+              "text_B"
+            ],
+            "roots_attesting_feature": [],
+            "unknown": [
+              "text_A",
+              "oral_C",
+              "object_D"
+            ]
+          },
+          {
+            "documentary_roots_not_feature_origins": [
+              "oral_C"
+            ],
+            "earliest_witness": {
+              "id": "oral_C",
+              "interval": [
+                1900,
+                1920
+              ]
+            },
+            "feature": "spiral_decoration",
+            "independence": "NOT_ESTABLISHED",
+            "negative": [],
+            "origin": "UNKNOWN",
+            "positive": [
+              "oral_C"
+            ],
+            "roots_attesting_feature": [
+              "oral_C"
+            ],
+            "unknown": [
+              "text_A",
+              "text_B",
+              "object_D"
+            ]
+          }
+        ],
+        "records": [
+          {
+            "composition": [
+              -1200,
+              -1100
+            ],
+            "id": "text_A",
+            "medium": "written",
+            "observations": {
+              "dot_group": true,
+              "repeated_band": true
+            },
+            "parents": [],
+            "witness": [
+              -900,
+              -800
+            ]
+          },
+          {
+            "composition": [
+              -700,
+              -600
+            ],
+            "id": "text_B",
+            "medium": "written",
+            "observations": {
+              "dot_group": true,
+              "grid_decoration": true,
+              "repeated_band": true
+            },
+            "parents": [
+              "text_A"
+            ],
+            "witness": [
+              -400,
+              -300
+            ]
+          },
+          {
+            "composition": null,
+            "id": "oral_C",
+            "medium": "oral_recording",
+            "observations": {
+              "repeated_band": true,
+              "spiral_decoration": true
+            },
+            "parents": [],
+            "witness": [
+              1900,
+              1920
+            ]
+          },
+          {
+            "composition": null,
+            "id": "object_D",
+            "medium": "material",
+            "observations": {
+              "repeated_band": true
+            },
+            "parents": [],
+            "witness": [
+              -1500,
+              -1400
+            ]
+          }
+        ],
+        "residues": [
+          {
+            "kind": "ORAL_PREHISTORY_UNDATED",
+            "record": "oral_C"
+          },
+          {
+            "kind": "ANCESTRAL_COHERENCE_NOT_ESTABLISHED",
+            "scope": "union of attestations is not a single ancestral tradition"
+          }
+        ],
+        "schema": "genealogia_historica.report.v1",
+        "source_sha256": "6af9223bf5a86eb2aea060ccdef9fb556a91a463c7cae5dbcee3d7f54daf93df",
+        "synthetic": true
+      },
+      {
+        "date_semantics": "fictional years before present, not measured",
+        "historical_link": "NOT_ESTABLISHED",
+        "missing_pixel_semantics": "UNKNOWN_NOT_ABSENT",
+        "observations": [
+          {
+            "age_bp": [
+              20000,
+              21000
+            ],
+            "candidates": [
+              "grid",
+              "horizontal"
+            ],
+            "id": "A",
+            "observation_sha256": "8b1079a16fdfb1d1c8bca8cbcf7724e42f08d2b8134b68528b91f7e74238dd7a",
+            "pixels": [
+              [
+                1,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                0,
+                0,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                1,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                0,
+                0,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            ]
+          },
+          {
+            "age_bp": [
+              18000,
+              19000
+            ],
+            "candidates": [
+              "grid",
+              "horizontal"
+            ],
+            "id": "B",
+            "observation_sha256": "8b1079a16fdfb1d1c8bca8cbcf7724e42f08d2b8134b68528b91f7e74238dd7a",
+            "pixels": [
+              [
+                1,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                0,
+                0,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                1,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                0,
+                0,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            ]
+          }
+        ],
+        "residues": [
+          {
+            "candidates": [
+              "grid",
+              "horizontal"
+            ],
+            "fragment": "A",
+            "kind": "MASKED_PATTERN_AMBIGUITY"
+          },
+          {
+            "candidates": [
+              "grid",
+              "horizontal"
+            ],
+            "fragment": "B",
+            "kind": "MASKED_PATTERN_AMBIGUITY"
+          }
+        ],
+        "schema": "palaeologia.report.v1",
+        "synthetic": true,
+        "template_names": [
+          "checker",
+          "grid",
+          "horizontal",
+          "vertical"
+        ]
+      },
+      {
+        "hypotheses": [
+          {
+            "A": "grid",
+            "B": "grid",
+            "class": "SAME_PATTERN"
+          },
+          {
+            "A": "grid",
+            "B": "horizontal",
+            "class": "DIFFERENT_PATTERN"
+          },
+          {
+            "A": "horizontal",
+            "B": "grid",
+            "class": "DIFFERENT_PATTERN"
+          },
+          {
+            "A": "horizontal",
+            "B": "horizontal",
+            "class": "SAME_PATTERN"
+          }
+        ],
+        "origin_question": "NOT_IDENTIFIABLE_FROM_PATTERN_EQUALITY",
+        "prior": "uniform over compatible ordered pairs, illustrative",
+        "question": "Do both fragments have the same template within this finite catalogue?",
+        "schema": "quaestio.report.v1",
+        "source_sha256": "011d49a1ded22de26b7e6472f88997f23370a375ca5ebf1609259d82b0d29e3c",
+        "synthetic": true
+      },
+      {
+        "cost_scope": "two noiseless pixel queries, not physical measurement cost",
+        "protocols": {
+          "cross_fragment": {
+            "expected_posterior_entropy_bits": 0.0,
+            "gain_bits": 1.0,
+            "outcomes": [
+              {
+                "classes": {
+                  "SAME_PATTERN": 1
+                },
+                "count": 1,
+                "pixels": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "classes": {
+                  "DIFFERENT_PATTERN": 1
+                },
+                "count": 1,
+                "pixels": [
+                  0,
+                  1
+                ]
+              },
+              {
+                "classes": {
+                  "DIFFERENT_PATTERN": 1
+                },
+                "count": 1,
+                "pixels": [
+                  1,
+                  0
+                ]
+              },
+              {
+                "classes": {
+                  "SAME_PATTERN": 1
+                },
+                "count": 1,
+                "pixels": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "points": [
+              [
+                "A",
+                1,
+                0
+              ],
+              [
+                "B",
+                1,
+                0
+              ]
+            ],
+            "prior_entropy_bits": 1.0
+          },
+          "repeat_A": {
+            "expected_posterior_entropy_bits": 1.0,
+            "gain_bits": 0.0,
+            "outcomes": [
+              {
+                "classes": {
+                  "DIFFERENT_PATTERN": 1,
+                  "SAME_PATTERN": 1
+                },
+                "count": 2,
+                "pixels": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "classes": {
+                  "DIFFERENT_PATTERN": 1,
+                  "SAME_PATTERN": 1
+                },
+                "count": 2,
+                "pixels": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "points": [
+              [
+                "A",
+                1,
+                0
+              ],
+              [
+                "A",
+                1,
+                0
+              ]
+            ],
+            "prior_entropy_bits": 1.0
+          },
+          "two_A": {
+            "expected_posterior_entropy_bits": 1.0,
+            "gain_bits": 0.0,
+            "outcomes": [
+              {
+                "classes": {
+                  "DIFFERENT_PATTERN": 1,
+                  "SAME_PATTERN": 1
+                },
+                "count": 2,
+                "pixels": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "classes": {
+                  "DIFFERENT_PATTERN": 1,
+                  "SAME_PATTERN": 1
+                },
+                "count": 2,
+                "pixels": [
+                  1,
+                  1
+                ]
+              }
+            ],
+            "points": [
+              [
+                "A",
+                1,
+                0
+              ],
+              [
+                "A",
+                3,
+                0
+              ]
+            ],
+            "prior_entropy_bits": 1.0
+          }
+        },
+        "schema": "discriminatio.report.v1",
+        "source_sha256": "136da02a6be4b468a8f0a45adeb5090e198dd6907d80a83b06bffb9e9d6ea09e",
+        "synthetic": true
+      },
+      {
+        "historical_validation": false,
+        "physical_validation": false,
+        "protocols": {
+          "cross_fragment": {
+            "resolved": 4,
+            "trials": [
+              {
+                "class_status": "SAME_PATTERN",
+                "observations": [
+                  0,
+                  0
+                ],
+                "remaining": [
+                  {
+                    "A": "grid",
+                    "B": "grid",
+                    "class": "SAME_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "grid",
+                  "B": "grid",
+                  "class": "SAME_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "DIFFERENT_PATTERN",
+                "observations": [
+                  0,
+                  1
+                ],
+                "remaining": [
+                  {
+                    "A": "grid",
+                    "B": "horizontal",
+                    "class": "DIFFERENT_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "grid",
+                  "B": "horizontal",
+                  "class": "DIFFERENT_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "DIFFERENT_PATTERN",
+                "observations": [
+                  1,
+                  0
+                ],
+                "remaining": [
+                  {
+                    "A": "horizontal",
+                    "B": "grid",
+                    "class": "DIFFERENT_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "horizontal",
+                  "B": "grid",
+                  "class": "DIFFERENT_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "SAME_PATTERN",
+                "observations": [
+                  1,
+                  1
+                ],
+                "remaining": [
+                  {
+                    "A": "horizontal",
+                    "B": "horizontal",
+                    "class": "SAME_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "horizontal",
+                  "B": "horizontal",
+                  "class": "SAME_PATTERN"
+                },
+                "truth_retained": true
+              }
+            ],
+            "truth_retained": 4
+          },
+          "repeat_A": {
+            "resolved": 0,
+            "trials": [
+              {
+                "class_status": "INCONCLUSIVE",
+                "observations": [
+                  0,
+                  0
+                ],
+                "remaining": [
+                  {
+                    "A": "grid",
+                    "B": "grid",
+                    "class": "SAME_PATTERN"
+                  },
+                  {
+                    "A": "grid",
+                    "B": "horizontal",
+                    "class": "DIFFERENT_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "grid",
+                  "B": "grid",
+                  "class": "SAME_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "INCONCLUSIVE",
+                "observations": [
+                  0,
+                  0
+                ],
+                "remaining": [
+                  {
+                    "A": "grid",
+                    "B": "grid",
+                    "class": "SAME_PATTERN"
+                  },
+                  {
+                    "A": "grid",
+                    "B": "horizontal",
+                    "class": "DIFFERENT_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "grid",
+                  "B": "horizontal",
+                  "class": "DIFFERENT_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "INCONCLUSIVE",
+                "observations": [
+                  1,
+                  1
+                ],
+                "remaining": [
+                  {
+                    "A": "horizontal",
+                    "B": "grid",
+                    "class": "DIFFERENT_PATTERN"
+                  },
+                  {
+                    "A": "horizontal",
+                    "B": "horizontal",
+                    "class": "SAME_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "horizontal",
+                  "B": "grid",
+                  "class": "DIFFERENT_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "INCONCLUSIVE",
+                "observations": [
+                  1,
+                  1
+                ],
+                "remaining": [
+                  {
+                    "A": "horizontal",
+                    "B": "grid",
+                    "class": "DIFFERENT_PATTERN"
+                  },
+                  {
+                    "A": "horizontal",
+                    "B": "horizontal",
+                    "class": "SAME_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "horizontal",
+                  "B": "horizontal",
+                  "class": "SAME_PATTERN"
+                },
+                "truth_retained": true
+              }
+            ],
+            "truth_retained": 4
+          },
+          "two_A": {
+            "resolved": 0,
+            "trials": [
+              {
+                "class_status": "INCONCLUSIVE",
+                "observations": [
+                  0,
+                  0
+                ],
+                "remaining": [
+                  {
+                    "A": "grid",
+                    "B": "grid",
+                    "class": "SAME_PATTERN"
+                  },
+                  {
+                    "A": "grid",
+                    "B": "horizontal",
+                    "class": "DIFFERENT_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "grid",
+                  "B": "grid",
+                  "class": "SAME_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "INCONCLUSIVE",
+                "observations": [
+                  0,
+                  0
+                ],
+                "remaining": [
+                  {
+                    "A": "grid",
+                    "B": "grid",
+                    "class": "SAME_PATTERN"
+                  },
+                  {
+                    "A": "grid",
+                    "B": "horizontal",
+                    "class": "DIFFERENT_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "grid",
+                  "B": "horizontal",
+                  "class": "DIFFERENT_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "INCONCLUSIVE",
+                "observations": [
+                  1,
+                  1
+                ],
+                "remaining": [
+                  {
+                    "A": "horizontal",
+                    "B": "grid",
+                    "class": "DIFFERENT_PATTERN"
+                  },
+                  {
+                    "A": "horizontal",
+                    "B": "horizontal",
+                    "class": "SAME_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "horizontal",
+                  "B": "grid",
+                  "class": "DIFFERENT_PATTERN"
+                },
+                "truth_retained": true
+              },
+              {
+                "class_status": "INCONCLUSIVE",
+                "observations": [
+                  1,
+                  1
+                ],
+                "remaining": [
+                  {
+                    "A": "horizontal",
+                    "B": "grid",
+                    "class": "DIFFERENT_PATTERN"
+                  },
+                  {
+                    "A": "horizontal",
+                    "B": "horizontal",
+                    "class": "SAME_PATTERN"
+                  }
+                ],
+                "synthetic_truth": {
+                  "A": "horizontal",
+                  "B": "horizontal",
+                  "class": "SAME_PATTERN"
+                },
+                "truth_retained": true
+              }
+            ],
+            "truth_retained": 4
+          }
+        },
+        "residues": [
+          {
+            "kind": "PATTERN_EQUALITY_NOT_TRANSMISSION",
+            "scope": "same geometry does not identify common cultural ancestry"
+          },
+          {
+            "kind": "FINITE_SYNTHETIC_TEMPLATES_ONLY",
+            "scope": "no real image interpretation, no noise model"
+          }
+        ],
+        "schema": "validatio.report.v1",
+        "source_sha256": "841524cd1d0a4ee3884c6f1a51481ee6f408d9e43675ce2c8b62dc3bd5f635df",
+        "synthetic": true
+      }
+    ],
+    "residues": [
+      {
+        "kind": "ORAL_PREHISTORY_UNDATED",
+        "record": "oral_C"
+      },
+      {
+        "kind": "ANCESTRAL_COHERENCE_NOT_ESTABLISHED",
+        "scope": "union of attestations is not a single ancestral tradition"
+      },
+      {
+        "candidates": [
+          "grid",
+          "horizontal"
+        ],
+        "fragment": "A",
+        "kind": "MASKED_PATTERN_AMBIGUITY"
+      },
+      {
+        "candidates": [
+          "grid",
+          "horizontal"
+        ],
+        "fragment": "B",
+        "kind": "MASKED_PATTERN_AMBIGUITY"
+      },
+      {
+        "kind": "PATTERN_EQUALITY_NOT_TRANSMISSION",
+        "scope": "same geometry does not identify common cultural ancestry"
+      },
+      {
+        "kind": "FINITE_SYNTHETIC_TEMPLATES_ONLY",
+        "scope": "no real image interpretation, no noise model"
+      }
+    ],
+    "schema": "validatio.campaign.v1"
+  },
+  "integrity": {
+    "objects": 9,
+    "states": 2,
+    "branches": {
+      "main": "2d53ed49ee9296846a8f05df4c5140f17663f90e7303697d44f54ad36bfc3769"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 1,
+    "campaign54_replay": "PASS"
+  }
+}

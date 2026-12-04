@@ -1,0 +1,870 @@
+{
+  "method": "prefix enumeration, independent aggregation using inherited trace implementation",
+  "checks": [
+    {
+      "scenario": "weak_stable_0",
+      "rule": "STATIC",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "STATIC",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "STATIC",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "WINDOW2",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "WINDOW2",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "WINDOW2",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "WINDOW4",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "WINDOW4",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "WINDOW4",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "HAZARD",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "HAZARD",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "HAZARD",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "MEMORYLESS",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "MEMORYLESS",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "MEMORYLESS",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "MIXTURE",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "MIXTURE",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_0",
+      "rule": "MIXTURE",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "STATIC",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "STATIC",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "STATIC",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "WINDOW2",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "WINDOW2",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "WINDOW2",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "WINDOW4",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "WINDOW4",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "WINDOW4",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "HAZARD",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "HAZARD",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "HAZARD",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "MEMORYLESS",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "MEMORYLESS",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "MEMORYLESS",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "MIXTURE",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "MIXTURE",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_stable_1",
+      "rule": "MIXTURE",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "STATIC",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "STATIC",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "STATIC",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "WINDOW2",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "WINDOW2",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "WINDOW2",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "WINDOW4",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "WINDOW4",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "WINDOW4",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "HAZARD",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "HAZARD",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "HAZARD",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "MEMORYLESS",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "MEMORYLESS",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "MEMORYLESS",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "MIXTURE",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "MIXTURE",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_0",
+      "rule": "MIXTURE",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "STATIC",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "STATIC",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "STATIC",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "WINDOW2",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "WINDOW2",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "WINDOW2",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "WINDOW4",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "WINDOW4",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "WINDOW4",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "HAZARD",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "HAZARD",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "HAZARD",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "MEMORYLESS",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "MEMORYLESS",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "MEMORYLESS",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "MIXTURE",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "MIXTURE",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "strong_reversal_1",
+      "rule": "MIXTURE",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "STATIC",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "STATIC",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "STATIC",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "WINDOW2",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "WINDOW2",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "WINDOW2",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "WINDOW4",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "WINDOW4",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "WINDOW4",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "HAZARD",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "HAZARD",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "HAZARD",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "MEMORYLESS",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "MEMORYLESS",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "MEMORYLESS",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "MIXTURE",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "MIXTURE",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_0",
+      "rule": "MIXTURE",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "STATIC",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "STATIC",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "STATIC",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "WINDOW2",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "WINDOW2",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "WINDOW2",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "WINDOW4",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "WINDOW4",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "WINDOW4",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "HAZARD",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "HAZARD",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "HAZARD",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "MEMORYLESS",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "MEMORYLESS",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "MEMORYLESS",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "MIXTURE",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "MIXTURE",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "weak_reversal_1",
+      "rule": "MIXTURE",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "STATIC",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "STATIC",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "STATIC",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "WINDOW2",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "WINDOW2",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "WINDOW2",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "WINDOW4",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "WINDOW4",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "WINDOW4",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "HAZARD",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "HAZARD",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "HAZARD",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "MEMORYLESS",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "MEMORYLESS",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "MEMORYLESS",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "MIXTURE",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "MIXTURE",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_0",
+      "rule": "MIXTURE",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "STATIC",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "STATIC",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "STATIC",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "WINDOW2",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "WINDOW2",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "WINDOW2",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "WINDOW4",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "WINDOW4",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "WINDOW4",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "HAZARD",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "HAZARD",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "HAZARD",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "MEMORYLESS",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "MEMORYLESS",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "MEMORYLESS",
+      "metric": "accuracy",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "MIXTURE",
+      "metric": "predictive_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "MIXTURE",
+      "metric": "state_brier",
+      "match": true
+    },
+    {
+      "scenario": "late_change_1",
+      "rule": "MIXTURE",
+      "metric": "accuracy",
+      "match": true
+    }
+  ],
+  "passed": 144
+}

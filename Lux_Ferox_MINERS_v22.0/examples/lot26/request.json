@@ -1,0 +1,20 @@
+{
+  "policy": "quantized",
+  "thermal": {
+    "policy": "pi",
+    "capacity": 120000,
+    "conductance": 80,
+    "power_limit": 1800,
+    "target": 20,
+    "initial": 20,
+    "ambient": 12,
+    "cold_ambient": 5,
+    "step_seconds": 60,
+    "steps": 180,
+    "shock_start": 60,
+    "shock_end": 120
+  },
+  "quantum_mK": 250,
+  "erasure_permille": 200,
+  "seed": 26
+}

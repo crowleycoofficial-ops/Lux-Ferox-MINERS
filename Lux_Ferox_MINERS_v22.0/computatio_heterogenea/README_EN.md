@@ -1,0 +1,3 @@
+# 86 — COMPUTATIO HETEROGENEA
+
+Fixed benchmark of 18 lot84 outputs. Scalar float64, NumPy float64/float32 and fixed-point arithmetic with 8/16 fractional bits (Python integers, round-to-nearest-even, no hardware saturation). Fixed point is arithmetic emulation, not a circuit measurement. Exact rational exponentiation reference. Normalized error = |output − reference| / domain scale. Illustrative tolerance 1/1000. Outputs retain units and horizon. TIMING.json: 7 series of 30 batches, rotated order, array construction included, verification and storage excluded. Small workload cannot support general vectorization claims. NumPy required, already used in previous lots.

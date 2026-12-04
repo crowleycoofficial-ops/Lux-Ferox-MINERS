@@ -1,0 +1,103 @@
+{
+  "schema": "cognitio_historica.report.v1",
+  "synthetic": true,
+  "models": [
+    {
+      "model": "independent_uniform",
+      "p": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "copy": "0",
+      "joint": [
+        [
+          "1/9",
+          "1/9",
+          "1/9"
+        ],
+        [
+          "1/9",
+          "1/9",
+          "1/9"
+        ],
+        [
+          "1/9",
+          "1/9",
+          "1/9"
+        ]
+      ],
+      "p_same": "1/3",
+      "p_same_float": 0.3333333333333333
+    },
+    {
+      "model": "independent_shared_bias",
+      "p": [
+        "3/5",
+        "3/10",
+        "1/10"
+      ],
+      "copy": "0",
+      "joint": [
+        [
+          "9/25",
+          "9/50",
+          "3/50"
+        ],
+        [
+          "9/50",
+          "9/100",
+          "3/100"
+        ],
+        [
+          "3/50",
+          "3/100",
+          "1/100"
+        ]
+      ],
+      "p_same": "23/50",
+      "p_same_float": 0.46
+    },
+    {
+      "model": "uniform_copy_mixture",
+      "p": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "copy": "19/100",
+      "joint": [
+        [
+          "23/150",
+          "9/100",
+          "9/100"
+        ],
+        [
+          "9/100",
+          "23/150",
+          "9/100"
+        ],
+        [
+          "9/100",
+          "9/100",
+          "23/150"
+        ]
+      ],
+      "p_same": "23/50",
+      "p_same_float": 0.46
+    }
+  ],
+  "match_event_nonidentifiable": true,
+  "full_joint_equal": false,
+  "biological_claim": "NOT_ESTABLISHED",
+  "residues": [
+    {
+      "kind": "MATCH_EVENT_NONIDENTIFIABLE",
+      "scope": "shared preferences and copying can have equal aggregate match rates"
+    },
+    {
+      "kind": "NO_NEURAL_DATA",
+      "scope": "shared bias is an illustrative mathematical assumption, not measured neural mechanism"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"policy":"storage","step_seconds":3600,"reference_K":293,"source_K":333,"demand_K":313,"capacity_J":7200000,"initial_J":0,"loss_permille":20,"recovery_limit_J":7200000,"electricity_limit_J":7200000,"source_J":[0,0,7200000,7200000,7200000,3600000,0,0],"demand_J":[3600000,3600000,1800000,1800000,1800000,3600000,3600000,3600000]}

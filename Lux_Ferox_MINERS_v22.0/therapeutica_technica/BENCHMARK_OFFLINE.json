@@ -1,0 +1,3849 @@
+{
+  "rows": [
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": 20,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": 23,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": 23,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": 23,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 24,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": 23,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": 20,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        20,
+        30
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "spares"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": 20,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 0,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": 23,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "material"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": 23,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "material"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 0,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "workshop",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": 23,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "workshop"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": false,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget",
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": null,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "qualification_evidence"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": false,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 40,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": null,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [
+            "budget"
+          ],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": null,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    },
+    {
+      "budget": 100,
+      "options": [
+        {
+          "blocked": [],
+          "cost_eur": 0,
+          "delay_h": 0,
+          "guaranteed_service_h": 4,
+          "mode": "retain",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 40,
+          "delay_h": 2,
+          "guaranteed_service_h": 22,
+          "mode": "refurbish",
+          "raw_g_used": 0,
+          "retired_candidate_g": 0,
+          "spares_used": 0
+        },
+        {
+          "blocked": [],
+          "cost_eur": 60,
+          "delay_h": 1,
+          "guaranteed_service_h": 23,
+          "mode": "replace",
+          "raw_g_used": 0,
+          "retired_candidate_g": 500,
+          "spares_used": 1
+        },
+        {
+          "blocked": [],
+          "cost_eur": 90,
+          "delay_h": 4,
+          "guaranteed_service_h": 20,
+          "mode": "fabricate_replace",
+          "raw_g_used": 500,
+          "retired_candidate_g": 500,
+          "spares_used": 0
+        }
+      ],
+      "proof": true,
+      "raw_g": 500,
+      "shop": true,
+      "stock": 1,
+      "wear": [
+        70,
+        90
+      ]
+    }
+  ],
+  "schema": "therapeutica182.v1"
+}

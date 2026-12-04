@@ -1,0 +1,3836 @@
+{
+  "canonical_count": 42,
+  "cases": [
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "1c877d05c79ad45d6e47b38d2f6c46a4c273cc3f158a620f30aa236aebfd56d7",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "6486992002369c3ff2b1cbbadf2016c91f1e2a290c122859b530e3e3608af690",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "d3b6820f82ce1c60e971dd0e1dfcbd85414fb61254ccc869b7f04e1c0071d9dc",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "63d3f34d1e0152d6138ba61617ce9cad0046dad9727f090de7b484e95f0d56be",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "6b1c959b33e88da348259d1eda8fa1cb38d3a574860f3402d74459cd5ce6497e",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "7a72d2cd853a885585047c31ff1ac9028d8c594824d9f5d8afa24f16ff779b3a",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "15fc519a80928a4ffdfa53c6d6d0e5764914d4acd19e731dcabf1602f127bcbf",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "c4783422c391fdfe8c14ed2728c93760311217b41fefff273e16b666975e7617",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "f8ee4bc5c4f0fcacf9bc89f4d9142eb023044cf9b46c7a48ce6de506fd58746a",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "0f01c80cedd47972401867a1226c7d633c45b50d10a0a2f8ff4b738bb10d3974",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "three_rows",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "b625e33669ff574fe3e2fba0ac9571d26907d784c3bb7da5ebd693361731c555",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "three_rows",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0"
+        ],
+        "n": 9,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "07e9d45adbafbd1d32cdd28243ff08a6e7f6aba020cf4cdbfcb4448754b62d14",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "three_rows",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "initial": [
+          "0",
+          "8/5",
+          "16/5",
+          "24/5",
+          "32/5",
+          "8"
+        ],
+        "n": 6,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "2cd8051fa6b9b29302cce61a58ec3152d70e47b65939d1ce2756e2ae6f4c7be9",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_2x3",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 6,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "89e56c417f630810fe60c209d759b4ada862a9507cf723f7cc068434075a5bba",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_2x3",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8"
+        ],
+        "n": 6,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "716a7174ca12e66b5f5f0b5131ddb9612a394584ef50184071a090e9789d409f",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_2x3",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "initial": [
+          "0",
+          "8/11",
+          "16/11",
+          "24/11",
+          "32/11",
+          "40/11",
+          "48/11",
+          "56/11",
+          "64/11",
+          "72/11",
+          "80/11",
+          "8"
+        ],
+        "n": 12,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "e4f3e542f62003f746fc26c45f08bd5821f96bc38664b38c17b2b8d42cb13bd6",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_12",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 12,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "85fbc637392547f61760c314b4bbb8c275b6e17ee738a4840aba645a5975fc52",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_12",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8"
+        ],
+        "n": 12,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "02a8b845d00746ae0977cf40f72d4afc805e29e539234017b54caf8489fbbba4",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_12",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "initial": [
+          "0",
+          "8/5",
+          "16/5",
+          "24/5",
+          "32/5",
+          "8"
+        ],
+        "n": 6,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "abf262ceb089593fb1301a52d2a90ef0570a6071f61e088dfc172f1f002d95bc",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_6",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 6,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "9947693389426595e0a2bcc56a5af75c7794e597b0dc010d6cf8b4a26148251e",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_6",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8"
+        ],
+        "n": 6,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "e402f6d1522712f693e093103a712c28ba12103064fc1e4fad7c14ed4131a907",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_6",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "initial": [
+          "0",
+          "8/15",
+          "16/15",
+          "8/5",
+          "32/15",
+          "8/3",
+          "16/5",
+          "56/15",
+          "64/15",
+          "24/5",
+          "16/3",
+          "88/15",
+          "32/5",
+          "104/15",
+          "112/15",
+          "8"
+        ],
+        "n": 16,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "bbbdf7c0ed014491d18a261cc89bb235ac3df5b7747bf61f8537afcdc2088a02",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_4x4",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 16,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "e6b313e7873bb0592b7fab5ff176ae6e3de15a884af5a6217001def873b6817d",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_4x4",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8"
+        ],
+        "n": 16,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "e172a4a0b074aea502db403db56c1d78d568ab840288a55e1c1f3026c1f78a49",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_4x4",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "initial": [
+          "0",
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "n": 5,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "2cfd3a2ad1cec4298e57e2a85664744d09576be312eceeb8bcf6db3f71fc22e0",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_5",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 5,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "5884dbe1f7ad2f9a2e39c71319360acf28f8d72182931b5b7c11fa775e84bdb6",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_5",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0"
+        ],
+        "n": 5,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "0217593ae663f49eebe84cff72f0456df76dccdf2312bbd0038eb5678fa4a7aa",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_5",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "0",
+          "8/7",
+          "16/7",
+          "24/7",
+          "32/7",
+          "40/7",
+          "48/7",
+          "8"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "527c735c19fdbe1729a279c0b821f1e035d7327571b9e4f03efb00b83055b8ce",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_2x4",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "1af4000c02c776bf616d05812405a800e6e418d9fd2f04b93752b34ff67afaa9",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_2x4",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "de116e6d69f1acd31a5f62d4008124448e3e3da8bc0b1ca35b115b1fac84d7ce",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_2x4",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "initial": [
+          "0",
+          "4/3",
+          "8/3",
+          "4",
+          "16/3",
+          "20/3",
+          "8"
+        ],
+        "n": 7,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "b956335ceeacf97d78c9d246f7f8d338d1f42d1e0621cf916c253c7ab835bf9f",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_7",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 7,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "b266087beb418236fc1c99b8f92f24a79186f0906e7c71051e0fcef7dbbc4265",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_7",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0"
+        ],
+        "n": 7,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "cac9f8bf686a7b1f7b2c288939bdf3dd6d3bbf299a3dc2d6a882f9bf637cc04f",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "path_7",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "0",
+          "8/7",
+          "16/7",
+          "24/7",
+          "32/7",
+          "40/7",
+          "48/7",
+          "8"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "c9fda0f2c34b6880e40d492a07c5bbf1a60a7a0fd7a220e8d79afd77f5ad5c96",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_8",
+      "profile": "gradient"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4",
+          "4"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "97a79712ba0773e39711ec250453fb83217d837707a813091bbb4e54cfbaf543",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_8",
+      "profile": "uniform"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8",
+          "0",
+          "8"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "275a9312b30589f1c999f39452949d0b5be0b66ff66a8e284e9dbf5c2ab1fa38",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_8",
+      "profile": "alternating"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "9e9de8ec00f36231e0972a12b04ad484fb6ad275551a45dd7e6338394ce6d0a1",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_8",
+      "profile": "impulse"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "7",
+          "2",
+          "5",
+          "2",
+          "7",
+          "2",
+          "5",
+          "2"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "4dd809348440bc71b5bc25fc412d7e856f1862c31e1c6dcfb0a15d4e1711cb99",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_8",
+      "profile": "mixed"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "initial": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "2",
+          "5",
+          "1",
+          "8"
+        ],
+        "n": 8,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "1a488b906b43826b9f1d47eae4df95662e46c407340fcfabccaeb1de26dc3ebb",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "ring_8",
+      "profile": "irregular"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "initial": [
+          "8",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "n": 16,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "e0d0a8f397fde6c3d9c3ad543ea9339b9bf8fdf15df21b02cafbe4b090a99813",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_4x4",
+      "profile": "impulse"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "initial": [
+          "7",
+          "2",
+          "5",
+          "2",
+          "7",
+          "2",
+          "5",
+          "2",
+          "7",
+          "2",
+          "5",
+          "2",
+          "7",
+          "2",
+          "5",
+          "2"
+        ],
+        "n": 16,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "464c326bc048a974dd24c75a9a69c6932c785491eb58ef7610f40e90c3e35eaa",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_4x4",
+      "profile": "mixed"
+    },
+    {
+      "canonical": {
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "initial": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "2",
+          "5",
+          "1",
+          "8",
+          "8",
+          "1",
+          "5",
+          "2",
+          "1",
+          "2",
+          "5",
+          "1"
+        ],
+        "n": 16,
+        "schema": "canonica.passive.v1",
+        "step": "1/8",
+        "steps": 8
+      },
+      "canonical_id": "86f870c5aeaff80faf4962ed92674498c4e474d78593080a3d11ecc535f34714",
+      "domains": [
+        {
+          "capacity": "1",
+          "coupling": "1/8",
+          "domain": "thermal",
+          "dt": "1",
+          "scale": "1",
+          "unit": "K"
+        },
+        {
+          "capacity": "2",
+          "coupling": "1/2",
+          "domain": "electric_rc",
+          "dt": "1/2",
+          "scale": "3/2",
+          "unit": "V"
+        },
+        {
+          "capacity": "4",
+          "coupling": "1/4",
+          "domain": "mechanical_dashpot",
+          "dt": "2",
+          "scale": "1/4",
+          "unit": "m/s"
+        }
+      ],
+      "geometry": "grid_4x4",
+      "profile": "irregular"
+    }
+  ],
+  "negative_controls": {
+    "forcing": true,
+    "initial": true,
+    "step": true,
+    "topology": true
+  },
+  "physical_validation": false,
+  "schema": "canonica.fixed.v1",
+  "scope": "42 known coordinate maps, not canonical labelling of arbitrary graphs"
+}

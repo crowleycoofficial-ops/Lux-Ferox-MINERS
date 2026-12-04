@@ -1,0 +1,2 @@
+# REPARABILITAS — lot 164
+Quatre politiques fixes : remplacement intégral à expiration, remplacement modulaire qualifié, absence de réparation, et remplacement intégral faute de qualification du module. L'enveloppe expirée impose un remplacement entier dans les politiques de maintenance. Un module de 2 kg peut remplacer le module retiré sans remplacer l'enveloppe de 8 kg. Tous les composants retirés restent dans TERRIL; aucune recette ni réincorporation n'est comptée. Coûts et durées d'intervention fictifs, compatibilité supposée et non démontrée.

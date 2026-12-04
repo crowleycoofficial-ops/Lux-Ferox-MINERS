@@ -1,0 +1,834 @@
+{
+  "reports": {
+    "baseline": {
+      "check_passed": true,
+      "history": [
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 1,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 3600,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 2,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 7200,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 1800000,
+          "exergy_destroyed": {
+            "approx_J": 2549848.8904239703,
+            "denominator": 11581,
+            "numerator": 29529800000
+          },
+          "rejected_J": 7200000,
+          "source_J": 7200000,
+          "step": 3,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 10800,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 1800000,
+          "exergy_destroyed": {
+            "approx_J": 2549848.8904239703,
+            "denominator": 11581,
+            "numerator": 29529800000
+          },
+          "rejected_J": 7200000,
+          "source_J": 7200000,
+          "step": 4,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 14400,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 1800000,
+          "exergy_destroyed": {
+            "approx_J": 2549848.8904239703,
+            "denominator": 11581,
+            "numerator": 29529800000
+          },
+          "rejected_J": 7200000,
+          "source_J": 7200000,
+          "step": 5,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 18000,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3802400.483550643,
+            "denominator": 11581,
+            "numerator": 44035600000
+          },
+          "rejected_J": 3600000,
+          "source_J": 3600000,
+          "step": 6,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 21600,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 7,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 25200,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 8,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 28800,
+          "unmet_J": 0
+        }
+      ],
+      "metrics": {
+        "balance_J": 0,
+        "charge_J": 0,
+        "delivered_J": 23400000,
+        "demand_J": 23400000,
+        "direct_J": 0,
+        "discharge_J": 0,
+        "electric_J": 23400000,
+        "electric_kWh": 6.5,
+        "exergy_destroyed": {
+          "approx_J": 24931819.359295398,
+          "denominator": 11581,
+          "numerator": 288735400000
+        },
+        "final_storage_J": 0,
+        "initial_storage_J": 0,
+        "rejected_J": 25200000,
+        "source_J": 25200000,
+        "storage_loss_J": 0,
+        "unmet_J": 0
+      },
+      "parameters": {
+        "capacity_J": 7200000,
+        "demand_J": [
+          3600000,
+          3600000,
+          1800000,
+          1800000,
+          1800000,
+          3600000,
+          3600000,
+          3600000
+        ],
+        "demand_K": 313,
+        "electricity_limit_J": 7200000,
+        "initial_J": 0,
+        "loss_permille": 20,
+        "policy": "baseline",
+        "recovery_limit_J": 7200000,
+        "reference_K": 293,
+        "source_J": [
+          0,
+          0,
+          7200000,
+          7200000,
+          7200000,
+          3600000,
+          0,
+          0
+        ],
+        "source_K": 333,
+        "step_seconds": 3600
+      },
+      "physical_validations": 0,
+      "residues": [
+        {
+          "energy_J": 25200000,
+          "kind": "rejected_J"
+        }
+      ],
+      "schema": "energia.report.v1",
+      "spec": {
+        "assumptions": [
+          "synthetic interval energy availability and demand",
+          "fixed-temperature heat reservoirs and ideal resistance heating",
+          "storage at demand temperature, integer per-step loss fraction, no charging rate or heat exchanger kinetics",
+          "all rejected heat ultimately equilibrates with reference environment",
+          "no external actuation"
+        ],
+        "model": "energia.heat_recovery.v1",
+        "physical_validation": false,
+        "scope": "idealized civil building low-temperature heat recovery, not equipment design",
+        "units": {
+          "energy": "J",
+          "temperature": "K",
+          "time": "s"
+        }
+      }
+    },
+    "direct": {
+      "check_passed": true,
+      "history": [
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 1,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 3600,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 2,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 7200,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 1800000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 749848.8904239703,
+            "denominator": 11581,
+            "numerator": 8684000000
+          },
+          "rejected_J": 5400000,
+          "source_J": 7200000,
+          "step": 3,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 10800,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 1800000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 749848.8904239703,
+            "denominator": 11581,
+            "numerator": 8684000000
+          },
+          "rejected_J": 5400000,
+          "source_J": 7200000,
+          "step": 4,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 14400,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 1800000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 749848.8904239703,
+            "denominator": 11581,
+            "numerator": 8684000000
+          },
+          "rejected_J": 5400000,
+          "source_J": 7200000,
+          "step": 5,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 18000,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 3600000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 202400.4835506433,
+            "denominator": 11581,
+            "numerator": 2344000000
+          },
+          "rejected_J": 0,
+          "source_J": 3600000,
+          "step": 6,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 21600,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 7,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 25200,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 8,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 28800,
+          "unmet_J": 0
+        }
+      ],
+      "metrics": {
+        "balance_J": 0,
+        "charge_J": 0,
+        "delivered_J": 23400000,
+        "demand_J": 23400000,
+        "direct_J": 9000000,
+        "discharge_J": 0,
+        "electric_J": 14400000,
+        "electric_kWh": 4.0,
+        "exergy_destroyed": {
+          "approx_J": 15931819.359295398,
+          "denominator": 11581,
+          "numerator": 184506400000
+        },
+        "final_storage_J": 0,
+        "initial_storage_J": 0,
+        "rejected_J": 16200000,
+        "source_J": 25200000,
+        "storage_loss_J": 0,
+        "unmet_J": 0
+      },
+      "parameters": {
+        "capacity_J": 7200000,
+        "demand_J": [
+          3600000,
+          3600000,
+          1800000,
+          1800000,
+          1800000,
+          3600000,
+          3600000,
+          3600000
+        ],
+        "demand_K": 313,
+        "electricity_limit_J": 7200000,
+        "initial_J": 0,
+        "loss_permille": 20,
+        "policy": "direct",
+        "recovery_limit_J": 7200000,
+        "reference_K": 293,
+        "source_J": [
+          0,
+          0,
+          7200000,
+          7200000,
+          7200000,
+          3600000,
+          0,
+          0
+        ],
+        "source_K": 333,
+        "step_seconds": 3600
+      },
+      "physical_validations": 0,
+      "residues": [
+        {
+          "energy_J": 16200000,
+          "kind": "rejected_J"
+        }
+      ],
+      "schema": "energia.report.v1",
+      "spec": {
+        "assumptions": [
+          "synthetic interval energy availability and demand",
+          "fixed-temperature heat reservoirs and ideal resistance heating",
+          "storage at demand temperature, integer per-step loss fraction, no charging rate or heat exchanger kinetics",
+          "all rejected heat ultimately equilibrates with reference environment",
+          "no external actuation"
+        ],
+        "model": "energia.heat_recovery.v1",
+        "physical_validation": false,
+        "scope": "idealized civil building low-temperature heat recovery, not equipment design",
+        "units": {
+          "energy": "J",
+          "temperature": "K",
+          "time": "s"
+        }
+      }
+    },
+    "storage": {
+      "check_passed": true,
+      "history": [
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 1,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 3600,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 0,
+          "electric_J": 3600000,
+          "exergy_destroyed": {
+            "approx_J": 3369968.051118211,
+            "denominator": 313,
+            "numerator": 1054800000
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 2,
+          "storage_J": 0,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 7200,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 5400000,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 1800000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 404800.9671012866,
+            "denominator": 11581,
+            "numerator": 4688000000
+          },
+          "rejected_J": 0,
+          "source_J": 7200000,
+          "step": 3,
+          "storage_J": 5400000,
+          "storage_before_J": 0,
+          "storage_loss_J": 0,
+          "time_s": 10800,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 1908000,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 1800000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 634832.9159830757,
+            "denominator": 11581,
+            "numerator": 7352000000
+          },
+          "rejected_J": 3492000,
+          "source_J": 7200000,
+          "step": 4,
+          "storage_J": 7200000,
+          "storage_before_J": 5400000,
+          "storage_loss_J": 108000,
+          "time_s": 14400,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 144000,
+          "delivered_J": 1800000,
+          "demand_J": 1800000,
+          "direct_J": 1800000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 749848.8904239703,
+            "denominator": 11581,
+            "numerator": 8684000000
+          },
+          "rejected_J": 5256000,
+          "source_J": 7200000,
+          "step": 5,
+          "storage_J": 7200000,
+          "storage_before_J": 7200000,
+          "storage_loss_J": 144000,
+          "time_s": 18000,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 3600000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 211601.76150591485,
+            "denominator": 11581,
+            "numerator": 2450560000
+          },
+          "rejected_J": 0,
+          "source_J": 3600000,
+          "step": 6,
+          "storage_J": 7056000,
+          "storage_before_J": 7200000,
+          "storage_loss_J": 144000,
+          "time_s": 21600,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 3600000,
+          "electric_J": 0,
+          "exergy_destroyed": {
+            "approx_J": 9017.252396166134,
+            "denominator": 313,
+            "numerator": 2822400
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 7,
+          "storage_J": 3314880,
+          "storage_before_J": 7056000,
+          "storage_loss_J": 141120,
+          "time_s": 25200,
+          "unmet_J": 0
+        },
+        {
+          "balance_J": 0,
+          "charge_J": 0,
+          "delivered_J": 3600000,
+          "demand_J": 3600000,
+          "direct_J": 0,
+          "discharge_J": 3248583,
+          "electric_J": 351417,
+          "exergy_destroyed": {
+            "approx_J": 333198.4696485623,
+            "denominator": 313,
+            "numerator": 104291121
+          },
+          "rejected_J": 0,
+          "source_J": 0,
+          "step": 8,
+          "storage_J": 0,
+          "storage_before_J": 3314880,
+          "storage_loss_J": 66297,
+          "time_s": 28800,
+          "unmet_J": 0
+        }
+      ],
+      "metrics": {
+        "balance_J": 0,
+        "charge_J": 7452000,
+        "delivered_J": 23400000,
+        "demand_J": 23400000,
+        "direct_J": 9000000,
+        "discharge_J": 6848583,
+        "electric_J": 7551417,
+        "electric_kWh": 2.0976158333333332,
+        "exergy_destroyed": {
+          "approx_J": 9083236.359295398,
+          "denominator": 11581,
+          "numerator": 105192960277
+        },
+        "final_storage_J": 0,
+        "initial_storage_J": 0,
+        "rejected_J": 8748000,
+        "source_J": 25200000,
+        "storage_loss_J": 603417,
+        "unmet_J": 0
+      },
+      "parameters": {
+        "capacity_J": 7200000,
+        "demand_J": [
+          3600000,
+          3600000,
+          1800000,
+          1800000,
+          1800000,
+          3600000,
+          3600000,
+          3600000
+        ],
+        "demand_K": 313,
+        "electricity_limit_J": 7200000,
+        "initial_J": 0,
+        "loss_permille": 20,
+        "policy": "storage",
+        "recovery_limit_J": 7200000,
+        "reference_K": 293,
+        "source_J": [
+          0,
+          0,
+          7200000,
+          7200000,
+          7200000,
+          3600000,
+          0,
+          0
+        ],
+        "source_K": 333,
+        "step_seconds": 3600
+      },
+      "physical_validations": 0,
+      "residues": [
+        {
+          "energy_J": 8748000,
+          "kind": "rejected_J"
+        },
+        {
+          "energy_J": 603417,
+          "kind": "storage_loss_J"
+        }
+      ],
+      "schema": "energia.report.v1",
+      "spec": {
+        "assumptions": [
+          "synthetic interval energy availability and demand",
+          "fixed-temperature heat reservoirs and ideal resistance heating",
+          "storage at demand temperature, integer per-step loss fraction, no charging rate or heat exchanger kinetics",
+          "all rejected heat ultimately equilibrates with reference environment",
+          "no external actuation"
+        ],
+        "model": "energia.heat_recovery.v1",
+        "physical_validation": false,
+        "scope": "idealized civil building low-temperature heat recovery, not equipment design",
+        "units": {
+          "energy": "J",
+          "temperature": "K",
+          "time": "s"
+        }
+      }
+    }
+  },
+  "receipts": {
+    "baseline": {
+      "head": "cd254a279b1a6f11410789043c91839acff5d3808fcc60652684a901e0aecf17",
+      "report": "e27312635e9729f8f8d8b3297c15168931e2b4207b0e58dcdcee6fdc5277fceb",
+      "reused": false,
+      "cost_units": 8
+    },
+    "direct": {
+      "head": "e66eaf70f7f4693bf2768c3af3fc101d4a697e47bc5fc54876b4c425f4ad235b",
+      "report": "805dfb26143639a163734e5a3704885c699faa7b0fbbd5aed5acfb32fee6cd5d",
+      "reused": false,
+      "cost_units": 8
+    },
+    "storage": {
+      "head": "fc72bffc77e2b780b47878085163335ccf63cec7f6da0afd214ac5697df4e589",
+      "report": "75d5b716935cc395756decc596fd43e23f0b6e1da8d5f8033022f62919451bd1",
+      "reused": false,
+      "cost_units": 8
+    }
+  },
+  "replay": {
+    "head": "fc72bffc77e2b780b47878085163335ccf63cec7f6da0afd214ac5697df4e589",
+    "report": "75d5b716935cc395756decc596fd43e23f0b6e1da8d5f8033022f62919451bd1",
+    "reused": true,
+    "cost_units": 0
+  },
+  "integrity": {
+    "objects": 11,
+    "states": 4,
+    "branches": {
+      "main": "cd254a279b1a6f11410789043c91839acff5d3808fcc60652684a901e0aecf17",
+      "direct": "e66eaf70f7f4693bf2768c3af3fc101d4a697e47bc5fc54876b4c425f4ad235b",
+      "storage": "fc72bffc77e2b780b47878085163335ccf63cec7f6da0afd214ac5697df4e589"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 3,
+    "energia_replay": "PASS"
+  }
+}

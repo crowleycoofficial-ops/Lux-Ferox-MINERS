@@ -1,0 +1,390 @@
+{
+  "method": "net inventory and closed periodic counts, direct unit economics; common synthetic inputs",
+  "passed": 60,
+  "checks": [
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "normal",
+      "week": 1,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "normal",
+      "week": 2,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "normal",
+      "week": 3,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "normal",
+      "week": 4,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "primary_outage",
+      "week": 1,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "primary_outage",
+      "week": 2,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "primary_outage",
+      "week": 3,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "primary_outage",
+      "week": 4,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "shared_outage",
+      "week": 1,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "shared_outage",
+      "week": 2,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "shared_outage",
+      "week": 3,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "single",
+      "scenario": "shared_outage",
+      "week": 4,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "normal",
+      "week": 1,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "normal",
+      "week": 2,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "normal",
+      "week": 3,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "normal",
+      "week": 4,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "primary_outage",
+      "week": 1,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "primary_outage",
+      "week": 2,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "primary_outage",
+      "week": 3,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "primary_outage",
+      "week": 4,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "shared_outage",
+      "week": 1,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "shared_outage",
+      "week": 2,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "shared_outage",
+      "week": 3,
+      "pass": true
+    },
+    {
+      "kind": "inventory_net",
+      "plan": "split",
+      "scenario": "shared_outage",
+      "week": 4,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 0,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 1,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 19,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 20,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 21,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 100,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 2000,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 4000,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "workshop",
+      "starts": 4000,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 0,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 1,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 19,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 20,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 21,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 100,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 2000,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 10000,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "series",
+      "starts": 16000,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 0,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 1,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 19,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 20,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 21,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 100,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 2000,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 10000,
+      "pass": true
+    },
+    {
+      "kind": "periodic_count",
+      "line": "volume",
+      "starts": 30000,
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "workshop",
+      "scenario": "small",
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "workshop",
+      "scenario": "medium",
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "workshop",
+      "scenario": "large",
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "series",
+      "scenario": "small",
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "series",
+      "scenario": "medium",
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "series",
+      "scenario": "large",
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "volume",
+      "scenario": "small",
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "volume",
+      "scenario": "medium",
+      "pass": true
+    },
+    {
+      "kind": "cost_direct",
+      "line": "volume",
+      "scenario": "large",
+      "pass": true
+    }
+  ]
+}

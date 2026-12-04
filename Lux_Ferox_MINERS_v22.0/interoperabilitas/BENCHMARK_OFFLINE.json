@@ -1,0 +1,426 @@
+{
+  "physical_validation": false,
+  "rows": [
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "nominal",
+      "status": "compatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "nominal",
+      "status": "compatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "nominal",
+      "status": "compatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "nominal",
+      "status": "compatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": false,
+        "dimensional": true,
+        "energy": false,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 160,
+      "drive_w": 90,
+      "profile": "high_flow",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": false,
+        "dimensional": true,
+        "energy": false,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 160,
+      "drive_w": 90,
+      "profile": "high_flow",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 160,
+      "drive_w": 90,
+      "profile": "high_flow",
+      "status": "compatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 160,
+      "drive_w": 90,
+      "profile": "high_flow",
+      "status": "compatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": false,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_function",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": false,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_function",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": false,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_function",
+      "status": "incompatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": false,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_function",
+      "status": "incompatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": false
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_protocol",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": false
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_protocol",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": false
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_protocol",
+      "status": "incompatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": false
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_protocol",
+      "status": "incompatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": false,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_voltage",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": false,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_voltage",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": false,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_voltage",
+      "status": "incompatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": false,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "wrong_voltage",
+      "status": "incompatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": false,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "oversize",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": false,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "oversize",
+      "status": "incompatible",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": false,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "oversize",
+      "status": "incompatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": false,
+        "energy": true,
+        "functional": true,
+        "informational": true
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "oversize",
+      "status": "incompatible",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": null
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "unknown_protocol",
+      "status": "unknown",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": null
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "unknown_protocol",
+      "status": "unknown",
+      "supply_w": 80
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": null
+      },
+      "control_capacity": 80,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "unknown_protocol",
+      "status": "unknown",
+      "supply_w": 120
+    },
+    {
+      "checks": {
+        "aggregate_energy": true,
+        "dimensional": true,
+        "energy": true,
+        "functional": true,
+        "informational": null
+      },
+      "control_capacity": 120,
+      "drive_capacity": 100,
+      "drive_w": 60,
+      "profile": "unknown_protocol",
+      "status": "unknown",
+      "supply_w": 120
+    }
+  ],
+  "schema": "interoperabilitas172.v1"
+}

@@ -1,0 +1,510 @@
+{
+  "count": 1080,
+  "checks": [
+    {
+      "variant": "A",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "A",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "B",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "adverse",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "adverse",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "central",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "central",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "favorable",
+      "basis": "nominal",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "cash",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "60pct_7yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "60pct_12yr",
+      "closed_form_years_checked": 15
+    },
+    {
+      "variant": "C",
+      "scenario": "favorable",
+      "basis": "conservative",
+      "plan": "80pct_7yr",
+      "closed_form_years_checked": 15
+    }
+  ],
+  "status": "PASS"
+}

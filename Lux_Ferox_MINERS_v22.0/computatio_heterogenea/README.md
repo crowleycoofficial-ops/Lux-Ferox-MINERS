@@ -1,0 +1,3 @@
+# 86 — COMPUTATIO HETEROGENEA
+
+Banc fixe des 18 sorties du lot 84. Comparaison scalaire float64, NumPy float64/float32 et point fixe à 8/16 bits fractionnaires (entiers Python, arrondi au plus proche pair, pas de saturation matérielle). Le point fixe est une émulation arithmétique, non une mesure de circuit. Référence rationnelle par exponentiation. Erreur normalisée = |sortie − référence| / échelle du domaine. Tolérance illustrative 1/1000. Les résultats restent associés à leur unité et horizon. TIMING.json : 7 séries de 30 lots, ordre alterné, construction des tableaux comprise, hors vérification et stockage. Le petit banc ne permet aucune conclusion générale sur le calcul vectoriel. NumPy nécessaire, déjà utilisé dans les lots antérieurs.

@@ -1,0 +1,152 @@
+{
+  "schema": "refinery.declarations.v1",
+  "profiles": [
+    {
+      "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+      "pointer": "p1",
+      "profile": "thermal_metamaterial",
+      "attributes": {
+        "composition": "synthetic material A",
+        "geometry": "synthetic cell layout",
+        "mechanism": "synthetic thermal conversion"
+      }
+    },
+    {
+      "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "pointer": "p1",
+      "profile": "biomimetic",
+      "attributes": {
+        "biological_reference": "synthetic example of cellular tissue",
+        "engineering_mapping": "hypothetical transfer only"
+      }
+    }
+  ],
+  "models": [
+    {
+      "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+      "pointer": "p1",
+      "scope": "synthetic x,y",
+      "variables": {
+        "x": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "y": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "terms": [
+        {
+          "coefficient": "1",
+          "coefficient_dimension": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "powers": {
+            "x": 2
+          }
+        },
+        {
+          "coefficient": "-1",
+          "coefficient_dimension": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "powers": {
+            "y": 2
+          }
+        }
+      ]
+    },
+    {
+      "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "pointer": "p1",
+      "scope": "synthetic x,y",
+      "variables": {
+        "x": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "y": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "terms": [
+        {
+          "coefficient": "-3",
+          "coefficient_dimension": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "powers": {
+            "x": 2
+          }
+        },
+        {
+          "coefficient": "3",
+          "coefficient_dimension": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "powers": {
+            "y": 2
+          }
+        }
+      ]
+    }
+  ],
+  "intervals": [
+    {
+      "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+      "pointer": "p1",
+      "quantity": "length",
+      "conditions": "synthetic fixture",
+      "unit": "mm",
+      "minimum": "1",
+      "maximum": "2"
+    }
+  ],
+  "lineages": []
+}

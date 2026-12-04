@@ -1,0 +1,261 @@
+{
+  "fronts": {
+    "120": [
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 150,
+        "count": 1,
+        "fan": "A",
+        "flow_m3h": 60,
+        "housing": "compact",
+        "housing_material_g": 1000,
+        "id": "A-1-c24small-compact",
+        "interface_rejections": [],
+        "mass_g": 1700,
+        "power_w": 45,
+        "repairable_in_model": true,
+        "replacement_mass_g": 500,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      },
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 210,
+        "count": 2,
+        "fan": "A",
+        "flow_m3h": 120,
+        "housing": "compact",
+        "housing_material_g": 1000,
+        "id": "A-2-c24small-compact",
+        "interface_rejections": [],
+        "mass_g": 2200,
+        "power_w": 85,
+        "repairable_in_model": true,
+        "replacement_mass_g": 500,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      },
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 175,
+        "count": 1,
+        "fan": "B",
+        "flow_m3h": 90,
+        "housing": "compact",
+        "housing_material_g": 1000,
+        "id": "B-1-c24small-compact",
+        "interface_rejections": [],
+        "mass_g": 1900,
+        "power_w": 60,
+        "repairable_in_model": true,
+        "replacement_mass_g": 700,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      }
+    ],
+    "180": [
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 150,
+        "count": 1,
+        "fan": "A",
+        "flow_m3h": 60,
+        "housing": "compact",
+        "housing_material_g": 1000,
+        "id": "A-1-c24small-compact",
+        "interface_rejections": [],
+        "mass_g": 1700,
+        "power_w": 45,
+        "repairable_in_model": true,
+        "replacement_mass_g": 500,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      },
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 210,
+        "count": 2,
+        "fan": "A",
+        "flow_m3h": 120,
+        "housing": "compact",
+        "housing_material_g": 1000,
+        "id": "A-2-c24small-compact",
+        "interface_rejections": [],
+        "mass_g": 2200,
+        "power_w": 85,
+        "repairable_in_model": true,
+        "replacement_mass_g": 500,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      },
+      {
+        "compatible": true,
+        "controller": "c24large",
+        "cost_eur": 330,
+        "count": 3,
+        "fan": "A",
+        "flow_m3h": 180,
+        "housing": "wide",
+        "housing_material_g": 1500,
+        "id": "A-3-c24large-wide",
+        "interface_rejections": [],
+        "mass_g": 3350,
+        "power_w": 130,
+        "repairable_in_model": true,
+        "replacement_mass_g": 500,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      },
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 175,
+        "count": 1,
+        "fan": "B",
+        "flow_m3h": 90,
+        "housing": "compact",
+        "housing_material_g": 1000,
+        "id": "B-1-c24small-compact",
+        "interface_rejections": [],
+        "mass_g": 1900,
+        "power_w": 60,
+        "repairable_in_model": true,
+        "replacement_mass_g": 700,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      },
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 260,
+        "count": 2,
+        "fan": "B",
+        "flow_m3h": 150,
+        "housing": "compact",
+        "housing_material_g": 1000,
+        "id": "B-2-c24small-compact",
+        "interface_rejections": [],
+        "mass_g": 2600,
+        "power_w": 115,
+        "repairable_in_model": true,
+        "replacement_mass_g": 700,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      },
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 290,
+        "count": 2,
+        "fan": "B",
+        "flow_m3h": 180,
+        "housing": "wide",
+        "housing_material_g": 1500,
+        "id": "B-2-c24small-wide",
+        "interface_rejections": [],
+        "mass_g": 3100,
+        "power_w": 115,
+        "repairable_in_model": true,
+        "replacement_mass_g": 700,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      }
+    ],
+    "60": [
+      {
+        "compatible": true,
+        "controller": "c24small",
+        "cost_eur": 150,
+        "count": 1,
+        "fan": "A",
+        "flow_m3h": 60,
+        "housing": "compact",
+        "housing_material_g": 1000,
+        "id": "A-1-c24small-compact",
+        "interface_rejections": [],
+        "mass_g": 1700,
+        "power_w": 45,
+        "repairable_in_model": true,
+        "replacement_mass_g": 500,
+        "tools": [
+          "driver"
+        ],
+        "verification_plan": [
+          "flow",
+          "power",
+          "mounting",
+          "replacement"
+        ]
+      }
+    ]
+  },
+  "synthetic": true
+}

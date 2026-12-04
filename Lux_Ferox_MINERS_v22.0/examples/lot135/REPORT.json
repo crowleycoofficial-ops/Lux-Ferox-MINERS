@@ -1,0 +1,2844 @@
+{
+  "receipt": {
+    "head": "a687cbf445b106bd53bfba155d811a416d10ac6b412f130acb6a3c6d61bafef8",
+    "report": "086e4e036f8b006ef17bddc511a39d8895bc78fac761a08781a1080a8fb27523",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "a687cbf445b106bd53bfba155d811a416d10ac6b412f130acb6a3c6d61bafef8",
+    "report": "086e4e036f8b006ef17bddc511a39d8895bc78fac761a08781a1080a8fb27523",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "experimentum_optimum": {
+      "balanced_cost8": {
+        "cost": 8,
+        "counts": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "draws": 6,
+        "expected_entropy_bits": 1.7575978710910478,
+        "information_bits": 0.24240212890895219,
+        "map_accuracy": "429/1024"
+      },
+      "budgets": {
+        "1": {
+          "best": {
+            "cost": 1,
+            "counts": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "draws": 1,
+            "expected_entropy_bits": 1.9512050593046013,
+            "information_bits": 0.04879494069539869,
+            "map_accuracy": "5/16"
+          },
+          "protocols": 3,
+          "ties": [
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "2": {
+          "best": {
+            "cost": 2,
+            "counts": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "draws": 2,
+            "expected_entropy_bits": 1.9056008031803038,
+            "information_bits": 0.09439919681969622,
+            "map_accuracy": "21/64"
+          },
+          "protocols": 8,
+          "ties": [
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "4": {
+          "best": {
+            "cost": 4,
+            "counts": [
+              0,
+              4,
+              0,
+              0
+            ],
+            "draws": 4,
+            "expected_entropy_bits": 1.8225892006567213,
+            "information_bits": 0.17741079934327875,
+            "map_accuracy": "365/1024"
+          },
+          "protocols": 30,
+          "ties": [
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "8": {
+          "best": {
+            "cost": 8,
+            "counts": [
+              0,
+              8,
+              0,
+              0
+            ],
+            "draws": 8,
+            "expected_entropy_bits": 1.6829438317679508,
+            "information_bits": 0.3170561682320492,
+            "map_accuracy": "100533/262144"
+          },
+          "protocols": 175,
+          "ties": [
+            [
+              0,
+              8,
+              0,
+              0
+            ],
+            [
+              1,
+              7,
+              0,
+              0
+            ],
+            [
+              2,
+              6,
+              0,
+              0
+            ],
+            [
+              3,
+              5,
+              0,
+              0
+            ],
+            [
+              4,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              3,
+              0,
+              0
+            ],
+            [
+              6,
+              2,
+              0,
+              0
+            ],
+            [
+              7,
+              1,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "costs": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "equal_cost_sensitivity": {
+        "best_at_8": {
+          "cost": 8,
+          "counts": [
+            1,
+            7,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679504,
+          "information_bits": 0.31705616823204963,
+          "map_accuracy": "100533/262144"
+        },
+        "protocol_count": 495
+      },
+      "protocol_count": 175,
+      "rows": [
+        {
+          "cost": 0,
+          "counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "draws": 0,
+          "expected_entropy_bits": 2.0,
+          "information_bits": 0.0,
+          "map_accuracy": "1/4"
+        },
+        {
+          "cost": 2,
+          "counts": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "draws": 1,
+          "expected_entropy_bits": 1.9641201228262857,
+          "information_bits": 0.035879877173714325,
+          "map_accuracy": "5/16"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9298750010177494,
+          "information_bits": 0.07012499898225055,
+          "map_accuracy": "21/64"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8972515725499834,
+          "information_bits": 0.10274842745001656,
+          "map_accuracy": "43/128"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8661979096803596,
+          "information_bits": 0.1338020903196404,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 2,
+          "counts": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "draws": 1,
+          "expected_entropy_bits": 1.9641201228262857,
+          "information_bits": 0.035879877173714325,
+          "map_accuracy": "5/16"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9298750010177497,
+          "information_bits": 0.07012499898225033,
+          "map_accuracy": "21/64"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8972515725499832,
+          "information_bits": 0.10274842745001678,
+          "map_accuracy": "43/128"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            0,
+            1,
+            3
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8661979096803596,
+          "information_bits": 0.1338020903196404,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9298750010177494,
+          "information_bits": 0.07012499898225055,
+          "map_accuracy": "21/64"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8972515725499832,
+          "information_bits": 0.10274842745001678,
+          "map_accuracy": "43/128"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8661979096803594,
+          "information_bits": 0.13380209031964063,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            0,
+            3,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8972515725499832,
+          "information_bits": 0.10274842745001678,
+          "map_accuracy": "43/128"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            0,
+            3,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8661979096803594,
+          "information_bits": 0.13380209031964063,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            0,
+            4,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8661979096803594,
+          "information_bits": 0.13380209031964063,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 1,
+          "counts": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "draws": 1,
+          "expected_entropy_bits": 1.9512050593046013,
+          "information_bits": 0.04879494069539869,
+          "map_accuracy": "5/16"
+        },
+        {
+          "cost": 3,
+          "counts": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9160897729328221,
+          "information_bits": 0.08391022706717788,
+          "map_accuracy": "11/32"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            0,
+            1,
+            0,
+            2
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.882592245402393,
+          "information_bits": 0.1174077545976071,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            1,
+            0,
+            3
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8506833869240296,
+          "information_bits": 0.14931661307597044,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 3,
+          "counts": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9160897729328221,
+          "information_bits": 0.08391022706717788,
+          "map_accuracy": "11/32"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.882592245402393,
+          "information_bits": 0.1174077545976071,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            1,
+            1,
+            2
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8506833869240293,
+          "information_bits": 0.14931661307597066,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            0,
+            1,
+            2,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.882592245402393,
+          "information_bits": 0.1174077545976071,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8506833869240298,
+          "information_bits": 0.14931661307597022,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            1,
+            3,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8506833869240296,
+          "information_bits": 0.14931661307597044,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 2,
+          "counts": [
+            0,
+            2,
+            0,
+            0
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9056008031803038,
+          "information_bits": 0.09439919681969622,
+          "map_accuracy": "21/64"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            0,
+            2,
+            0,
+            1
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.871157716987059,
+          "information_bits": 0.12884228301294098,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            2,
+            0,
+            2
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8383231241056794,
+          "information_bits": 0.16167687589432056,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            2,
+            0,
+            3
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670974,
+          "information_bits": 0.19294568513290256,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            0,
+            2,
+            1,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8711577169870588,
+          "information_bits": 0.1288422830129412,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8383231241056794,
+          "information_bits": 0.16167687589432056,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            2,
+            1,
+            2
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670974,
+          "information_bits": 0.19294568513290256,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            2,
+            2,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8383231241056794,
+          "information_bits": 0.16167687589432056,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            2,
+            2,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670974,
+          "information_bits": 0.19294568513290256,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            2,
+            3,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670974,
+          "information_bits": 0.19294568513290256,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 3,
+          "counts": [
+            0,
+            3,
+            0,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8628240532891116,
+          "information_bits": 0.1371759467108884,
+          "map_accuracy": "43/128"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            0,
+            3,
+            0,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8289831312473352,
+          "information_bits": 0.17101686875266475,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            3,
+            0,
+            2
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7967445695498547,
+          "information_bits": 0.20325543045014527,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            0,
+            3,
+            1,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.828983131247335,
+          "information_bits": 0.17101686875266497,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            3,
+            1,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.796744569549855,
+          "information_bits": 0.20325543045014505,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            3,
+            2,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7967445695498547,
+          "information_bits": 0.20325543045014527,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            0,
+            4,
+            0,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8225892006567213,
+          "information_bits": 0.17741079934327875,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            4,
+            0,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455005,
+          "information_bits": 0.2107054838544995,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            4,
+            0,
+            2
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910483,
+          "information_bits": 0.24240212890895174,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            4,
+            1,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455007,
+          "information_bits": 0.21070548385449928,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            4,
+            1,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910483,
+          "information_bits": 0.24240212890895174,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            4,
+            2,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910483,
+          "information_bits": 0.24240212890895174,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            0,
+            5,
+            0,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.784665289662962,
+          "information_bits": 0.215334710337038,
+          "map_accuracy": "185/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            5,
+            0,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841693,
+          "information_bits": 0.24813003351583074,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            5,
+            1,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.751869966484169,
+          "information_bits": 0.24813003351583096,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            0,
+            6,
+            0,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7488576009987034,
+          "information_bits": 0.25114239900129665,
+          "map_accuracy": "3045/8192"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            6,
+            0,
+            1
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822175,
+          "information_bits": 0.28347833801778255,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            6,
+            1,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822175,
+          "information_bits": 0.28347833801778255,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            0,
+            7,
+            0,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7149990087352163,
+          "information_bits": 0.28500099126478373,
+          "map_accuracy": "25065/65536"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            0,
+            8,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679508,
+          "information_bits": 0.3170561682320492,
+          "map_accuracy": "100533/262144"
+        },
+        {
+          "cost": 1,
+          "counts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "draws": 1,
+          "expected_entropy_bits": 1.9512050593046013,
+          "information_bits": 0.04879494069539869,
+          "map_accuracy": "5/16"
+        },
+        {
+          "cost": 3,
+          "counts": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9160897729328221,
+          "information_bits": 0.08391022706717788,
+          "map_accuracy": "11/32"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.882592245402393,
+          "information_bits": 0.1174077545976071,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            0,
+            0,
+            3
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8506833869240296,
+          "information_bits": 0.14931661307597044,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 3,
+          "counts": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9160897729328221,
+          "information_bits": 0.08391022706717788,
+          "map_accuracy": "11/32"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.882592245402393,
+          "information_bits": 0.1174077545976071,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            0,
+            1,
+            2
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8506833869240293,
+          "information_bits": 0.14931661307597066,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            1,
+            0,
+            2,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.882592245402393,
+          "information_bits": 0.1174077545976071,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            0,
+            2,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8506833869240298,
+          "information_bits": 0.14931661307597022,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            0,
+            3,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8506833869240293,
+          "information_bits": 0.14931661307597066,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 2,
+          "counts": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9056008031803036,
+          "information_bits": 0.09439919681969644,
+          "map_accuracy": "21/64"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8711577169870588,
+          "information_bits": 0.1288422830129412,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            1,
+            1,
+            0,
+            2
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.838323124105679,
+          "information_bits": 0.161676875894321,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            1,
+            0,
+            3
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670972,
+          "information_bits": 0.19294568513290278,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8711577169870588,
+          "information_bits": 0.1288422830129412,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.838323124105679,
+          "information_bits": 0.161676875894321,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670977,
+          "information_bits": 0.19294568513290233,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            1,
+            1,
+            2,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.838323124105679,
+          "information_bits": 0.161676875894321,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670977,
+          "information_bits": 0.19294568513290233,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            1,
+            3,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670974,
+          "information_bits": 0.19294568513290256,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 3,
+          "counts": [
+            1,
+            2,
+            0,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8628240532891116,
+          "information_bits": 0.1371759467108884,
+          "map_accuracy": "43/128"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            1,
+            2,
+            0,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.828983131247335,
+          "information_bits": 0.17101686875266497,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            2,
+            0,
+            2
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.796744569549855,
+          "information_bits": 0.20325543045014505,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            1,
+            2,
+            1,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.828983131247335,
+          "information_bits": 0.17101686875266497,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7967445695498545,
+          "information_bits": 0.2032554304501455,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            2,
+            2,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.796744569549855,
+          "information_bits": 0.20325543045014505,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            1,
+            3,
+            0,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.822589200656721,
+          "information_bits": 0.17741079934327897,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            1,
+            3,
+            0,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455007,
+          "information_bits": 0.21070548385449928,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            3,
+            0,
+            2
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910478,
+          "information_bits": 0.24240212890895219,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            1,
+            3,
+            1,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455005,
+          "information_bits": 0.2107054838544995,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            3,
+            1,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910474,
+          "information_bits": 0.24240212890895263,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            3,
+            2,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910478,
+          "information_bits": 0.24240212890895219,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            1,
+            4,
+            0,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7846652896629618,
+          "information_bits": 0.21533471033703822,
+          "map_accuracy": "185/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            4,
+            0,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841695,
+          "information_bits": 0.24813003351583052,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            4,
+            1,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841693,
+          "information_bits": 0.24813003351583074,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            1,
+            5,
+            0,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7488576009987034,
+          "information_bits": 0.25114239900129665,
+          "map_accuracy": "3045/8192"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            5,
+            0,
+            1
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822181,
+          "information_bits": 0.2834783380177819,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            5,
+            1,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.716521661982218,
+          "information_bits": 0.2834783380177821,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            1,
+            6,
+            0,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7149990087352163,
+          "information_bits": 0.28500099126478373,
+          "map_accuracy": "25065/65536"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            1,
+            7,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679504,
+          "information_bits": 0.31705616823204963,
+          "map_accuracy": "100533/262144"
+        },
+        {
+          "cost": 2,
+          "counts": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "draws": 2,
+          "expected_entropy_bits": 1.9056008031803036,
+          "information_bits": 0.09439919681969644,
+          "map_accuracy": "21/64"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            2,
+            0,
+            0,
+            1
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.871157716987059,
+          "information_bits": 0.12884228301294098,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            2,
+            0,
+            0,
+            2
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8383231241056792,
+          "information_bits": 0.16167687589432078,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            0,
+            0,
+            3
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.807054314867097,
+          "information_bits": 0.192945685132903,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            2,
+            0,
+            1,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.871157716987059,
+          "information_bits": 0.12884228301294098,
+          "map_accuracy": "3/8"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            2,
+            0,
+            1,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.838323124105679,
+          "information_bits": 0.161676875894321,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            0,
+            1,
+            2
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670972,
+          "information_bits": 0.19294568513290278,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            2,
+            0,
+            2,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.838323124105679,
+          "information_bits": 0.161676875894321,
+          "map_accuracy": "99/256"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670974,
+          "information_bits": 0.19294568513290256,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            0,
+            3,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.8070543148670972,
+          "information_bits": 0.19294568513290278,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 3,
+          "counts": [
+            2,
+            1,
+            0,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8628240532891116,
+          "information_bits": 0.1371759467108884,
+          "map_accuracy": "43/128"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            2,
+            1,
+            0,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8289831312473348,
+          "information_bits": 0.1710168687526652,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            2,
+            1,
+            0,
+            2
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7967445695498552,
+          "information_bits": 0.20325543045014483,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            2,
+            1,
+            1,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8289831312473355,
+          "information_bits": 0.17101686875266453,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.796744569549855,
+          "information_bits": 0.20325543045014505,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            2,
+            1,
+            2,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7967445695498552,
+          "information_bits": 0.20325543045014483,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            2,
+            2,
+            0,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.822589200656721,
+          "information_bits": 0.17741079934327897,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            2,
+            2,
+            0,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455005,
+          "information_bits": 0.2107054838544995,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            2,
+            0,
+            2
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.757597871091048,
+          "information_bits": 0.24240212890895196,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            2,
+            2,
+            1,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455005,
+          "information_bits": 0.2107054838544995,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            2,
+            1,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910478,
+          "information_bits": 0.24240212890895219,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            2,
+            2,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.757597871091048,
+          "information_bits": 0.24240212890895196,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            2,
+            3,
+            0,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.784665289662962,
+          "information_bits": 0.215334710337038,
+          "map_accuracy": "185/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841695,
+          "information_bits": 0.24813003351583052,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            2,
+            3,
+            1,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841695,
+          "information_bits": 0.24813003351583052,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            2,
+            4,
+            0,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7488576009987031,
+          "information_bits": 0.25114239900129687,
+          "map_accuracy": "3045/8192"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            4,
+            0,
+            1
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822181,
+          "information_bits": 0.2834783380177819,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            4,
+            1,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822181,
+          "information_bits": 0.2834783380177819,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            2,
+            5,
+            0,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7149990087352156,
+          "information_bits": 0.2850009912647844,
+          "map_accuracy": "25065/65536"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            2,
+            6,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679506,
+          "information_bits": 0.3170561682320494,
+          "map_accuracy": "100533/262144"
+        },
+        {
+          "cost": 3,
+          "counts": [
+            3,
+            0,
+            0,
+            0
+          ],
+          "draws": 3,
+          "expected_entropy_bits": 1.8628240532891116,
+          "information_bits": 0.1371759467108884,
+          "map_accuracy": "43/128"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            3,
+            0,
+            0,
+            1
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.828983131247335,
+          "information_bits": 0.17101686875266497,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            3,
+            0,
+            0,
+            2
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.796744569549855,
+          "information_bits": 0.20325543045014505,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            3,
+            0,
+            1,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8289831312473352,
+          "information_bits": 0.17101686875266475,
+          "map_accuracy": "197/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            3,
+            0,
+            1,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7967445695498552,
+          "information_bits": 0.20325543045014483,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            3,
+            0,
+            2,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.796744569549855,
+          "information_bits": 0.20325543045014505,
+          "map_accuracy": "411/1024"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            3,
+            1,
+            0,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8225892006567208,
+          "information_bits": 0.1774107993432792,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            3,
+            1,
+            0,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455005,
+          "information_bits": 0.2107054838544995,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            3,
+            1,
+            0,
+            2
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.757597871091048,
+          "information_bits": 0.24240212890895196,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            3,
+            1,
+            1,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455005,
+          "information_bits": 0.2107054838544995,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910471,
+          "information_bits": 0.24240212890895285,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            3,
+            1,
+            2,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910476,
+          "information_bits": 0.2424021289089524,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            3,
+            2,
+            0,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.784665289662962,
+          "information_bits": 0.215334710337038,
+          "map_accuracy": "185/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            3,
+            2,
+            0,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841693,
+          "information_bits": 0.24813003351583074,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            3,
+            2,
+            1,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841693,
+          "information_bits": 0.24813003351583074,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            3,
+            3,
+            0,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7488576009987034,
+          "information_bits": 0.25114239900129665,
+          "map_accuracy": "3045/8192"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            3,
+            3,
+            0,
+            1
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822177,
+          "information_bits": 0.2834783380177823,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            3,
+            3,
+            1,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822177,
+          "information_bits": 0.2834783380177823,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            3,
+            4,
+            0,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7149990087352163,
+          "information_bits": 0.28500099126478373,
+          "map_accuracy": "25065/65536"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            3,
+            5,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679504,
+          "information_bits": 0.31705616823204963,
+          "map_accuracy": "100533/262144"
+        },
+        {
+          "cost": 4,
+          "counts": [
+            4,
+            0,
+            0,
+            0
+          ],
+          "draws": 4,
+          "expected_entropy_bits": 1.8225892006567213,
+          "information_bits": 0.17741079934327875,
+          "map_accuracy": "365/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            4,
+            0,
+            0,
+            1
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455005,
+          "information_bits": 0.2107054838544995,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            4,
+            0,
+            0,
+            2
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.757597871091048,
+          "information_bits": 0.24240212890895196,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            4,
+            0,
+            1,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.7892945161455005,
+          "information_bits": 0.2107054838544995,
+          "map_accuracy": "409/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            4,
+            0,
+            1,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910478,
+          "information_bits": 0.24240212890895219,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            4,
+            0,
+            2,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7575978710910478,
+          "information_bits": 0.24240212890895219,
+          "map_accuracy": "429/1024"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            4,
+            1,
+            0,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.784665289662962,
+          "information_bits": 0.215334710337038,
+          "map_accuracy": "185/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            4,
+            1,
+            0,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841695,
+          "information_bits": 0.24813003351583052,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            4,
+            1,
+            1,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841695,
+          "information_bits": 0.24813003351583052,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            4,
+            2,
+            0,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7488576009987034,
+          "information_bits": 0.25114239900129665,
+          "map_accuracy": "3045/8192"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            4,
+            2,
+            0,
+            1
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.716521661982218,
+          "information_bits": 0.2834783380177821,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            4,
+            2,
+            1,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.716521661982218,
+          "information_bits": 0.2834783380177821,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            4,
+            3,
+            0,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.714999008735216,
+          "information_bits": 0.28500099126478395,
+          "map_accuracy": "25065/65536"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679504,
+          "information_bits": 0.31705616823204963,
+          "map_accuracy": "100533/262144"
+        },
+        {
+          "cost": 5,
+          "counts": [
+            5,
+            0,
+            0,
+            0
+          ],
+          "draws": 5,
+          "expected_entropy_bits": 1.784665289662962,
+          "information_bits": 0.215334710337038,
+          "map_accuracy": "185/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            5,
+            0,
+            0,
+            1
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841697,
+          "information_bits": 0.2481300335158303,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            5,
+            0,
+            1,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7518699664841695,
+          "information_bits": 0.24813003351583052,
+          "map_accuracy": "211/512"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            5,
+            1,
+            0,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7488576009987034,
+          "information_bits": 0.25114239900129665,
+          "map_accuracy": "3045/8192"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            5,
+            1,
+            0,
+            1
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.716521661982218,
+          "information_bits": 0.2834783380177821,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            5,
+            1,
+            1,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822177,
+          "information_bits": 0.2834783380177823,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            5,
+            2,
+            0,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7149990087352163,
+          "information_bits": 0.28500099126478373,
+          "map_accuracy": "25065/65536"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            5,
+            3,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679508,
+          "information_bits": 0.3170561682320492,
+          "map_accuracy": "100533/262144"
+        },
+        {
+          "cost": 6,
+          "counts": [
+            6,
+            0,
+            0,
+            0
+          ],
+          "draws": 6,
+          "expected_entropy_bits": 1.7488576009987034,
+          "information_bits": 0.25114239900129665,
+          "map_accuracy": "3045/8192"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            6,
+            0,
+            0,
+            1
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7165216619822177,
+          "information_bits": 0.2834783380177823,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            6,
+            0,
+            1,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.716521661982218,
+          "information_bits": 0.2834783380177821,
+          "map_accuracy": "13749/32768"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            6,
+            1,
+            0,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7149990087352163,
+          "information_bits": 0.28500099126478373,
+          "map_accuracy": "25065/65536"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            6,
+            2,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679508,
+          "information_bits": 0.3170561682320492,
+          "map_accuracy": "100533/262144"
+        },
+        {
+          "cost": 7,
+          "counts": [
+            7,
+            0,
+            0,
+            0
+          ],
+          "draws": 7,
+          "expected_entropy_bits": 1.7149990087352163,
+          "information_bits": 0.28500099126478373,
+          "map_accuracy": "25065/65536"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            7,
+            1,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679506,
+          "information_bits": 0.3170561682320494,
+          "map_accuracy": "100533/262144"
+        },
+        {
+          "cost": 8,
+          "counts": [
+            8,
+            0,
+            0,
+            0
+          ],
+          "draws": 8,
+          "expected_entropy_bits": 1.6829438317679508,
+          "information_bits": 0.3170561682320492,
+          "map_accuracy": "100533/262144"
+        }
+      ],
+      "schema": "experimentum135.v1"
+    },
+    "ignorantia_structuralis": {
+      "change_bounds": [
+        "1/2",
+        "1"
+      ],
+      "class_masses": [
+        "1/2",
+        "1/4",
+        "1/4"
+      ],
+      "classes": [
+        [
+          "forward_xor",
+          "forward_monotone"
+        ],
+        [
+          "common_cause"
+        ],
+        [
+          "reverse_xor"
+        ]
+      ],
+      "couplings": [
+        {
+          "joint": [
+            "0",
+            "3/4",
+            "1/4",
+            "0"
+          ],
+          "p_change": "1"
+        },
+        {
+          "joint": [
+            "1/16",
+            "11/16",
+            "3/16",
+            "1/16"
+          ],
+          "p_change": "7/8"
+        },
+        {
+          "joint": [
+            "1/8",
+            "5/8",
+            "1/8",
+            "1/8"
+          ],
+          "p_change": "3/4"
+        },
+        {
+          "joint": [
+            "3/16",
+            "9/16",
+            "1/16",
+            "3/16"
+          ],
+          "p_change": "5/8"
+        },
+        {
+          "joint": [
+            "1/4",
+            "1/2",
+            "0",
+            "1/4"
+          ],
+          "p_change": "1/2"
+        }
+      ],
+      "initial_entropy_bits": 2.0,
+      "maximum_information_bits": 1.5,
+      "maximum_map_accuracy": "3/4",
+      "minimum_expected_entropy_bits": 0.5,
+      "residues": [
+        {
+          "detail": "Forward XOR and monotone have equal distributions under every available clamp; repeating independent experiments cannot distinguish them.",
+          "kind": "structural_nonidentifiability"
+        },
+        {
+          "detail": "Exact model laws are not available as an oracle in the finite-sample protocols.",
+          "kind": "finite_sample_uncertainty"
+        },
+        {
+          "detail": "Four synthetic SCMs only; costs nominal, not measured.",
+          "kind": "scope_limit"
+        }
+      ],
+      "schema": "ignorantia135.v1"
+    },
+    "physical_validation": false,
+    "prior_report": "ec1c80cc86a4bff11213f2e18fb0ae3a196f65d0daf3ac0e17525af6a682a0d0",
+    "quaestio_optima": {
+      "arms": {
+        "X0": {
+          "bits_per_unit": 0.04879494069539869,
+          "cost": 1,
+          "information_bits": 0.04879494069539869,
+          "p1": [
+            "1/4",
+            "1/2",
+            "1/2",
+            "1/4"
+          ],
+          "posteriors": [
+            [
+              "3/10",
+              "1/5",
+              "1/5",
+              "3/10"
+            ],
+            [
+              "1/6",
+              "1/3",
+              "1/3",
+              "1/6"
+            ]
+          ]
+        },
+        "X1": {
+          "bits_per_unit": 0.04879494069539869,
+          "cost": 1,
+          "information_bits": 0.04879494069539869,
+          "p1": [
+            "3/4",
+            "1/2",
+            "1/2",
+            "3/4"
+          ],
+          "posteriors": [
+            [
+              "1/6",
+              "1/3",
+              "1/3",
+              "1/6"
+            ],
+            [
+              "3/10",
+              "1/5",
+              "1/5",
+              "3/10"
+            ]
+          ]
+        },
+        "Y0": {
+          "bits_per_unit": 0.017939938586857163,
+          "cost": 2,
+          "information_bits": 0.035879877173714325,
+          "p1": [
+            "1/2",
+            "1/2",
+            "1/4",
+            "1/2"
+          ],
+          "posteriors": [
+            [
+              "2/9",
+              "2/9",
+              "1/3",
+              "2/9"
+            ],
+            [
+              "2/7",
+              "2/7",
+              "1/7",
+              "2/7"
+            ]
+          ]
+        },
+        "Y1": {
+          "bits_per_unit": 0.017939938586857163,
+          "cost": 2,
+          "information_bits": 0.035879877173714325,
+          "p1": [
+            "1/2",
+            "1/2",
+            "3/4",
+            "1/2"
+          ],
+          "posteriors": [
+            [
+              "2/7",
+              "2/7",
+              "1/7",
+              "2/7"
+            ],
+            [
+              "2/9",
+              "2/9",
+              "1/3",
+              "2/9"
+            ]
+          ]
+        }
+      },
+      "observational_information_bits": 0.0,
+      "prior": [
+        "1/4",
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "schema": "quaestio135.v1"
+    },
+    "schema": "exploratio.campaign135.v1"
+  },
+  "integrity": {
+    "objects": 115,
+    "states": 21,
+    "branches": {
+      "main": "a687cbf445b106bd53bfba155d811a416d10ac6b412f130acb6a3c6d61bafef8"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS",
+    "resolution_reports": 1,
+    "resolution_replay": "PASS",
+    "crucis_reports": 1,
+    "crucis_replay": "PASS",
+    "synthesis102_reports": 1,
+    "synthesis102_replay": "PASS",
+    "composita105_reports": 1,
+    "composita105_replay": "PASS",
+    "universitas108_reports": 1,
+    "universitas108_replay": "PASS",
+    "morphismus111_reports": 1,
+    "morphismus111_replay": "PASS",
+    "ignis114_reports": 1,
+    "ignis114_replay": "PASS",
+    "polyphonia117_reports": 1,
+    "polyphonia117_replay": "PASS",
+    "pressio120_reports": 1,
+    "pressio120_replay": "PASS",
+    "dynamica123_reports": 1,
+    "dynamica123_replay": "PASS",
+    "discontinuitas126_reports": 1,
+    "discontinuitas126_replay": "PASS",
+    "abductio129_reports": 1,
+    "abductio129_replay": "PASS",
+    "causal132_reports": 1,
+    "causal132_replay": "PASS",
+    "exploratio135_reports": 1,
+    "exploratio135_replay": "PASS"
+  }
+}

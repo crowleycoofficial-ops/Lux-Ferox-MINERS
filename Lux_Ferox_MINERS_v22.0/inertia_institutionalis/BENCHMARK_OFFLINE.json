@@ -1,0 +1,169 @@
+{
+  "common_evaluation_cost": "1/4",
+  "initial_action": 0,
+  "path_evaluations": 6144,
+  "policy_optimality_claimed": false,
+  "rows": {
+    "down_2": {
+      "0": {
+        "accuracy": "2969/4096",
+        "expected_errors": "1127/512",
+        "expected_switches": "88475/32768",
+        "loss_common_cost": "376987/131072"
+      },
+      "1/4": {
+        "accuracy": "23725/32768",
+        "expected_errors": "9043/4096",
+        "expected_switches": "1807/1024",
+        "loss_common_cost": "5425/2048"
+      },
+      "3/4": {
+        "accuracy": "331935/524288",
+        "expected_errors": "192353/65536",
+        "expected_switches": "17491/65536",
+        "loss_common_cost": "786903/262144"
+      }
+    },
+    "down_4": {
+      "0": {
+        "accuracy": "2951/4096",
+        "expected_errors": "1145/512",
+        "expected_switches": "91547/32768",
+        "loss_common_cost": "384667/131072"
+      },
+      "1/4": {
+        "accuracy": "2873/4096",
+        "expected_errors": "1223/512",
+        "expected_switches": "493/256",
+        "loss_common_cost": "2939/1024"
+      },
+      "3/4": {
+        "accuracy": "185751/524288",
+        "expected_errors": "338537/65536",
+        "expected_switches": "51259/65536",
+        "loss_common_cost": "1405407/262144"
+      }
+    },
+    "down_6": {
+      "0": {
+        "accuracy": "1513/2048",
+        "expected_errors": "535/256",
+        "expected_switches": "84827/32768",
+        "loss_common_cost": "358747/131072"
+      },
+      "1/4": {
+        "accuracy": "185/256",
+        "expected_errors": "71/32",
+        "expected_switches": "227/128",
+        "loss_common_cost": "1363/512"
+      },
+      "3/4": {
+        "accuracy": "189023/524288",
+        "expected_errors": "335265/65536",
+        "expected_switches": "52371/65536",
+        "loss_common_cost": "1393431/262144"
+      }
+    },
+    "stable_high": {
+      "0": {
+        "accuracy": "27195/32768",
+        "expected_errors": "5573/4096",
+        "expected_switches": "72987/32768",
+        "loss_common_cost": "251323/131072"
+      },
+      "1/4": {
+        "accuracy": "1707/2048",
+        "expected_errors": "341/256",
+        "expected_switches": "723/512",
+        "loss_common_cost": "3451/2048"
+      },
+      "3/4": {
+        "accuracy": "263385/524288",
+        "expected_errors": "260903/65536",
+        "expected_switches": "55755/65536",
+        "loss_common_cost": "1099367/262144"
+      }
+    },
+    "stable_low": {
+      "0": {
+        "accuracy": "27195/32768",
+        "expected_errors": "5573/4096",
+        "expected_switches": "56603/32768",
+        "loss_common_cost": "234939/131072"
+      },
+      "1/4": {
+        "accuracy": "1707/2048",
+        "expected_errors": "341/256",
+        "expected_switches": "467/512",
+        "loss_common_cost": "3195/2048"
+      },
+      "3/4": {
+        "accuracy": "511535/524288",
+        "expected_errors": "12753/65536",
+        "expected_switches": "4003/65536",
+        "loss_common_cost": "55015/262144"
+      }
+    },
+    "up_2": {
+      "0": {
+        "accuracy": "2969/4096",
+        "expected_errors": "1127/512",
+        "expected_switches": "72091/32768",
+        "loss_common_cost": "360603/131072"
+      },
+      "1/4": {
+        "accuracy": "23725/32768",
+        "expected_errors": "9043/4096",
+        "expected_switches": "1295/1024",
+        "loss_common_cost": "5169/2048"
+      },
+      "3/4": {
+        "accuracy": "271241/524288",
+        "expected_errors": "253047/65536",
+        "expected_switches": "43611/65536",
+        "loss_common_cost": "1055799/262144"
+      }
+    },
+    "up_4": {
+      "0": {
+        "accuracy": "2951/4096",
+        "expected_errors": "1145/512",
+        "expected_switches": "75163/32768",
+        "loss_common_cost": "368283/131072"
+      },
+      "1/4": {
+        "accuracy": "2873/4096",
+        "expected_errors": "1223/512",
+        "expected_switches": "365/256",
+        "loss_common_cost": "2811/1024"
+      },
+      "3/4": {
+        "accuracy": "313025/524288",
+        "expected_errors": "211263/65536",
+        "expected_switches": "28403/65536",
+        "loss_common_cost": "873455/262144"
+      }
+    },
+    "up_6": {
+      "0": {
+        "accuracy": "1513/2048",
+        "expected_errors": "535/256",
+        "expected_switches": "68443/32768",
+        "loss_common_cost": "342363/131072"
+      },
+      "1/4": {
+        "accuracy": "185/256",
+        "expected_errors": "71/32",
+        "expected_switches": "163/128",
+        "loss_common_cost": "1299/512"
+      },
+      "3/4": {
+        "accuracy": "395593/524288",
+        "expected_errors": "128695/65536",
+        "expected_switches": "6811/65536",
+        "loss_common_cost": "521591/262144"
+      }
+    }
+  },
+  "schema": "inertia140.v1"
+}

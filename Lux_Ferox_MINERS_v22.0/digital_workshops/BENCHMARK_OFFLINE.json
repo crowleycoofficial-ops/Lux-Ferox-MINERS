@@ -1,0 +1,384 @@
+{
+  "corpus": "synthetic",
+  "metrics": {
+    "dossiers_processed": 3,
+    "model_checks_passed": 3,
+    "physical_validations": 0,
+    "residues": 9,
+    "scad_files": 3
+  },
+  "receipts_first": 9,
+  "receipts_replay": 0,
+  "same_snapshot": true,
+  "results": [
+    {
+      "FABRICA": {
+        "cost": "UNKNOWN",
+        "fabrication_ready": false,
+        "ideal_volume_m3": "1/10",
+        "manufacturing_energy": "UNKNOWN",
+        "phase_mass_kg": [
+          [
+            "5",
+            "15/2"
+          ],
+          [
+            "1",
+            "3/2"
+          ]
+        ],
+        "total_mass_kg": [
+          "6",
+          "9"
+        ],
+        "waste": "UNKNOWN"
+      },
+      "LOGICA": {
+        "exact_rational_calculation": true,
+        "input_replay_required": true
+      },
+      "MATERIA": {
+        "biomimetic_reference": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+        "phase_records": [
+          {
+            "conductivity_W_mK": [
+              "1/20",
+              "1/10"
+            ],
+            "density_kg_m3": [
+              "100",
+              "150"
+            ],
+            "pointer": "synthetic property assumptions, not measured",
+            "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b"
+          },
+          {
+            "conductivity_W_mK": [
+              "1/5",
+              "1/4"
+            ],
+            "density_kg_m3": [
+              "20",
+              "30"
+            ],
+            "pointer": "synthetic property assumptions, not measured",
+            "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee"
+          }
+        ],
+        "physical_properties_verified": false
+      },
+      "MECHANICA": {
+        "area_m2": "1",
+        "phase_volumes_m3": [
+          "1/20",
+          "1/20"
+        ],
+        "scad": "// Concept geometry only; units mm. No fabrication approval.\nL=1000;\nT=100;\nF=0.5;\ncolor(\"steelblue\") cube([L,L,T*F]);\ncolor(\"orange\") translate([0,0,T*F]) cube([L,L,T*(1-F)]);\n",
+        "scad_sha256": "9631c97c921248d95381f68c432c9e23f0706b0b51d98aa3c52063ce4cefb2d8",
+        "shape": "square_panel_assumption",
+        "side_mm_decimal": "1000",
+        "structural_analysis": "NOT_RUN",
+        "thickness_m": "1/10",
+        "topology": "series"
+      },
+      "METROLOGIA": {
+        "conductance_absolute_error": [
+          "0",
+          "0"
+        ],
+        "experiment_plan": [
+          "verify source material properties and context",
+          "measure heat transfer and mass on reference coupons",
+          "evaluate moisture, durability, fire behavior and structural integration independently",
+          "quantify fabrication cost and energy"
+        ],
+        "experimental_validation": false,
+        "mass_absolute_error_kg": [
+          "0",
+          "0"
+        ],
+        "mesh_refinement_absolute_error": [
+          "0",
+          "0"
+        ]
+      },
+      "PHYSICA": {
+        "bounds": [
+          {
+            "cells": 16,
+            "conductance_W_m2K": "4/5",
+            "max_flux_imbalance_W_m2": "0"
+          },
+          {
+            "cells": 16,
+            "conductance_W_m2K": "10/7",
+            "max_flux_imbalance_W_m2": "0"
+          }
+        ],
+        "cells_per_phase": 8,
+        "delta_T_K": "1",
+        "model": "CELL_CENTERED_FINITE_VOLUME_1D",
+        "scope": "steady scalar conduction, perfect contact, no lateral heat flow or surface films"
+      },
+      "concept_id": "068abfc9429fe47e49ea79119baf59f65d43b6934b98fd62dbf7f704482337bf",
+      "dossier_sha256": "8fceec6ff0f1fab3d688a752d930785d716ef5a74329e816ebc4b11fb85e8a09",
+      "maturity": "T0",
+      "schema": "workshop.result.v1",
+      "source_outbox_id": "129a8608bf6dff6e268e604f9090cbb51602c6db39be3257a8cc361604fc47c0",
+      "state": "MODEL_CHECK_PASSED",
+      "stock_snapshot": "8f108331d447746387e206f8385d8e421a01ce5f65cb53f672bf5cde1e814922",
+      "unimplemented": [
+        "AUTOMATA",
+        "BIOSYNTHESIS",
+        "ELECTRA",
+        "MORPHOGENESIS"
+      ]
+    },
+    {
+      "FABRICA": {
+        "cost": "UNKNOWN",
+        "fabrication_ready": false,
+        "ideal_volume_m3": "3/20",
+        "manufacturing_energy": "UNKNOWN",
+        "phase_mass_kg": [
+          [
+            "15/2",
+            "45/4"
+          ],
+          [
+            "3/2",
+            "9/4"
+          ]
+        ],
+        "total_mass_kg": [
+          "9",
+          "27/2"
+        ],
+        "waste": "UNKNOWN"
+      },
+      "LOGICA": {
+        "exact_rational_calculation": true,
+        "input_replay_required": true
+      },
+      "MATERIA": {
+        "biomimetic_reference": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+        "phase_records": [
+          {
+            "conductivity_W_mK": [
+              "1/20",
+              "1/10"
+            ],
+            "density_kg_m3": [
+              "100",
+              "150"
+            ],
+            "pointer": "synthetic property assumptions, not measured",
+            "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b"
+          },
+          {
+            "conductivity_W_mK": [
+              "1/5",
+              "1/4"
+            ],
+            "density_kg_m3": [
+              "20",
+              "30"
+            ],
+            "pointer": "synthetic property assumptions, not measured",
+            "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee"
+          }
+        ],
+        "physical_properties_verified": false
+      },
+      "MECHANICA": {
+        "area_m2": "1",
+        "phase_volumes_m3": [
+          "3/40",
+          "3/40"
+        ],
+        "scad": "// Concept geometry only; units mm. No fabrication approval.\nL=1000;\nT=150;\nF=0.5;\ncolor(\"steelblue\") cube([L,L,T*F]);\ncolor(\"orange\") translate([0,0,T*F]) cube([L,L,T*(1-F)]);\n",
+        "scad_sha256": "83fb6f43a4b34541dccf8261ff98dea63637520fa4027736f167d32ac75e7c6e",
+        "shape": "square_panel_assumption",
+        "side_mm_decimal": "1000",
+        "structural_analysis": "NOT_RUN",
+        "thickness_m": "3/20",
+        "topology": "series"
+      },
+      "METROLOGIA": {
+        "conductance_absolute_error": [
+          "0",
+          "0"
+        ],
+        "experiment_plan": [
+          "verify source material properties and context",
+          "measure heat transfer and mass on reference coupons",
+          "evaluate moisture, durability, fire behavior and structural integration independently",
+          "quantify fabrication cost and energy"
+        ],
+        "experimental_validation": false,
+        "mass_absolute_error_kg": [
+          "0",
+          "0"
+        ],
+        "mesh_refinement_absolute_error": [
+          "0",
+          "0"
+        ]
+      },
+      "PHYSICA": {
+        "bounds": [
+          {
+            "cells": 16,
+            "conductance_W_m2K": "8/15",
+            "max_flux_imbalance_W_m2": "0"
+          },
+          {
+            "cells": 16,
+            "conductance_W_m2K": "20/21",
+            "max_flux_imbalance_W_m2": "0"
+          }
+        ],
+        "cells_per_phase": 8,
+        "delta_T_K": "1",
+        "model": "CELL_CENTERED_FINITE_VOLUME_1D",
+        "scope": "steady scalar conduction, perfect contact, no lateral heat flow or surface films"
+      },
+      "concept_id": "3b6232a416e22fd3fbfed2a6696bc312fbdbe2e891b310bd4a2cd0ca21275b88",
+      "dossier_sha256": "ed7fb28eaa78eb89d7081e532c7583c42a51378c22d08813c29a710c05768557",
+      "maturity": "T0",
+      "schema": "workshop.result.v1",
+      "source_outbox_id": "29029bdc68cf9205d629ed89374b9aa4d58e37d4751ba7cfa1cf674321ae198f",
+      "state": "MODEL_CHECK_PASSED",
+      "stock_snapshot": "8f108331d447746387e206f8385d8e421a01ce5f65cb53f672bf5cde1e814922",
+      "unimplemented": [
+        "AUTOMATA",
+        "BIOSYNTHESIS",
+        "ELECTRA",
+        "MORPHOGENESIS"
+      ]
+    },
+    {
+      "FABRICA": {
+        "cost": "UNKNOWN",
+        "fabrication_ready": false,
+        "ideal_volume_m3": "1/10",
+        "manufacturing_energy": "UNKNOWN",
+        "phase_mass_kg": [
+          [
+            "15/2",
+            "45/4"
+          ],
+          [
+            "1/2",
+            "3/4"
+          ]
+        ],
+        "total_mass_kg": [
+          "8",
+          "12"
+        ],
+        "waste": "UNKNOWN"
+      },
+      "LOGICA": {
+        "exact_rational_calculation": true,
+        "input_replay_required": true
+      },
+      "MATERIA": {
+        "biomimetic_reference": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+        "phase_records": [
+          {
+            "conductivity_W_mK": [
+              "1/20",
+              "1/10"
+            ],
+            "density_kg_m3": [
+              "100",
+              "150"
+            ],
+            "pointer": "synthetic property assumptions, not measured",
+            "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b"
+          },
+          {
+            "conductivity_W_mK": [
+              "1/5",
+              "1/4"
+            ],
+            "density_kg_m3": [
+              "20",
+              "30"
+            ],
+            "pointer": "synthetic property assumptions, not measured",
+            "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee"
+          }
+        ],
+        "physical_properties_verified": false
+      },
+      "MECHANICA": {
+        "area_m2": "1",
+        "phase_volumes_m3": [
+          "3/40",
+          "1/40"
+        ],
+        "scad": "// Concept geometry only; units mm. No fabrication approval.\nL=1000;\nT=100;\nF=0.75;\ncolor(\"steelblue\") cube([L,L,T*F]);\ncolor(\"orange\") translate([0,0,T*F]) cube([L,L,T*(1-F)]);\n",
+        "scad_sha256": "6717c611ff30d4d54faf84911e0536865ad7018be2304251693396cd2c6a8d73",
+        "shape": "square_panel_assumption",
+        "side_mm_decimal": "1000",
+        "structural_analysis": "NOT_RUN",
+        "thickness_m": "1/10",
+        "topology": "series"
+      },
+      "METROLOGIA": {
+        "conductance_absolute_error": [
+          "0",
+          "0"
+        ],
+        "experiment_plan": [
+          "verify source material properties and context",
+          "measure heat transfer and mass on reference coupons",
+          "evaluate moisture, durability, fire behavior and structural integration independently",
+          "quantify fabrication cost and energy"
+        ],
+        "experimental_validation": false,
+        "mass_absolute_error_kg": [
+          "0",
+          "0"
+        ],
+        "mesh_refinement_absolute_error": [
+          "0",
+          "0"
+        ]
+      },
+      "PHYSICA": {
+        "bounds": [
+          {
+            "cells": 16,
+            "conductance_W_m2K": "8/13",
+            "max_flux_imbalance_W_m2": "0"
+          },
+          {
+            "cells": 16,
+            "conductance_W_m2K": "20/17",
+            "max_flux_imbalance_W_m2": "0"
+          }
+        ],
+        "cells_per_phase": 8,
+        "delta_T_K": "1",
+        "model": "CELL_CENTERED_FINITE_VOLUME_1D",
+        "scope": "steady scalar conduction, perfect contact, no lateral heat flow or surface films"
+      },
+      "concept_id": "7b0aa9cbd42388d77a0901bd36300e6d77b88bf77f515127dfd5e89e467b86fd",
+      "dossier_sha256": "07a7862cdb16d2b01d54807711080d897e19c4293f0cd0a9bb446d7f0f3e5a07",
+      "maturity": "T0",
+      "schema": "workshop.result.v1",
+      "source_outbox_id": "f64e1e17525aa679c54d0dedddf90918f6c42b1ebebe58c313fd20ac176f68d1",
+      "state": "MODEL_CHECK_PASSED",
+      "stock_snapshot": "8f108331d447746387e206f8385d8e421a01ce5f65cb53f672bf5cde1e814922",
+      "unimplemented": [
+        "AUTOMATA",
+        "BIOSYNTHESIS",
+        "ELECTRA",
+        "MORPHOGENESIS"
+      ]
+    }
+  ]
+}

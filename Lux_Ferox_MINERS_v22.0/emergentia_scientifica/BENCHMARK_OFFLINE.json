@@ -1,0 +1,574 @@
+{
+  "applications": 145,
+  "cases": [
+    {
+      "applications": 2,
+      "bound_exact": "3/16",
+      "eigenvalues": [],
+      "error_exact": "214249/4194304",
+      "geometry": "path",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "path",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "path",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "ring",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "ring",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "ring",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "1"
+      ],
+      "error_exact": "0",
+      "geometry": "grid",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 4,
+      "prior_output_equal": false,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "grid",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 4,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "grid",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "1",
+        "1",
+        "1"
+      ],
+      "error_exact": "0",
+      "geometry": "three_rows",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": false,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0",
+        "0",
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "three_rows",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "3",
+        "3",
+        "3"
+      ],
+      "error_exact": "0",
+      "geometry": "three_rows",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "grid_2x3",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "grid_2x3",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 4,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "grid_2x3",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "ring_12",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "ring_12",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "4"
+      ],
+      "error_exact": "0",
+      "geometry": "ring_12",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 4,
+      "bound_exact": "1/10",
+      "eigenvalues": [],
+      "error_exact": "49737/2097152",
+      "geometry": "path_6",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 4,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "path_6",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "path_6",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 4,
+      "bound_exact": "1/6",
+      "eigenvalues": [],
+      "error_exact": "14049/262144",
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 4,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 4,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "grid_4x4",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 4,
+      "bound_exact": "1/8",
+      "eigenvalues": [],
+      "error_exact": "264361/8388608",
+      "geometry": "path_5",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 4,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "path_5",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "path_5",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "grid_2x4",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "grid_2x4",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 4,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "grid_2x4",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 2,
+      "bound_exact": "1/4",
+      "eigenvalues": [],
+      "error_exact": "35055/524288",
+      "geometry": "path_7",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "path_7",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "path_7",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    },
+    {
+      "applications": 8,
+      "bound_exact": "0",
+      "eigenvalues": [],
+      "error_exact": "0",
+      "geometry": "ring_8",
+      "invariants": true,
+      "method": "telescopic",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "gradient"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "0"
+      ],
+      "error_exact": "0",
+      "geometry": "ring_8",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 2,
+      "prior_output_equal": true,
+      "profile": "uniform"
+    },
+    {
+      "applications": 1,
+      "bound_exact": "0",
+      "eigenvalues": [
+        "4"
+      ],
+      "error_exact": "0",
+      "geometry": "ring_8",
+      "invariants": true,
+      "method": "exact_mode",
+      "prior_applications": 8,
+      "prior_output_equal": true,
+      "profile": "alternating"
+    }
+  ],
+  "deduction": "D-102",
+  "max_error_exact": "35055/524288",
+  "methods": {
+    "exact_mode": 17,
+    "telescopic": 19
+  },
+  "physical_validation": false,
+  "prior_applications": 190,
+  "qualified": 36,
+  "reference_applications": 288,
+  "residues": [
+    {
+      "cases": [
+        [
+          "path",
+          "gradient"
+        ],
+        [
+          "path",
+          "alternating"
+        ],
+        [
+          "ring",
+          "gradient"
+        ],
+        [
+          "ring",
+          "alternating"
+        ],
+        [
+          "grid",
+          "alternating"
+        ],
+        [
+          "grid_2x3",
+          "gradient"
+        ],
+        [
+          "grid_2x3",
+          "alternating"
+        ],
+        [
+          "ring_12",
+          "gradient"
+        ],
+        [
+          "path_6",
+          "gradient"
+        ],
+        [
+          "path_6",
+          "alternating"
+        ],
+        [
+          "grid_4x4",
+          "gradient"
+        ],
+        [
+          "grid_4x4",
+          "alternating"
+        ],
+        [
+          "path_5",
+          "gradient"
+        ],
+        [
+          "path_5",
+          "alternating"
+        ],
+        [
+          "grid_2x4",
+          "gradient"
+        ],
+        [
+          "grid_2x4",
+          "alternating"
+        ],
+        [
+          "path_7",
+          "gradient"
+        ],
+        [
+          "path_7",
+          "alternating"
+        ],
+        [
+          "ring_8",
+          "gradient"
+        ]
+      ],
+      "kind": "SINGLE_MODE_NOT_UNIVERSAL"
+    },
+    {
+      "kind": "PHYSICAL_VALIDATION_ABSENT"
+    }
+  ],
+  "schema": "emergentia.fixed.v1"
+}

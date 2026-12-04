@@ -1,0 +1,156 @@
+[
+  {
+    "cost_cents": 0,
+    "energy_wh": 0,
+    "net_g": 0,
+    "raw_g": 0,
+    "residue_g": 0,
+    "route": "standard",
+    "setup_min": 0,
+    "station_min": 0,
+    "units": 0
+  },
+  {
+    "cost_cents": 35250,
+    "energy_wh": 100,
+    "net_g": 1500,
+    "raw_g": 1875,
+    "residue_g": 375,
+    "route": "standard",
+    "setup_min": 20,
+    "station_min": 56,
+    "units": 1
+  },
+  {
+    "cost_cents": 67500,
+    "energy_wh": 190,
+    "net_g": 3000,
+    "raw_g": 3750,
+    "residue_g": 750,
+    "route": "standard",
+    "setup_min": 20,
+    "station_min": 92,
+    "units": 2
+  },
+  {
+    "cost_cents": 132000,
+    "energy_wh": 370,
+    "net_g": 6000,
+    "raw_g": 7500,
+    "residue_g": 1500,
+    "route": "standard",
+    "setup_min": 20,
+    "station_min": 164,
+    "units": 4
+  },
+  {
+    "cost_cents": 261000,
+    "energy_wh": 730,
+    "net_g": 12000,
+    "raw_g": 15000,
+    "residue_g": 3000,
+    "route": "standard",
+    "setup_min": 20,
+    "station_min": 308,
+    "units": 8
+  },
+  {
+    "cost_cents": 519000,
+    "energy_wh": 1450,
+    "net_g": 24000,
+    "raw_g": 30000,
+    "residue_g": 6000,
+    "route": "standard",
+    "setup_min": 20,
+    "station_min": 596,
+    "units": 16
+  },
+  {
+    "cost_cents": 1035000,
+    "energy_wh": 2890,
+    "net_g": 48000,
+    "raw_g": 60000,
+    "residue_g": 12000,
+    "route": "standard",
+    "setup_min": 20,
+    "station_min": 1172,
+    "units": 32
+  },
+  {
+    "cost_cents": 0,
+    "energy_wh": 0,
+    "net_g": 0,
+    "raw_g": 0,
+    "residue_g": 0,
+    "route": "efficient",
+    "setup_min": 0,
+    "station_min": 0,
+    "units": 0
+  },
+  {
+    "cost_cents": 41334,
+    "energy_wh": 75,
+    "net_g": 1500,
+    "raw_g": 1667,
+    "residue_g": 167,
+    "route": "efficient",
+    "setup_min": 30,
+    "station_min": 84,
+    "units": 1
+  },
+  {
+    "cost_cents": 77668,
+    "energy_wh": 135,
+    "net_g": 3000,
+    "raw_g": 3334,
+    "residue_g": 334,
+    "route": "efficient",
+    "setup_min": 30,
+    "station_min": 138,
+    "units": 2
+  },
+  {
+    "cost_cents": 150336,
+    "energy_wh": 255,
+    "net_g": 6000,
+    "raw_g": 6668,
+    "residue_g": 668,
+    "route": "efficient",
+    "setup_min": 30,
+    "station_min": 246,
+    "units": 4
+  },
+  {
+    "cost_cents": 295672,
+    "energy_wh": 495,
+    "net_g": 12000,
+    "raw_g": 13336,
+    "residue_g": 1336,
+    "route": "efficient",
+    "setup_min": 30,
+    "station_min": 462,
+    "units": 8
+  },
+  {
+    "cost_cents": 586344,
+    "energy_wh": 975,
+    "net_g": 24000,
+    "raw_g": 26672,
+    "residue_g": 2672,
+    "route": "efficient",
+    "setup_min": 30,
+    "station_min": 894,
+    "units": 16
+  },
+  {
+    "cost_cents": 1167688,
+    "energy_wh": 1935,
+    "net_g": 48000,
+    "raw_g": 53344,
+    "residue_g": 5344,
+    "route": "efficient",
+    "setup_min": 30,
+    "station_min": 1758,
+    "units": 32
+  }
+]

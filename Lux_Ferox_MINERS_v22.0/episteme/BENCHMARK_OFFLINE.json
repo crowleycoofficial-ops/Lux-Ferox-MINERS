@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "claim": "Mode 4: positive growth on grid 24, negative in continuum",
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/metrics/mode4_growth",
+          "value_sha256": "5ef117380f6d2511eff76112600b5f6d59d72cbc51ab8d54cb67ad924d5e6578"
+        }
+      ],
+      "id": "E46-01",
+      "physical_validation": false,
+      "scope": "Linear model only; not global nonlinear stability.",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "Dominant spectral power fraction above 0.99 implies positive continuum linear growth in this bank",
+      "evidence": [
+        {
+          "file": "morphometria/BENCHMARK_OFFLINE.json",
+          "file_sha256": "27f1d23c5a3074f5fcee2fbdce35cb6190c918ed81064001e784e785dce5f062",
+          "pointer": "/fields/2/source",
+          "value_sha256": "7affdf77b4d363f06a5da751122dfce6e17ec5918ab522e948ef7e9aad7a59b0"
+        },
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/metrics/mode4_growth",
+          "value_sha256": "5ef117380f6d2511eff76112600b5f6d59d72cbc51ab8d54cb67ad924d5e6578"
+        }
+      ],
+      "id": "E46-02",
+      "physical_validation": false,
+      "scope": "Counterexample within the fixed model, not a universal proof.",
+      "status": "CONTRADICTED"
+    },
+    {
+      "claim": "Interpolation reduces unique stored sample count for mode 2",
+      "evidence": [
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/fields/0/compression/unique_points",
+          "value_sha256": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/fields/0/compression/uniform_points",
+          "value_sha256": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71"
+        }
+      ],
+      "id": "E46-03",
+      "physical_validation": false,
+      "scope": "Count only; not encoded bytes or solver cost.",
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "The visual polylines have established physical material performance",
+      "evidence": [
+        {
+          "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+          "pointer": "/physical_validation",
+          "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+        },
+        {
+          "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+          "pointer": "/residues/0",
+          "value_sha256": "1091834f11f53a8f698d31107bf6e65912aec4cd5b215d5262a05441cc814a68"
+        }
+      ],
+      "id": "E46-04",
+      "physical_validation": false,
+      "scope": "No physical measurements; absence of evidence is not contradiction.",
+      "status": "NOT_ESTABLISHED"
+    },
+    {
+      "claim": "All three exported dominant modes have positive continuum linear growth",
+      "evidence": [
+        {
+          "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+          "pointer": "/visuals/2/continuum_linear_instability",
+          "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+        },
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/metrics/mode4_growth",
+          "value_sha256": "5ef117380f6d2511eff76112600b5f6d59d72cbc51ab8d54cb67ad924d5e6578"
+        }
+      ],
+      "id": "E46-05",
+      "physical_validation": false,
+      "scope": "Only these three modes and this linearization.",
+      "status": "CONTRADICTED"
+    }
+  ],
+  "index_sha256": "be65f016733fbc032c6945b56b608bab1f3152c08f54fdac9fa1d08f9ee8a322",
+  "physical_validation": false,
+  "schema": "episteme.report.v1"
+}

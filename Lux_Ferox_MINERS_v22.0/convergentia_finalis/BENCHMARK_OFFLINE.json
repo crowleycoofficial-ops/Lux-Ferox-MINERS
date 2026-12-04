@@ -1,0 +1,218 @@
+[
+  {
+    "lot": 172,
+    "module": "interoperabilitas",
+    "object_sha256": "41206bfd46cc4cd5adee690c5241ba6638b01b83f1a917c55038f76ea2156c96",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 173,
+    "module": "interdependentia",
+    "object_sha256": "b0c5edd376e438d60166cb34c8c79ae9dd7e8ce2f636a101b36b146d0fbf8543",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 174,
+    "module": "integratio_systemica",
+    "object_sha256": "2776ae8c4bace3a50dc272e0f93dc040ff60b3d480d40304be3e9b3565332d2c",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 175,
+    "module": "couplatio",
+    "object_sha256": "ddd7469c266f280b834b06f4bc2b5f0170595c6c6cef6957a8c3845909cb2413",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 176,
+    "module": "stabilitas",
+    "object_sha256": "444f3f27f6e471ca14874739918fde3b25730f4f0cbf33280e83f57f162b8aaf",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 177,
+    "module": "resilientia_systemica",
+    "object_sha256": "8b5411d460344b5375dce53b65c92438087aaaedd63273da23de60daf1bafdcb",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 178,
+    "module": "observabilitas_systemica",
+    "object_sha256": "d3d5ef1e8b88350adef965eb584f60540931558350231b579efb0fce5179dcd6",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 179,
+    "module": "diagnostica_systemica",
+    "object_sha256": "0f1a11c88c3a21f46d62ebe402cd99d45904366d1fdde1fb8013786a81078cd4",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 180,
+    "module": "adaptatio_systemica",
+    "object_sha256": "bc2ef0b3b56cf85ec8fc8ffb77c995c1c83108eac705d6504eab031972abc509",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 181,
+    "module": "prognostica_materialis",
+    "object_sha256": "51a6e7013cd9b2e0f7938df81d91675408eaf850268295db8f5366565c053fe2",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 182,
+    "module": "therapeutica_technica",
+    "object_sha256": "c15b4f0df0ad5cc46fde190c264c355d6a27eb47b40043266c90153d8c14eacf",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 183,
+    "module": "autonomia_materialis",
+    "object_sha256": "bec50110cfe7a44139d98c5b334601f846c9bdb6ecf421f846c70179ab81ff04",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 184,
+    "module": "metrologia_experimentalis",
+    "object_sha256": "63c4425375cc5712a01800927d04190d06f193276c85d43042906e9fea7510a7",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 185,
+    "module": "incertitudo_experimentalis",
+    "object_sha256": "70787c5ea66530e5205245c431a3e5a82a0fb872ea18ada7e23757b3ff059d52",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 186,
+    "module": "validatio_empirica",
+    "object_sha256": "e392bf774f6f7044a055c6749c572e68e18dfe18946ed1e1efab486844101c50",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 187,
+    "module": "designatio_experimenti",
+    "object_sha256": "84bcf1c6ceb4c00e474c8d6e57ad7a65775681a596b0bcab8daa6fd4955f9804",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 188,
+    "module": "laboratorium_automatum",
+    "object_sha256": "335fdf9f7b31c10d0a58c2aa8772b37147220d3af0e2292aeeafd2db4b7860c4",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 189,
+    "module": "experimentatio_automata",
+    "object_sha256": "bb35fd1357f15ec74200f95d3bb126762b94f92362e6980d9ef88340d551dd9b",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 190,
+    "module": "conceptio_generativa",
+    "object_sha256": "0a5d0f9a6b3d98b7e99beb72d52300d9297dd4e9bb03ed7ff6a4e3f5aebfca16",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 191,
+    "module": "optimizatio_multiobjectiva",
+    "object_sha256": "be4cc78bf3b52bc8fea9f01d65cee0b19c5bea71fe98f1493164ae0a3235e258",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 192,
+    "module": "generatio_technologica",
+    "object_sha256": "ac75e2dc7d7adf918fa166ca6877819f7be935397eeb963636587b136c2edf4e",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 193,
+    "module": "processus_fabrilis",
+    "object_sha256": "deba7e79d561507d06629f9b2a296c5b8ab43510ab557af96a825af9dfe74704",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 194,
+    "module": "assemblatio",
+    "object_sha256": "b6f4c13353717e53982e3faac5eda90736a29602f4a7e6bbfd50feb1149314c9",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 195,
+    "module": "fabricatio_integrata",
+    "object_sha256": "4ca306763f17756bd50c451c72c5657e1fbd1b80d45ddf44cfab039755b7cee5",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 196,
+    "module": "logistica_materialis",
+    "object_sha256": "70572dcf9e26f3a4a9ff771d4e75fd163501ba172ce14319dfd62a8ca7dbf2e0",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 197,
+    "module": "orchestratio_officinarum",
+    "object_sha256": "b06b43a372e073d4d45184a50f641e39dae0678ada3a5b3b293f19f9e41bee07",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 198,
+    "module": "synchronia_fabrilis",
+    "object_sha256": "9cf0dab1e83254e10d57e08319a2b2704405592664eef79e0bf741ab85be7849",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 199,
+    "module": "scalabilitas_fabrilis",
+    "object_sha256": "a8450a874a3a9ccfca9d6fec37685b7df5c3dfdb394f293ade5cf3220c8ce14b",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 200,
+    "module": "capacitas_productiva",
+    "object_sha256": "a4d1eb034c02d0d10e1a72ed8111628028ddad0e5675c08816befbf1b4c3c03f",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 201,
+    "module": "industrialisatio_systemica",
+    "object_sha256": "3df2eb753efc75a757370b9566eaa410660860fa02ba299608a6189a2d6f18ea",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 202,
+    "module": "circulatio_materiae",
+    "object_sha256": "f03f62f373d06d7bc98fff85bd2ef8d0c8b1efdebe960380e30b092e462de3c4",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 203,
+    "module": "symbiosis_energetica",
+    "object_sha256": "fd4e0f717069afbf9420f24ee4dc71c2cff8aeada6b6ac705166e52f7273f80a",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 204,
+    "module": "metabolismus_industrialis",
+    "object_sha256": "316d97ceb9f030b6d3a6c684a17e7290421b78aad8fd0614a158c22dccf57857",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 205,
+    "module": "inventio_scientifica",
+    "object_sha256": "8740e523cbb6b382b31aeebc3158dfde26c6c91b51e93a0c3db6164dc1b9a37d",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 206,
+    "module": "circuitus_epistemicus",
+    "object_sha256": "2e3778914122de17f57a880be9b12230d1ef4602767e8d7c9519a02e04e17559",
+    "benchmark_recomputed": "PASS"
+  },
+  {
+    "lot": 207,
+    "module": "autonomia_scientifica",
+    "object_sha256": "08c7a819b73793d7dcc6c3a6f16a71244be086bb2966589cda552caf4fa4c2b4",
+    "benchmark_recomputed": "PASS"
+  }
+]

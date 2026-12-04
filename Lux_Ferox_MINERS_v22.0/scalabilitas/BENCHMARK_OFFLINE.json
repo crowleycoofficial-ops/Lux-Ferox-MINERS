@@ -1,0 +1,347 @@
+{
+  "assumptions": {
+    "lines": {
+      "series": [
+        16000,
+        45000,
+        "12"
+      ],
+      "volume": [
+        40000,
+        130000,
+        "10"
+      ],
+      "workshop": [
+        4000,
+        12000,
+        "16"
+      ]
+    },
+    "sale_price_eur": "24",
+    "schedules": {
+      "large": [
+        30000,
+        25000
+      ],
+      "medium": [
+        10000,
+        8000
+      ],
+      "small": [
+        2000,
+        1500
+      ]
+    },
+    "scope": "fixed fictional annual schedules; all started units charged; no inventory valuation, salvage income, depreciation, taxes, financing or real market demand"
+  },
+  "physical_validation": false,
+  "rows": [
+    {
+      "accepted": 1000,
+      "annual_cost_eur": "44000",
+      "capacity": 4000,
+      "cost_per_accepted_eur": "44",
+      "cost_per_sold_eur": "44",
+      "demand": 1500,
+      "line": "workshop",
+      "manufacturing": {
+        "accepted_fraction": "1/2",
+        "counts": {
+          "accepted": 1000,
+          "indeterminate": 500,
+          "rejected": 500
+        },
+        "good_kg": 4000,
+        "input_kg": 10000,
+        "mass_yield": "2/5",
+        "process": "workshop",
+        "quarantine_kg": 2000,
+        "recovery_candidate_kg": "2500",
+        "residue_kg": "1500",
+        "starts": 2000
+      },
+      "operating_surplus_eur": "-20000",
+      "planned_starts": 2000,
+      "sales_eur": "24000",
+      "schedule": "small",
+      "sold": 1000,
+      "starts": 2000,
+      "unserved_demand": 500,
+      "unsold": 0,
+      "utilization": "1/2"
+    },
+    {
+      "accepted": 2000,
+      "annual_cost_eur": "76000",
+      "capacity": 4000,
+      "cost_per_accepted_eur": "38",
+      "cost_per_sold_eur": "38",
+      "demand": 8000,
+      "line": "workshop",
+      "manufacturing": {
+        "accepted_fraction": "1/2",
+        "counts": {
+          "accepted": 2000,
+          "indeterminate": 1000,
+          "rejected": 1000
+        },
+        "good_kg": 8000,
+        "input_kg": 20000,
+        "mass_yield": "2/5",
+        "process": "workshop",
+        "quarantine_kg": 4000,
+        "recovery_candidate_kg": "5000",
+        "residue_kg": "3000",
+        "starts": 4000
+      },
+      "operating_surplus_eur": "-28000",
+      "planned_starts": 10000,
+      "sales_eur": "48000",
+      "schedule": "medium",
+      "sold": 2000,
+      "starts": 4000,
+      "unserved_demand": 6000,
+      "unsold": 0,
+      "utilization": "1"
+    },
+    {
+      "accepted": 2000,
+      "annual_cost_eur": "76000",
+      "capacity": 4000,
+      "cost_per_accepted_eur": "38",
+      "cost_per_sold_eur": "38",
+      "demand": 25000,
+      "line": "workshop",
+      "manufacturing": {
+        "accepted_fraction": "1/2",
+        "counts": {
+          "accepted": 2000,
+          "indeterminate": 1000,
+          "rejected": 1000
+        },
+        "good_kg": 8000,
+        "input_kg": 20000,
+        "mass_yield": "2/5",
+        "process": "workshop",
+        "quarantine_kg": 4000,
+        "recovery_candidate_kg": "5000",
+        "residue_kg": "3000",
+        "starts": 4000
+      },
+      "operating_surplus_eur": "-28000",
+      "planned_starts": 30000,
+      "sales_eur": "48000",
+      "schedule": "large",
+      "sold": 2000,
+      "starts": 4000,
+      "unserved_demand": 23000,
+      "unsold": 0,
+      "utilization": "1"
+    },
+    {
+      "accepted": 1600,
+      "annual_cost_eur": "69000",
+      "capacity": 16000,
+      "cost_per_accepted_eur": "345/8",
+      "cost_per_sold_eur": "46",
+      "demand": 1500,
+      "line": "series",
+      "manufacturing": {
+        "accepted_fraction": "4/5",
+        "counts": {
+          "accepted": 1600,
+          "indeterminate": 400,
+          "rejected": 0
+        },
+        "good_kg": 6400,
+        "input_kg": 10000,
+        "mass_yield": "16/25",
+        "process": "series",
+        "quarantine_kg": 1600,
+        "recovery_candidate_kg": "1500",
+        "residue_kg": "500",
+        "starts": 2000
+      },
+      "operating_surplus_eur": "-33000",
+      "planned_starts": 2000,
+      "sales_eur": "36000",
+      "schedule": "small",
+      "sold": 1500,
+      "starts": 2000,
+      "unserved_demand": 0,
+      "unsold": 100,
+      "utilization": "1/8"
+    },
+    {
+      "accepted": 8000,
+      "annual_cost_eur": "165000",
+      "capacity": 16000,
+      "cost_per_accepted_eur": "165/8",
+      "cost_per_sold_eur": "165/8",
+      "demand": 8000,
+      "line": "series",
+      "manufacturing": {
+        "accepted_fraction": "4/5",
+        "counts": {
+          "accepted": 8000,
+          "indeterminate": 2000,
+          "rejected": 0
+        },
+        "good_kg": 32000,
+        "input_kg": 50000,
+        "mass_yield": "16/25",
+        "process": "series",
+        "quarantine_kg": 8000,
+        "recovery_candidate_kg": "7500",
+        "residue_kg": "2500",
+        "starts": 10000
+      },
+      "operating_surplus_eur": "27000",
+      "planned_starts": 10000,
+      "sales_eur": "192000",
+      "schedule": "medium",
+      "sold": 8000,
+      "starts": 10000,
+      "unserved_demand": 0,
+      "unsold": 0,
+      "utilization": "5/8"
+    },
+    {
+      "accepted": 12800,
+      "annual_cost_eur": "237000",
+      "capacity": 16000,
+      "cost_per_accepted_eur": "1185/64",
+      "cost_per_sold_eur": "1185/64",
+      "demand": 25000,
+      "line": "series",
+      "manufacturing": {
+        "accepted_fraction": "4/5",
+        "counts": {
+          "accepted": 12800,
+          "indeterminate": 3200,
+          "rejected": 0
+        },
+        "good_kg": 51200,
+        "input_kg": 80000,
+        "mass_yield": "16/25",
+        "process": "series",
+        "quarantine_kg": 12800,
+        "recovery_candidate_kg": "12000",
+        "residue_kg": "4000",
+        "starts": 16000
+      },
+      "operating_surplus_eur": "70200",
+      "planned_starts": 30000,
+      "sales_eur": "307200",
+      "schedule": "large",
+      "sold": 12800,
+      "starts": 16000,
+      "unserved_demand": 12200,
+      "unsold": 0,
+      "utilization": "1"
+    },
+    {
+      "accepted": 1700,
+      "annual_cost_eur": "150000",
+      "capacity": 40000,
+      "cost_per_accepted_eur": "1500/17",
+      "cost_per_sold_eur": "100",
+      "demand": 1500,
+      "line": "volume",
+      "manufacturing": {
+        "accepted_fraction": "17/20",
+        "counts": {
+          "accepted": 1700,
+          "indeterminate": 300,
+          "rejected": 0
+        },
+        "good_kg": 6800,
+        "input_kg": 10000,
+        "mass_yield": "17/25",
+        "process": "volume",
+        "quarantine_kg": 1200,
+        "recovery_candidate_kg": "1500",
+        "residue_kg": "500",
+        "starts": 2000
+      },
+      "operating_surplus_eur": "-114000",
+      "planned_starts": 2000,
+      "sales_eur": "36000",
+      "schedule": "small",
+      "sold": 1500,
+      "starts": 2000,
+      "unserved_demand": 0,
+      "unsold": 200,
+      "utilization": "1/20"
+    },
+    {
+      "accepted": 8500,
+      "annual_cost_eur": "230000",
+      "capacity": 40000,
+      "cost_per_accepted_eur": "460/17",
+      "cost_per_sold_eur": "115/4",
+      "demand": 8000,
+      "line": "volume",
+      "manufacturing": {
+        "accepted_fraction": "17/20",
+        "counts": {
+          "accepted": 8500,
+          "indeterminate": 1500,
+          "rejected": 0
+        },
+        "good_kg": 34000,
+        "input_kg": 50000,
+        "mass_yield": "17/25",
+        "process": "volume",
+        "quarantine_kg": 6000,
+        "recovery_candidate_kg": "7500",
+        "residue_kg": "2500",
+        "starts": 10000
+      },
+      "operating_surplus_eur": "-38000",
+      "planned_starts": 10000,
+      "sales_eur": "192000",
+      "schedule": "medium",
+      "sold": 8000,
+      "starts": 10000,
+      "unserved_demand": 0,
+      "unsold": 500,
+      "utilization": "1/4"
+    },
+    {
+      "accepted": 25500,
+      "annual_cost_eur": "430000",
+      "capacity": 40000,
+      "cost_per_accepted_eur": "860/51",
+      "cost_per_sold_eur": "86/5",
+      "demand": 25000,
+      "line": "volume",
+      "manufacturing": {
+        "accepted_fraction": "17/20",
+        "counts": {
+          "accepted": 25500,
+          "indeterminate": 4500,
+          "rejected": 0
+        },
+        "good_kg": 102000,
+        "input_kg": 150000,
+        "mass_yield": "17/25",
+        "process": "volume",
+        "quarantine_kg": 18000,
+        "recovery_candidate_kg": "22500",
+        "residue_kg": "7500",
+        "starts": 30000
+      },
+      "operating_surplus_eur": "170000",
+      "planned_starts": 30000,
+      "sales_eur": "600000",
+      "schedule": "large",
+      "sold": 25000,
+      "starts": 30000,
+      "unserved_demand": 0,
+      "unsold": 500,
+      "utilization": "3/4"
+    }
+  ],
+  "schema": "scalabilitas159.v1"
+}

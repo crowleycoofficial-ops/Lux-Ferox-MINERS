@@ -1,0 +1,5 @@
+# CIRCULARITAS — lot 162 / v17.2
+
+TERRIL distingue les candidats à la récupération, les stocks secondaires et les résidus. Trois modes fixes : stockage, récupération hypothétiquement qualifiée, qualification échouée. Le mode qualifié suppose la transformation de 50 kg maximum de candidats antérieurs chaque semaine avec rendement massique 80 % et électricité 0,5 kWh/kg traité. Les pièces indéterminées restent en quarantaine. Le stock secondaire est consommé avant le stock vierge dans le banc ; aucune qualification physique ni formulation de matériau n'est démontrée.
+
+Les livraisons restent identiques entre modes : une baisse de consommation de matière vierge ne représente donc pas une économie d'achat. Le banc ne mesure ni propriétés thermiques après recyclage, ni ACV, ni coût complet de requalification. Le mode échoué est matériellement identique au stockage. Rejeu NIDUS : `python -m circularitas.campaign`. La chaîne récente est rejouée, pas l'intégralité historique des expériences. Manifeste SHA-256 non signé.

@@ -1,0 +1,1 @@
+"""Fixed synthetic scientific benchmark."""

@@ -1,0 +1,134 @@
+{
+  "receipt": {
+    "head": "eb6ba4e30a0428cf7f34d475d799b9de5832b7e894218ab095d3c9d5c64c9cb1",
+    "report": "c815b6ef8d42031bc89eaf1a98f6c9cf3bf64f4d6cda35965947113ab14aedf5",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "eb6ba4e30a0428cf7f34d475d799b9de5832b7e894218ab095d3c9d5c64c9cb1",
+    "report": "c815b6ef8d42031bc89eaf1a98f6c9cf3bf64f4d6cda35965947113ab14aedf5",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "claims": [
+      {
+        "id": "PS57-01",
+        "scope": "equal match rates in the toy distributions",
+        "status": "SUPPORTED"
+      },
+      {
+        "id": "PS57-02",
+        "scope": "the two equal-rate models have identical full joint distributions",
+        "status": "CONTRADICTED"
+      },
+      {
+        "id": "PS57-03",
+        "scope": "historical cultural transmission or neural origin from geometric resemblance alone",
+        "status": "NOT_ESTABLISHED"
+      }
+    ],
+    "cognition_sha256": "4938bdae19a150d7df22cc2f6374b781ac3ae6178a09b8a8204c0b683a1034e4",
+    "historical_campaign_sha256": "4fa9383460271d51e6e9c415f81b53226d8f427aad411529f469234a11f29843",
+    "historical_validation": false,
+    "observations": {
+      "negative_control_unclassified": true,
+      "real_images_analyzed": 0,
+      "synthetic_correct": 12,
+      "synthetic_total": 12
+    },
+    "physical_validation": false,
+    "residues": [
+      {
+        "kind": "NO_REAL_IMAGE_BYTES",
+        "scope": "public sources indexed; binary download unavailable in build environment"
+      },
+      {
+        "kind": "SEGMENTATION_FALSE_POSITIVES",
+        "scope": "synthetic RGB background noise produces candidate pixels; classification accuracy does not imply perfect segmentation"
+      },
+      {
+        "kind": "COLOR_NOT_PIGMENT_IDENTITY",
+        "scope": "RGB segmentation is not chemical or archaeological authentication"
+      },
+      {
+        "kind": "MATCH_EVENT_NONIDENTIFIABLE",
+        "scope": "shared preferences and copying can have equal aggregate match rates"
+      },
+      {
+        "kind": "NO_NEURAL_DATA",
+        "scope": "shared bias is an illustrative mathematical assumption, not measured neural mechanism"
+      }
+    ],
+    "schema": "palaeosynthesis.report.v1",
+    "vision_sha256": "41247f511b2983619f3b7c617a15faea354eee9bcd8abdc8ef488d18e5bf19b0"
+  },
+  "integrity": {
+    "objects": 8,
+    "states": 2,
+    "branches": {
+      "main": "eb6ba4e30a0428cf7f34d475d799b9de5832b7e894218ab095d3c9d5c64c9cb1"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 1,
+    "campaign57_replay": "PASS"
+  }
+}

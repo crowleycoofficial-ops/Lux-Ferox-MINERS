@@ -1,0 +1,157 @@
+{
+  "date_semantics": "fictional years before present, not measured",
+  "historical_link": "NOT_ESTABLISHED",
+  "missing_pixel_semantics": "UNKNOWN_NOT_ABSENT",
+  "observations": [
+    {
+      "age_bp": [
+        20000,
+        21000
+      ],
+      "candidates": [
+        "grid",
+        "horizontal"
+      ],
+      "id": "A",
+      "observation_sha256": "8b1079a16fdfb1d1c8bca8cbcf7724e42f08d2b8134b68528b91f7e74238dd7a",
+      "pixels": [
+        [
+          1,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0,
+          0,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          1,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          0,
+          0,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "age_bp": [
+        18000,
+        19000
+      ],
+      "candidates": [
+        "grid",
+        "horizontal"
+      ],
+      "id": "B",
+      "observation_sha256": "8b1079a16fdfb1d1c8bca8cbcf7724e42f08d2b8134b68528b91f7e74238dd7a",
+      "pixels": [
+        [
+          1,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          0,
+          0,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          1,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          0,
+          0,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  ],
+  "residues": [
+    {
+      "candidates": [
+        "grid",
+        "horizontal"
+      ],
+      "fragment": "A",
+      "kind": "MASKED_PATTERN_AMBIGUITY"
+    },
+    {
+      "candidates": [
+        "grid",
+        "horizontal"
+      ],
+      "fragment": "B",
+      "kind": "MASKED_PATTERN_AMBIGUITY"
+    }
+  ],
+  "schema": "palaeologia.report.v1",
+  "synthetic": true,
+  "template_names": [
+    "checker",
+    "grid",
+    "horizontal",
+    "vertical"
+  ]
+}

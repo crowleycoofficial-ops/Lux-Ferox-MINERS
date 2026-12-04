@@ -1,0 +1,3246 @@
+{
+  "scope": "aggregate identities separate from sequential accounting; same input assumptions, not independent physical data",
+  "checks": [
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "250",
+      "actual": "250",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "600",
+      "actual": "600",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "200",
+      "actual": "200",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "640",
+      "actual": "640",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1680",
+      "actual": "1680",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "3904",
+      "actual": "3904",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "530",
+      "actual": "530",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "280",
+      "actual": "280",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "250",
+      "actual": "250",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "270",
+      "actual": "270",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "640",
+      "actual": "640",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "1855",
+      "actual": "1855",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "3869",
+      "actual": "3869",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "250",
+      "actual": "250",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "600",
+      "actual": "600",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "200",
+      "actual": "200",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "640",
+      "actual": "640",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1680",
+      "actual": "1680",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "3904",
+      "actual": "3904",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "1250",
+      "actual": "1250",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "450",
+      "actual": "450",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "480",
+      "actual": "480",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "160",
+      "actual": "160",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1280",
+      "actual": "1280",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "544",
+      "actual": "544",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "1490",
+      "actual": "1490",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "240",
+      "actual": "240",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "210",
+      "actual": "210",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "480",
+      "actual": "480",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "160",
+      "actual": "160",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "1430",
+      "actual": "1430",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "514",
+      "actual": "514",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "1250",
+      "actual": "1250",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "450",
+      "actual": "450",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "480",
+      "actual": "480",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "160",
+      "actual": "160",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1280",
+      "actual": "1280",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "544",
+      "actual": "544",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "450",
+      "actual": "450",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "570",
+      "actual": "570",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "190",
+      "actual": "190",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "608",
+      "actual": "608",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "32",
+      "actual": "32",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1600",
+      "actual": "1600",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "3072",
+      "actual": "3072",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "730",
+      "actual": "730",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "280",
+      "actual": "280",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "220",
+      "actual": "220",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "260",
+      "actual": "260",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "608",
+      "actual": "608",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "32",
+      "actual": "32",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "1775",
+      "actual": "1775",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "3037",
+      "actual": "3037",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "450",
+      "actual": "450",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "570",
+      "actual": "570",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "190",
+      "actual": "190",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "608",
+      "actual": "608",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "32",
+      "actual": "32",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1600",
+      "actual": "1600",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "3072",
+      "actual": "3072",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "1450",
+      "actual": "1450",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "420",
+      "actual": "420",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "140",
+      "actual": "140",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "448",
+      "actual": "448",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "192",
+      "actual": "192",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1200",
+      "actual": "1200",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "-288",
+      "actual": "-288",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "1678",
+      "actual": "1678",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "228",
+      "actual": "228",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "135",
+      "actual": "135",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "197",
+      "actual": "197",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "448",
+      "actual": "448",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "192",
+      "actual": "192",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "2685/2",
+      "actual": "2685/2",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "-633/2",
+      "actual": "-633/2",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "1450",
+      "actual": "1450",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "420",
+      "actual": "420",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "140",
+      "actual": "140",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "448",
+      "actual": "448",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "192",
+      "actual": "192",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1200",
+      "actual": "1200",
+      "pass_": true
+    },
+    {
+      "supply": "normal",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "-288",
+      "actual": "-288",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "50",
+      "actual": "50",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "540",
+      "actual": "540",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "180",
+      "actual": "180",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "576",
+      "actual": "576",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "64",
+      "actual": "64",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1520",
+      "actual": "1520",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "3600",
+      "actual": "3600",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "230",
+      "actual": "230",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "280",
+      "actual": "280",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "205",
+      "actual": "205",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "255",
+      "actual": "255",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "592",
+      "actual": "592",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "48",
+      "actual": "48",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "1735",
+      "actual": "1735",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "3881",
+      "actual": "3881",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "50",
+      "actual": "50",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "540",
+      "actual": "540",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "180",
+      "actual": "180",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "576",
+      "actual": "576",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "64",
+      "actual": "64",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1520",
+      "actual": "1520",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "3600",
+      "actual": "3600",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "750",
+      "actual": "750",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "435",
+      "actual": "435",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "145",
+      "actual": "145",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "464",
+      "actual": "464",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "176",
+      "actual": "176",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1240",
+      "actual": "1240",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "1188",
+      "actual": "1188",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "978",
+      "actual": "978",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "228",
+      "actual": "228",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "202",
+      "actual": "202",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "464",
+      "actual": "464",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "176",
+      "actual": "176",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "2765/2",
+      "actual": "2765/2",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "2319/2",
+      "actual": "2319/2",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "750",
+      "actual": "750",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "435",
+      "actual": "435",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "145",
+      "actual": "145",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "464",
+      "actual": "464",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "176",
+      "actual": "176",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1240",
+      "actual": "1240",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "1188",
+      "actual": "1188",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "525",
+      "actual": "525",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "175",
+      "actual": "175",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "560",
+      "actual": "560",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "80",
+      "actual": "80",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1480",
+      "actual": "1480",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "3084",
+      "actual": "3084",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "330",
+      "actual": "330",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "280",
+      "actual": "280",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "190",
+      "actual": "190",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "250",
+      "actual": "250",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "576",
+      "actual": "576",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "64",
+      "actual": "64",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "1695",
+      "actual": "1695",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "3365",
+      "actual": "3365",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "525",
+      "actual": "525",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "175",
+      "actual": "175",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "560",
+      "actual": "560",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "80",
+      "actual": "80",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1480",
+      "actual": "1480",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "3084",
+      "actual": "3084",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "850",
+      "actual": "850",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "420",
+      "actual": "420",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "140",
+      "actual": "140",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "448",
+      "actual": "448",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "192",
+      "actual": "192",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1200",
+      "actual": "1200",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "672",
+      "actual": "672",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "1078",
+      "actual": "1078",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "228",
+      "actual": "228",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "135",
+      "actual": "135",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "197",
+      "actual": "197",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "448",
+      "actual": "448",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "192",
+      "actual": "192",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "2685/2",
+      "actual": "2685/2",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "1287/2",
+      "actual": "1287/2",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "850",
+      "actual": "850",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "420",
+      "actual": "420",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "140",
+      "actual": "140",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "448",
+      "actual": "448",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "192",
+      "actual": "192",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1200",
+      "actual": "1200",
+      "pass_": true
+    },
+    {
+      "supply": "primary_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "672",
+      "actual": "672",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "50",
+      "actual": "50",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "480",
+      "actual": "480",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "160",
+      "actual": "160",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "512",
+      "actual": "512",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "128",
+      "actual": "128",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1360",
+      "actual": "1360",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "3056",
+      "actual": "3056",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "206",
+      "actual": "206",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "256",
+      "actual": "256",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "175",
+      "actual": "175",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "229",
+      "actual": "229",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "528",
+      "actual": "528",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "112",
+      "actual": "112",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "1560",
+      "actual": "1560",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "3340",
+      "actual": "3340",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "50",
+      "actual": "50",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "480",
+      "actual": "480",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "160",
+      "actual": "160",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "512",
+      "actual": "512",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "128",
+      "actual": "128",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1360",
+      "actual": "1360",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "nominal",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "3056",
+      "actual": "3056",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "550",
+      "actual": "550",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "405",
+      "actual": "405",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "135",
+      "actual": "135",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "432",
+      "actual": "432",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "208",
+      "actual": "208",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1160",
+      "actual": "1160",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "1276",
+      "actual": "1276",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "754",
+      "actual": "754",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "204",
+      "actual": "204",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "186",
+      "actual": "186",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "432",
+      "actual": "432",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "208",
+      "actual": "208",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "2575/2",
+      "actual": "2575/2",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "2501/2",
+      "actual": "2501/2",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "550",
+      "actual": "550",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "405",
+      "actual": "405",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "135",
+      "actual": "135",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "432",
+      "actual": "432",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "208",
+      "actual": "208",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1160",
+      "actual": "1160",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "reactive",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "1276",
+      "actual": "1276",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "465",
+      "actual": "465",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "155",
+      "actual": "155",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "496",
+      "actual": "496",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "144",
+      "actual": "144",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1320",
+      "actual": "1320",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "2540",
+      "actual": "2540",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "306",
+      "actual": "306",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "256",
+      "actual": "256",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "160",
+      "actual": "160",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "224",
+      "actual": "224",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "512",
+      "actual": "512",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "128",
+      "actual": "128",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "1520",
+      "actual": "1520",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "2824",
+      "actual": "2824",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "150",
+      "actual": "150",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "465",
+      "actual": "465",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "155",
+      "actual": "155",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "496",
+      "actual": "496",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "144",
+      "actual": "144",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1320",
+      "actual": "1320",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "2540",
+      "actual": "2540",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "virgin_stock",
+      "expected": "650",
+      "actual": "650",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "candidate_stock",
+      "expected": "390",
+      "actual": "390",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "residue",
+      "expected": "130",
+      "actual": "130",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "quarantine",
+      "expected": "416",
+      "actual": "416",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "demand",
+      "expected": "224",
+      "actual": "224",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "electricity",
+      "expected": "1120",
+      "actual": "1120",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "storage",
+      "check": "cash",
+      "expected": "760",
+      "actual": "760",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "virgin_stock",
+      "expected": "854",
+      "actual": "854",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "secondary_produced",
+      "expected": "204",
+      "actual": "204",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "candidate_stock",
+      "expected": "135",
+      "actual": "135",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "residue",
+      "expected": "181",
+      "actual": "181",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "quarantine",
+      "expected": "416",
+      "actual": "416",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "demand",
+      "expected": "224",
+      "actual": "224",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "electricity",
+      "expected": "2495/2",
+      "actual": "2495/2",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "qualified_hypothesis",
+      "check": "cash",
+      "expected": "1469/2",
+      "actual": "1469/2",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "virgin_stock",
+      "expected": "650",
+      "actual": "650",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "secondary_stock",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "secondary_produced",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "candidate_stock",
+      "expected": "390",
+      "actual": "390",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "residue",
+      "expected": "130",
+      "actual": "130",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "quarantine",
+      "expected": "416",
+      "actual": "416",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "finished_units",
+      "expected": "0",
+      "actual": "0",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "demand",
+      "expected": "224",
+      "actual": "224",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "electricity",
+      "expected": "1120",
+      "actual": "1120",
+      "pass_": true
+    },
+    {
+      "supply": "shared_outage",
+      "calendar": "planned_residual_fault",
+      "recovery": "failed_qualification",
+      "check": "cash",
+      "expected": "760",
+      "actual": "760",
+      "pass_": true
+    }
+  ],
+  "passed": 360
+}

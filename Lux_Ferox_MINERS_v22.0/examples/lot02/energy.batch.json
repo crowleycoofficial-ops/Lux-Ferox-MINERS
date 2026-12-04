@@ -1,0 +1,38 @@
+{
+  "schema_version": "miner.batch.v1",
+  "miner": "energy-miner",
+  "query": "TEST SYNTHÉTIQUE ENERGY",
+  "records": [
+    {
+      "source": {
+        "locator": "urn:example:synthetic:lot02:energy",
+        "title": "Fixture synthétique, aucune source réelle",
+        "accessed_at": "2026-12-02T12:00:00Z",
+        "pointer": "section fictive 1",
+        "license": "not-applicable"
+      },
+      "claim": "Rendement fictif d’un échangeur thermique sous conditions nominales.",
+      "evidence_status": "unverified",
+      "route": "residue",
+      "route_reason": "Fixture de test, aucune valeur scientifique.",
+      "functions": [
+        "test de routage"
+      ],
+      "constraints": [
+        "données synthétiques"
+      ],
+      "next_checks": [
+        "ne pas exploiter comme connaissance réelle"
+      ],
+      "measurements": [
+        {
+          "quantity": "valeur fictive",
+          "value": 1,
+          "unit": "1",
+          "conditions": "fixture de test, aucune mesure réelle"
+        }
+      ]
+    }
+  ],
+  "issues": []
+}

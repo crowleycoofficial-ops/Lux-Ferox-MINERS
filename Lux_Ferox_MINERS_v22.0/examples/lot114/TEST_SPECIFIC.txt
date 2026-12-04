@@ -1,0 +1,23 @@
+test_canonical (test_ignis114_campaign.TestIgnis114.test_canonical) ... ok
+test_counts (test_ignis114_campaign.TestIgnis114.test_counts) ... ok
+test_demo (test_ignis114_campaign.TestIgnis114.test_demo) ... ok
+test_diversity (test_ignis114_campaign.TestIgnis114.test_diversity) ... ok
+test_equal_budget (test_ignis114_campaign.TestIgnis114.test_equal_budget) ... ok
+test_equitable (test_ignis114_campaign.TestIgnis114.test_equitable) ... ok
+test_exhaustive_four (test_ignis114_campaign.TestIgnis114.test_exhaustive_four) ... ok
+test_fixed_corpus (test_ignis114_campaign.TestIgnis114.test_fixed_corpus) ... ok
+test_invalid_profile (test_ignis114_campaign.TestIgnis114.test_invalid_profile) ... ok
+test_json_roundtrip (test_ignis114_campaign.TestIgnis114.test_json_roundtrip) ... ok
+test_mad (test_ignis114_campaign.TestIgnis114.test_mad) ... ok
+test_order_permutation (test_ignis114_campaign.TestIgnis114.test_order_permutation) ... ok
+test_panels (test_ignis114_campaign.TestIgnis114.test_panels) ... ok
+test_refutations (test_ignis114_campaign.TestIgnis114.test_refutations) ... ok
+test_relabel (test_ignis114_campaign.TestIgnis114.test_relabel) ... ok
+test_replay (test_ignis114_campaign.TestIgnis114.test_replay) ... ok
+test_residues (test_ignis114_campaign.TestIgnis114.test_residues) ... ok
+test_witness (test_ignis114_campaign.TestIgnis114.test_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 4.926s
+
+OK

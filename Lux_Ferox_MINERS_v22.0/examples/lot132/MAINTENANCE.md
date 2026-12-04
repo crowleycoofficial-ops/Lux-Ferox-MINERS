@@ -1,0 +1,2 @@
+# Lot 17 — correction documentée
+Le test historique exigeait un résidu hydrique exactement nul malgré le calcul en virgule flottante. Le lot 129 a reproduit une erreur de 6.938893903907228e-18 kg dans v13.6 et v13.9. Le critère de qualification existant dans physical_framework/models.py est water_err <= 1e-12 kg. Le test utilise désormais cette tolérance absolue, sans modifier la simulation, les autres assertions ou les conditions de qualification. Le diff est joint. Ce test contrôle un bilan reconstruit (liquide = total - vapeur), non une validation physique indépendante.

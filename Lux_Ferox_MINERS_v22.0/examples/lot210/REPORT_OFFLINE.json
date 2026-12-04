@@ -1,0 +1,42 @@
+{
+  "version": "22.0",
+  "release_status": "candidate_architecture_complete",
+  "historical_tests": 1815,
+  "new_tests": 10,
+  "total_tests": 1825,
+  "failed": 0,
+  "skipped": 0,
+  "benchmark_replays": 36,
+  "physical_validation": false,
+  "network_live_validation": false,
+  "nidus": {
+    "status": "PASS",
+    "scope": "raw SHA-256, SQLite integrity/foreign keys, state/parent linkage, 36 persisted benchmarks vs archive, residues and budget delta; full inherited semantic verification interrupted",
+    "objects": 229,
+    "states": 36,
+    "branches": {
+      "main": "dde1ad3256955c844797865c401f0b044c677d4c48c4367d8b1cb12481afba8e"
+    },
+    "head": "dde1ad3256955c844797865c401f0b044c677d4c48c4367d8b1cb12481afba8e",
+    "report": "c9e89d5288b27b3cb0690e96aa97ffc39b96399ee7f81bfc684b201ab948f9f0",
+    "prior_report": "abdd6e9358be8034453cc62d787d26239296d9392e10424fda925e4350e8ae60",
+    "benchmarks": 36,
+    "terril": 110,
+    "physical_validations": 0,
+    "full_semantic_replay": "INTERRUPTED"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "dependencies": {
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "jsonschema": "4.26.0"
+    }
+  },
+  "limitations": [
+    "No unified transactional operation across acquisition, stocks and hardware.",
+    "Full inherited NIDUS semantic verifier interrupted before final receipt; do not claim PASS.",
+    "Native per-campaign states after 177 are not all reconstructed; lot 208 stores benchmarks together.",
+    "No physical qualification, no deployment, no signature."
+  ]
+}

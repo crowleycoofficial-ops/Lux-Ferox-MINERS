@@ -1,0 +1,108 @@
+{
+  "mappings": [
+    {
+      "assumptions": [
+        "C",
+        "G",
+        "S"
+      ],
+      "canonical": [
+        {
+          "coefficient": "-1",
+          "monomial": [
+            [
+              "y",
+              1
+            ]
+          ]
+        }
+      ],
+      "domain": "thermal",
+      "normalized_initial": "1",
+      "scale": 20,
+      "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+      "time_scale_s": 1500,
+      "unit": "K"
+    },
+    {
+      "assumptions": [
+        "Cap",
+        "R",
+        "S"
+      ],
+      "canonical": [
+        {
+          "coefficient": "-1",
+          "monomial": [
+            [
+              "y",
+              1
+            ]
+          ]
+        }
+      ],
+      "domain": "rc",
+      "normalized_initial": "1",
+      "scale": 12,
+      "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+      "time_scale_s": 10,
+      "unit": "V"
+    },
+    {
+      "assumptions": [
+        "S",
+        "k"
+      ],
+      "canonical": [
+        {
+          "coefficient": "-1",
+          "monomial": [
+            [
+              "y",
+              1
+            ]
+          ]
+        }
+      ],
+      "domain": "abstract_decay",
+      "normalized_initial": "1",
+      "scale": 1,
+      "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+      "time_scale_s": 60,
+      "unit": "1"
+    }
+  ],
+  "negative_controls": [
+    {
+      "eligible": false,
+      "formal_sha256": "f9f6316bf01ced101d2634bf48062aaa8e130af3c08560c67717b6e428bfc311",
+      "formal_status": "NORMALIZED",
+      "name": "quadratic"
+    },
+    {
+      "eligible": false,
+      "formal_sha256": "e533bbe6d29c50e1bdd885e64a1f73406ca53dfad879a8de9b6b925fc0515162",
+      "formal_status": "NORMALIZED",
+      "name": "forced_thermal"
+    },
+    {
+      "eligible": false,
+      "formal_sha256": "93fe8a0e8a4ab3f3f4b10bbe02c22d8b374eac6ff014cbdde6d2439540e76690",
+      "formal_status": "REJECTED",
+      "name": "invalid_units"
+    },
+    {
+      "eligible": false,
+      "formal_sha256": "e44309a84640d076233498d9d02efaa42ad9422165c8d15ca5602cd87bef647d",
+      "formal_status": "REJECTED",
+      "name": "unknown_denominator"
+    }
+  ],
+  "residues": [
+    {
+      "kind": "NORMALIZED_EQUIVALENCE_ONLY",
+      "note": "Fixed scalar IVP under positive declared scales. Equal normalized mathematics does not imply physical identity or equal units."
+    }
+  ],
+  "schema": "isomorphia.report.v1"
+}

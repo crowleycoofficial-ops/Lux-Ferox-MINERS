@@ -1,0 +1,68 @@
+{
+  "schema": "furnace.declarations.v1",
+  "ports": [
+    {
+      "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+      "direction": "output",
+      "quantity": "power",
+      "domain": "thermal",
+      "conditions": "synthetic steady state",
+      "unit": "kW",
+      "minimum": "0.01",
+      "maximum": "0.02",
+      "pointer": "p1"
+    },
+    {
+      "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "direction": "input",
+      "quantity": "power",
+      "domain": "thermal",
+      "conditions": "synthetic steady state",
+      "unit": "W",
+      "minimum": "10",
+      "maximum": "20",
+      "pointer": "p1"
+    },
+    {
+      "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "direction": "input",
+      "quantity": "power",
+      "domain": "thermal",
+      "conditions": "synthetic steady state",
+      "unit": "W",
+      "minimum": "30",
+      "maximum": "40",
+      "pointer": "p1"
+    }
+  ],
+  "equations": [
+    {
+      "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+      "scope": "synthetic dimensionless x,y under fixture conditions",
+      "coefficients": {
+        "x": "1",
+        "y": "-2"
+      },
+      "constant": "2",
+      "pointer": "p1"
+    },
+    {
+      "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "scope": "synthetic dimensionless x,y under fixture conditions",
+      "coefficients": {
+        "x": "-2",
+        "y": "4"
+      },
+      "constant": "-4",
+      "pointer": "p1"
+    }
+  ],
+  "dependencies": [
+    {
+      "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "requires_record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+      "relation": "synthetic upstream dependency",
+      "pointer": "p1"
+    }
+  ]
+}

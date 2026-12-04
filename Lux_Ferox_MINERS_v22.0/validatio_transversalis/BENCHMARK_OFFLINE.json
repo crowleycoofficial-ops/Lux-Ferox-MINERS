@@ -1,0 +1,197 @@
+{
+  "human_validation": false,
+  "path_evaluations": 4096,
+  "regimes": {
+    "stable_high": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "stable_low": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "switch_down": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "switch_up": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "residues": [
+    "Prior sensitivity is not a diagnosis of cognitive rigidity.",
+    "Erasing intervention labels can remove all information; no statistical recovery is assumed.",
+    "Synthetic asymmetry and reset are not empirically calibrated human learning rules; reset uses an announced boundary.",
+    "A reporting threshold alters decisions, not evidence; institutional motives cannot be inferred."
+  ],
+  "rows": {
+    "stable_high": {
+      "ASYMETRIE": {
+        "final_accept_high": "44469/65536",
+        "final_state_brier": "306558234162245566766104249522589120678089899279274961823/1323572181964066013035541573485137108916271459705733760000",
+        "path_count": 256,
+        "predictive_brier": "1398812660149219976736588509158521499621270462901398860660284600805867241/5598717663391138426325967852151666513147659096143471667067678802001920000",
+        "state_accuracy": "332553/524288",
+        "state_accuracy_threshold_3_4": "235341/524288"
+      },
+      "BAYES": {
+        "final_accept_high": "58077/65536",
+        "final_state_brier": "1829385/39280132",
+        "path_count": 256,
+        "predictive_brier": "313665611843/1431699490816",
+        "state_accuracy": "421869/524288",
+        "state_accuracy_threshold_3_4": "316449/524288"
+      },
+      "PRIOR_FORT": {
+        "final_accept_high": "44469/65536",
+        "final_state_brier": "51067362852155808696249/336252636576045536822500",
+        "path_count": 256,
+        "predictive_brier": "136020551476459379947696527071853/463825916557978098041942502553600",
+        "state_accuracy": "218889/524288",
+        "state_accuracy_threshold_3_4": "144909/524288"
+      },
+      "RESET": {
+        "final_accept_high": "189/256",
+        "final_state_brier": "81/820",
+        "path_count": 256,
+        "predictive_brier": "4153/17920",
+        "state_accuracy": "741/1024",
+        "state_accuracy_threshold_3_4": "441/1024"
+      }
+    },
+    "stable_low": {
+      "ASYMETRIE": {
+        "final_accept_high": "277/65536",
+        "final_state_brier": "6548981545104816213572493684246892894200730998549974463/1323572181964066013035541573485137108916271459705733760000",
+        "path_count": 256,
+        "predictive_brier": "1153733865591421423324317900146262068008361449249493358151688785214541613/5598717663391138426325967852151666513147659096143471667067678802001920000",
+        "state_accuracy": "497007/524288",
+        "state_accuracy_threshold_3_4": "517219/524288"
+      },
+      "BAYES": {
+        "final_accept_high": "1789/65536",
+        "final_state_brier": "1829385/39280132",
+        "path_count": 256,
+        "predictive_brier": "313665611843/1431699490816",
+        "state_accuracy": "474579/524288",
+        "state_accuracy_threshold_3_4": "509719/524288"
+      },
+      "PRIOR_FORT": {
+        "final_accept_high": "277/65536",
+        "final_state_brier": "3413516196544460938089/336252636576045536822500",
+        "path_count": 256,
+        "predictive_brier": "12674821394921447728276062773019/66260845222568299720277500364800",
+        "state_accuracy": "520559/524288",
+        "state_accuracy_threshold_3_4": "523299/524288"
+      },
+      "RESET": {
+        "final_accept_high": "13/256",
+        "final_state_brier": "81/820",
+        "path_count": 256,
+        "predictive_brier": "4153/17920",
+        "state_accuracy": "891/1024",
+        "state_accuracy_threshold_3_4": "991/1024"
+      }
+    },
+    "switch_down": {
+      "ASYMETRIE": {
+        "final_accept_high": "6885/65536",
+        "final_state_brier": "136207603413846248929556959239484129615835648945462330401/1323572181964066013035541573485137108916271459705733760000",
+        "path_count": 256,
+        "predictive_brier": "11007289306371227353197866090756456507633738239894634206559531512247681/42095621529256679897187728211666665512388414256717832083215630090240000",
+        "state_accuracy": "362335/524288",
+        "state_accuracy_threshold_3_4": "298387/524288"
+      },
+      "BAYES": {
+        "final_accept_high": "22125/65536",
+        "final_state_brier": "722848016531741/1928660962421780",
+        "path_count": 256,
+        "predictive_brier": "1407474928005432194647/5004305253913070479360",
+        "state_accuracy": "305251/524288",
+        "state_accuracy_threshold_3_4": "275047/524288"
+      },
+      "PRIOR_FORT": {
+        "final_accept_high": "6885/65536",
+        "final_state_brier": "50262291855898853838169/336252636576045536822500",
+        "path_count": 256,
+        "predictive_brier": "39290204949799297581052752596664619/133118038052139714138037498232883200",
+        "state_accuracy": "248671/524288",
+        "state_accuracy_threshold_3_4": "256339/524288"
+      },
+      "RESET": {
+        "final_accept_high": "13/256",
+        "final_state_brier": "81/820",
+        "path_count": 256,
+        "predictive_brier": "4153/17920",
+        "state_accuracy": "51/64",
+        "state_accuracy_threshold_3_4": "179/256"
+      }
+    },
+    "switch_up": {
+      "ASYMETRIE": {
+        "final_accept_high": "6885/65536",
+        "final_state_brier": "1040314294762844779607076698969211887370003472023197292801/1323572181964066013035541573485137108916271459705733760000",
+        "path_count": 256,
+        "predictive_brier": "1744804367088108338718753692102170972945243266250640751312549670240763521/5598717663391138426325967852151666513147659096143471667067678802001920000",
+        "state_accuracy": "257401/524288",
+        "state_accuracy_threshold_3_4": "269693/524288"
+      },
+      "BAYES": {
+        "final_accept_high": "22125/65536",
+        "final_state_brier": "722848016531741/1928660962421780",
+        "path_count": 256,
+        "predictive_brier": "1407474928005432194647/5004305253913070479360",
+        "state_accuracy": "301437/524288",
+        "state_accuracy_threshold_3_4": "297969/524288"
+      },
+      "PRIOR_FORT": {
+        "final_accept_high": "6885/65536",
+        "final_state_brier": "219848027248066800905769/336252636576045536822500",
+        "path_count": 256,
+        "predictive_brier": "38943407309162538766003385698635099/133118038052139714138037498232883200",
+        "state_accuracy": "280953/524288",
+        "state_accuracy_threshold_3_4": "272445/524288"
+      },
+      "RESET": {
+        "final_accept_high": "189/256",
+        "final_state_brier": "81/820",
+        "path_count": 256,
+        "predictive_brier": "4153/17920",
+        "state_accuracy": "51/64",
+        "state_accuracy_threshold_3_4": "179/256"
+      }
+    }
+  },
+  "rules": [
+    "BAYES",
+    "PRIOR_FORT",
+    "ASYMETRIE",
+    "RESET"
+  ],
+  "schema": "validatio138.v1"
+}

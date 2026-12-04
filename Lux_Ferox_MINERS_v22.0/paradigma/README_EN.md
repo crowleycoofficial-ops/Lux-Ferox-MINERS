@@ -1,0 +1,3 @@
+# PARADIGMA — lot 124 (v13.4)
+Offline comparison of three signatures on 108 historical and 103 perturbation-derived graphs. `global` uses n, edge count, sorted degrees and connectivity; `cross_total` uses n and cross-edge count; `cross_profile` uses n and both sorted block cross-degree distributions, ignoring block order. Mixed signatures contain opposite outcomes. Minimum errors sum minority counts per signature retrospectively over the full corpus. Historical lookup predicts only for known unanimous signatures, otherwise abstains. The extension is not independent of the historical corpus. No generality beyond this benchmark is claimed.
+From the root: `python -m discontinuitas.campaign`.

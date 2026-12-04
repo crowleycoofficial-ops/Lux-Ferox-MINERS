@@ -1,0 +1,1490 @@
+{
+  "schema": "certitudo.fixed.v1",
+  "cases": [
+    {
+      "geometry": "path",
+      "profile": "gradient",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "214249/4194304",
+      "error_K": 0.051080942153930664,
+      "bound_squared": {
+        "telescopic": "9/256",
+        "spectral_centered": "975375/16384",
+        "spectral_curvature": "9/64"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "247469/16777216",
+      "error_K": 0.014750301837921143,
+      "bound_squared": {
+        "telescopic": "1/256",
+        "spectral_centered": "108469198347898883625375/1208925819614629174706176",
+        "spectral_curvature": "1/64"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": false,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path",
+      "profile": "uniform",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path",
+      "profile": "alternating",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "4221071/1048576",
+      "error_K": 4.025527000427246,
+      "bound_squared": {
+        "telescopic": "144",
+        "spectral_centered": "36125/256",
+        "spectral_curvature": "981"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "68105/1048576",
+      "error_K": 0.06494998931884766,
+      "bound_squared": {
+        "telescopic": "16",
+        "spectral_centered": "36156399449299627875125/170005193383307227693056",
+        "spectral_curvature": "109"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "gradient",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "4280949/4194304",
+      "error_K": 1.0206577777862549,
+      "bound_squared": {
+        "telescopic": "6561/256",
+        "spectral_centered": "975375/16384",
+        "spectral_curvature": "3645/64"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "1212219/16777216",
+      "error_K": 0.07225388288497925,
+      "bound_squared": {
+        "telescopic": "729/256",
+        "spectral_centered": "108469198347898883625375/1208925819614629174706176",
+        "spectral_curvature": "405/64"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "uniform",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "alternating",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "4221071/1048576",
+      "error_K": 4.025527000427246,
+      "bound_squared": {
+        "telescopic": "144",
+        "spectral_centered": "36125/256",
+        "spectral_curvature": "981"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "68105/1048576",
+      "error_K": 0.06494998931884766,
+      "bound_squared": {
+        "telescopic": "16",
+        "spectral_centered": "36156399449299627875125/170005193383307227693056",
+        "spectral_curvature": "109"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "ring",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 4,
+      "error_exact": "456385/4194304",
+      "error_K": 0.1088106632232666,
+      "bound_squared": {
+        "telescopic": "1/16",
+        "spectral_centered": "60",
+        "spectral_curvature": "15/64"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "grid",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 4,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 4,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 4,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 4,
+      "error_exact": "269081/524288",
+      "error_K": 0.5132312774658203,
+      "bound_squared": {
+        "telescopic": "196",
+        "spectral_centered": "1280/9",
+        "spectral_curvature": "585"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "grid",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 4,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "gradient",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "1570497/16777216",
+      "error_K": 0.09360891580581665,
+      "bound_squared": {
+        "telescopic": "9/256",
+        "spectral_centered": "65025/32768",
+        "spectral_curvature": "9/128"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "456385/16777216",
+      "error_K": 0.02720266580581665,
+      "bound_squared": {
+        "telescopic": "1/256",
+        "spectral_centered": "7231279889859925575025/2417851639229258349412352",
+        "spectral_curvature": "1/128"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "uniform",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "alternating",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "1267893/1048576",
+      "error_K": 1.2091569900512695,
+      "bound_squared": {
+        "telescopic": "81",
+        "spectral_centered": "21675/512",
+        "spectral_curvature": "243/2"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "108363/1048576",
+      "error_K": 0.10334300994873047,
+      "bound_squared": {
+        "telescopic": "9",
+        "spectral_centered": "7231279889859925575025/113336795588871485128704",
+        "spectral_curvature": "27/2"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 3,
+      "error_exact": "280589/2097152",
+      "error_K": 0.13379526138305664,
+      "bound_squared": {
+        "telescopic": "49/100",
+        "spectral_centered": "23476635/134217728",
+        "spectral_curvature": "11/5"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 3,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 3,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 3,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 3,
+      "error_exact": "72245/1048576",
+      "error_K": 0.06889820098876953,
+      "bound_squared": {
+        "telescopic": "64",
+        "spectral_centered": "50307075/134217728",
+        "spectral_curvature": "209"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 3,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "gradient",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "5707929/5767168",
+      "error_K": 0.9897282340309836,
+      "bound_squared": {
+        "telescopic": "2916/121",
+        "spectral_centered": "845325/11264",
+        "spectral_curvature": "6480/121"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "404073/5767168",
+      "error_K": 0.07006437128240411,
+      "bound_squared": {
+        "telescopic": "324/121",
+        "spectral_centered": "94006638568179032475325/831136500985057557610496",
+        "spectral_curvature": "720/121"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "uniform",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "alternating",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "255/64",
+      "error_K": 3.984375,
+      "bound_squared": {
+        "telescopic": "144",
+        "spectral_centered": "195075/1024",
+        "spectral_curvature": "1728"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "1/64",
+      "error_K": 0.015625,
+      "bound_squared": {
+        "telescopic": "16",
+        "spectral_centered": "21693839669579776725075/75557863725914323419136",
+        "spectral_curvature": "192"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "gradient",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "71753/1048576",
+      "error_K": 0.06842899322509766,
+      "bound_squared": {
+        "telescopic": "9/100",
+        "spectral_centered": "91035/2048",
+        "spectral_curvature": "9/25"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "49737/2097152",
+      "error_K": 0.023716449737548828,
+      "bound_squared": {
+        "telescopic": "1/100",
+        "spectral_centered": "10123791845803895805035/151115727451828646838272",
+        "spectral_curvature": "1/25"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": false,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "uniform",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "alternating",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "4014781/1048576",
+      "error_K": 3.828793525695801,
+      "bound_squared": {
+        "telescopic": "144",
+        "spectral_centered": "195075/2048",
+        "spectral_curvature": "549"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "147675/2097152",
+      "error_K": 0.07041692733764648,
+      "bound_squared": {
+        "telescopic": "16",
+        "spectral_centered": "21693839669579776725075/151115727451828646838272",
+        "spectral_curvature": "61"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path_6",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 4,
+      "error_exact": "14049/262144",
+      "error_K": 0.053592681884765625,
+      "bound_squared": {
+        "telescopic": "1/36",
+        "spectral_centered": "4352/45",
+        "spectral_curvature": "68/225"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 4,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 4,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 4,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 4,
+      "error_exact": "12929/262144",
+      "error_K": 0.049320220947265625,
+      "bound_squared": {
+        "telescopic": "49/4",
+        "spectral_centered": "256",
+        "spectral_curvature": "116"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 4,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "gradient",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "592041/8388608",
+      "error_K": 0.07057678699493408,
+      "bound_squared": {
+        "telescopic": "9/64",
+        "spectral_centered": "325125/8192",
+        "spectral_curvature": "9/16"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "264361/8388608",
+      "error_K": 0.03151428699493408,
+      "bound_squared": {
+        "telescopic": "1/64",
+        "spectral_centered": "36156399449299627875125/604462909807314587353088",
+        "spectral_curvature": "1/16"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "uniform",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "alternating",
+      "steps": 2,
+      "degree": 2,
+      "error_exact": "941577/262144",
+      "error_K": 3.5918312072753906,
+      "bound_squared": {
+        "telescopic": "144",
+        "spectral_centered": "39015/512",
+        "spectral_curvature": "405"
+      },
+      "qualified": false,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 2,
+      "error_exact": "147123/2097152",
+      "error_K": 0.07015371322631836,
+      "bound_squared": {
+        "telescopic": "16",
+        "spectral_centered": "4338767933915955345015/37778931862957161709568",
+        "spectral_curvature": "45"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "path_5",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 2,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "gradient",
+      "steps": 4,
+      "degree": 3,
+      "error_exact": "199907/1835008",
+      "error_K": 0.10894066946847099,
+      "bound_squared": {
+        "telescopic": "81/196",
+        "spectral_centered": "7186725/33554432",
+        "spectral_curvature": "130/49"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "gradient",
+      "steps": 8,
+      "degree": 3,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "uniform",
+      "steps": 4,
+      "degree": 3,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "uniform",
+      "steps": 8,
+      "degree": 3,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "alternating",
+      "steps": 4,
+      "degree": 3,
+      "error_exact": "12929/262144",
+      "error_K": 0.049320220947265625,
+      "bound_squared": {
+        "telescopic": "49/4",
+        "spectral_centered": "16769025/33554432",
+        "spectral_curvature": "58"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": false,
+        "spectral_centered": false,
+        "spectral_curvature": false
+      }
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "alternating",
+      "steps": 8,
+      "degree": 3,
+      "error_exact": "0",
+      "error_K": 0.0,
+      "bound_squared": {
+        "telescopic": "0",
+        "spectral_centered": "0",
+        "spectral_curvature": "0"
+      },
+      "qualified": true,
+      "certified": {
+        "telescopic": true,
+        "spectral_centered": true,
+        "spectral_curvature": true
+      }
+    }
+  ],
+  "tolerance_K": 0.25,
+  "proof": "A=I-L/8, B=I-L/m, r=8/m. A^r-B=(L^2/64) sum_{j=0}^{r-2}(r-1-j)A^j. Telescoping m commuting contraction factors gives (8-m)/(16m)||L^2v||inf. On each component residual polynomial R vanishes at zero and R=z^2 Q. Bernstein bounds on [0,2d] times centered norm or curvature norm give independent squared 2-norm bounds, also bounding infinity error. All certification arithmetic is rational.",
+  "physical_validation": false
+}

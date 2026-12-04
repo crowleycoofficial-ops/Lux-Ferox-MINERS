@@ -1,0 +1,24 @@
+{
+  "snapshot": "2f4db4668300b023258664b998e480a17d68d80d3affd7803bccb762e9a9275c.json",
+  "sha256": "2f4db4668300b023258664b998e480a17d68d80d3affd7803bccb762e9a9275c",
+  "metrics": {
+    "records": 6,
+    "candidate_records": 4,
+    "exact_groups": 4,
+    "candidate_groups": 2,
+    "structurally_actionable_candidates": 4,
+    "structurally_actionable_groups": 2,
+    "records_by_status": {
+      "unverified": 5,
+      "refuted": 1
+    },
+    "batch_bytes": 4468,
+    "actionable_per_mib_batch": 938.7430617726052,
+    "normalized_measurements": 5,
+    "total_measurements": 6,
+    "pending_dispatch_tasks": 0,
+    "residue_entries": 2,
+    "isolated_entries": 1
+  },
+  "mode": "SYNTHETIC_OFFLINE"
+}

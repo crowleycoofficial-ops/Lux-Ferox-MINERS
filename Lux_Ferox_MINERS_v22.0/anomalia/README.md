@@ -1,0 +1,2 @@
+# ANOMALIA — lot 125 (v13.5)
+Pour chaque signature mixte, conserve un couple de graphes aux résultats opposés avec les défauts matriciels exacts et un témoin de non-commutation. Une telle collision interdit une classification déterministe parfaite à partir de cette seule signature. 14 collisions globales, 3 agrégées, 0 relationnelles. Les témoins peuvent se recouvrir entre représentations : ce ne sont pas 17 preuves indépendantes. Voir `BENCHMARK_OFFLINE.json`.

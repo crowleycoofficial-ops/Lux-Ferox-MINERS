@@ -1,0 +1,1944 @@
+{
+  "models": [
+    {
+      "combined": {
+        "minimum_errors": 14,
+        "mixed_cases": 50,
+        "mixed_signatures": 14,
+        "signatures": 74
+      },
+      "extension": {
+        "minimum_errors": 5,
+        "mixed_cases": 22,
+        "mixed_signatures": 5,
+        "signatures": 39
+      },
+      "heldout": {
+        "abstain": 30,
+        "correct": 69,
+        "rows": [
+          {
+            "actual": true,
+            "id": "new:6:000",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:001",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:002",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:003",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:004",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:005",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:006",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:007",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:008",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:009",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:010",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:011",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:012",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:013",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:014",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:015",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:016",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:017",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:018",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:019",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:020",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:021",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:022",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:023",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:024",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:025",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:026",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:027",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": true,
+            "id": "new:6:028",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:029",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:030",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:031",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:032",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:033",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:034",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:035",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:036",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:037",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:038",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:039",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:040",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:041",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:042",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:043",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:044",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:045",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:046",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:047",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:048",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:049",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:050",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:051",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:052",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:053",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:054",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:055",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:056",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:057",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:058",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:059",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:060",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:061",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:062",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:063",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:064",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:065",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:066",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:067",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:068",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:069",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:070",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:071",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:072",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:073",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:074",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:075",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:076",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:077",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:078",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:079",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:080",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:081",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:082",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:083",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:084",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:085",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:086",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:087",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:088",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:089",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:090",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:091",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:092",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:093",
+            "prediction": null,
+            "reason": "ambiguous"
+          },
+          {
+            "actual": false,
+            "id": "new:6:094",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:095",
+            "prediction": null,
+            "reason": "ambiguous"
+          },
+          {
+            "actual": false,
+            "id": "new:6:096",
+            "prediction": null,
+            "reason": "ambiguous"
+          },
+          {
+            "actual": false,
+            "id": "new:6:097",
+            "prediction": null,
+            "reason": "ambiguous"
+          },
+          {
+            "actual": false,
+            "id": "new:6:098",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:099",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:100",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:101",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:102",
+            "prediction": null,
+            "reason": "unseen"
+          }
+        ],
+        "wrong": 4
+      },
+      "historical": {
+        "minimum_errors": 7,
+        "mixed_cases": 15,
+        "mixed_signatures": 7,
+        "signatures": 62
+      },
+      "model": "global"
+    },
+    {
+      "combined": {
+        "minimum_errors": 8,
+        "mixed_cases": 66,
+        "mixed_signatures": 3,
+        "signatures": 15
+      },
+      "extension": {
+        "minimum_errors": 5,
+        "mixed_cases": 34,
+        "mixed_signatures": 2,
+        "signatures": 10
+      },
+      "heldout": {
+        "abstain": 0,
+        "correct": 98,
+        "rows": [
+          {
+            "actual": true,
+            "id": "new:6:000",
+            "prediction": true,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:001",
+            "prediction": true,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:002",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:003",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:004",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:005",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:006",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:007",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:008",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:009",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:010",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:011",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:012",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:013",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:014",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:015",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:016",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:017",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:018",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:019",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:020",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:021",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:022",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:023",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:024",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:025",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:026",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:027",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:028",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:029",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:030",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:031",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:032",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:033",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:034",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:035",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:036",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:037",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:038",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:039",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:040",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:041",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:042",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:043",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:044",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:045",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:046",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:047",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:048",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:049",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:050",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:051",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:052",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:053",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:054",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:055",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:056",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:057",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:058",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:059",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:060",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:061",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:062",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:063",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:064",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:065",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:066",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:067",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:068",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:069",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:070",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:071",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:072",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:073",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:074",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:075",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:076",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:077",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:078",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:079",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:080",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:081",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:082",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:083",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:084",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:085",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:086",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:087",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:088",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:089",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:090",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:091",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:092",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:093",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:094",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:095",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:096",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:097",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:098",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:099",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:100",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:101",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:102",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          }
+        ],
+        "wrong": 5
+      },
+      "historical": {
+        "minimum_errors": 3,
+        "mixed_cases": 7,
+        "mixed_signatures": 1,
+        "signatures": 15
+      },
+      "model": "cross_total"
+    },
+    {
+      "combined": {
+        "minimum_errors": 0,
+        "mixed_cases": 0,
+        "mixed_signatures": 0,
+        "signatures": 30
+      },
+      "extension": {
+        "minimum_errors": 0,
+        "mixed_cases": 0,
+        "mixed_signatures": 0,
+        "signatures": 24
+      },
+      "heldout": {
+        "abstain": 5,
+        "correct": 98,
+        "rows": [
+          {
+            "actual": true,
+            "id": "new:6:000",
+            "prediction": true,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:001",
+            "prediction": true,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:002",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:003",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:004",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:005",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:006",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:007",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:008",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:009",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:010",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:011",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:012",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:013",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:014",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:015",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:016",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:017",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:018",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:019",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:020",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:021",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:022",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:023",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:024",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:025",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:026",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:027",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:028",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:029",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:030",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:031",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:032",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:033",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:034",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:035",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:036",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:037",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:038",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:039",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:040",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:041",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:042",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:043",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:044",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:045",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:046",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:047",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:048",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:049",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:050",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:051",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:052",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:053",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": true,
+            "id": "new:6:054",
+            "prediction": null,
+            "reason": "unseen"
+          },
+          {
+            "actual": false,
+            "id": "new:6:055",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:056",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:057",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:058",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:059",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:060",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:061",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:062",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:063",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:064",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:065",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:066",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:067",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:068",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:069",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:070",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:071",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:072",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:073",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:074",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:075",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:076",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:077",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:078",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:079",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:080",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:081",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:082",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:083",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:084",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:085",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:086",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:087",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:088",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:089",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:090",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:091",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:092",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:093",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:094",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:095",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:096",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:097",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:098",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:099",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:100",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:101",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          },
+          {
+            "actual": false,
+            "id": "new:6:102",
+            "prediction": false,
+            "reason": "historical_unanimity"
+          }
+        ],
+        "wrong": 0
+      },
+      "historical": {
+        "minimum_errors": 0,
+        "mixed_cases": 0,
+        "mixed_signatures": 0,
+        "signatures": 28
+      },
+      "model": "cross_profile"
+    }
+  ],
+  "schema": "paradigma.fixed.v1",
+  "scope": "historical lookup is not a proof; signatures preserve only selected observables"
+}

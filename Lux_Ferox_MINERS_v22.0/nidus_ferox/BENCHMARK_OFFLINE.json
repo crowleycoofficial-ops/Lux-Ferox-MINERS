@@ -1,0 +1,442 @@
+{
+  "schema": "nidus.benchmark.v1",
+  "corpus": "packaged synthetic lot15 + synthetic numerical experiments",
+  "genesis": "03532c273f2c4b51f6578a4a7ba2ed26ddd67cf04e650cec985f99372954c1f3",
+  "common_state": "47d5de65c0c114ff0cc4a229eaa99ae92fa1901758455a19b87827063fbfe183",
+  "main_head": "e83b8b074504ffdc47be0b48cb9fc85de927069c01341bcd17867a800e12b894",
+  "alternate_head": "113f94d1422bcffc7731165ddbd6651b0449c70d7623baa01d76686244317649",
+  "main": {
+    "budget_spent": 14,
+    "budget_total": 100,
+    "entities": {
+      "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3": "b6992f5db20f2e010ef94e3d772118ca60ea0ed59243dc7f991220c8dd3a50d5",
+      "flow:edf64855db58c216f0579889760d51fecee375a593d68f8ec8b1321936d8c5cf": "edf64855db58c216f0579889760d51fecee375a593d68f8ec8b1321936d8c5cf"
+    },
+    "imports": [
+      "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3"
+    ],
+    "material_balances": {
+      "synthetic_material": {
+        "stock": 400,
+        "terril": 100,
+        "workshop": 500
+      }
+    },
+    "parent": "75458990f5841638542f7cc497eee032cdfb861607b43ab51cf24badbf43e11b",
+    "physical_validations": 0,
+    "results": [
+      "1c2ed1fb653769db02430569d85a8fe44a693025884760806575f829320c81ea",
+      "c90978c8ee705c25a64f550fbe82b59128638f6d36cfc17ab1dee4a329e592ac",
+      "5639cfb395a999052fb4fcdddd7aa3d6a9c66ed8e94f4cfe6da8949e40ac9326"
+    ],
+    "schema": "nidus.world.v1",
+    "terril": [
+      "e3f6cc5dfb49b6b01a56e76f7f566c59653f4b08d6f4dc180c71eb84eca8ca73",
+      "dd4a43dfe23ac1a29d57020e06bdeceb2ff1334c3bf11f99f9f12929ff8926f7",
+      "2209d28a98fc44d684dbc646d399b6977fedbd01d5d924a88af819d26992aba5",
+      "a63678cf316de0a6f45bd7fde4dd75ee1cb6e489c96fd5ee3b9bcff07cb8c8ac",
+      "7ddc3d349acd6aa3c80a689812c2b7cfad92c7885ad5b831a239e2db67ab2d32",
+      "075a9e01af7aebd39498ca1c19edf2101cba1e1a3714e7871995beeb713adc5c",
+      "addd0ea01000f8b2db60ccbec57715c0226e8e24c067a8ce23f668924ad0dc26",
+      "0d54954209ebe2fa744434d5c982b03c158c8dc7a899509ed8d88d1bff6c0f0b",
+      "0b060fe0ee45927fc2a0523ebee72f721bf45d5aa894afac21da1d24c9531292",
+      "808010deb449578b0997857a2fa1624f65fbff8291cab8c9e1c5ed0c917a5bcd",
+      "0c185b6973a39f4d9ed369f501f205f80a2ec39cd89115d2c954335770c2b556",
+      "4393c67bf8685360c61e18e10b7b058d5d1ea5ee34b9632b0e7257d38fe5ac11",
+      "0a77b7555d7da55872f31e08823e78595f157ec8c799484edcd9aefe9adbdf0a",
+      "7e875d815c24d9fe33fbed7916f449ee8d597a2dcc8774cf9a3fc6815be81a1a",
+      "d6728eb5198f0d20a89e9e2a017cebed35d3aae20c5cc25a9c60047dae3964b4",
+      "687fab977a20a4615dc8fee0f44d3430d80427be32b4b6869d747e8be76490a9",
+      "cfac8bd6f6602a6e7c2a95d6c68971a030186959e7f5f458763541465e7e191f",
+      "c26aabb0ed9ace384eb03f85b4b9879a04674f624bd7f3ddb80a24c060ee0c23",
+      "47eb4f023a6c890653083cea4b64f5bccb397aa0a1f44a6fcc9e9851e4e6a58b",
+      "ff4a1c3615d8c350d2dc02ad020fcd0ddea2f7a0a34e4fb38fb3379cecd2d2c6",
+      "197b53203f2807f29f50107405dbe2244623628f89053de82024f4ce876082e6",
+      "9f8fec86fd4acb9ee233f83a7e22ce44d63e1cf1c2a283485bfe2ea2b6000317",
+      "e11722427832c3ad9d7cbc410a94026cb15e06e0dea4019172415206fe2f3e98",
+      "34ca49097c35f59038894d334cd16280aff2c4feffb71964715f3fbed0d75526",
+      "a96a9ba11b1c7feb2b280f15b87dfeafe733402bea8679086b11806dba6ab50b",
+      "c84cc85f66d5e471561d575eb2004d5c321ffd3469fc433923961c91fb2df13a",
+      "3d78d55dfd198499b0d9e181c805e36b5e570aa74b200eb21d52d71705df5541",
+      "7bbce8fb8991bdacecb147e0bfb401175a13b142efec7b221074db9042c1abca",
+      "8651b362490370c190b81334de6762bcf751b649b4ff6f7c311e729c63316aac",
+      "d89d9e564f79aaddbc87624ae3a1d0e2e773400b75a70fc1c228c7e0971c73fb",
+      "b266f606ad9ee14d38b22f33e1c4fd7548f1cfea3a1386c26698d418dc59671b"
+    ],
+    "tick": 3
+  },
+  "alternate": {
+    "budget_spent": 12,
+    "budget_total": 100,
+    "entities": {
+      "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3": "b6992f5db20f2e010ef94e3d772118ca60ea0ed59243dc7f991220c8dd3a50d5"
+    },
+    "imports": [
+      "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3"
+    ],
+    "material_balances": {},
+    "parent": "47d5de65c0c114ff0cc4a229eaa99ae92fa1901758455a19b87827063fbfe183",
+    "physical_validations": 0,
+    "results": [
+      "867b7a7d39a8f76a783b006703164de26f1e769cfac0bcf17315675bddcaf67b",
+      "620a7a55c589a34234d6a441d26b54ba645354b7186189d952ba6c2f3cd10094"
+    ],
+    "schema": "nidus.world.v1",
+    "terril": [
+      "e3f6cc5dfb49b6b01a56e76f7f566c59653f4b08d6f4dc180c71eb84eca8ca73",
+      "dd4a43dfe23ac1a29d57020e06bdeceb2ff1334c3bf11f99f9f12929ff8926f7",
+      "2209d28a98fc44d684dbc646d399b6977fedbd01d5d924a88af819d26992aba5",
+      "a63678cf316de0a6f45bd7fde4dd75ee1cb6e489c96fd5ee3b9bcff07cb8c8ac",
+      "7ddc3d349acd6aa3c80a689812c2b7cfad92c7885ad5b831a239e2db67ab2d32",
+      "075a9e01af7aebd39498ca1c19edf2101cba1e1a3714e7871995beeb713adc5c",
+      "addd0ea01000f8b2db60ccbec57715c0226e8e24c067a8ce23f668924ad0dc26",
+      "0d54954209ebe2fa744434d5c982b03c158c8dc7a899509ed8d88d1bff6c0f0b",
+      "0b060fe0ee45927fc2a0523ebee72f721bf45d5aa894afac21da1d24c9531292",
+      "808010deb449578b0997857a2fa1624f65fbff8291cab8c9e1c5ed0c917a5bcd",
+      "0c185b6973a39f4d9ed369f501f205f80a2ec39cd89115d2c954335770c2b556",
+      "4393c67bf8685360c61e18e10b7b058d5d1ea5ee34b9632b0e7257d38fe5ac11",
+      "0a77b7555d7da55872f31e08823e78595f157ec8c799484edcd9aefe9adbdf0a",
+      "7e875d815c24d9fe33fbed7916f449ee8d597a2dcc8774cf9a3fc6815be81a1a",
+      "d6728eb5198f0d20a89e9e2a017cebed35d3aae20c5cc25a9c60047dae3964b4",
+      "687fab977a20a4615dc8fee0f44d3430d80427be32b4b6869d747e8be76490a9",
+      "cfac8bd6f6602a6e7c2a95d6c68971a030186959e7f5f458763541465e7e191f",
+      "c26aabb0ed9ace384eb03f85b4b9879a04674f624bd7f3ddb80a24c060ee0c23",
+      "47eb4f023a6c890653083cea4b64f5bccb397aa0a1f44a6fcc9e9851e4e6a58b",
+      "ff4a1c3615d8c350d2dc02ad020fcd0ddea2f7a0a34e4fb38fb3379cecd2d2c6",
+      "197b53203f2807f29f50107405dbe2244623628f89053de82024f4ce876082e6",
+      "9f8fec86fd4acb9ee233f83a7e22ce44d63e1cf1c2a283485bfe2ea2b6000317",
+      "e11722427832c3ad9d7cbc410a94026cb15e06e0dea4019172415206fe2f3e98",
+      "34ca49097c35f59038894d334cd16280aff2c4feffb71964715f3fbed0d75526",
+      "a96a9ba11b1c7feb2b280f15b87dfeafe733402bea8679086b11806dba6ab50b",
+      "c84cc85f66d5e471561d575eb2004d5c321ffd3469fc433923961c91fb2df13a",
+      "3d78d55dfd198499b0d9e181c805e36b5e570aa74b200eb21d52d71705df5541",
+      "7bbce8fb8991bdacecb147e0bfb401175a13b142efec7b221074db9042c1abca",
+      "8651b362490370c190b81334de6762bcf751b649b4ff6f7c311e729c63316aac",
+      "d89d9e564f79aaddbc87624ae3a1d0e2e773400b75a70fc1c228c7e0971c73fb",
+      "b266f606ad9ee14d38b22f33e1c4fd7548f1cfea3a1386c26698d418dc59671b"
+    ],
+    "tick": 2
+  },
+  "main_results": [
+    {
+      "data": {
+        "check_passed": true,
+        "details": {
+          "steps": 97
+        },
+        "observables": {
+          "absolute_error": 1.915134717478395e-11,
+          "final": 0.9932620529817632,
+          "reference": 0.9932620530009145,
+          "time_constant_s": 0.001
+        }
+      },
+      "environment": {
+        "numpy": "2.3.5",
+        "python": "3.13.5",
+        "scipy": "1.17.0"
+      },
+      "job": {
+        "model": "electronic.rc.v1",
+        "parameters": {
+          "C": 1e-06,
+          "R": 1000.0,
+          "V": 1.0,
+          "duration": 0.005
+        }
+      },
+      "job_id": "00e96e8c86b6c26f2e2b696386b7fb280ce479ab6376d21e70a535b6fe8db147",
+      "model_spec": {
+        "cost_units": 2,
+        "domain": "ideal linear RC, fixed positive DC source, zero initial charge",
+        "input_units": {
+          "C": "F",
+          "R": "ohm",
+          "V": "V",
+          "duration": "s"
+        },
+        "output_units": {
+          "absolute_error": "V",
+          "final": "V",
+          "reference": "V"
+        }
+      },
+      "physical_validation": false,
+      "schema": "nidus.experiment.v1",
+      "status": "MODEL_CHECK_PASSED"
+    },
+    {
+      "data": {
+        "check_passed": true,
+        "details": {
+          "balance_W_per_m": 7.638334409421077e-14,
+          "conductance_W_m2K": 1.4285714285713946,
+          "linear_residual": 2.6645352591003757e-15,
+          "mesh": [
+            32,
+            16
+          ],
+          "temperature_max_K_relative": 0.9776785714285724,
+          "temperature_min_K_relative": 0.008928571428571553
+        },
+        "observables": {
+          "absolute_error": 3.375077994860476e-14,
+          "balance": 7.638334409421077e-14,
+          "conductance": 1.4285714285713946,
+          "reference": 1.4285714285714284
+        }
+      },
+      "environment": {
+        "numpy": "2.3.5",
+        "python": "3.13.5",
+        "scipy": "1.17.0"
+      },
+      "job": {
+        "model": "thermal.panel.v1",
+        "parameters": {
+          "cells": 16,
+          "fraction": 0.5,
+          "k1": 0.1,
+          "k2": 0.25,
+          "thickness": 0.1,
+          "topology": "series",
+          "width": 1.0
+        }
+      },
+      "job_id": "2b1748d5eb45dfd6827aeae89c5e5f31cf4cc289ae9f89bfc6011770c3e8009f",
+      "model_spec": {
+        "cost_units": 4,
+        "domain": "stationary 2D ideal conduction, unit out-of-plane depth",
+        "input_units": {
+          "cells": "1",
+          "fraction": "1",
+          "k1": "W/(m K)",
+          "k2": "W/(m K)",
+          "thickness": "m",
+          "topology": "enum",
+          "width": "m"
+        },
+        "output_units": {
+          "absolute_error": "W/(m2 K)",
+          "balance": "W/m",
+          "conductance": "W/(m2 K)"
+        }
+      },
+      "physical_validation": false,
+      "schema": "nidus.experiment.v1",
+      "status": "MODEL_CHECK_PASSED"
+    },
+    {
+      "data": {
+        "check_passed": true,
+        "details": {
+          "evaluated": 40,
+          "front_ids": [
+            "bd0ad909e2737d0bad7a972d5fc5dc5d5dcafee1b92cb6af7f3aaeda708f1a81",
+            "b99318ca69ef606db946d50c52b0c94af8c2b42e4b522cd5174f9483c4a0b38e",
+            "80c44d78b9d446d5b6f2f695d49dcee2b0842468174a372e364e355cf8d2df63",
+            "3e4af94bed4e6372d8a358abba516ba87cd9178ccd8a71467d9bd80d4e767d7f",
+            "0049c33e38a1b3bcc7986cac3d21a00efbc62df2229cb647f3332d58a07af67c",
+            "8f0b2b92d4a65a7dd0ff3bd5a6a0bd80eebb7624de527d0deb54674a77ec01f7",
+            "6b858beb1542ad522b689d8fcf6456e996f150a55e14e17b1b701ac42afd57c6",
+            "f8f53c1390b92853c44909a1f296b50e6397de60aef8c0b015897519d1fee504",
+            "6e67cb6ea12354639242c7c7e195b6d954bea0a4f12c2e63b42a78e1b8da2f1f",
+            "c5dc3ef71824646771fd7d203b081078c44293860802d24765809dd238a784a9",
+            "76f39999cd01e632b3499972b65cd327a4d8f2bc63d36519ecceb8df20888e22"
+          ],
+          "physical_validations": 0,
+          "schema": "morphogenesis.regrade.v1",
+          "source_report": "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3",
+          "target_porosity": 0.65
+        },
+        "observables": {
+          "evaluated": 40,
+          "front_ids": [
+            "bd0ad909e2737d0bad7a972d5fc5dc5d5dcafee1b92cb6af7f3aaeda708f1a81",
+            "b99318ca69ef606db946d50c52b0c94af8c2b42e4b522cd5174f9483c4a0b38e",
+            "80c44d78b9d446d5b6f2f695d49dcee2b0842468174a372e364e355cf8d2df63",
+            "3e4af94bed4e6372d8a358abba516ba87cd9178ccd8a71467d9bd80d4e767d7f",
+            "0049c33e38a1b3bcc7986cac3d21a00efbc62df2229cb647f3332d58a07af67c",
+            "8f0b2b92d4a65a7dd0ff3bd5a6a0bd80eebb7624de527d0deb54674a77ec01f7",
+            "6b858beb1542ad522b689d8fcf6456e996f150a55e14e17b1b701ac42afd57c6",
+            "f8f53c1390b92853c44909a1f296b50e6397de60aef8c0b015897519d1fee504",
+            "6e67cb6ea12354639242c7c7e195b6d954bea0a4f12c2e63b42a78e1b8da2f1f",
+            "c5dc3ef71824646771fd7d203b081078c44293860802d24765809dd238a784a9",
+            "76f39999cd01e632b3499972b65cd327a4d8f2bc63d36519ecceb8df20888e22"
+          ]
+        }
+      },
+      "environment": {
+        "numpy": "2.3.5",
+        "python": "3.13.5",
+        "scipy": "1.17.0"
+      },
+      "job": {
+        "model": "morphology.regrade.v1",
+        "parameters": {
+          "report": "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3",
+          "target": 0.65
+        }
+      },
+      "job_id": "e8e120021f9cb058c36b2f4695c4ef6936d143897c32f128391d4b3185ad988c",
+      "model_spec": {
+        "cost_units": 8,
+        "domain": "geometry only; replay lot 15 candidates with alternate porosity target",
+        "input_units": {
+          "report": "sha256",
+          "target": "1"
+        },
+        "output_units": {
+          "evaluated": "1",
+          "front_ids": "sha256"
+        }
+      },
+      "physical_validation": false,
+      "schema": "nidus.experiment.v1",
+      "status": "MODEL_CHECK_PASSED"
+    }
+  ],
+  "alternate_results": [
+    {
+      "data": {
+        "check_passed": true,
+        "details": {
+          "evaluated": 40,
+          "front_ids": [
+            "488393b0b6a67ebad9fad3bad3a70f8c62bb2cf0c750cdd8335250dff797a18d",
+            "c649860bd08a45dd3551dedcdb641de88a83b49fc8685bcf612ef9053c83d0cd",
+            "0e9c07c28152403cb0836530949a61520ad7e18758b170bf4914b57590504fc9",
+            "c056d699c9ab7f3adad05f827669affd0a5f0d4bf19d9e5c0266afc640683fdc"
+          ],
+          "physical_validations": 0,
+          "schema": "morphogenesis.regrade.v1",
+          "source_report": "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3",
+          "target_porosity": 0.45
+        },
+        "observables": {
+          "evaluated": 40,
+          "front_ids": [
+            "488393b0b6a67ebad9fad3bad3a70f8c62bb2cf0c750cdd8335250dff797a18d",
+            "c649860bd08a45dd3551dedcdb641de88a83b49fc8685bcf612ef9053c83d0cd",
+            "0e9c07c28152403cb0836530949a61520ad7e18758b170bf4914b57590504fc9",
+            "c056d699c9ab7f3adad05f827669affd0a5f0d4bf19d9e5c0266afc640683fdc"
+          ]
+        }
+      },
+      "environment": {
+        "numpy": "2.3.5",
+        "python": "3.13.5",
+        "scipy": "1.17.0"
+      },
+      "job": {
+        "model": "morphology.regrade.v1",
+        "parameters": {
+          "report": "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3",
+          "target": 0.45
+        }
+      },
+      "job_id": "48660170da95ea8a4d778464d18f1b3671caf7c80d44baaed41d235cb17e4469",
+      "model_spec": {
+        "cost_units": 8,
+        "domain": "geometry only; replay lot 15 candidates with alternate porosity target",
+        "input_units": {
+          "report": "sha256",
+          "target": "1"
+        },
+        "output_units": {
+          "evaluated": "1",
+          "front_ids": "sha256"
+        }
+      },
+      "physical_validation": false,
+      "schema": "nidus.experiment.v1",
+      "status": "MODEL_CHECK_PASSED"
+    },
+    {
+      "data": {
+        "check_passed": true,
+        "details": {
+          "balance_W_per_m": 3.7969627442180354e-14,
+          "conductance_W_m2K": 1.749999999999974,
+          "linear_residual": 2.220446049250313e-15,
+          "mesh": [
+            16,
+            32
+          ],
+          "temperature_max_K_relative": 0.9687500000000014,
+          "temperature_min_K_relative": 0.031249999999999844
+        },
+        "observables": {
+          "absolute_error": 2.5757174171303632e-14,
+          "balance": 3.7969627442180354e-14,
+          "conductance": 1.749999999999974,
+          "reference": 1.7499999999999998
+        }
+      },
+      "environment": {
+        "numpy": "2.3.5",
+        "python": "3.13.5",
+        "scipy": "1.17.0"
+      },
+      "job": {
+        "model": "thermal.panel.v1",
+        "parameters": {
+          "cells": 16,
+          "fraction": 0.5,
+          "k1": 0.1,
+          "k2": 0.25,
+          "thickness": 0.1,
+          "topology": "parallel",
+          "width": 1.0
+        }
+      },
+      "job_id": "a58b986d0613b970079e98569d9c1afc9bd37622d1b1e134ba2ea6e67c24f919",
+      "model_spec": {
+        "cost_units": 4,
+        "domain": "stationary 2D ideal conduction, unit out-of-plane depth",
+        "input_units": {
+          "cells": "1",
+          "fraction": "1",
+          "k1": "W/(m K)",
+          "k2": "W/(m K)",
+          "thickness": "m",
+          "topology": "enum",
+          "width": "m"
+        },
+        "output_units": {
+          "absolute_error": "W/(m2 K)",
+          "balance": "W/m",
+          "conductance": "W/(m2 K)"
+        }
+      },
+      "physical_validation": false,
+      "schema": "nidus.experiment.v1",
+      "status": "MODEL_CHECK_PASSED"
+    }
+  ],
+  "replay": {
+    "head": "75458990f5841638542f7cc497eee032cdfb861607b43ab51cf24badbf43e11b",
+    "new_results": 0,
+    "reused": 3,
+    "cost_units": 0
+  },
+  "integrity": {
+    "objects": 46,
+    "states": 5,
+    "branches": {
+      "main": "e83b8b074504ffdc47be0b48cb9fc85de927069c01341bcd17867a800e12b894",
+      "alternate": "113f94d1422bcffc7731165ddbd6651b0449c70d7623baa01d76686244317649"
+    },
+    "integrity": "PASS"
+  },
+  "metrics": {
+    "experiments": 5,
+    "main_terril": 31,
+    "alternate_terril": 31,
+    "main_cost_units": 14,
+    "alternate_cost_units": 12,
+    "main_wall_seconds": 0.26178850999895076,
+    "alternate_wall_seconds": 0.23868147599932854,
+    "physical_validations": 0
+  }
+}

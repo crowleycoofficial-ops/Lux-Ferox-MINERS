@@ -1,0 +1,2554 @@
+{
+  "cases": [
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "sensor_bias"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "sensor_bias"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "sensor_bias"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "sensor_bias"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "sensor_bias"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "sensor_bias"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "sensor_bias"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "sensor_bias"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": null,
+      "status": "no_informative_feasible_experiment",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": null,
+      "status": "no_informative_feasible_experiment",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "high",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": null,
+      "status": "no_informative_feasible_experiment",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 1,
+          "worst_remaining": 1
+        }
+      ],
+      "hypotheses": [
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "sensor_bias"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "sensor_bias"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "sensor_bias"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "sensor_bias"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "high",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "high",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 3,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 2,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "idle",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 3
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 5,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 6,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 4,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 3
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 5,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            5
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 6,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            4,
+            2,
+            2
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 4,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        2,
+        2,
+        3
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 3
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 5,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 6,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 4,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "high",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    },
+    {
+      "experiments": [
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "idle",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 3,
+          "worst_remaining": 3
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "low",
+          "feasible": true,
+          "missing_capability": false,
+          "separated_pairs": 5,
+          "worst_remaining": 2
+        },
+        {
+          "deficit": [
+            0,
+            0,
+            0
+          ],
+          "experiment": "high",
+          "feasible": false,
+          "missing_capability": true,
+          "separated_pairs": 6,
+          "worst_remaining": 1
+        },
+        {
+          "deficit": [
+            2,
+            1,
+            0
+          ],
+          "experiment": "reference",
+          "feasible": false,
+          "missing_capability": false,
+          "separated_pairs": 4,
+          "worst_remaining": 2
+        }
+      ],
+      "hypotheses": [
+        "nominal",
+        "restriction",
+        "sensor_bias",
+        "motor_loss"
+      ],
+      "resources": [
+        4,
+        3,
+        8
+      ],
+      "selected": "low",
+      "status": "selected",
+      "structurally_indistinguishable": []
+    }
+  ],
+  "catalog": [
+    {
+      "falsifier": "independent observation outside the predeclared prediction bound",
+      "id": "nominal",
+      "predictions_m3h": {
+        "high": "80",
+        "idle": "0",
+        "low": "40",
+        "reference": "40"
+      },
+      "status": "synthetic_hypothesis"
+    },
+    {
+      "falsifier": "independent observation outside the predeclared prediction bound",
+      "id": "restriction",
+      "predictions_m3h": {
+        "high": "40",
+        "idle": "0",
+        "low": "20",
+        "reference": "20"
+      },
+      "status": "synthetic_hypothesis"
+    },
+    {
+      "falsifier": "independent observation outside the predeclared prediction bound",
+      "id": "sensor_bias",
+      "predictions_m3h": {
+        "high": "90",
+        "idle": "10",
+        "low": "50",
+        "reference": "40"
+      },
+      "status": "synthetic_hypothesis"
+    },
+    {
+      "falsifier": "independent observation outside the predeclared prediction bound",
+      "id": "motor_loss",
+      "predictions_m3h": {
+        "high": "20",
+        "idle": "0",
+        "low": "20",
+        "reference": "20"
+      },
+      "status": "synthetic_hypothesis"
+    }
+  ]
+}

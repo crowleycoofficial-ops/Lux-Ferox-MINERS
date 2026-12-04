@@ -1,0 +1,30 @@
+test_all_new_ingestion_with_old (test_lot02.Lot02Tests.test_all_new_ingestion_with_old) ... ok
+test_cross_miner_provenance (test_lot02.Lot02Tests.test_cross_miner_provenance) ... ok
+test_exact_catalog (test_lot02.Lot02Tests.test_exact_catalog) ... ok
+test_measurement_conditions_required (test_lot02.Lot02Tests.test_measurement_conditions_required) ... ok
+test_nine_fixtures (test_lot02.Lot02Tests.test_nine_fixtures) ... ok
+test_quarantine_separate (test_lot02.Lot02Tests.test_quarantine_separate) ... ok
+test_refuted_rejected_all_new (test_lot02.Lot02Tests.test_refuted_rejected_all_new) ... ok
+test_revaluation_is_new_record (test_lot02.Lot02Tests.test_revaluation_is_new_record) ... ok
+test_skill_catalog (test_lot02.Lot02Tests.test_skill_catalog) ... ok
+test_all_miners (test_registry.RegistryTests.test_all_miners) ... ok
+test_bad_date (test_registry.RegistryTests.test_bad_date) ... ok
+test_dedup_and_provenance (test_registry.RegistryTests.test_dedup_and_provenance) ... ok
+test_duplicate_keys (test_registry.RegistryTests.test_duplicate_keys) ... ok
+test_idempotent (test_registry.RegistryTests.test_idempotent) ... ok
+test_invalid_no_ingestion (test_registry.RegistryTests.test_invalid_no_ingestion) ... ok
+test_missing_source (test_registry.RegistryTests.test_missing_source) ... ok
+test_preserve_conflict (test_registry.RegistryTests.test_preserve_conflict) ... ok
+test_refuted_candidate (test_registry.RegistryTests.test_refuted_candidate) ... ok
+test_route (test_registry.RegistryTests.test_route) ... ok
+test_schema (test_registry.RegistryTests.test_schema) ... ok
+test_tampering (test_registry.RegistryTests.test_tampering) ... ok
+test_unknown_miner (test_registry.RegistryTests.test_unknown_miner) ... ok
+test_verify (test_registry.RegistryTests.test_verify) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.285s
+
+OK
+
+Compatibility checks: registry, requirements, original tests and six original skills byte-identical; schema unchanged except miner enum. PASS

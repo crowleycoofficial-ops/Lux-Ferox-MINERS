@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "architecture": "integral",
+      "blocks": [
+        "whole"
+      ],
+      "coverage": {
+        "air": [
+          "whole"
+        ],
+        "control": [
+          "whole"
+        ],
+        "housing": [
+          "whole"
+        ]
+      },
+      "initial_cost_eur": 600,
+      "internal_boundaries": 0,
+      "mass_kg": 10
+    },
+    {
+      "architecture": "cartridge",
+      "blocks": [
+        "housing",
+        "cartridge"
+      ],
+      "coverage": {
+        "air": [
+          "cartridge"
+        ],
+        "control": [
+          "cartridge"
+        ],
+        "housing": [
+          "housing"
+        ]
+      },
+      "initial_cost_eur": 600,
+      "internal_boundaries": 1,
+      "mass_kg": 10
+    },
+    {
+      "architecture": "split",
+      "blocks": [
+        "housing",
+        "drive",
+        "controller"
+      ],
+      "coverage": {
+        "air": [
+          "drive"
+        ],
+        "control": [
+          "controller"
+        ],
+        "housing": [
+          "housing"
+        ]
+      },
+      "initial_cost_eur": 620,
+      "internal_boundaries": 2,
+      "mass_kg": 10.0
+    }
+  ],
+  "schema": "decompositio169.v1",
+  "scope": "Fixed abstract civil ventilation assemblies; interface boundaries are counts, not electrical designs."
+}

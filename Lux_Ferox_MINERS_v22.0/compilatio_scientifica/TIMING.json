@@ -1,0 +1,179 @@
+{
+  "schema": "compilatio.timing.v1",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "repetitions": 7,
+  "batches_per_sample": 8,
+  "results": {
+    "direct_warm": {
+      "median_cpu_us": 216.9965,
+      "median_wall_us": 217.113,
+      "samples": [
+        {
+          "cpu_us": 205.826875,
+          "wall_us": 206.338375
+        },
+        {
+          "cpu_us": 216.9965,
+          "wall_us": 217.113
+        },
+        {
+          "cpu_us": 231.13825,
+          "wall_us": 231.3665
+        },
+        {
+          "cpu_us": 230.219,
+          "wall_us": 230.334625
+        },
+        {
+          "cpu_us": 238.211,
+          "wall_us": 238.396375
+        },
+        {
+          "cpu_us": 206.650625,
+          "wall_us": 206.80425
+        },
+        {
+          "cpu_us": 194.644625,
+          "wall_us": 194.734125
+        }
+      ]
+    },
+    "shared_warm": {
+      "median_cpu_us": 53.165375,
+      "median_wall_us": 53.248125,
+      "samples": [
+        {
+          "cpu_us": 73.73075,
+          "wall_us": 73.99
+        },
+        {
+          "cpu_us": 50.978375,
+          "wall_us": 51.049375
+        },
+        {
+          "cpu_us": 53.165375,
+          "wall_us": 53.248125
+        },
+        {
+          "cpu_us": 63.347,
+          "wall_us": 63.4815
+        },
+        {
+          "cpu_us": 48.14325,
+          "wall_us": 48.21125
+        },
+        {
+          "cpu_us": 49.74225,
+          "wall_us": 49.85525
+        },
+        {
+          "cpu_us": 64.430125,
+          "wall_us": 64.620375
+        }
+      ]
+    },
+    "direct_cold": {
+      "median_cpu_us": 2887.53525,
+      "median_wall_us": 2887.778625,
+      "samples": [
+        {
+          "cpu_us": 2885.11825,
+          "wall_us": 2886.70475
+        },
+        {
+          "cpu_us": 3588.577125,
+          "wall_us": 3588.736875
+        },
+        {
+          "cpu_us": 2887.53525,
+          "wall_us": 2887.778625
+        },
+        {
+          "cpu_us": 3053.75675,
+          "wall_us": 3054.605125
+        },
+        {
+          "cpu_us": 2776.84,
+          "wall_us": 2776.983
+        },
+        {
+          "cpu_us": 2884.218875,
+          "wall_us": 2884.44175
+        },
+        {
+          "cpu_us": 3087.11575,
+          "wall_us": 3087.235125
+        }
+      ]
+    },
+    "shared_cold": {
+      "median_cpu_us": 2183.022375,
+      "median_wall_us": 2183.243375,
+      "samples": [
+        {
+          "cpu_us": 2151.658375,
+          "wall_us": 2152.035625
+        },
+        {
+          "cpu_us": 2698.340875,
+          "wall_us": 3102.00725
+        },
+        {
+          "cpu_us": 2183.022375,
+          "wall_us": 2183.243375
+        },
+        {
+          "cpu_us": 2224.794,
+          "wall_us": 2225.007125
+        },
+        {
+          "cpu_us": 1942.3695,
+          "wall_us": 1942.573125
+        },
+        {
+          "cpu_us": 2239.012875,
+          "wall_us": 2239.1945
+        },
+        {
+          "cpu_us": 2010.23025,
+          "wall_us": 2010.40075
+        }
+      ]
+    },
+    "power": {
+      "median_cpu_us": 56.68125,
+      "median_wall_us": 56.77225,
+      "samples": [
+        {
+          "cpu_us": 56.68125,
+          "wall_us": 56.77225
+        },
+        {
+          "cpu_us": 57.57375,
+          "wall_us": 57.664375
+        },
+        {
+          "cpu_us": 53.798125,
+          "wall_us": 53.921875
+        },
+        {
+          "cpu_us": 59.506375,
+          "wall_us": 59.607875
+        },
+        {
+          "cpu_us": 77.024625,
+          "wall_us": 77.262875
+        },
+        {
+          "cpu_us": 55.33175,
+          "wall_us": 55.4565
+        },
+        {
+          "cpu_us": 50.21525,
+          "wall_us": 50.314125
+        }
+      ]
+    }
+  }
+}

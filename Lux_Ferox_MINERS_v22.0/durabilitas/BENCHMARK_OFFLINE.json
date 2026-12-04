@@ -1,0 +1,95 @@
+{
+  "schema": "durabilitas163.v1",
+  "scope": "Hypothetical calendar aging of a civil ventilation service unit, no real lifetime data. Fixed discrete thresholds; no probabilistic failure model.",
+  "regimes": [
+    {
+      "id": "mild",
+      "body_life_years": 12,
+      "module_life_years": 5,
+      "annual_kwh_per_h_increment": "1/100",
+      "module_curve": [
+        {
+          "age": 0,
+          "kwh_per_h": "1/5",
+          "expired": false
+        },
+        {
+          "age": 1,
+          "kwh_per_h": "21/100",
+          "expired": false
+        },
+        {
+          "age": 2,
+          "kwh_per_h": "11/50",
+          "expired": false
+        },
+        {
+          "age": 3,
+          "kwh_per_h": "23/100",
+          "expired": false
+        },
+        {
+          "age": 4,
+          "kwh_per_h": "6/25",
+          "expired": false
+        },
+        {
+          "age": 5,
+          "kwh_per_h": "1/4",
+          "expired": true
+        }
+      ]
+    },
+    {
+      "id": "nominal",
+      "body_life_years": 8,
+      "module_life_years": 3,
+      "annual_kwh_per_h_increment": "1/50",
+      "module_curve": [
+        {
+          "age": 0,
+          "kwh_per_h": "1/5",
+          "expired": false
+        },
+        {
+          "age": 1,
+          "kwh_per_h": "11/50",
+          "expired": false
+        },
+        {
+          "age": 2,
+          "kwh_per_h": "6/25",
+          "expired": false
+        },
+        {
+          "age": 3,
+          "kwh_per_h": "13/50",
+          "expired": true
+        }
+      ]
+    },
+    {
+      "id": "severe",
+      "body_life_years": 6,
+      "module_life_years": 2,
+      "annual_kwh_per_h_increment": "1/25",
+      "module_curve": [
+        {
+          "age": 0,
+          "kwh_per_h": "1/5",
+          "expired": false
+        },
+        {
+          "age": 1,
+          "kwh_per_h": "6/25",
+          "expired": false
+        },
+        {
+          "age": 2,
+          "kwh_per_h": "7/25",
+          "expired": true
+        }
+      ]
+    }
+  ]
+}

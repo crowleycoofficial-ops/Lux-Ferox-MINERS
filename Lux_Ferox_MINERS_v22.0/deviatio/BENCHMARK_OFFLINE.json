@@ -1,0 +1,61 @@
+{
+  "confusion": {
+    "CHANGE": {
+      "CHANGE": "16593/32768",
+      "FAIR_NOISE": "2043/8192",
+      "STABLE": "8003/32768",
+      "TIE": "0"
+    },
+    "FAIR_NOISE": {
+      "CHANGE": "33/128",
+      "FAIR_NOISE": "15/32",
+      "STABLE": "35/128",
+      "TIE": "0"
+    },
+    "STABLE": {
+      "CHANGE": "4113/32768",
+      "FAIR_NOISE": "1755/8192",
+      "STABLE": "21635/32768",
+      "TIE": "0"
+    }
+  },
+  "likelihood_ratio_thresholds": {
+    "1": {
+      "CHANGE": "16593/32768",
+      "FAIR_NOISE": "33/128",
+      "STABLE": "4113/32768"
+    },
+    "2": {
+      "CHANGE": "6927/32768",
+      "FAIR_NOISE": "7/128",
+      "STABLE": "1359/32768"
+    },
+    "4": {
+      "CHANGE": "4019/98304",
+      "FAIR_NOISE": "1/128",
+      "STABLE": "81/32768"
+    }
+  },
+  "offline_fixed_families": true,
+  "overlap_paths": 256,
+  "priors": "uniform across families, uniform regimes within family",
+  "schema": "deviatio143.v1",
+  "ties": 0,
+  "witness": {
+    "bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "likelihoods": {
+      "CHANGE": "3731/196608",
+      "FAIR_NOISE": "1/256",
+      "STABLE": "369/65536"
+    }
+  }
+}

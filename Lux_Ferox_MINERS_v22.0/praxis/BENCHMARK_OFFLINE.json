@@ -1,0 +1,176 @@
+{
+  "actual_credit_decision": false,
+  "application": "synthetic improvement of steady-state heat transmission across 50 m\u00b2 of a civil building envelope",
+  "assumptions": {
+    "area_m2": "50",
+    "baseline_u_w_m2k": "6/5",
+    "debt_fraction": "3/5",
+    "debt_rate": "1/20",
+    "debt_years": 7,
+    "discount": "1/25",
+    "hypothetical_dscr_threshold": "6/5",
+    "life_years": 15,
+    "scenarios": {
+      "adverse": [
+        "30000",
+        "3/20",
+        "23/20"
+      ],
+      "central": [
+        "45000",
+        "1/5",
+        "1"
+      ],
+      "favorable": [
+        "60000",
+        "3/10",
+        "1"
+      ]
+    },
+    "variants": {
+      "A": [
+        "4/5",
+        "1200",
+        "15"
+      ],
+      "B": [
+        "3/5",
+        "2400",
+        "25"
+      ],
+      "C": [
+        "2/5",
+        "4200",
+        "40"
+      ]
+    }
+  },
+  "npv_crosschecks": 9,
+  "physical_validation": false,
+  "rows": {
+    "A": {
+      "adverse": {
+        "annual_debt_service_eur": "372825327987/2605442705",
+        "annual_heat_saved_kwh": "600",
+        "annual_net_eur": "75",
+        "capex_eur": "1380",
+        "dscr_project_only": "65136067625/124275109329",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "-915986452972587883735755/1677259342285725925376",
+        "npv_positive": false,
+        "roi_15yr_undiscounted": "-17/92",
+        "simple_payback_years": "92/5"
+      },
+      "central": {
+        "annual_debt_service_eur": "64839187476/521088541",
+        "annual_heat_saved_kwh": "900",
+        "annual_net_eur": "165",
+        "capex_eur": "1200",
+        "dscr_project_only": "28659869755/21613062492",
+        "dscr_target_met": true,
+        "independent_npv": true,
+        "npv_eur": "1064277955896899454771675/1677259342285725925376",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "17/16",
+        "simple_payback_years": "80/11"
+      },
+      "favorable": {
+        "annual_debt_service_eur": "64839187476/521088541",
+        "annual_heat_saved_kwh": "1200",
+        "annual_net_eur": "345",
+        "capex_eur": "1200",
+        "dscr_project_only": "59925182215/21613062492",
+        "dscr_target_met": true,
+        "independent_npv": true,
+        "npv_eur": "4420993410413012798651175/1677259342285725925376",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "53/16",
+        "simple_payback_years": "80/23"
+      }
+    },
+    "B": {
+      "adverse": {
+        "annual_debt_service_eur": "745650655974/2605442705",
+        "annual_heat_saved_kwh": "900",
+        "annual_net_eur": "110",
+        "capex_eur": "2760",
+        "dscr_project_only": "143299348775/372825327987",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "-1288954836807711588611255/838629671142862962688",
+        "npv_positive": false,
+        "roi_15yr_undiscounted": "-37/92",
+        "simple_payback_years": "276/11"
+      },
+      "central": {
+        "annual_debt_service_eur": "129678374952/521088541",
+        "annual_heat_saved_kwh": "1350",
+        "annual_net_eur": "245",
+        "capex_eur": "2400",
+        "dscr_project_only": "2605442705/2646497448",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "543440280494523163822475/1677259342285725925376",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "17/32",
+        "simple_payback_years": "480/49"
+      },
+      "favorable": {
+        "annual_debt_service_eur": "129678374952/521088541",
+        "annual_heat_saved_kwh": "1800",
+        "annual_net_eur": "515",
+        "capex_eur": "2400",
+        "dscr_project_only": "268360598615/129678374952",
+        "dscr_target_met": true,
+        "independent_npv": true,
+        "npv_eur": "5578513462268693179641725/1677259342285725925376",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "71/32",
+        "simple_payback_years": "480/103"
+      }
+    },
+    "C": {
+      "adverse": {
+        "annual_debt_service_eur": "2609777295909/5210885410",
+        "annual_heat_saved_kwh": "1200",
+        "annual_net_eur": "140",
+        "capex_eur": "4830",
+        "dscr_project_only": "104217708200/372825327987",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "-1372595984098547571359395/419314835571431481344",
+        "npv_positive": false,
+        "roi_15yr_undiscounted": "-13/23",
+        "simple_payback_years": "69/2"
+      },
+      "central": {
+        "annual_debt_service_eur": "226937156166/521088541",
+        "annual_heat_saved_kwh": "1800",
+        "annual_net_eur": "320",
+        "capex_eur": "4200",
+        "dscr_project_only": "83374166560/113468578083",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "-16828048378719837633925/26207177223214467584",
+        "npv_positive": false,
+        "roi_15yr_undiscounted": "1/7",
+        "simple_payback_years": "105/8"
+      },
+      "favorable": {
+        "annual_debt_service_eur": "226937156166/521088541",
+        "annual_heat_saved_kwh": "2400",
+        "annual_net_eur": "680",
+        "capex_eur": "4200",
+        "dscr_project_only": "177170103940/113468578083",
+        "dscr_target_met": true,
+        "independent_npv": true,
+        "npv_eur": "704554476599269634898475/209657417785715740672",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "10/7",
+        "simple_payback_years": "105/17"
+      }
+    }
+  },
+  "schema": "praxis151.v1"
+}

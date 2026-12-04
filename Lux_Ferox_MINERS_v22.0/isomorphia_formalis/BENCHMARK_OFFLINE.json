@@ -1,0 +1,365 @@
+{
+  "schema": "isomorphia_formalis.report.v1",
+  "certificates": [
+    {
+      "schema": "isomorphia.formal_certificate.v1",
+      "domain": "thermal",
+      "formal_record": {
+        "name": "thermal",
+        "status": "NORMALIZED",
+        "meaning": "temperature difference",
+        "raw": [
+          {
+            "monomial": [
+              [
+                "C",
+                -1
+              ],
+              [
+                "G",
+                1
+              ],
+              [
+                "T",
+                1
+              ]
+            ],
+            "coefficient": "-1"
+          }
+        ],
+        "raw_dimension": [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "canonical": [
+          {
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ],
+            "coefficient": "-1"
+          }
+        ],
+        "normalization": {
+          "state_symbol": "T",
+          "state_scale": "S",
+          "time_scale_ast": [
+            "*",
+            [
+              "v",
+              "C"
+            ],
+            [
+              "^",
+              [
+                "v",
+                "G"
+              ],
+              -1
+            ]
+          ],
+          "physical_rhs_ast": [
+            "*",
+            [
+              "n",
+              -1
+            ],
+            [
+              "*",
+              [
+                "*",
+                [
+                  "v",
+                  "G"
+                ],
+                [
+                  "v",
+                  "T"
+                ]
+              ],
+              [
+                "^",
+                [
+                  "v",
+                  "C"
+                ],
+                -1
+              ]
+            ]
+          ]
+        },
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ]
+      },
+      "formal_sha256": "5525c82a56b6145e747f994df91510fa54b5f12ba9cdd6d769998e5daa4ab642",
+      "state_scale": 20,
+      "time_scale_s": 1500,
+      "unit": "K",
+      "physical_coefficient_per_s": "-1/1500",
+      "chain_rule_coefficient": "-1",
+      "normalized_initial": "1",
+      "status": "EXACT_FIXED_ALGEBRA",
+      "external_prover": false
+    },
+    {
+      "schema": "isomorphia.formal_certificate.v1",
+      "domain": "rc",
+      "formal_record": {
+        "name": "rc",
+        "status": "NORMALIZED",
+        "meaning": "voltage",
+        "raw": [
+          {
+            "monomial": [
+              [
+                "Cap",
+                -1
+              ],
+              [
+                "R",
+                -1
+              ],
+              [
+                "U",
+                1
+              ]
+            ],
+            "coefficient": "-1"
+          }
+        ],
+        "raw_dimension": [
+          1,
+          2,
+          -4,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "canonical": [
+          {
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ],
+            "coefficient": "-1"
+          }
+        ],
+        "normalization": {
+          "state_symbol": "U",
+          "state_scale": "S",
+          "time_scale_ast": [
+            "*",
+            [
+              "v",
+              "R"
+            ],
+            [
+              "v",
+              "Cap"
+            ]
+          ],
+          "physical_rhs_ast": [
+            "*",
+            [
+              "n",
+              -1
+            ],
+            [
+              "*",
+              [
+                "v",
+                "U"
+              ],
+              [
+                "^",
+                [
+                  "*",
+                  [
+                    "v",
+                    "R"
+                  ],
+                  [
+                    "v",
+                    "Cap"
+                  ]
+                ],
+                -1
+              ]
+            ]
+          ]
+        },
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ]
+      },
+      "formal_sha256": "ad545127ea4437eee7b9bc16afa39d8a3594945210de8f340fc95b6328e99553",
+      "state_scale": 12,
+      "time_scale_s": 10,
+      "unit": "V",
+      "physical_coefficient_per_s": "-1/10",
+      "chain_rule_coefficient": "-1",
+      "normalized_initial": "1",
+      "status": "EXACT_FIXED_ALGEBRA",
+      "external_prover": false
+    },
+    {
+      "schema": "isomorphia.formal_certificate.v1",
+      "domain": "abstract_decay",
+      "formal_record": {
+        "name": "abstract_decay",
+        "status": "NORMALIZED",
+        "meaning": "dimensionless population fraction",
+        "raw": [
+          {
+            "monomial": [
+              [
+                "X",
+                1
+              ],
+              [
+                "k",
+                1
+              ]
+            ],
+            "coefficient": "-1"
+          }
+        ],
+        "raw_dimension": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "canonical": [
+          {
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ],
+            "coefficient": "-1"
+          }
+        ],
+        "normalization": {
+          "state_symbol": "X",
+          "state_scale": "S",
+          "time_scale_ast": [
+            "^",
+            [
+              "v",
+              "k"
+            ],
+            -1
+          ],
+          "physical_rhs_ast": [
+            "*",
+            [
+              "n",
+              -1
+            ],
+            [
+              "*",
+              [
+                "v",
+                "k"
+              ],
+              [
+                "v",
+                "X"
+              ]
+            ]
+          ]
+        },
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "assumptions": [
+          "S",
+          "k"
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ]
+      },
+      "formal_sha256": "3362401bb74bd9aef49d1c250f5e33b57b737db886fb5af371a7853ec21bf6cc",
+      "state_scale": 1,
+      "time_scale_s": 60,
+      "unit": "1",
+      "physical_coefficient_per_s": "-1/60",
+      "chain_rule_coefficient": "-1",
+      "normalized_initial": "1",
+      "status": "EXACT_FIXED_ALGEBRA",
+      "external_prover": false
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "quadratic",
+      "formal_status": "NORMALIZED",
+      "eligible": false,
+      "formal_sha256": "f9f6316bf01ced101d2634bf48062aaa8e130af3c08560c67717b6e428bfc311"
+    },
+    {
+      "name": "forced_thermal",
+      "formal_status": "NORMALIZED",
+      "eligible": false,
+      "formal_sha256": "e533bbe6d29c50e1bdd885e64a1f73406ca53dfad879a8de9b6b925fc0515162"
+    },
+    {
+      "name": "invalid_units",
+      "formal_status": "REJECTED",
+      "eligible": false,
+      "formal_sha256": "93fe8a0e8a4ab3f3f4b10bbe02c22d8b374eac6ff014cbdde6d2439540e76690"
+    },
+    {
+      "name": "unknown_denominator",
+      "formal_status": "REJECTED",
+      "eligible": false,
+      "formal_sha256": "e44309a84640d076233498d9d02efaa42ad9422165c8d15ca5602cd87bef647d"
+    }
+  ],
+  "scope": "Fixed exact Laurent polynomial and dimensional checker; no Lean/Rocq proof object, no general translation."
+}

@@ -1,0 +1,33 @@
+{
+  "version": "OpenSCAD version 2021.01",
+  "exports": [
+    {
+      "source": "panel_1.scad",
+      "source_sha256": "6717c611ff30d4d54faf84911e0536865ad7018be2304251693396cd2c6a8d73",
+      "envelope_stl": "panel_1_envelope.stl",
+      "stl_sha256": "c846747ce7b000f33ae2c86a9bf189079539b4da08d9fc705a75a871228e864d",
+      "exit_code": 0,
+      "stderr": "Geometries in cache: 5\nGeometry cache size in bytes: 3640\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 12112\nTotal rendering time: 0:00:00.018\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:        8\n   Halfedges:      24\n   Edges:          12\n   Halffacets:     12\n   Facets:          6\n   Volumes:         2\n",
+      "bytes": 1593
+    },
+    {
+      "source": "panel_2.scad",
+      "source_sha256": "83fb6f43a4b34541dccf8261ff98dea63637520fa4027736f167d32ac75e7c6e",
+      "envelope_stl": "panel_2_envelope.stl",
+      "stl_sha256": "b07dce66afdd854f67d9d01587b91ca7cda3ff29e1c3c8393911fd4644fe61ae",
+      "exit_code": 0,
+      "stderr": "Geometries in cache: 4\nGeometry cache size in bytes: 2912\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 12112\nTotal rendering time: 0:00:00.040\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:        8\n   Halfedges:      24\n   Edges:          12\n   Halffacets:     12\n   Facets:          6\n   Volumes:         2\n",
+      "bytes": 1593
+    },
+    {
+      "source": "panel_3.scad",
+      "source_sha256": "9631c97c921248d95381f68c432c9e23f0706b0b51d98aa3c52063ce4cefb2d8",
+      "envelope_stl": "panel_3_envelope.stl",
+      "stl_sha256": "c846747ce7b000f33ae2c86a9bf189079539b4da08d9fc705a75a871228e864d",
+      "exit_code": 0,
+      "stderr": "Geometries in cache: 4\nGeometry cache size in bytes: 2912\nCGAL Polyhedrons in cache: 1\nCGAL cache size in bytes: 12112\nTotal rendering time: 0:00:00.019\n   Top level object is a 3D object:\n   Simple:        yes\n   Vertices:        8\n   Halfedges:      24\n   Edges:          12\n   Halffacets:     12\n   Facets:          6\n   Volumes:         2\n",
+      "bytes": 1593
+    }
+  ],
+  "scope": "envelope STL only; phase identities are not encoded in STL"
+}

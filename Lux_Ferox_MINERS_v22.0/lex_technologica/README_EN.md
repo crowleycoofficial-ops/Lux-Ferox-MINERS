@@ -1,0 +1,4 @@
+# LEX TECHNOLOGICA — lot 154
+Fixed documentary register for the civil insulation example from lot 153. Four official sources consulted on 4 December 2026; one unresolved technical checklist is not asserted to be positive law. CPR arts 95–96 include transitions; the main EPBD transposition deadline does not establish national implementation. French order of 3 May 2007 art 3 (version consulted as of 25 May 2026) and Service Public external insulation guidance are included. Check the applicable version, exceptions, climatic zone, site, actual product and specifications. The reciprocal of simulated U is not the statutory R under Annex II. Fire, moisture and durability require project-specific assessment. No legal approval or certification.
+
+Run: `python -c 'from lex_technologica.engine import run; import json; print(json.dumps(run(),indent=2))'`. See `BENCHMARK_OFFLINE.json` for source URLs and missing evidence.

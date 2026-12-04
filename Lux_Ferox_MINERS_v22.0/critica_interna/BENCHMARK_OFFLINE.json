@@ -1,0 +1,314 @@
+{
+  "schema": "critica.interna148.v1",
+  "prior_audit": {
+    "records": [
+      {
+        "id": "C147-01",
+        "valid": true,
+        "witness_count": 6
+      },
+      {
+        "id": "C147-02",
+        "valid": true,
+        "witness_count": 2
+      },
+      {
+        "id": "C147-03",
+        "valid": true,
+        "witness_count": 0
+      }
+    ],
+    "score_domain_valid": true,
+    "valid": true,
+    "source_sha256": "1f5152dbc3b4f5a556ae23d760cab92a73d02ca025f06aa24d73054e0290b789"
+  },
+  "proper_score": {
+    "rows": [
+      {
+        "p": "0",
+        "q": "0",
+        "expected_brier": "0",
+        "irreducible": "0",
+        "excess": "0",
+        "identity": true
+      },
+      {
+        "p": "0",
+        "q": "1/5",
+        "expected_brier": "1/25",
+        "irreducible": "0",
+        "excess": "1/25",
+        "identity": true
+      },
+      {
+        "p": "0",
+        "q": "2/5",
+        "expected_brier": "4/25",
+        "irreducible": "0",
+        "excess": "4/25",
+        "identity": true
+      },
+      {
+        "p": "0",
+        "q": "3/5",
+        "expected_brier": "9/25",
+        "irreducible": "0",
+        "excess": "9/25",
+        "identity": true
+      },
+      {
+        "p": "0",
+        "q": "4/5",
+        "expected_brier": "16/25",
+        "irreducible": "0",
+        "excess": "16/25",
+        "identity": true
+      },
+      {
+        "p": "0",
+        "q": "1",
+        "expected_brier": "1",
+        "irreducible": "0",
+        "excess": "1",
+        "identity": true
+      },
+      {
+        "p": "0",
+        "q": "0",
+        "expected_brier": "0",
+        "irreducible": "0",
+        "excess": "0",
+        "identity": true
+      },
+      {
+        "p": "1/4",
+        "q": "0",
+        "expected_brier": "1/4",
+        "irreducible": "3/16",
+        "excess": "1/16",
+        "identity": true
+      },
+      {
+        "p": "1/4",
+        "q": "1/5",
+        "expected_brier": "19/100",
+        "irreducible": "3/16",
+        "excess": "1/400",
+        "identity": true
+      },
+      {
+        "p": "1/4",
+        "q": "2/5",
+        "expected_brier": "21/100",
+        "irreducible": "3/16",
+        "excess": "9/400",
+        "identity": true
+      },
+      {
+        "p": "1/4",
+        "q": "3/5",
+        "expected_brier": "31/100",
+        "irreducible": "3/16",
+        "excess": "49/400",
+        "identity": true
+      },
+      {
+        "p": "1/4",
+        "q": "4/5",
+        "expected_brier": "49/100",
+        "irreducible": "3/16",
+        "excess": "121/400",
+        "identity": true
+      },
+      {
+        "p": "1/4",
+        "q": "1",
+        "expected_brier": "3/4",
+        "irreducible": "3/16",
+        "excess": "9/16",
+        "identity": true
+      },
+      {
+        "p": "1/4",
+        "q": "1/4",
+        "expected_brier": "3/16",
+        "irreducible": "3/16",
+        "excess": "0",
+        "identity": true
+      },
+      {
+        "p": "1/2",
+        "q": "0",
+        "expected_brier": "1/2",
+        "irreducible": "1/4",
+        "excess": "1/4",
+        "identity": true
+      },
+      {
+        "p": "1/2",
+        "q": "1/5",
+        "expected_brier": "17/50",
+        "irreducible": "1/4",
+        "excess": "9/100",
+        "identity": true
+      },
+      {
+        "p": "1/2",
+        "q": "2/5",
+        "expected_brier": "13/50",
+        "irreducible": "1/4",
+        "excess": "1/100",
+        "identity": true
+      },
+      {
+        "p": "1/2",
+        "q": "3/5",
+        "expected_brier": "13/50",
+        "irreducible": "1/4",
+        "excess": "1/100",
+        "identity": true
+      },
+      {
+        "p": "1/2",
+        "q": "4/5",
+        "expected_brier": "17/50",
+        "irreducible": "1/4",
+        "excess": "9/100",
+        "identity": true
+      },
+      {
+        "p": "1/2",
+        "q": "1",
+        "expected_brier": "1/2",
+        "irreducible": "1/4",
+        "excess": "1/4",
+        "identity": true
+      },
+      {
+        "p": "1/2",
+        "q": "1/2",
+        "expected_brier": "1/4",
+        "irreducible": "1/4",
+        "excess": "0",
+        "identity": true
+      },
+      {
+        "p": "3/4",
+        "q": "0",
+        "expected_brier": "3/4",
+        "irreducible": "3/16",
+        "excess": "9/16",
+        "identity": true
+      },
+      {
+        "p": "3/4",
+        "q": "1/5",
+        "expected_brier": "49/100",
+        "irreducible": "3/16",
+        "excess": "121/400",
+        "identity": true
+      },
+      {
+        "p": "3/4",
+        "q": "2/5",
+        "expected_brier": "31/100",
+        "irreducible": "3/16",
+        "excess": "49/400",
+        "identity": true
+      },
+      {
+        "p": "3/4",
+        "q": "3/5",
+        "expected_brier": "21/100",
+        "irreducible": "3/16",
+        "excess": "9/400",
+        "identity": true
+      },
+      {
+        "p": "3/4",
+        "q": "4/5",
+        "expected_brier": "19/100",
+        "irreducible": "3/16",
+        "excess": "1/400",
+        "identity": true
+      },
+      {
+        "p": "3/4",
+        "q": "1",
+        "expected_brier": "1/4",
+        "irreducible": "3/16",
+        "excess": "1/16",
+        "identity": true
+      },
+      {
+        "p": "3/4",
+        "q": "3/4",
+        "expected_brier": "3/16",
+        "irreducible": "3/16",
+        "excess": "0",
+        "identity": true
+      },
+      {
+        "p": "1",
+        "q": "0",
+        "expected_brier": "1",
+        "irreducible": "0",
+        "excess": "1",
+        "identity": true
+      },
+      {
+        "p": "1",
+        "q": "1/5",
+        "expected_brier": "16/25",
+        "irreducible": "0",
+        "excess": "16/25",
+        "identity": true
+      },
+      {
+        "p": "1",
+        "q": "2/5",
+        "expected_brier": "9/25",
+        "irreducible": "0",
+        "excess": "9/25",
+        "identity": true
+      },
+      {
+        "p": "1",
+        "q": "3/5",
+        "expected_brier": "4/25",
+        "irreducible": "0",
+        "excess": "4/25",
+        "identity": true
+      },
+      {
+        "p": "1",
+        "q": "4/5",
+        "expected_brier": "1/25",
+        "irreducible": "0",
+        "excess": "1/25",
+        "identity": true
+      },
+      {
+        "p": "1",
+        "q": "1",
+        "expected_brier": "0",
+        "irreducible": "0",
+        "excess": "0",
+        "identity": true
+      },
+      {
+        "p": "1",
+        "q": "1",
+        "expected_brier": "0",
+        "irreducible": "0",
+        "excess": "0",
+        "identity": true
+      }
+    ],
+    "checks": 35,
+    "exact": 35,
+    "analytic_identity": "E[(q-Y)^2]=p(1-p)+(q-p)^2 for Bernoulli(p).",
+    "minimum": "q=p",
+    "scope": "Bernoulli predictive scoring, not hidden-state identification"
+  }
+}

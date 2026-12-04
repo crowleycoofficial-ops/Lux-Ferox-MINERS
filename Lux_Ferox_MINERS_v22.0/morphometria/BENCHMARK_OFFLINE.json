@@ -1,0 +1,112 @@
+{
+  "fields": [
+    {
+      "profile": "mode2",
+      "reconstructed": {
+        "dominant_mode": 2,
+        "dominant_power_fraction": 0.9961052539471617,
+        "mean": -1.3299546649155522e-17,
+        "peak_to_peak": 1.0671122366418064,
+        "periodic_sign_transitions": 4,
+        "positive_fraction": 0.5,
+        "rms": 0.4017106700041781
+      },
+      "rms_error": 0.0,
+      "same_dominant_mode": true,
+      "shifted": {
+        "dominant_mode": 2,
+        "dominant_power_fraction": 0.9961052539471617,
+        "mean": -1.1564823173178714e-17,
+        "peak_to_peak": 1.0671122366418064,
+        "periodic_sign_transitions": 4,
+        "positive_fraction": 0.5,
+        "rms": 0.40171067000417815
+      },
+      "source": {
+        "dominant_mode": 2,
+        "dominant_power_fraction": 0.9961052539471617,
+        "mean": -1.1564823173178714e-17,
+        "peak_to_peak": 1.0671122366418064,
+        "periodic_sign_transitions": 4,
+        "positive_fraction": 0.5,
+        "rms": 0.4017106700041781
+      }
+    },
+    {
+      "profile": "mode3",
+      "reconstructed": {
+        "dominant_mode": 3,
+        "dominant_power_fraction": 0.9994174340191555,
+        "mean": 1.544897367234429e-17,
+        "peak_to_peak": 1.0681830405412973,
+        "periodic_sign_transitions": 6,
+        "positive_fraction": 0.5208333333333334,
+        "rms": 0.3868440125531972
+      },
+      "rms_error": 0.0,
+      "same_dominant_mode": true,
+      "shifted": {
+        "dominant_mode": 3,
+        "dominant_power_fraction": 0.9994174340191555,
+        "mean": 1.496337600745492e-17,
+        "peak_to_peak": 1.0681830405412973,
+        "periodic_sign_transitions": 6,
+        "positive_fraction": 0.5208333333333334,
+        "rms": 0.3868440125531973
+      },
+      "source": {
+        "dominant_mode": 3,
+        "dominant_power_fraction": 0.9994174340191555,
+        "mean": 1.496337600745492e-17,
+        "peak_to_peak": 1.0681830405412973,
+        "periodic_sign_transitions": 6,
+        "positive_fraction": 0.5208333333333334,
+        "rms": 0.3868440125531972
+      }
+    },
+    {
+      "profile": "mode4",
+      "reconstructed": {
+        "dominant_mode": 4,
+        "dominant_power_fraction": 0.9774177705456498,
+        "mean": -4.87890977618477e-19,
+        "peak_to_peak": 0.02322142508629666,
+        "periodic_sign_transitions": 8,
+        "positive_fraction": 0.5,
+        "rms": 0.006887138132465889
+      },
+      "rms_error": 0.0013229321417338258,
+      "same_dominant_mode": true,
+      "shifted": {
+        "dominant_mode": 4,
+        "dominant_power_fraction": 0.9999999999523035,
+        "mean": -3.2536873667902494e-19,
+        "peak_to_peak": 0.02322142508629666,
+        "periodic_sign_transitions": 8,
+        "positive_fraction": 0.5,
+        "rms": 0.008210070274199715
+      },
+      "source": {
+        "dominant_mode": 4,
+        "dominant_power_fraction": 0.9999999999523035,
+        "mean": -3.7173937891126424e-19,
+        "peak_to_peak": 0.02322142508629666,
+        "periodic_sign_transitions": 8,
+        "positive_fraction": 0.5,
+        "rms": 0.008210070274199715
+      }
+    }
+  ],
+  "parameters": {
+    "suite": "fixed_periodic_descriptors_v1"
+  },
+  "physical_validation": false,
+  "residues": [
+    {
+      "kind": "DESCRIPTOR_LIMIT",
+      "note": "Dominant mode does not imply stability; signs near zero may change after interpolation."
+    }
+  ],
+  "schema": "morphometria.report.v1",
+  "upstream_sha256": "dd08c56857eb40100bcc820cc51dc0c8000f7a21920241f7ba4f6fea1cda8e28"
+}

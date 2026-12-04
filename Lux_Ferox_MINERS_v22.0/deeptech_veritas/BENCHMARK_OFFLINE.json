@@ -1,0 +1,48 @@
+{
+  "schema": "deeptech.fixed.v1",
+  "all_energy_exact": true,
+  "laplacian_applications": {
+    "reference_per_case": 8,
+    "surrogate_per_case": 3
+  },
+  "failure_count": 2,
+  "residues": [
+    {
+      "kind": "SYNTHETIC_ONLY",
+      "note": "No physical twin or real telemetry."
+    },
+    {
+      "kind": "LIMITED_GENERALIZATION",
+      "note": "Only four held-out fixed topologies, same physical law and horizon."
+    },
+    {
+      "kind": "ENERGY_UNMEASURED",
+      "note": "No power or energy measurement."
+    },
+    {
+      "kind": "SURROGATE_ERROR",
+      "cases": [
+        {
+          "geometry": "grid",
+          "profile": "alternating",
+          "max_error_K": 6.027276080624527
+        },
+        {
+          "geometry": "grid_2x3",
+          "profile": "alternating",
+          "max_error_K": 1.2149611058372003
+        }
+      ]
+    },
+    {
+      "kind": "RANGE_VIOLATION",
+      "cases": [
+        {
+          "geometry": "grid",
+          "profile": "alternating"
+        }
+      ]
+    }
+  ],
+  "physical_validation": false
+}

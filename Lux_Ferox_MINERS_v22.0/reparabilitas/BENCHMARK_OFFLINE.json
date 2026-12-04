@@ -1,0 +1,33 @@
+{
+  "schema": "reparabilitas164.v1",
+  "policies": [
+    "replace",
+    "modular",
+    "run_to_failure",
+    "unqualified_fallback"
+  ],
+  "body_kg": 8,
+  "module_kg": 2,
+  "initial_unit_eur": 600,
+  "events": {
+    "none": {
+      "input_kg": 0,
+      "removed_kg": 0,
+      "cost_eur": 0,
+      "downtime_h": 0
+    },
+    "replace": {
+      "input_kg": 10,
+      "removed_kg": 10,
+      "cost_eur": 600,
+      "downtime_h": 100
+    },
+    "repair": {
+      "input_kg": 2,
+      "removed_kg": 2,
+      "cost_eur": 160,
+      "downtime_h": 50
+    }
+  },
+  "qualification": "Modular assumes qualified compatible replacement module; unqualified_fallback does not install it. All removed material stays in TERRIL, no recycling credit."
+}

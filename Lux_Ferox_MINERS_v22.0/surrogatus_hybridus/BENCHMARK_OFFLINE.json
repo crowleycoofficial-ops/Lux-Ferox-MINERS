@@ -1,0 +1,1059 @@
+{
+  "bound_proof": "A=I-L/8, B=I-L/4, A^2-B=L^2/64. A^2 and B commute and are infinity-norm contractions. Telescoping their fourth powers gives ||A^8 v-B^4 v||inf <=4||L^2v||inf/64. Shared prefix costs two Laplacians; subsequent work costs 2 or 6 more.",
+  "cases": [
+    {
+      "bound_K": 0.0625,
+      "bound_K_exact": "1/16",
+      "constrained_error_K": 0.014750301837921143,
+      "constrained_qualified": true,
+      "geometry": "path",
+      "hybrid_K": [
+        "187/256",
+        "313/256",
+        "523/256",
+        "769/256",
+        "4",
+        "1279/256",
+        "1525/256",
+        "1735/256",
+        "1861/256"
+      ],
+      "hybrid_error_K": 0.014750301837921143,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.021167433941644352,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_train",
+      "profile": "gradient",
+      "reference_K": [
+        "12007763/16777216",
+        "2566645/2097152",
+        "8602857/4194304",
+        "3154375/1048576",
+        "4",
+        "5234233/1048576",
+        "24951575/4194304",
+        "14210571/2097152",
+        "122209965/16777216"
+      ]
+    },
+    {
+      "bound_K": 0.0,
+      "bound_K_exact": "0",
+      "constrained_error_K": 0.0,
+      "constrained_qualified": true,
+      "geometry": "path",
+      "hybrid_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_train",
+      "profile": "uniform",
+      "reference_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "bound_K": 4.0,
+      "bound_K_exact": "4",
+      "constrained_error_K": 0.06494998931884766,
+      "constrained_qualified": true,
+      "geometry": "path",
+      "hybrid_K": [
+        "5960157/2097152",
+        "3574281/1048576",
+        "3972091/1048576",
+        "4167537/1048576",
+        "4166457/1048576",
+        "4167537/1048576",
+        "3972091/1048576",
+        "3574281/1048576",
+        "5960157/2097152"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.05128193459314455,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_train",
+      "profile": "alternating",
+      "reference_K": [
+        "5960157/2097152",
+        "3574281/1048576",
+        "3972091/1048576",
+        "4167537/1048576",
+        "4166457/1048576",
+        "4167537/1048576",
+        "3972091/1048576",
+        "3574281/1048576",
+        "5960157/2097152"
+      ]
+    },
+    {
+      "bound_K": 1.6875,
+      "bound_K_exact": "27/16",
+      "constrained_error_K": 0.07225388288497925,
+      "constrained_qualified": true,
+      "geometry": "ring",
+      "hybrid_K": [
+        "53641413/16777216",
+        "9350539/4194304",
+        "9754781/4194304",
+        "12828675/4194304",
+        "4",
+        "20725757/4194304",
+        "23799651/4194304",
+        "24203893/4194304",
+        "80576315/16777216"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.058594465255737305,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_train",
+      "profile": "gradient",
+      "reference_K": [
+        "53641413/16777216",
+        "9350539/4194304",
+        "9754781/4194304",
+        "12828675/4194304",
+        "4",
+        "20725757/4194304",
+        "23799651/4194304",
+        "24203893/4194304",
+        "80576315/16777216"
+      ]
+    },
+    {
+      "bound_K": 0.0,
+      "bound_K_exact": "0",
+      "constrained_error_K": 0.0,
+      "constrained_qualified": true,
+      "geometry": "ring",
+      "hybrid_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_train",
+      "profile": "uniform",
+      "reference_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "bound_K": 4.0,
+      "bound_K_exact": "4",
+      "constrained_error_K": 0.06494998931884766,
+      "constrained_qualified": true,
+      "geometry": "ring",
+      "hybrid_K": [
+        "5960157/2097152",
+        "3574281/1048576",
+        "3972091/1048576",
+        "4167537/1048576",
+        "4166457/1048576",
+        "4167537/1048576",
+        "3972091/1048576",
+        "3574281/1048576",
+        "5960157/2097152"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.05128193459314455,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_train",
+      "profile": "alternating",
+      "reference_K": [
+        "5960157/2097152",
+        "3574281/1048576",
+        "3972091/1048576",
+        "4167537/1048576",
+        "4166457/1048576",
+        "4167537/1048576",
+        "3972091/1048576",
+        "3574281/1048576",
+        "5960157/2097152"
+      ]
+    },
+    {
+      "bound_K": 0.25,
+      "bound_K_exact": "1/4",
+      "constrained_error_K": 0.1088106632232666,
+      "constrained_qualified": true,
+      "geometry": "grid",
+      "hybrid_K": [
+        "175/64",
+        "781/256",
+        "431/128",
+        "943/256",
+        "4",
+        "1105/256",
+        "593/128",
+        "1267/256",
+        "337/64"
+      ],
+      "hybrid_error_K": 0.1088106632232666,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.02273065260050645,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_holdout",
+      "profile": "gradient",
+      "reference_K": [
+        "11012415/4194304",
+        "49814461/16777216",
+        "27789631/8388608",
+        "61344063/16777216",
+        "4",
+        "72873665/16777216",
+        "39319233/8388608",
+        "84403267/16777216",
+        "22542017/4194304"
+      ]
+    },
+    {
+      "bound_K": 0.0,
+      "bound_K_exact": "0",
+      "constrained_error_K": 0.0,
+      "constrained_qualified": true,
+      "geometry": "grid",
+      "hybrid_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_holdout",
+      "profile": "uniform",
+      "reference_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "bound_K": 14.0,
+      "bound_K_exact": "14",
+      "constrained_error_K": 0.5132312774658203,
+      "constrained_qualified": false,
+      "geometry": "grid",
+      "hybrid_K": [
+        "3684839/1048576",
+        "7500057/2097152",
+        "3684839/1048576",
+        "7500057/2097152",
+        "1907481/524288",
+        "7500057/2097152",
+        "3684839/1048576",
+        "7500057/2097152",
+        "3684839/1048576"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 6.027276080624527,
+      "legacy_qualified": false,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_holdout",
+      "profile": "alternating",
+      "reference_K": [
+        "3684839/1048576",
+        "7500057/2097152",
+        "3684839/1048576",
+        "7500057/2097152",
+        "1907481/524288",
+        "7500057/2097152",
+        "3684839/1048576",
+        "7500057/2097152",
+        "3684839/1048576"
+      ]
+    },
+    {
+      "bound_K": 0.0625,
+      "bound_K_exact": "1/16",
+      "constrained_error_K": 0.02720266580581665,
+      "constrained_qualified": true,
+      "geometry": "three_rows",
+      "hybrid_K": [
+        "175/256",
+        "1",
+        "337/256",
+        "943/256",
+        "4",
+        "1105/256",
+        "1711/256",
+        "7",
+        "1873/256"
+      ],
+      "hybrid_error_K": 0.02720266580581665,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.005682663150126613,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_holdout",
+      "profile": "gradient",
+      "reference_K": [
+        "11012415/16777216",
+        "1",
+        "22542017/16777216",
+        "61344063/16777216",
+        "4",
+        "72873665/16777216",
+        "111675711/16777216",
+        "7",
+        "123205313/16777216"
+      ]
+    },
+    {
+      "bound_K": 0.0,
+      "bound_K_exact": "0",
+      "constrained_error_K": 0.0,
+      "constrained_qualified": true,
+      "geometry": "three_rows",
+      "hybrid_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_holdout",
+      "profile": "uniform",
+      "reference_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "bound_K": 3.0,
+      "bound_K_exact": "3",
+      "constrained_error_K": 0.10334300994873047,
+      "constrained_qualified": true,
+      "geometry": "three_rows",
+      "hybrid_K": [
+        "5462197/2097152",
+        "2926411/1048576",
+        "5462197/2097152",
+        "11315019/2097152",
+        "5462197/1048576",
+        "11315019/2097152",
+        "5462197/2097152",
+        "2926411/1048576",
+        "5462197/2097152"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.048730413337749974,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_holdout",
+      "profile": "alternating",
+      "reference_K": [
+        "5462197/2097152",
+        "2926411/1048576",
+        "5462197/2097152",
+        "11315019/2097152",
+        "5462197/1048576",
+        "11315019/2097152",
+        "5462197/2097152",
+        "2926411/1048576",
+        "5462197/2097152"
+      ]
+    },
+    {
+      "bound_K": 0.7,
+      "bound_K_exact": "7/10",
+      "constrained_error_K": 0.13379526138305664,
+      "constrained_qualified": true,
+      "geometry": "grid_2x3",
+      "hybrid_K": [
+        "6731763/2097152",
+        "307997/81920",
+        "45188417/10485760",
+        "38697663/10485760",
+        "347363/81920",
+        "10045453/2097152"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.05433672930848642,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_holdout",
+      "profile": "gradient",
+      "reference_K": [
+        "6731763/2097152",
+        "307997/81920",
+        "45188417/10485760",
+        "38697663/10485760",
+        "347363/81920",
+        "10045453/2097152"
+      ]
+    },
+    {
+      "bound_K": 0.0,
+      "bound_K_exact": "0",
+      "constrained_error_K": 0.0,
+      "constrained_qualified": true,
+      "geometry": "grid_2x3",
+      "hybrid_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_holdout",
+      "profile": "uniform",
+      "reference_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "bound_K": 8.0,
+      "bound_K_exact": "8",
+      "constrained_error_K": 0.06889820098876953,
+      "constrained_qualified": true,
+      "geometry": "grid_2x3",
+      "hybrid_K": [
+        "8106485/2097152",
+        "4056523/1048576",
+        "8106485/2097152",
+        "8670731/2097152",
+        "4332085/1048576",
+        "8670731/2097152"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 1.2149611058372003,
+      "legacy_qualified": false,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_holdout",
+      "profile": "alternating",
+      "reference_K": [
+        "8106485/2097152",
+        "4056523/1048576",
+        "8106485/2097152",
+        "8670731/2097152",
+        "4332085/1048576",
+        "8670731/2097152"
+      ]
+    },
+    {
+      "bound_K": 1.6363636363636365,
+      "bound_K_exact": "18/11",
+      "constrained_error_K": 0.07006437128240411,
+      "constrained_qualified": true,
+      "geometry": "ring_12",
+      "hybrid_K": [
+        "17880471/5767168",
+        "11069287/5767168",
+        "10210319/5767168",
+        "1173981/524288",
+        "2102213/720896",
+        "2621821/720896",
+        "3145347/720896",
+        "3664955/720896",
+        "3020323/524288",
+        "35927025/5767168",
+        "35068057/5767168",
+        "28256873/5767168"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.057372873479669746,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_holdout",
+      "profile": "gradient",
+      "reference_K": [
+        "17880471/5767168",
+        "11069287/5767168",
+        "10210319/5767168",
+        "1173981/524288",
+        "2102213/720896",
+        "2621821/720896",
+        "3145347/720896",
+        "3664955/720896",
+        "3020323/524288",
+        "35927025/5767168",
+        "35068057/5767168",
+        "28256873/5767168"
+      ]
+    },
+    {
+      "bound_K": 0.0,
+      "bound_K_exact": "0",
+      "constrained_error_K": 0.0,
+      "constrained_qualified": true,
+      "geometry": "ring_12",
+      "hybrid_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "prior_holdout",
+      "profile": "uniform",
+      "reference_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "bound_K": 4.0,
+      "bound_K_exact": "4",
+      "constrained_error_K": 0.015625,
+      "constrained_qualified": true,
+      "geometry": "ring_12",
+      "hybrid_K": [
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.040349965904179705,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "prior_holdout",
+      "profile": "alternating",
+      "reference_K": [
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64"
+      ]
+    },
+    {
+      "bound_K": 0.1,
+      "bound_K_exact": "1/10",
+      "constrained_error_K": 0.023716449737548828,
+      "constrained_qualified": true,
+      "geometry": "path_6",
+      "hybrid_K": [
+        "187/160",
+        "313/160",
+        "261/80",
+        "379/80",
+        "967/160",
+        "1093/160"
+      ],
+      "hybrid_error_K": 0.023716449737548828,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.033026385191942564,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "new",
+      "profile": "gradient",
+      "reference_K": [
+        "12006547/10485760",
+        "20517433/10485760",
+        "17135981/5242880",
+        "24807059/5242880",
+        "63368647/10485760",
+        "71879533/10485760"
+      ]
+    },
+    {
+      "bound_K": 0.0,
+      "bound_K_exact": "0",
+      "constrained_error_K": 0.0,
+      "constrained_qualified": true,
+      "geometry": "path_6",
+      "hybrid_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "new",
+      "profile": "uniform",
+      "reference_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "bound_K": 4.0,
+      "bound_K_exact": "4",
+      "constrained_error_K": 0.07041692733764648,
+      "constrained_qualified": true,
+      "geometry": "path_6",
+      "hybrid_K": [
+        "5961173/2097152",
+        "7160027/2097152",
+        "4014781/1048576",
+        "4373827/1048576",
+        "9617189/2097152",
+        "10816043/2097152"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.06751440638968442,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "new",
+      "profile": "alternating",
+      "reference_K": [
+        "5961173/2097152",
+        "7160027/2097152",
+        "4014781/1048576",
+        "4373827/1048576",
+        "9617189/2097152",
+        "10816043/2097152"
+      ]
+    },
+    {
+      "bound_K": 0.16666666666666666,
+      "bound_K_exact": "1/6",
+      "constrained_error_K": 0.053592681884765625,
+      "constrained_qualified": true,
+      "geometry": "grid_4x4",
+      "hybrid_K": [
+        "31/16",
+        "523/240",
+        "121/48",
+        "221/80",
+        "697/240",
+        "151/48",
+        "279/80",
+        "179/48",
+        "205/48",
+        "361/80",
+        "233/48",
+        "1223/240",
+        "419/80",
+        "263/48",
+        "1397/240",
+        "97/16"
+      ],
+      "hybrid_error_K": 0.053592681884765625,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.03056204299772003,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "new",
+      "profile": "gradient",
+      "reference_K": [
+        "493855/262144",
+        "1677127/786432",
+        "9758341/3932160",
+        "3578717/1310720",
+        "2263813/786432",
+        "2459375/786432",
+        "4556527/1310720",
+        "14647391/3932160",
+        "16809889/3932160",
+        "5929233/1310720",
+        "3832081/786432",
+        "4027643/786432",
+        "6907043/1310720",
+        "21698939/3932160",
+        "4614329/786432",
+        "1603297/262144"
+      ]
+    },
+    {
+      "bound_K": 0.0,
+      "bound_K_exact": "0",
+      "constrained_error_K": 0.0,
+      "constrained_qualified": true,
+      "geometry": "grid_4x4",
+      "hybrid_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0,
+      "legacy_qualified": true,
+      "mode": "constrained",
+      "operator_applications": 4,
+      "partition": "new",
+      "profile": "uniform",
+      "reference_K": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ]
+    },
+    {
+      "bound_K": 3.5,
+      "bound_K_exact": "7/2",
+      "constrained_error_K": 0.049320220947265625,
+      "constrained_qualified": true,
+      "geometry": "grid_4x4",
+      "hybrid_K": [
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144"
+      ],
+      "hybrid_error_K": 0.0,
+      "hybrid_qualified": true,
+      "legacy_error_K": 0.0654585457481981,
+      "legacy_qualified": true,
+      "mode": "reference",
+      "operator_applications": 8,
+      "partition": "new",
+      "profile": "alternating",
+      "reference_K": [
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144"
+      ]
+    }
+  ],
+  "physical_validation": false,
+  "residues": [
+    {
+      "kind": "SYNTHETIC_ONLY",
+      "note": "No physical asset, live telemetry or physical validation."
+    },
+    {
+      "cases": [
+        {
+          "geometry": "path",
+          "profile": "alternating"
+        },
+        {
+          "geometry": "ring",
+          "profile": "gradient"
+        },
+        {
+          "geometry": "ring",
+          "profile": "alternating"
+        },
+        {
+          "geometry": "three_rows",
+          "profile": "alternating"
+        },
+        {
+          "geometry": "grid_2x3",
+          "profile": "gradient"
+        },
+        {
+          "geometry": "grid_2x3",
+          "profile": "alternating"
+        },
+        {
+          "geometry": "ring_12",
+          "profile": "gradient"
+        },
+        {
+          "geometry": "ring_12",
+          "profile": "alternating"
+        },
+        {
+          "geometry": "path_6",
+          "profile": "alternating"
+        },
+        {
+          "geometry": "grid_4x4",
+          "profile": "alternating"
+        }
+      ],
+      "kind": "CONSERVATIVE_BOUND"
+    },
+    {
+      "cases": [
+        {
+          "error_K": 0.5132312774658203,
+          "geometry": "grid",
+          "profile": "alternating"
+        }
+      ],
+      "kind": "CONSTRAINED_ACCURACY_FAILURE"
+    },
+    {
+      "kind": "ENERGY_UNMEASURED",
+      "note": "Operator counts and local CPU time are not energy measurements."
+    }
+  ],
+  "schema": "surrogatus.fixed.v1",
+  "summary": {
+    "all": {
+      "cases": 24,
+      "constrained": {
+        "max_error_K": 0.5132312774658203,
+        "qualified": 23
+      },
+      "hybrid": {
+        "max_error_K": 0.1088106632232666,
+        "qualified": 24
+      },
+      "hybrid_applications": 140,
+      "hybrid_constrained": 13,
+      "legacy": {
+        "max_error_K": 6.027276080624527,
+        "qualified": 22
+      },
+      "reference_applications": 192
+    },
+    "new": {
+      "cases": 6,
+      "constrained": {
+        "max_error_K": 0.07041692733764648,
+        "qualified": 6
+      },
+      "hybrid": {
+        "max_error_K": 0.053592681884765625,
+        "qualified": 6
+      },
+      "hybrid_applications": 32,
+      "hybrid_constrained": 4,
+      "legacy": {
+        "max_error_K": 0.06751440638968442,
+        "qualified": 6
+      },
+      "reference_applications": 48
+    },
+    "prior_holdout": {
+      "cases": 12,
+      "constrained": {
+        "max_error_K": 0.5132312774658203,
+        "qualified": 11
+      },
+      "hybrid": {
+        "max_error_K": 0.1088106632232666,
+        "qualified": 12
+      },
+      "hybrid_applications": 72,
+      "hybrid_constrained": 6,
+      "legacy": {
+        "max_error_K": 6.027276080624527,
+        "qualified": 10
+      },
+      "reference_applications": 96
+    },
+    "prior_train": {
+      "cases": 6,
+      "constrained": {
+        "max_error_K": 0.07225388288497925,
+        "qualified": 6
+      },
+      "hybrid": {
+        "max_error_K": 0.014750301837921143,
+        "qualified": 6
+      },
+      "hybrid_applications": 36,
+      "hybrid_constrained": 3,
+      "legacy": {
+        "max_error_K": 0.058594465255737305,
+        "qualified": 6
+      },
+      "reference_applications": 48
+    }
+  },
+  "tolerance_K": 0.25
+}

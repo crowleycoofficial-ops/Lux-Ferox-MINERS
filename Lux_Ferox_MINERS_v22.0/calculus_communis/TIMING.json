@@ -1,0 +1,115 @@
+{
+  "schema": "calculus_communis.timing.v1",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "requests_per_batch": 54,
+  "batches_per_sample": 12,
+  "samples_per_method": 7,
+  "results": [
+    {
+      "mode": "none",
+      "median_cpu_us": 1304.0046666666667,
+      "median_wall_us": 1304.6506666666667,
+      "samples": [
+        {
+          "cpu_ns_per_batch": 1304004.6666666667,
+          "wall_ns_per_batch": 1304650.6666666667
+        },
+        {
+          "cpu_ns_per_batch": 1237928.75,
+          "wall_ns_per_batch": 1238207.5833333333
+        },
+        {
+          "cpu_ns_per_batch": 1438031.5833333333,
+          "wall_ns_per_batch": 1438263.4166666667
+        },
+        {
+          "cpu_ns_per_batch": 1292153.5,
+          "wall_ns_per_batch": 1292403.4166666667
+        },
+        {
+          "cpu_ns_per_batch": 1381187.75,
+          "wall_ns_per_batch": 1381373.25
+        },
+        {
+          "cpu_ns_per_batch": 1152995.9166666667,
+          "wall_ns_per_batch": 1153115.3333333333
+        },
+        {
+          "cpu_ns_per_batch": 1356960.6666666667,
+          "wall_ns_per_batch": 1357189.4166666667
+        }
+      ]
+    },
+    {
+      "mode": "endpoint",
+      "median_cpu_us": 693.3931666666666,
+      "median_wall_us": 693.6260833333333,
+      "samples": [
+        {
+          "cpu_ns_per_batch": 801735.1666666666,
+          "wall_ns_per_batch": 802194.4166666666
+        },
+        {
+          "cpu_ns_per_batch": 830801.5833333334,
+          "wall_ns_per_batch": 831062.5
+        },
+        {
+          "cpu_ns_per_batch": 693393.1666666666,
+          "wall_ns_per_batch": 693626.0833333334
+        },
+        {
+          "cpu_ns_per_batch": 640425.1666666666,
+          "wall_ns_per_batch": 640701.0833333334
+        },
+        {
+          "cpu_ns_per_batch": 740920.3333333334,
+          "wall_ns_per_batch": 741220.1666666666
+        },
+        {
+          "cpu_ns_per_batch": 619805.0833333334,
+          "wall_ns_per_batch": 619916.1666666666
+        },
+        {
+          "cpu_ns_per_batch": 616370.6666666666,
+          "wall_ns_per_batch": 616516.8333333334
+        }
+      ]
+    },
+    {
+      "mode": "prefix",
+      "median_cpu_us": 645.3981666666666,
+      "median_wall_us": 645.6288333333333,
+      "samples": [
+        {
+          "cpu_ns_per_batch": 674833.25,
+          "wall_ns_per_batch": 675161.25
+        },
+        {
+          "cpu_ns_per_batch": 645398.1666666666,
+          "wall_ns_per_batch": 645628.8333333334
+        },
+        {
+          "cpu_ns_per_batch": 599519.9166666666,
+          "wall_ns_per_batch": 599781.75
+        },
+        {
+          "cpu_ns_per_batch": 906079.0,
+          "wall_ns_per_batch": 906368.25
+        },
+        {
+          "cpu_ns_per_batch": 580337.5833333334,
+          "wall_ns_per_batch": 580505.0833333334
+        },
+        {
+          "cpu_ns_per_batch": 563274.5,
+          "wall_ns_per_batch": 563428.5
+        },
+        {
+          "cpu_ns_per_batch": 663571.5833333334,
+          "wall_ns_per_batch": 663805.9166666666
+        }
+      ]
+    }
+  ]
+}

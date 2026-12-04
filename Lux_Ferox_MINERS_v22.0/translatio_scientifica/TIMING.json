@@ -1,0 +1,75 @@
+{
+  "scope": "126 outputs; fixture construction and canonical comparisons included; independent reference retains all nine states; no persistence or independent checks in shared path",
+  "samples": {
+    "separate_reference": [
+      {
+        "cpu_ms": 38.748109666666664,
+        "wall_ms": 38.74753
+      },
+      {
+        "cpu_ms": 40.282756666666664,
+        "wall_ms": 40.34782833333333
+      },
+      {
+        "cpu_ms": 34.998755,
+        "wall_ms": 35.005018666666665
+      },
+      {
+        "cpu_ms": 39.507715,
+        "wall_ms": 39.528713
+      },
+      {
+        "cpu_ms": 35.221887333333335,
+        "wall_ms": 35.221566333333335
+      },
+      {
+        "cpu_ms": 35.24672133333333,
+        "wall_ms": 35.309702
+      },
+      {
+        "cpu_ms": 35.19580533333333,
+        "wall_ms": 35.21009266666667
+      }
+    ],
+    "shared_lot105": [
+      {
+        "cpu_ms": 16.790327666666666,
+        "wall_ms": 16.790317333333334
+      },
+      {
+        "cpu_ms": 25.758979,
+        "wall_ms": 25.758155
+      },
+      {
+        "cpu_ms": 16.200668666666665,
+        "wall_ms": 16.201079666666665
+      },
+      {
+        "cpu_ms": 15.848704,
+        "wall_ms": 15.848973
+      },
+      {
+        "cpu_ms": 15.947848333333333,
+        "wall_ms": 15.948148666666667
+      },
+      {
+        "cpu_ms": 21.186199,
+        "wall_ms": 21.186835333333335
+      },
+      {
+        "cpu_ms": 16.351046,
+        "wall_ms": 16.351196666666667
+      }
+    ]
+  },
+  "medians": {
+    "separate_reference": {
+      "cpu_ms": 35.24672133333333,
+      "wall_ms": 35.309702
+    },
+    "shared_lot105": {
+      "cpu_ms": 16.351046,
+      "wall_ms": 16.351196666666667
+    }
+  }
+}

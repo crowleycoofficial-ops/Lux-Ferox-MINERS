@@ -1,0 +1,20 @@
+test_commutation (test_discontinuitas126_campaign.Discontinuitas126Tests.test_commutation) ... ok
+test_counts (test_discontinuitas126_campaign.Discontinuitas126Tests.test_counts) ... ok
+test_cross_profile (test_discontinuitas126_campaign.Discontinuitas126Tests.test_cross_profile) ... ok
+test_defects (test_discontinuitas126_campaign.Discontinuitas126Tests.test_defects) ... ok
+test_heldout (test_discontinuitas126_campaign.Discontinuitas126Tests.test_heldout) ... ok
+test_lookup_provenance (test_discontinuitas126_campaign.Discontinuitas126Tests.test_lookup_provenance) ... ok
+test_min_errors (test_discontinuitas126_campaign.Discontinuitas126Tests.test_min_errors) ... ok
+test_mixed (test_discontinuitas126_campaign.Discontinuitas126Tests.test_mixed) ... ok
+test_negative (test_discontinuitas126_campaign.Discontinuitas126Tests.test_negative) ... ok
+test_norm (test_discontinuitas126_campaign.Discontinuitas126Tests.test_norm) ... ok
+test_norm_attainment (test_discontinuitas126_campaign.Discontinuitas126Tests.test_norm_attainment) ... ok
+test_replay (test_discontinuitas126_campaign.Discontinuitas126Tests.test_replay) ... ok
+test_witness_count (test_discontinuitas126_campaign.Discontinuitas126Tests.test_witness_count) ... ok
+test_witnesses (test_discontinuitas126_campaign.Discontinuitas126Tests.test_witnesses) ... ok
+test_world (test_discontinuitas126_campaign.Discontinuitas126Tests.test_world) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 16.431s
+
+OK

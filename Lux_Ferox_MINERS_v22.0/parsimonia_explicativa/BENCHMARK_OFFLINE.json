@@ -1,0 +1,112 @@
+{
+  "models": [
+    {
+      "applicable": 595,
+      "exact": 33,
+      "input_slots": 0,
+      "max_error": "7/24",
+      "model": "zero"
+    },
+    {
+      "applicable": 275,
+      "exact": 275,
+      "input_slots": 1740,
+      "max_error": "0",
+      "model": "legacy"
+    },
+    {
+      "applicable": 595,
+      "exact": 355,
+      "input_slots": 3596,
+      "max_error": "17/48",
+      "model": "pooled"
+    },
+    {
+      "applicable": 595,
+      "exact": 595,
+      "input_slots": 5132,
+      "max_error": "0",
+      "model": "pairwise"
+    }
+  ],
+  "pooled_counterexample": {
+    "commutes": false,
+    "defect": [
+      [
+        "0",
+        "0",
+        "-1/16",
+        "1/16",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1/16",
+        "-1/16",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "id": "2-2-2:34",
+    "norm": "1/8",
+    "norm_witness": [
+      "1",
+      "1",
+      "-1",
+      "1",
+      "1",
+      "1"
+    ],
+    "predictions": {
+      "legacy": null,
+      "pairwise": {
+        "commutation_correct": true,
+        "error_norm": "0",
+        "matrix_exact": true,
+        "norm_exact": true,
+        "predicted_norm": "1/8"
+      },
+      "pooled": {
+        "commutation_correct": true,
+        "error_norm": "1/16",
+        "matrix_exact": false,
+        "norm_exact": true,
+        "predicted_norm": "1/8"
+      },
+      "zero": {
+        "commutation_correct": false,
+        "error_norm": "1/8",
+        "matrix_exact": false,
+        "norm_exact": false,
+        "predicted_norm": "0"
+      }
+    },
+    "sizes": [
+      2,
+      2,
+      2
+    ]
+  },
+  "schema": "parsimonia.explanatory.v1",
+  "scope": "slot counts exclude topology, partition metadata, computation and encoding overhead; not minimum description length"
+}

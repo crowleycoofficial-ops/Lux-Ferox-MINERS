@@ -1,0 +1,22 @@
+test_audit (test_reflexiva147_campaign.Reflex147Tests.test_audit) ... ok
+test_copy (test_reflexiva147_campaign.Reflex147Tests.test_copy) ... ok
+test_counts (test_reflexiva147_campaign.Reflex147Tests.test_counts) ... ok
+test_empty (test_reflexiva147_campaign.Reflex147Tests.test_empty) ... ok
+test_holdout (test_reflexiva147_campaign.Reflex147Tests.test_holdout) ... ok
+test_json (test_reflexiva147_campaign.Reflex147Tests.test_json) ... ok
+test_metric (test_reflexiva147_campaign.Reflex147Tests.test_metric) ... ok
+test_mirror (test_reflexiva147_campaign.Reflex147Tests.test_mirror) ... ok
+test_no_proof (test_reflexiva147_campaign.Reflex147Tests.test_no_proof) ... ok
+test_oracle (test_reflexiva147_campaign.Reflex147Tests.test_oracle) ... ok
+test_overlap (test_reflexiva147_campaign.Reflex147Tests.test_overlap) ... ok
+test_regret (test_reflexiva147_campaign.Reflex147Tests.test_regret) ... ok
+test_scores (test_reflexiva147_campaign.Reflex147Tests.test_scores) ... ok
+test_test_selection (test_reflexiva147_campaign.Reflex147Tests.test_test_selection) ... ok
+test_train_selection (test_reflexiva147_campaign.Reflex147Tests.test_train_selection) ... ok
+test_weights (test_reflexiva147_campaign.Reflex147Tests.test_weights) ... ok
+test_witness (test_reflexiva147_campaign.Reflex147Tests.test_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.334s
+
+OK

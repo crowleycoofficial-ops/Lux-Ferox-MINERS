@@ -1,0 +1,30 @@
+{
+  "hypotheses": [
+    {
+      "A": "grid",
+      "B": "grid",
+      "class": "SAME_PATTERN"
+    },
+    {
+      "A": "grid",
+      "B": "horizontal",
+      "class": "DIFFERENT_PATTERN"
+    },
+    {
+      "A": "horizontal",
+      "B": "grid",
+      "class": "DIFFERENT_PATTERN"
+    },
+    {
+      "A": "horizontal",
+      "B": "horizontal",
+      "class": "SAME_PATTERN"
+    }
+  ],
+  "origin_question": "NOT_IDENTIFIABLE_FROM_PATTERN_EQUALITY",
+  "prior": "uniform over compatible ordered pairs, illustrative",
+  "question": "Do both fragments have the same template within this finite catalogue?",
+  "schema": "quaestio.report.v1",
+  "source_sha256": "011d49a1ded22de26b7e6472f88997f23370a375ca5ebf1609259d82b0d29e3c",
+  "synthetic": true
+}

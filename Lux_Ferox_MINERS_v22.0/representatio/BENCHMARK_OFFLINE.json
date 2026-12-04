@@ -1,0 +1,121 @@
+{
+  "residues": [
+    {
+      "kind": "PRIOR_DEPENDENT_INFORMATION",
+      "scope": "class uniform and labelled subset uniform are distinct priors"
+    }
+  ],
+  "rows": [
+    {
+      "max_candidates": 29,
+      "representations": [
+        "cardinality"
+      ],
+      "signatures": 1,
+      "singleton_classes": 0,
+      "uniform_classes": {
+        "class_entropy_bits": 4.857980995127572,
+        "conditional_entropy_bits": 4.857980995127572,
+        "identity_residual_bits": 0.0,
+        "signature_entropy_bits": -0.0,
+        "unique_probability": 0.0
+      },
+      "uniform_subsets": {
+        "class_entropy_bits": 4.7238979718215734,
+        "conditional_entropy_bits": 4.7238979718215734,
+        "identity_residual_bits": 0.0,
+        "signature_entropy_bits": -0.0,
+        "unique_probability": 0.0
+      }
+    },
+    {
+      "max_candidates": 9,
+      "representations": [
+        "max_gap"
+      ],
+      "signatures": 7,
+      "singleton_classes": 2,
+      "uniform_classes": {
+        "class_entropy_bits": 4.857980995127572,
+        "conditional_entropy_bits": 2.398237069711541,
+        "identity_residual_bits": 0.0,
+        "signature_entropy_bits": 2.459743925416031,
+        "unique_probability": 0.06896551724137931
+      },
+      "uniform_subsets": {
+        "class_entropy_bits": 4.7238979718215734,
+        "conditional_entropy_bits": 2.3994328291305393,
+        "identity_residual_bits": 0.0,
+        "signature_entropy_bits": 2.324465142691034,
+        "unique_probability": 0.030303030303030304
+      }
+    },
+    {
+      "max_candidates": 3,
+      "representations": [
+        "gap_multiset"
+      ],
+      "signatures": 15,
+      "singleton_classes": 3,
+      "uniform_classes": {
+        "class_entropy_bits": 4.857980995127572,
+        "conditional_entropy_bits": 1.0175784484250667,
+        "identity_residual_bits": 0.0,
+        "signature_entropy_bits": 3.840402546702505,
+        "unique_probability": 0.10344827586206896
+      },
+      "uniform_subsets": {
+        "class_entropy_bits": 4.7238979718215734,
+        "conditional_entropy_bits": 1.0621463643181839,
+        "identity_residual_bits": 0.0,
+        "signature_entropy_bits": 3.6617516075033896,
+        "unique_probability": 0.05454545454545454
+      }
+    },
+    {
+      "max_candidates": 2,
+      "representations": [
+        "autocorrelation"
+      ],
+      "signatures": 28,
+      "singleton_classes": 27,
+      "uniform_classes": {
+        "class_entropy_bits": 4.857980995127572,
+        "conditional_entropy_bits": 0.06896551724137931,
+        "identity_residual_bits": 5.828670879282072e-16,
+        "signature_entropy_bits": 4.789015477886192,
+        "unique_probability": 0.9310344827586207
+      },
+      "uniform_subsets": {
+        "class_entropy_bits": 4.7238979718215734,
+        "conditional_entropy_bits": 0.09696969696969697,
+        "identity_residual_bits": -2.636779683484747e-16,
+        "signature_entropy_bits": 4.626928274851877,
+        "unique_probability": 0.9030303030303031
+      }
+    },
+    {
+      "max_candidates": 1,
+      "representations": [
+        "canonical"
+      ],
+      "signatures": 29,
+      "singleton_classes": 29,
+      "uniform_classes": {
+        "class_entropy_bits": 4.857980995127572,
+        "conditional_entropy_bits": 0.0,
+        "identity_residual_bits": 0.0,
+        "signature_entropy_bits": 4.857980995127572,
+        "unique_probability": 1.0
+      },
+      "uniform_subsets": {
+        "class_entropy_bits": 4.7238979718215734,
+        "conditional_entropy_bits": 0.0,
+        "identity_residual_bits": 0.0,
+        "signature_entropy_bits": 4.7238979718215734,
+        "unique_probability": 1.0
+      }
+    }
+  ],
+  "schema": "representatio.report.v1"
+}

@@ -1,0 +1,466 @@
+{
+  "all_constrained_invariants": true,
+  "cases": [
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "path",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "gradient"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "path",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "uniform"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "path",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "alternating"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "ring",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "gradient"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "ring",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "uniform"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "ring",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "alternating"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 4,
+      "geometry": "grid",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "gradient"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 4,
+      "geometry": "grid",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "uniform"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 4,
+      "geometry": "grid",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": false,
+        "energy_exact": true,
+        "range_preserved": false,
+        "variance_nonincreasing": true
+      },
+      "profile": "alternating"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "three_rows",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "gradient"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "three_rows",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "uniform"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "three_rows",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "alternating"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 3,
+      "geometry": "grid_2x3",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "gradient"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 3,
+      "geometry": "grid_2x3",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "uniform"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 3,
+      "geometry": "grid_2x3",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "alternating"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "ring_12",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "gradient"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "ring_12",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "uniform"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "ring_12",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "alternating"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "path_6",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "gradient"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "path_6",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "uniform"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 2,
+      "geometry": "path_6",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "alternating"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 4,
+      "geometry": "grid_4x4",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "gradient"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 4,
+      "geometry": "grid_4x4",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "uniform"
+    },
+    {
+      "constrained": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "degree": 4,
+      "geometry": "grid_4x4",
+      "legacy": {
+        "component_energy_exact": true,
+        "component_range_preserved": true,
+        "energy_exact": true,
+        "range_preserved": true,
+        "variance_nonincreasing": true
+      },
+      "profile": "alternating"
+    }
+  ],
+  "legacy_violation_cases": 1,
+  "physical_validation": false,
+  "proof": "I-L/4 is symmetric nonnegative and doubly stochastic for maximum degree <=4; its fourth power preserves component sums, component bounds and does not increase squared norm by Jensen inequality.",
+  "schema": "invariantia.fixed.v1",
+  "scope": "fixed insulated equal-capacity graphs, maximum degree 4, synthetic only"
+}

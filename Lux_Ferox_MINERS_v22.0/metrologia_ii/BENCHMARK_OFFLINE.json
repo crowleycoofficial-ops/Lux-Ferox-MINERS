@@ -1,0 +1,655 @@
+{
+  "bounds": {
+    "delta_t_k": "1/2",
+    "flux_w_m2": "2/5",
+    "target_reduction": "1/4"
+  },
+  "conservative_finance_nominal_bounds": {
+    "A": {
+      "adverse": {
+        "annual_debt_service_eur": "372825327987/2605442705",
+        "annual_heat_saved_kwh": "1836000/3599",
+        "annual_net_eur": "221415/3599",
+        "capex_eur": "1380",
+        "dscr_project_only": "192294698842525/447266118475071",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "-4201270059240436339740507495/6036456372886327605428224",
+        "npv_positive": false,
+        "roi_15yr_undiscounted": "-109693/331108",
+        "simple_payback_years": "331108/14761"
+      },
+      "central": {
+        "annual_debt_service_eur": "64839187476/521088541",
+        "annual_heat_saved_kwh": "2754000/3599",
+        "annual_net_eur": "496815/3599",
+        "capex_eur": "1200",
+        "dscr_project_only": "86294867832305/77785411908708",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "2021066733288756045372207825/6036456372886327605428224",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "41779/57584",
+        "simple_payback_years": "287920/33121"
+      },
+      "favorable": {
+        "annual_debt_service_eur": "64839187476/521088541",
+        "annual_heat_saved_kwh": "3672000/3599",
+        "annual_net_eur": "1047615/3599",
+        "capex_eur": "1200",
+        "dscr_project_only": "181966723959905/77785411908708",
+        "dscr_target_met": true,
+        "independent_npv": true,
+        "npv_eur": "12292616024108062877643477825/6036456372886327605428224",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "151939/57584",
+        "simple_payback_years": "287920/69841"
+      }
+    },
+    "B": {
+      "adverse": {
+        "annual_debt_service_eur": "745650655974/2605442705",
+        "annual_heat_saved_kwh": "2934000/3599",
+        "annual_net_eur": "350125/3599",
+        "capex_eur": "2760",
+        "dscr_project_only": "912230627088125/2683596710850426",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "-10131341819652629832505176365/6036456372886327605428224",
+        "npv_positive": false,
+        "roi_15yr_undiscounted": "-312091/662216",
+        "simple_payback_years": "1986648/70025"
+      },
+      "central": {
+        "annual_debt_service_eur": "129678374952/521088541",
+        "annual_heat_saved_kwh": "4401000/3599",
+        "annual_net_eur": "790225/3599",
+        "capex_eur": "2400",
+        "dscr_project_only": "411777192311725/466712471452248",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "248951760878345231234361775/6036456372886327605428224",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "42877/115168",
+        "simple_payback_years": "345504/31609"
+      },
+      "favorable": {
+        "annual_debt_service_eur": "129678374952/521088541",
+        "annual_heat_saved_kwh": "5868000/3599",
+        "annual_net_eur": "1670425/3599",
+        "capex_eur": "2400",
+        "dscr_project_only": "870439326099925/466712471452248",
+        "dscr_target_met": true,
+        "independent_npv": true,
+        "npv_eur": "16663290333462139482805116775/6036456372886327605428224",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "218917/115168",
+        "simple_payback_years": "345504/66817"
+      }
+    },
+    "C": {
+      "adverse": {
+        "annual_debt_service_eur": "2609777295909/5210885410",
+        "annual_heat_saved_kwh": "4032000/3599",
+        "annual_net_eur": "460840/3599",
+        "capex_eur": "4830",
+        "dscr_project_only": "2401384432344400/9392588487976491",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "-2570268347589005240809631365/754557046610790950678528",
+        "npv_positive": false,
+        "roi_15yr_undiscounted": "-349019/579439",
+        "simple_payback_years": "1738317/46084"
+      },
+      "central": {
+        "annual_debt_service_eur": "226937156166/521088541",
+        "annual_heat_saved_kwh": "6048000/3599",
+        "annual_net_eur": "1065640/3599",
+        "capex_eur": "4200",
+        "dscr_project_only": "277646396415620/408373412520717",
+        "dscr_target_met": false,
+        "independent_npv": true,
+        "npv_eur": "-685076917327439337452768725/754557046610790950678528",
+        "npv_positive": false,
+        "roi_15yr_undiscounted": "1448/25193",
+        "simple_payback_years": "377895/26641"
+      },
+      "favorable": {
+        "annual_debt_service_eur": "226937156166/521088541",
+        "annual_heat_saved_kwh": "8064000/3599",
+        "annual_net_eur": "2275240/3599",
+        "capex_eur": "4200",
+        "dscr_project_only": "592800746012420/408373412520717",
+        "dscr_target_met": true,
+        "independent_npv": true,
+        "npv_eur": "2134564064466095871406011275/754557046610790950678528",
+        "npv_positive": true,
+        "roi_15yr_undiscounted": "31688/25193",
+        "simple_payback_years": "377895/56881"
+      }
+    }
+  },
+  "consistent_sets": 8,
+  "measurement_count": 36,
+  "note": "Interval intersection assumes one constant U and bounded errors. Consistency does not prove calibration or physical validity.",
+  "physical_validation": false,
+  "profiles": {
+    "bounded_bias": {
+      "A": {
+        "consistent": true,
+        "intersection": [
+          "478/615",
+          "494/595"
+        ],
+        "reference_in_all": true,
+        "rows": [
+          {
+            "observed_delta_t_k": "41/4",
+            "observed_flux_w_m2": "83/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "158/215",
+              "58/65"
+            ]
+          },
+          {
+            "observed_delta_t_k": "81/4",
+            "observed_flux_w_m2": "163/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "318/415",
+              "334/395"
+            ]
+          },
+          {
+            "observed_delta_t_k": "121/4",
+            "observed_flux_w_m2": "243/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "478/615",
+              "494/595"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "B": {
+        "consistent": true,
+        "intersection": [
+          "358/615",
+          "22/35"
+        ],
+        "reference_in_all": true,
+        "rows": [
+          {
+            "observed_delta_t_k": "41/4",
+            "observed_flux_w_m2": "63/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "118/215",
+              "134/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "81/4",
+            "observed_flux_w_m2": "123/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "238/415",
+              "254/395"
+            ]
+          },
+          {
+            "observed_delta_t_k": "121/4",
+            "observed_flux_w_m2": "183/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "358/615",
+              "22/35"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "C": {
+        "consistent": true,
+        "intersection": [
+          "238/615",
+          "254/595"
+        ],
+        "reference_in_all": true,
+        "rows": [
+          {
+            "observed_delta_t_k": "41/4",
+            "observed_flux_w_m2": "43/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "78/215",
+              "94/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "81/4",
+            "observed_flux_w_m2": "83/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "158/415",
+              "174/395"
+            ]
+          },
+          {
+            "observed_delta_t_k": "121/4",
+            "observed_flux_w_m2": "123/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "238/615",
+              "254/595"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "baseline": {
+        "consistent": true,
+        "intersection": [
+          "718/615",
+          "734/595"
+        ],
+        "reference_in_all": true,
+        "rows": [
+          {
+            "observed_delta_t_k": "41/4",
+            "observed_flux_w_m2": "123/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "238/215",
+              "254/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "81/4",
+            "observed_flux_w_m2": "243/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "478/415",
+              "494/395"
+            ]
+          },
+          {
+            "observed_delta_t_k": "121/4",
+            "observed_flux_w_m2": "363/10",
+            "reference_in_interval": true,
+            "u_interval": [
+              "718/615",
+              "734/595"
+            ]
+          }
+        ],
+        "synthetic": true
+      }
+    },
+    "gross_error": {
+      "A": {
+        "consistent": false,
+        "intersection": null,
+        "reference_in_all": false,
+        "rows": [
+          {
+            "observed_delta_t_k": "10",
+            "observed_flux_w_m2": "8",
+            "reference_in_interval": true,
+            "u_interval": [
+              "76/105",
+              "84/95"
+            ]
+          },
+          {
+            "observed_delta_t_k": "20",
+            "observed_flux_w_m2": "19",
+            "reference_in_interval": false,
+            "u_interval": [
+              "186/205",
+              "194/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "30",
+            "observed_flux_w_m2": "24",
+            "reference_in_interval": true,
+            "u_interval": [
+              "236/305",
+              "244/295"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "B": {
+        "consistent": false,
+        "intersection": null,
+        "reference_in_all": false,
+        "rows": [
+          {
+            "observed_delta_t_k": "10",
+            "observed_flux_w_m2": "6",
+            "reference_in_interval": true,
+            "u_interval": [
+              "8/15",
+              "64/95"
+            ]
+          },
+          {
+            "observed_delta_t_k": "20",
+            "observed_flux_w_m2": "15",
+            "reference_in_interval": false,
+            "u_interval": [
+              "146/205",
+              "154/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "30",
+            "observed_flux_w_m2": "18",
+            "reference_in_interval": true,
+            "u_interval": [
+              "176/305",
+              "184/295"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "C": {
+        "consistent": false,
+        "intersection": null,
+        "reference_in_all": false,
+        "rows": [
+          {
+            "observed_delta_t_k": "10",
+            "observed_flux_w_m2": "4",
+            "reference_in_interval": true,
+            "u_interval": [
+              "12/35",
+              "44/95"
+            ]
+          },
+          {
+            "observed_delta_t_k": "20",
+            "observed_flux_w_m2": "11",
+            "reference_in_interval": false,
+            "u_interval": [
+              "106/205",
+              "38/65"
+            ]
+          },
+          {
+            "observed_delta_t_k": "30",
+            "observed_flux_w_m2": "12",
+            "reference_in_interval": true,
+            "u_interval": [
+              "116/305",
+              "124/295"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "baseline": {
+        "consistent": false,
+        "intersection": null,
+        "reference_in_all": false,
+        "rows": [
+          {
+            "observed_delta_t_k": "10",
+            "observed_flux_w_m2": "12",
+            "reference_in_interval": true,
+            "u_interval": [
+              "116/105",
+              "124/95"
+            ]
+          },
+          {
+            "observed_delta_t_k": "20",
+            "observed_flux_w_m2": "27",
+            "reference_in_interval": false,
+            "u_interval": [
+              "266/205",
+              "274/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "30",
+            "observed_flux_w_m2": "36",
+            "reference_in_interval": true,
+            "u_interval": [
+              "356/305",
+              "364/295"
+            ]
+          }
+        ],
+        "synthetic": true
+      }
+    },
+    "nominal": {
+      "A": {
+        "consistent": true,
+        "intersection": [
+          "236/305",
+          "244/295"
+        ],
+        "reference_in_all": true,
+        "rows": [
+          {
+            "observed_delta_t_k": "10",
+            "observed_flux_w_m2": "8",
+            "reference_in_interval": true,
+            "u_interval": [
+              "76/105",
+              "84/95"
+            ]
+          },
+          {
+            "observed_delta_t_k": "20",
+            "observed_flux_w_m2": "16",
+            "reference_in_interval": true,
+            "u_interval": [
+              "156/205",
+              "164/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "30",
+            "observed_flux_w_m2": "24",
+            "reference_in_interval": true,
+            "u_interval": [
+              "236/305",
+              "244/295"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "B": {
+        "consistent": true,
+        "intersection": [
+          "176/305",
+          "184/295"
+        ],
+        "reference_in_all": true,
+        "rows": [
+          {
+            "observed_delta_t_k": "10",
+            "observed_flux_w_m2": "6",
+            "reference_in_interval": true,
+            "u_interval": [
+              "8/15",
+              "64/95"
+            ]
+          },
+          {
+            "observed_delta_t_k": "20",
+            "observed_flux_w_m2": "12",
+            "reference_in_interval": true,
+            "u_interval": [
+              "116/205",
+              "124/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "30",
+            "observed_flux_w_m2": "18",
+            "reference_in_interval": true,
+            "u_interval": [
+              "176/305",
+              "184/295"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "C": {
+        "consistent": true,
+        "intersection": [
+          "116/305",
+          "124/295"
+        ],
+        "reference_in_all": true,
+        "rows": [
+          {
+            "observed_delta_t_k": "10",
+            "observed_flux_w_m2": "4",
+            "reference_in_interval": true,
+            "u_interval": [
+              "12/35",
+              "44/95"
+            ]
+          },
+          {
+            "observed_delta_t_k": "20",
+            "observed_flux_w_m2": "8",
+            "reference_in_interval": true,
+            "u_interval": [
+              "76/205",
+              "28/65"
+            ]
+          },
+          {
+            "observed_delta_t_k": "30",
+            "observed_flux_w_m2": "12",
+            "reference_in_interval": true,
+            "u_interval": [
+              "116/305",
+              "124/295"
+            ]
+          }
+        ],
+        "synthetic": true
+      },
+      "baseline": {
+        "consistent": true,
+        "intersection": [
+          "356/305",
+          "364/295"
+        ],
+        "reference_in_all": true,
+        "rows": [
+          {
+            "observed_delta_t_k": "10",
+            "observed_flux_w_m2": "12",
+            "reference_in_interval": true,
+            "u_interval": [
+              "116/105",
+              "124/95"
+            ]
+          },
+          {
+            "observed_delta_t_k": "20",
+            "observed_flux_w_m2": "24",
+            "reference_in_interval": true,
+            "u_interval": [
+              "236/205",
+              "244/195"
+            ]
+          },
+          {
+            "observed_delta_t_k": "30",
+            "observed_flux_w_m2": "36",
+            "reference_in_interval": true,
+            "u_interval": [
+              "356/305",
+              "364/295"
+            ]
+          }
+        ],
+        "synthetic": true
+      }
+    }
+  },
+  "reductions": {
+    "bounded_bias": {
+      "A": {
+        "delta_u_lower": "4936/14637",
+        "delta_u_upper": "6680/14637",
+        "lower_reduction": "12340/42721",
+        "status": "SYNTHETIC_TARGET_MET",
+        "upper_reduction": "16700/45141"
+      },
+      "B": {
+        "delta_u_lower": "464/861",
+        "delta_u_upper": "9536/14637",
+        "lower_reduction": "1160/2513",
+        "status": "SYNTHETIC_TARGET_MET",
+        "upper_reduction": "23840/45141"
+      },
+      "C": {
+        "delta_u_lower": "10840/14637",
+        "delta_u_upper": "12392/14637",
+        "lower_reduction": "27100/42721",
+        "status": "SYNTHETIC_TARGET_MET",
+        "upper_reduction": "30980/45141"
+      }
+    },
+    "gross_error": {
+      "A": {
+        "lower_reduction": null,
+        "status": "INCONSISTENT",
+        "upper_reduction": null
+      },
+      "B": {
+        "lower_reduction": null,
+        "status": "INCONSISTENT",
+        "upper_reduction": null
+      },
+      "C": {
+        "lower_reduction": null,
+        "status": "INCONSISTENT",
+        "upper_reduction": null
+      }
+    },
+    "nominal": {
+      "A": {
+        "delta_u_lower": "1224/3599",
+        "delta_u_upper": "1656/3599",
+        "lower_reduction": "1530/5251",
+        "status": "SYNTHETIC_TARGET_MET",
+        "upper_reduction": "2070/5551"
+      },
+      "B": {
+        "delta_u_lower": "1956/3599",
+        "delta_u_upper": "2364/3599",
+        "lower_reduction": "2445/5251",
+        "status": "SYNTHETIC_TARGET_MET",
+        "upper_reduction": "2955/5551"
+      },
+      "C": {
+        "delta_u_lower": "2688/3599",
+        "delta_u_upper": "3072/3599",
+        "lower_reduction": "3360/5251",
+        "status": "SYNTHETIC_TARGET_MET",
+        "upper_reduction": "3840/5551"
+      }
+    }
+  },
+  "reference_interval_hits": 32,
+  "schema": "metrologia.ii152.v1"
+}

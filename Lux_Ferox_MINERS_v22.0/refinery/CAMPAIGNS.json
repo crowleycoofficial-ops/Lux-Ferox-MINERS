@@ -1,0 +1,120 @@
+{
+  "schema": "refinery.research-campaigns.v1",
+  "status": "PROPOSED_NOT_EXECUTED",
+  "campaigns": [
+    {
+      "profile": "mechanical_metamaterial",
+      "query": "architected mechanical metamaterials auxetic lattices homogenization fatigue experimental validation",
+      "sources": [
+        "crossref",
+        "openalex",
+        "arxiv"
+      ],
+      "miners": [
+        "material-miner",
+        "math-miner",
+        "process-miner"
+      ]
+    },
+    {
+      "profile": "acoustic_metamaterial",
+      "query": "acoustic metamaterials passive noise reduction bandgap experimental measurement loss",
+      "sources": [
+        "crossref",
+        "openalex",
+        "arxiv"
+      ],
+      "miners": [
+        "material-miner",
+        "math-miner",
+        "science-miner"
+      ]
+    },
+    {
+      "profile": "photonic_metamaterial",
+      "query": "photonic metasurfaces structural color optical sensing fabrication tolerance",
+      "sources": [
+        "crossref",
+        "openalex",
+        "arxiv"
+      ],
+      "miners": [
+        "material-miner",
+        "science-miner",
+        "math-miner"
+      ]
+    },
+    {
+      "profile": "thermal_metamaterial",
+      "query": "thermal metamaterials heat management effective thermal conductivity experimental characterization",
+      "sources": [
+        "crossref",
+        "openalex",
+        "arxiv"
+      ],
+      "miners": [
+        "material-miner",
+        "energy-miner",
+        "math-miner"
+      ]
+    },
+    {
+      "profile": "hierarchical_material",
+      "query": "biomimetic hierarchical materials nacre wood cellular structures fracture toughness experimental replication",
+      "sources": [
+        "crossref",
+        "openalex",
+        "arxiv"
+      ],
+      "miners": [
+        "material-miner",
+        "bio-miner",
+        "process-miner"
+      ]
+    },
+    {
+      "profile": "biomimetic",
+      "query": "biomimetic surfaces lotus leaf passive water repellency durability fouling experimental comparison",
+      "sources": [
+        "crossref",
+        "openalex",
+        "arxiv"
+      ],
+      "miners": [
+        "bio-miner",
+        "material-miner",
+        "robotics-miner",
+        "failure-miner"
+      ]
+    },
+    {
+      "profile": "adaptive_material",
+      "query": "stimuli responsive architected materials reversible deformation cyclic durability",
+      "sources": [
+        "crossref",
+        "openalex",
+        "arxiv"
+      ],
+      "miners": [
+        "material-miner",
+        "tech-miner",
+        "failure-miner"
+      ]
+    },
+    {
+      "profile": "circular_material",
+      "query": "recycled feedstock architected materials industrial byproducts variability contaminant characterization",
+      "sources": [
+        "crossref",
+        "openalex",
+        "arxiv"
+      ],
+      "miners": [
+        "material-miner",
+        "process-miner",
+        "resource-miner",
+        "failure-miner"
+      ]
+    }
+  ]
+}

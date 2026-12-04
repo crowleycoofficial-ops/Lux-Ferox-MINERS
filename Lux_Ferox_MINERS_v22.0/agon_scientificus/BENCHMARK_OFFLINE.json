@@ -1,0 +1,2791 @@
+{
+  "cases": [
+    {
+      "actual": true,
+      "conflicts": [],
+      "id": "4:000",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": true,
+        "regular_necessary": null
+      },
+      "refuted": [],
+      "witness": null
+    },
+    {
+      "actual": true,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "regular_necessary|cross_equitable_iff"
+      ],
+      "id": "4:001",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": true,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "regular_necessary"
+      ],
+      "witness": null
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "4:002",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/32",
+          "1/32"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "4:003",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/16",
+          "1/16"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "4:004",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/32",
+          "1/32"
+        ]
+      }
+    },
+    {
+      "actual": true,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "connected_sufficient|regular_necessary",
+        "regular_necessary|cross_equitable_iff"
+      ],
+      "id": "4:005",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": true,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "regular_necessary"
+      ],
+      "witness": null
+    },
+    {
+      "actual": true,
+      "conflicts": [],
+      "id": "4:006",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": true,
+        "regular_necessary": null
+      },
+      "refuted": [],
+      "witness": null
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "4:007",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/32",
+          "1/32"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "4:008",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/16",
+          "1/16"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "4:009",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 2,
+        "defect": [
+          "1/16",
+          "-1/16"
+        ]
+      }
+    },
+    {
+      "actual": true,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "connected_sufficient|regular_necessary",
+        "regular_necessary|cross_equitable_iff"
+      ],
+      "id": "4:010",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": true,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "regular_necessary"
+      ],
+      "witness": null
+    },
+    {
+      "actual": true,
+      "conflicts": [],
+      "id": "4:011",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": true,
+        "regular_necessary": null
+      },
+      "refuted": [],
+      "witness": null
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "4:012",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/32",
+          "1/32"
+        ]
+      }
+    },
+    {
+      "actual": true,
+      "conflicts": [],
+      "id": "4:013",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": true,
+        "regular_necessary": null
+      },
+      "refuted": [],
+      "witness": null
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "4:014",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/32",
+          "1/32"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "4:015",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/16",
+          "1/16"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "4:016",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/32",
+          "1/32"
+        ]
+      }
+    },
+    {
+      "actual": true,
+      "conflicts": [],
+      "id": "4:017",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": true,
+        "regular_necessary": null
+      },
+      "refuted": [],
+      "witness": null
+    },
+    {
+      "actual": true,
+      "conflicts": [],
+      "id": "4:018",
+      "n": 4,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": true,
+        "regular_necessary": null
+      },
+      "refuted": [],
+      "witness": null
+    },
+    {
+      "actual": true,
+      "conflicts": [],
+      "id": "6:000",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": true,
+        "regular_necessary": null
+      },
+      "refuted": [],
+      "witness": null
+    },
+    {
+      "actual": true,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "regular_necessary|cross_equitable_iff"
+      ],
+      "id": "6:001",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": true,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "regular_necessary"
+      ],
+      "witness": null
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:002",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": true,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "connected_sufficient|regular_necessary",
+        "regular_necessary|cross_equitable_iff"
+      ],
+      "id": "6:003",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": true,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "regular_necessary"
+      ],
+      "witness": null
+    },
+    {
+      "actual": true,
+      "conflicts": [],
+      "id": "6:004",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": true,
+        "regular_necessary": null
+      },
+      "refuted": [],
+      "witness": null
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:005",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:006",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:007",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:008",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:009",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:010",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:011",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:012",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:013",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:014",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:015",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:016",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:017",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:018",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:019",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:020",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/18",
+          "1/18"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:021",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/18",
+          "1/18"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:022",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:023",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:024",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:025",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-5/72",
+          "5/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:026",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 3,
+        "defect": [
+          "1/24",
+          "-1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:027",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:028",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:029",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:030",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:031",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:032",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/72",
+          "-1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:033",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/72",
+          "-1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:034",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 1,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:035",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 1,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:036",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 1,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:037",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:038",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:039",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:040",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:041",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:042",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 3,
+        "defect": [
+          "1/12",
+          "-1/12"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:043",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 3,
+        "defect": [
+          "1/24",
+          "-1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:044",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:045",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/24",
+          "-1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:046",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/18",
+          "-1/18"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:047",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/24",
+          "-1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:048",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/36",
+          "-1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:049",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/72",
+          "-1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:050",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/72",
+          "-1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:051",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/72",
+          "-1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:052",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 3,
+        "defect": [
+          "1/12",
+          "-1/12"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:053",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 3,
+        "defect": [
+          "1/24",
+          "-1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:054",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:055",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/72",
+          "-1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:056",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:057",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/18",
+          "-1/18"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:058",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/24",
+          "-1/24"
+        ]
+      }
+    },
+    {
+      "actual": true,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "regular_necessary|cross_equitable_iff"
+      ],
+      "id": "6:059",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": true,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "regular_necessary"
+      ],
+      "witness": null
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:060",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:061",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/18",
+          "1/18"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:062",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:063",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:064",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-5/72",
+          "5/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:065",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-5/72",
+          "5/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:066",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-5/72",
+          "5/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:067",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:068",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:069",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:070",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:071",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:072",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:073",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:074",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:075",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/18",
+          "1/18"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:076",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:077",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:078",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 3,
+        "defect": [
+          "1/24",
+          "-1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff",
+        "connected_sufficient|regular_necessary",
+        "connected_sufficient|cross_equitable_iff"
+      ],
+      "id": "6:079",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": true,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/72",
+          "-1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:080",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:081",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/72",
+          "1/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:082",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "1/72",
+          "-1/72"
+        ]
+      }
+    },
+    {
+      "actual": true,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "regular_necessary|cross_equitable_iff"
+      ],
+      "id": "6:083",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": true,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "regular_necessary"
+      ],
+      "witness": null
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:084",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/36",
+          "1/36"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:085",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/18",
+          "1/18"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:086",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-5/72",
+          "5/72"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:087",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    },
+    {
+      "actual": false,
+      "conflicts": [
+        "all_commute|regular_necessary",
+        "all_commute|cross_equitable_iff"
+      ],
+      "id": "6:088",
+      "n": 6,
+      "predictions": {
+        "all_commute": true,
+        "connected_sufficient": null,
+        "cross_equitable_iff": false,
+        "regular_necessary": false
+      },
+      "refuted": [
+        "all_commute"
+      ],
+      "witness": {
+        "basis": 0,
+        "defect": [
+          "-1/24",
+          "1/24"
+        ]
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "discriminating_cases": 0,
+      "pair": "all_commute|connected_sufficient"
+    },
+    {
+      "discriminating_cases": 100,
+      "pair": "all_commute|regular_necessary"
+    },
+    {
+      "discriminating_cases": 93,
+      "pair": "all_commute|cross_equitable_iff"
+    },
+    {
+      "discriminating_cases": 65,
+      "pair": "connected_sufficient|regular_necessary"
+    },
+    {
+      "discriminating_cases": 62,
+      "pair": "connected_sufficient|cross_equitable_iff"
+    },
+    {
+      "discriminating_cases": 7,
+      "pair": "regular_necessary|cross_equitable_iff"
+    }
+  ],
+  "schema": "agon.fixed.v1",
+  "scope": "opposite predictions discriminate; abstention is not an opposite prediction; no physical validation"
+}

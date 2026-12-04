@@ -1,0 +1,570 @@
+{
+  "accidental_agreements": 2,
+  "cases": [
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "adjacent",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "adjacent",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "adjacent",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "adjacent",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "alternating",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "alternating",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "alternating",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "alternating",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "ends",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "ends",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "ends",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "cycle",
+      "partition": "ends",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": true,
+      "commutes": false,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "path",
+      "partition": "adjacent",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": false,
+      "errors": [
+        "1/8",
+        "3637263/8388608"
+      ],
+      "graph": "path",
+      "partition": "adjacent",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": false,
+      "errors": [
+        "1/2",
+        "24681/32768"
+      ],
+      "graph": "path",
+      "partition": "adjacent",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": false,
+      "errors": [
+        "1/4",
+        "5216847/8388608"
+      ],
+      "graph": "path",
+      "partition": "adjacent",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": true,
+      "commutes": false,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "path",
+      "partition": "alternating",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": false,
+      "errors": [
+        "1/4",
+        "7431855/16777216"
+      ],
+      "graph": "path",
+      "partition": "alternating",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": false,
+      "errors": [
+        "0",
+        "1113519/4194304"
+      ],
+      "graph": "path",
+      "partition": "alternating",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": false,
+      "errors": [
+        "1/4",
+        "4272687/8388608"
+      ],
+      "graph": "path",
+      "partition": "alternating",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "path",
+      "partition": "ends",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "path",
+      "partition": "ends",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "path",
+      "partition": "ends",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "path",
+      "partition": "ends",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "adjacent",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "adjacent",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "adjacent",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "adjacent",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "alternating",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "alternating",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "alternating",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "alternating",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "ends",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "ends",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "ends",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "complete",
+      "partition": "ends",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "adjacent",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "adjacent",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "adjacent",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "adjacent",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "alternating",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "alternating",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "alternating",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "alternating",
+      "profile": "impulse"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "ends",
+      "profile": "uniform"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "ends",
+      "profile": "gradient"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "ends",
+      "profile": "alternating"
+    },
+    {
+      "accidental_agreement": false,
+      "commutes": true,
+      "errors": [
+        "0",
+        "0"
+      ],
+      "graph": "matching",
+      "partition": "ends",
+      "profile": "impulse"
+    }
+  ],
+  "nonzero_checks": 11,
+  "physical_validation": false,
+  "residues": [
+    {
+      "graph": "path",
+      "kind": "noncommuting_projection",
+      "partition": "adjacent",
+      "witness": {
+        "basis_index": 0,
+        "defect": [
+          "1/32",
+          "-1/32"
+        ]
+      }
+    },
+    {
+      "graph": "path",
+      "kind": "noncommuting_projection",
+      "partition": "alternating",
+      "witness": {
+        "basis_index": 0,
+        "defect": [
+          "1/32",
+          "-1/32"
+        ]
+      }
+    },
+    {
+      "kind": "nonintegrable_edge_circulation",
+      "source": "dualitas"
+    },
+    {
+      "kind": "finite_agreement_not_identity"
+    }
+  ],
+  "schema": "commutativitas.fixed.v1",
+  "trajectory_checks": 96
+}
