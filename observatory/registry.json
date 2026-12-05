@@ -33,7 +33,23 @@
       "response_sha256": "23331c583249f34140dd5b3c7a52c41b8d1b635628bf42112150c895ede959f5"
     }
   },
-  "europepmc": {},
+  "europepmc": {
+    "10.1021/acsami.1c15670": {
+      "first_seen": "2026-12-05T14:07:05.186326+00:00",
+      "locator": "https://europepmc.org/article/MED/34558896",
+      "response_sha256": "cd6afd3a8b5cdb7edb9a4fa9a1cd34a92bba95c083ac447811f6dc9cb7bcdb8d"
+    },
+    "10.1039/d6ra07262c": {
+      "first_seen": "2026-12-05T14:07:05.186326+00:00",
+      "locator": "https://europepmc.org/article/MED/43115868",
+      "response_sha256": "cd6afd3a8b5cdb7edb9a4fa9a1cd34a92bba95c083ac447811f6dc9cb7bcdb8d"
+    },
+    "IND609287545": {
+      "first_seen": "2026-12-05T14:07:05.186326+00:00",
+      "locator": "https://europepmc.org/article/AGR/IND609287545",
+      "response_sha256": "cd6afd3a8b5cdb7edb9a4fa9a1cd34a92bba95c083ac447811f6dc9cb7bcdb8d"
+    }
+  },
   "github": {
     "1176386822": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
@@ -85,7 +101,23 @@
       "response_sha256": "4d831dcd8cd05818fc877841d4d3f141d15d50b5a942a34f382fd25b13f7dd57"
     }
   },
-  "nasa": {},
+  "nasa": {
+    "19780017069": {
+      "first_seen": "2026-12-05T14:07:05.186326+00:00",
+      "locator": "https://ntrs.nasa.gov/citations/19780017069",
+      "response_sha256": "d71c48265f495fe282f10194230fe90adb7725fdfd13fec92a9554a06fd9e456"
+    },
+    "19830006072": {
+      "first_seen": "2026-12-05T14:07:05.186326+00:00",
+      "locator": "https://ntrs.nasa.gov/citations/19830006072",
+      "response_sha256": "d71c48265f495fe282f10194230fe90adb7725fdfd13fec92a9554a06fd9e456"
+    },
+    "20000072444": {
+      "first_seen": "2026-12-05T14:07:05.186326+00:00",
+      "locator": "https://ntrs.nasa.gov/citations/20000072444",
+      "response_sha256": "d71c48265f495fe282f10194230fe90adb7725fdfd13fec92a9554a06fd9e456"
+    }
+  },
   "openalex": {
     "https://doi.org/10.1016/j.apenergy.2015.01.147": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
