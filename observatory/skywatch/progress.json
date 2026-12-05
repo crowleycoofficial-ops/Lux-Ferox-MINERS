@@ -5,7 +5,7 @@
   },
   "arxiv:all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "crossref": {
     "cursor": null,
@@ -13,15 +13,15 @@
   },
   "crossref:military industrial complex history": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "europepmc": {
     "cursor": "AoIIQOJD4Sg1NjM5Mzc1Ng==",
     "page": 2
   },
   "europepmc:remotely operated vehicle marine ecology": {
-    "cursor": "AoIIQOJEmyg1NjM5Mzc1Ng==",
-    "page": 2
+    "cursor": "AoIIQK6UByg1NDQ0NjQ3MA==",
+    "page": 3
   },
   "github": {
     "cursor": null,
@@ -29,7 +29,7 @@
   },
   "github:archival metadata provenance": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "hal": {
     "cursor": null,
@@ -37,7 +37,7 @@
   },
   "hal:autonomous surface vehicle oceanography": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "internetarchive": {
     "cursor": null,
@@ -45,7 +45,7 @@
   },
   "internetarchive:\"Church Committee\"": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "nasa": {
     "page": 1
@@ -59,7 +59,7 @@
   },
   "openalex:history intelligence community congressional oversight": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "softwareheritage": {
     "cursor": null,
@@ -67,7 +67,7 @@
   },
   "softwareheritage:openalex": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "zenodo": {
     "cursor": null,
@@ -75,6 +75,6 @@
   },
   "zenodo:autonomous underwater vehicle oceanography": {
     "cursor": null,
-    "page": 2
+    "page": 3
   }
 }

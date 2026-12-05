@@ -50,6 +50,26 @@
       "title": "Planning and Perception for Unmanned Aerial Vehicles in Object and Environmental Monitoring",
       "topic": "uav"
     },
+    "2412.02539v2": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://arxiv.org/abs/2412.02539v2",
+      "pointer": "/feed/entry/1",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "181ed572c7dcadb944fd6dd105ac6258edbb9c778287ca4018e37c759689b41a",
+      "status": "METADATA_ONLY",
+      "title": "Graph-Powered Defense: Controller Area Network Intrusion Detection for Unmanned Aerial Vehicles",
+      "topic": "uav"
+    },
+    "2604.13961v1": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://arxiv.org/abs/2604.13961v1",
+      "pointer": "/feed/entry/0",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "181ed572c7dcadb944fd6dd105ac6258edbb9c778287ca4018e37c759689b41a",
+      "status": "METADATA_ONLY",
+      "title": "Early Exiting U-Net for Efficient Processing on UAVs: A Case Study in Environmental Monitoring",
+      "topic": "uav"
+    },
     "2607.13054v1": {
       "first_seen": "2026-12-05T14:43:23.156550+00:00",
       "locator": "https://arxiv.org/abs/2607.13054v1",
@@ -58,6 +78,16 @@
       "response_sha256": "270d131c905a53c82d882b562a0322f38d027ad57c26341f2dacc427178abfd0",
       "status": "METADATA_ONLY",
       "title": "Autonomous UAV Route Planning for Coverage Maximization in Environmental Monitoring: A Systematic Literature Review",
+      "topic": "uav"
+    },
+    "2608.02448v1": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://arxiv.org/abs/2608.02448v1",
+      "pointer": "/feed/entry/2",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "181ed572c7dcadb944fd6dd105ac6258edbb9c778287ca4018e37c759689b41a",
+      "status": "METADATA_ONLY",
+      "title": "UAV-Based Environmental Monitoring of Rip-Current Indicators Using Wavelet-Derived Texture Features",
       "topic": "uav"
     }
   },
@@ -70,6 +100,26 @@
       "response_sha256": "e6327088a1597edce89136b5ffc3415992e61f2cdb8ed0fcbb4a7d0e16db8ade",
       "status": "METADATA_ONLY",
       "title": "The Military–Industrial Complex",
+      "topic": "institutional-history"
+    },
+    "10.1525/california/9780520291508.001.0001": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://doi.org/10.1525/california/9780520291508.001.0001",
+      "pointer": "/message/items/0",
+      "query": "military industrial complex history",
+      "response_sha256": "f4c1c1b0cda80ea163b1d368fb4e1bba58b728e6ccd33a105c0bd94038b6b33b",
+      "status": "METADATA_ONLY",
+      "title": "Cinema's Military Industrial Complex",
+      "topic": "institutional-history"
+    },
+    "10.2307/2677647": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://doi.org/10.2307/2677647",
+      "pointer": "/message/items/1",
+      "query": "military industrial complex history",
+      "response_sha256": "f4c1c1b0cda80ea163b1d368fb4e1bba58b728e6ccd33a105c0bd94038b6b33b",
+      "status": "METADATA_ONLY",
+      "title": "The U.S. Navy and the Origins of the Military-Industrial Complex, 1847-1883",
       "topic": "institutional-history"
     },
     "10.2307/3093428": {
@@ -91,9 +141,29 @@
       "status": "METADATA_ONLY",
       "title": "Military-Industrial Complex",
       "topic": "institutional-history"
+    },
+    "10.5040/9798216966876.ch-52": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://doi.org/10.5040/9798216966876.ch-52",
+      "pointer": "/message/items/2",
+      "query": "military industrial complex history",
+      "response_sha256": "f4c1c1b0cda80ea163b1d368fb4e1bba58b728e6ccd33a105c0bd94038b6b33b",
+      "status": "METADATA_ONLY",
+      "title": "Has President Eisenhower’s Warning About The Military-Industrial Complex Come True?",
+      "topic": "institutional-history"
     }
   },
   "europepmc": {
+    "10.1002/ece3.73854": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://europepmc.org/article/MED/42990955",
+      "pointer": "/resultList/result/1",
+      "query": "remotely operated vehicle marine ecology",
+      "response_sha256": "6ae3de2be3c7f3d760d2784fa079cd373dfec810e6a46d8dd1d51e7ec110e1da",
+      "status": "METADATA_ONLY",
+      "title": "Observations of Mammalian Predation on Pacific Sleeper Sharks in Southeast Alaska.",
+      "topic": "underwater-observation"
+    },
     "10.1002/ecy.70443": {
       "first_seen": "2026-12-05T14:41:09.418947+00:00",
       "locator": "https://europepmc.org/article/MED/42725438",
@@ -102,6 +172,16 @@
       "response_sha256": "901ae999db2e46f9a7e9e8925c4970d462b298687c4dbcfe302dce6b84f7cf23",
       "status": "METADATA_ONLY",
       "title": "Hitch-hiking in the deep sea: Amphipods embrace sea spiders in the Southeast Pacific Ocean.",
+      "topic": "underwater-observation"
+    },
+    "10.1016/j.marenvres.2025.107773": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://europepmc.org/article/MED/41386150",
+      "pointer": "/resultList/result/2",
+      "query": "remotely operated vehicle marine ecology",
+      "response_sha256": "6ae3de2be3c7f3d760d2784fa079cd373dfec810e6a46d8dd1d51e7ec110e1da",
+      "status": "METADATA_ONLY",
+      "title": "No place to hide: Assessing habitat shifts of Benthocometes robustus from Cold-Water corals to marine litter in the Mediterranean Sea.",
       "topic": "underwater-observation"
     },
     "10.1038/s41559-026-03220-0": {
@@ -123,9 +203,29 @@
       "status": "METADATA_ONLY",
       "title": "Automated and quantitative characterization of benthic habitat and associated biological communities of an unknown southeast Pacific seamount.",
       "topic": "underwater-observation"
+    },
+    "10.1371/journal.pone.0357098": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://europepmc.org/article/MED/42748193",
+      "pointer": "/resultList/result/0",
+      "query": "remotely operated vehicle marine ecology",
+      "response_sha256": "6ae3de2be3c7f3d760d2784fa079cd373dfec810e6a46d8dd1d51e7ec110e1da",
+      "status": "METADATA_ONLY",
+      "title": "Out of sight, hidden into the deep: Marine litter in the Mar del Plata Submarine Canyon (southwestern Atlantic) revealed by ROV survey.",
+      "topic": "underwater-observation"
     }
   },
   "github": {
+    "1041439029": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://github.com/maryamtomisin/pinnacle-nexus-protocol",
+      "pointer": "/items/2",
+      "query": "archival metadata provenance",
+      "response_sha256": "429a6d1d0303ef42026a3b0955651d23e6ff6109ee9b26247d89978a2220d385",
+      "status": "METADATA_ONLY",
+      "title": "maryamtomisin/pinnacle-nexus-protocol",
+      "topic": "documentary-methods"
+    },
     "1297583649": {
       "first_seen": "2026-12-05T14:41:09.418947+00:00",
       "locator": "https://github.com/Borealiscodes/NDH-PROVENANCE",
@@ -134,6 +234,16 @@
       "response_sha256": "7afb91eb5626cedb3e33658922a0a880430a83b79a37264116dc2a39b7f984ac",
       "status": "METADATA_ONLY",
       "title": "Borealiscodes/NDH-PROVENANCE",
+      "topic": "documentary-methods"
+    },
+    "1328011785": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://github.com/costantinicarlo/ena-project-archiver",
+      "pointer": "/items/1",
+      "query": "archival metadata provenance",
+      "response_sha256": "429a6d1d0303ef42026a3b0955651d23e6ff6109ee9b26247d89978a2220d385",
+      "status": "METADATA_ONLY",
+      "title": "costantinicarlo/ena-project-archiver",
       "topic": "documentary-methods"
     },
     "1350005206": {
@@ -155,6 +265,16 @@
       "status": "METADATA_ONLY",
       "title": "osintshifu/filegrail",
       "topic": "documentary-methods"
+    },
+    "1403273556": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://github.com/AndyLinStrongtyping/stellar-archive-frontend",
+      "pointer": "/items/0",
+      "query": "archival metadata provenance",
+      "response_sha256": "429a6d1d0303ef42026a3b0955651d23e6ff6109ee9b26247d89978a2220d385",
+      "status": "METADATA_ONLY",
+      "title": "AndyLinStrongtyping/stellar-archive-frontend",
+      "topic": "documentary-methods"
     }
   },
   "hal": {
@@ -168,6 +288,16 @@
       "title": "Hydroacoustic Autonomous boat for Remote fish detection in LakE (HARLE ), an unmanned autonomous surface vehicle to monitor fish populations in lakes",
       "topic": "surface-platforms"
     },
+    "10.3389/fmars.2019.00544": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://hal.science/hal-02284259v1",
+      "pointer": "/response/docs/1",
+      "query": "autonomous surface vehicle oceanography",
+      "response_sha256": "f0e53f176acebcdf4b85593f5446590478c4801207104ffccad6fcbf042c2c62",
+      "status": "METADATA_ONLY",
+      "title": "Constraining the Oceanic Uptake and Fluxes of Greenhouse Gases by Building an Ocean Network of Certified Stations: The Ocean Component of the Integrated Carbon Observation System, ICOS-Oceans",
+      "topic": "surface-platforms"
+    },
     "10.3389/fmars.2023.1192030": {
       "first_seen": "2026-12-05T14:41:09.418947+00:00",
       "locator": "https://hal.science/hal-04313841v1",
@@ -176,6 +306,16 @@
       "response_sha256": "6fc420c0e3348bf3dcd2cd93e52ec8a3d9215a9ffbc01f7147e4e0f8fdc729ad",
       "status": "METADATA_ONLY",
       "title": "Proposed synergies between oceanography and metrology",
+      "topic": "surface-platforms"
+    },
+    "10.4319/lom.2008.6.307": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://hal.science/hal-02881049v1",
+      "pointer": "/response/docs/2",
+      "query": "autonomous surface vehicle oceanography",
+      "response_sha256": "f0e53f176acebcdf4b85593f5446590478c4801207104ffccad6fcbf042c2c62",
+      "status": "METADATA_ONLY",
+      "title": "An Integrated Sediment Disturber (ISD) to study the impact of repeated physical perturbations on sediment geochemistry and the small benthic biota",
       "topic": "surface-platforms"
     },
     "1148986": {
@@ -190,6 +330,36 @@
     }
   },
   "internetarchive": {
+    "gangstalkingthechurchcommitteecults": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://archive.org/details/gangstalkingthechurchcommitteecults",
+      "pointer": "/response/docs/0",
+      "query": "\"Church Committee\"",
+      "response_sha256": "b05bac0600e5f895881d5de0701a3f69559c35a551927f95af0b1c8928097acb",
+      "status": "METADATA_ONLY",
+      "title": "Gang Stalking The Church Committee Cults",
+      "topic": "intelligence-oversight"
+    },
+    "lestweforgetpers0000chur": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://archive.org/details/lestweforgetpers0000chur",
+      "pointer": "/response/docs/1",
+      "query": "\"Church Committee\"",
+      "response_sha256": "b05bac0600e5f895881d5de0701a3f69559c35a551927f95af0b1c8928097acb",
+      "status": "METADATA_ONLY",
+      "title": "Lest we forget : a personal reflection on the formation of the Orthodox Presbyterian Church",
+      "topic": "intelligence-oversight"
+    },
+    "outofshadowsofficial_202004": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://archive.org/details/outofshadowsofficial_202004",
+      "pointer": "/response/docs/2",
+      "query": "\"Church Committee\"",
+      "response_sha256": "b05bac0600e5f895881d5de0701a3f69559c35a551927f95af0b1c8928097acb",
+      "status": "METADATA_ONLY",
+      "title": "OUT OF SHADOWS OFFICIAL",
+      "topic": "intelligence-oversight"
+    },
     "uudavispodcast_org-2018_01_14_Messages_of_Prophets_New_Voices": {
       "first_seen": "2026-12-05T14:41:09.418947+00:00",
       "locator": "https://archive.org/details/uudavispodcast_org-2018_01_14_Messages_of_Prophets_New_Voices",
@@ -233,6 +403,16 @@
       "title": "History, Political Culture, and the Democratic Oversight of Intelligence Community",
       "topic": "intelligence-oversight"
     },
+    "https://doi.org/10.2307/j.ctv1t8q8tp.13": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://doi.org/10.2307/j.ctv1t8q8tp.13",
+      "pointer": "/results/2",
+      "query": "history intelligence community congressional oversight",
+      "response_sha256": "0ec594f9c058eb0d625416fcecd47ccddb9ae6ac7e8a1fc2df1f7909ab026685",
+      "status": "METADATA_ONLY",
+      "title": "CONGRESSIONAL OVERSIGHT: EYES ON SPIES",
+      "topic": "intelligence-oversight"
+    },
     "https://doi.org/10.4324/9781003164197-19": {
       "first_seen": "2026-12-05T14:41:09.418947+00:00",
       "locator": "https://doi.org/10.4324/9781003164197-19",
@@ -243,6 +423,16 @@
       "title": "Congressional oversight of US intelligence activities",
       "topic": "intelligence-oversight"
     },
+    "https://openalex.org/W1534477047": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://openalex.org/W1534477047",
+      "pointer": "/results/1",
+      "query": "history intelligence community congressional oversight",
+      "response_sha256": "0ec594f9c058eb0d625416fcecd47ccddb9ae6ac7e8a1fc2df1f7909ab026685",
+      "status": "METADATA_ONLY",
+      "title": "Congressional Oversight Manual",
+      "topic": "intelligence-oversight"
+    },
     "https://openalex.org/W1580614166": {
       "first_seen": "2026-12-05T14:41:09.418947+00:00",
       "locator": "https://openalex.org/W1580614166",
@@ -251,6 +441,16 @@
       "response_sha256": "8bcda420713583400665f80f93f97138f0b66f34cb400bd3615d4482d85c4df3",
       "status": "METADATA_ONLY",
       "title": "Congressional Oversight of Intelligence: Current Structure and Alternatives",
+      "topic": "intelligence-oversight"
+    },
+    "https://openalex.org/W332519452": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://openalex.org/W332519452",
+      "pointer": "/results/0",
+      "query": "history intelligence community congressional oversight",
+      "response_sha256": "0ec594f9c058eb0d625416fcecd47ccddb9ae6ac7e8a1fc2df1f7909ab026685",
+      "status": "METADATA_ONLY",
+      "title": "Congressional Oversight: An Overview",
       "topic": "intelligence-oversight"
     }
   },
@@ -305,6 +505,36 @@
       "response_sha256": "b37cce0de6ebc5a03b057804ad03337d9d5e6c5f5e982906221f566998ff52a8",
       "status": "METADATA_ONLY",
       "title": "Large Naval UUVs – Navigating Between Simple and Very Complex",
+      "topic": "underwater-platforms"
+    },
+    "10.24868/issn.2631-8741.2018.003": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://doi.org/10.24868/issn.2631-8741.2018.003",
+      "pointer": "/hits/hits/1",
+      "query": "autonomous underwater vehicle oceanography",
+      "response_sha256": "0688ae2575cfe103924c02cd6749a0528f7673e129f7ebb36100924d731f64b3",
+      "status": "METADATA_ONLY",
+      "title": "OCEANIDS: Building Next Generation Maritime Autonomous Systems",
+      "topic": "underwater-platforms"
+    },
+    "10.24868/issn.2631-8741.2018.005": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://doi.org/10.24868/issn.2631-8741.2018.005",
+      "pointer": "/hits/hits/2",
+      "query": "autonomous underwater vehicle oceanography",
+      "response_sha256": "0688ae2575cfe103924c02cd6749a0528f7673e129f7ebb36100924d731f64b3",
+      "status": "METADATA_ONLY",
+      "title": "An acoustic-based approach for real-time deep-water navigation of an AUV",
+      "topic": "underwater-platforms"
+    },
+    "10.5281/zenodo.10951363": {
+      "first_seen": "2026-12-05T14:48:15.263448+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.10951363",
+      "pointer": "/hits/hits/0",
+      "query": "autonomous underwater vehicle oceanography",
+      "response_sha256": "0688ae2575cfe103924c02cd6749a0528f7673e129f7ebb36100924d731f64b3",
+      "status": "METADATA_ONLY",
+      "title": "MarinaPipe",
       "topic": "underwater-platforms"
     },
     "10.5281/zenodo.1468199": {
