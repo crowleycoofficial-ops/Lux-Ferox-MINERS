@@ -11,10 +11,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "Lux_Ferox_MINERS_v
 from deep_mining.adapters import BASE, parse, url_for
 from mining.engine import http_fetch
 
-ROOT = Path(__file__).resolve().parents[1] / "observatory"
-QUERIES = {"nasa": "waste heat", "github": "waste heat recovery", "arxiv": 'all:"waste heat recovery"',
-           "softwareheritage": "heat-exchanger", "internetarchive": '"waste heat recovery"'}
-DEFAULT_QUERY = "industrial waste heat recovery"
+ROOT = Path(__file__).resolve().parents[1] / "observatory" / "skywatch"
+# Search public catalogues for sources a reader can inspect and cite.
+TOPICS = {
+    "crossref": ("institutional-history", "military industrial complex history"),
+    "internetarchive": ("intelligence-oversight", '"Church Committee"'),
+    "openalex": ("intelligence-oversight", "history intelligence community congressional oversight"),
+    "nasa": ("uap", "unidentified anomalous phenomena"),
+    "arxiv": ("underwater-platforms", 'all:"underwater glider"'),
+    "zenodo": ("underwater-platforms", "autonomous underwater vehicle oceanography"),
+    "hal": ("surface-platforms", "autonomous surface vehicle oceanography"),
+    "europepmc": ("underwater-observation", "remotely operated vehicle marine ecology"),
+    "github": ("documentary-methods", "archival metadata provenance"),
+    "softwareheritage": ("documentary-methods", "openalex"),
+}
 
 def write_json(path, value):
     tmp = path.with_suffix(".tmp")
@@ -30,7 +40,7 @@ def collect():
     results = []
     at = datetime.now(timezone.utc).isoformat()
     for source in BASE:
-        query = QUERIES.get(source, DEFAULT_QUERY)
+        topic, query = TOPICS[source]
         state = progress.get(source, {})
         page = state.get("page", 1)
         url = url_for(source, query, 3, page, state.get("cursor"))
@@ -40,7 +50,7 @@ def collect():
             args["resultType"] = "lite"
             url = urlunsplit(parts._replace(query=urlencode(args)))
         known = registry.setdefault(source, {})
-        result = dict(source=source, query=query, url=url, received=None, added=0, http=None)
+        result = dict(source=source, topic=topic, query=query, url=url, received=None, added=0, http=None)
         try:
             status, _, body = http_fetch(url, {}, 40 if source == "europepmc" else 15)
             result["http"] = status
@@ -57,7 +67,9 @@ def collect():
                         continue
                     key = row["identifier"] or row["locator"]
                     if key not in known:
-                        known[key] = dict(locator=row["locator"], first_seen=at, response_sha256=digest)
+                        known[key] = dict(title=row["title"], locator=row["locator"], topic=topic,
+                                          query=query, pointer=row["pointer"], first_seen=at,
+                                          response_sha256=digest, status="METADATA_ONLY")
                         result["added"] += 1
                 more = len(rows) == 3 and page < 20 and (source != "europepmc" or cursor)
                 progress[source] = {"page": page + 1, "cursor": cursor} if more else {"page": 1}
@@ -67,7 +79,7 @@ def collect():
         results.append(result)
     write_json(progress_file, progress)
     write_json(file, registry)
-    write_json(ROOT / "latest.json", dict(schema=1, collected_at=at, sources=results,
+    write_json(ROOT / "latest.json", dict(schema=1, campaign="skywatch", collected_at=at, sources=results,
                run_id=os.environ.get("GITHUB_RUN_ID"), total=sum(map(len, registry.values()))))
 
 if __name__ == "__main__":
