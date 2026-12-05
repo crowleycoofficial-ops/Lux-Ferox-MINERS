@@ -1,0 +1,129 @@
+{
+  "campaign": "skywatch",
+  "collected_at": "2026-12-05T14:41:09.418947+00:00",
+  "run_id": "47531909945",
+  "schema": 1,
+  "sources": [
+    {
+      "added": 3,
+      "http": 200,
+      "query": "military industrial complex history",
+      "received": 3,
+      "sha256": "e6327088a1597edce89136b5ffc3415992e61f2cdb8ed0fcbb4a7d0e16db8ade",
+      "source": "crossref",
+      "status": "ok",
+      "topic": "institutional-history",
+      "total": 3,
+      "url": "https://api.crossref.org/works?query=military+industrial+complex+history&rows=3&offset=0"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "history intelligence community congressional oversight",
+      "received": 3,
+      "sha256": "8bcda420713583400665f80f93f97138f0b66f34cb400bd3615d4482d85c4df3",
+      "source": "openalex",
+      "status": "ok",
+      "topic": "intelligence-oversight",
+      "total": 3,
+      "url": "https://api.openalex.org/works?search=history+intelligence+community+congressional+oversight&per_page=3&page=1"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "autonomous underwater vehicle oceanography",
+      "received": 3,
+      "sha256": "b37cce0de6ebc5a03b057804ad03337d9d5e6c5f5e982906221f566998ff52a8",
+      "source": "zenodo",
+      "status": "ok",
+      "topic": "underwater-platforms",
+      "total": 3,
+      "url": "https://zenodo.org/api/records?q=autonomous+underwater+vehicle+oceanography&size=3&page=1"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "all:\"underwater glider\"",
+      "received": 3,
+      "sha256": "b5b816af543fcccbdc249a7287d1e465cf3e3261ff931cd27c33f1b82d337acd",
+      "source": "arxiv",
+      "status": "ok",
+      "topic": "underwater-platforms",
+      "total": 3,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22underwater+glider%22&start=0&max_results=3"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "autonomous surface vehicle oceanography",
+      "received": 3,
+      "sha256": "6fc420c0e3348bf3dcd2cd93e52ec8a3d9215a9ffbc01f7147e4e0f8fdc729ad",
+      "source": "hal",
+      "status": "ok",
+      "topic": "surface-platforms",
+      "total": 3,
+      "url": "https://api.archives-ouvertes.fr/search/?q=autonomous+surface+vehicle+oceanography&rows=3&start=0&wt=json&fl=docid%2Ctitle_s%2Curi_s%2CdoiId_s%2Cabstract_s"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "remotely operated vehicle marine ecology",
+      "received": 3,
+      "sha256": "901ae999db2e46f9a7e9e8925c4970d462b298687c4dbcfe302dce6b84f7cf23",
+      "source": "europepmc",
+      "status": "ok",
+      "topic": "underwater-observation",
+      "total": 3,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=remotely+operated+vehicle+marine+ecology&format=json&pageSize=3&cursorMark=%2A&resultType=lite"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "archival metadata provenance",
+      "received": 3,
+      "sha256": "7afb91eb5626cedb3e33658922a0a880430a83b79a37264116dc2a39b7f984ac",
+      "source": "github",
+      "status": "ok",
+      "topic": "documentary-methods",
+      "total": 3,
+      "url": "https://api.github.com/search/repositories?q=archival+metadata+provenance&per_page=3&page=1"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "\"Church Committee\"",
+      "received": 3,
+      "sha256": "77b7f1930bdea0d01f7251c8897ca1fc63680247d799f82a7af2e0a4553ce99b",
+      "source": "internetarchive",
+      "status": "ok",
+      "topic": "intelligence-oversight",
+      "total": 3,
+      "url": "https://archive.org/advancedsearch.php?q=%22Church+Committee%22&output=json&rows=3&page=1&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=licenseurl"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "openalex",
+      "received": 3,
+      "sha256": "7ec8f267446e29a309f3971c73cac0ae37969fc96b6b5b382be144b1bd534d5b",
+      "source": "softwareheritage",
+      "status": "ok",
+      "topic": "documentary-methods",
+      "total": 3,
+      "url": "https://archive.softwareheritage.org/api/1/origin/search/openalex/?limit=3&offset=0"
+    },
+    {
+      "added": 0,
+      "http": 200,
+      "query": "unidentified anomalous phenomena",
+      "received": 0,
+      "sha256": "89d75e4109a3910dbb9ef61fd781fd583a30293ef1fecd1d84d19db403efb129",
+      "source": "nasa",
+      "status": "ok",
+      "topic": "uap",
+      "total": 0,
+      "url": "https://ntrs.nasa.gov/api/pubspace/search?q=unidentified+anomalous+phenomena&page.size=3&page.from=0"
+    }
+  ],
+  "total": 27
+}

@@ -1,0 +1,41 @@
+{
+  "arxiv": {
+    "cursor": null,
+    "page": 2
+  },
+  "crossref": {
+    "cursor": null,
+    "page": 2
+  },
+  "europepmc": {
+    "cursor": "AoIIQOJD4Sg1NjM5Mzc1Ng==",
+    "page": 2
+  },
+  "github": {
+    "cursor": null,
+    "page": 2
+  },
+  "hal": {
+    "cursor": null,
+    "page": 2
+  },
+  "internetarchive": {
+    "cursor": null,
+    "page": 2
+  },
+  "nasa": {
+    "page": 1
+  },
+  "openalex": {
+    "cursor": null,
+    "page": 2
+  },
+  "softwareheritage": {
+    "cursor": null,
+    "page": 2
+  },
+  "zenodo": {
+    "cursor": null,
+    "page": 2
+  }
+}
