@@ -26,6 +26,18 @@ TOPICS = {
     "softwareheritage": ("documentary-methods", "openalex"),
 }
 
+# Rotate one scholarly catalogue through the platform classes each ISO week.
+# Each query has its own cursor so a class resumes when its turn returns.
+PLATFORM_SEARCHES = (
+    ("uav", 'all:"unmanned aerial vehicle" AND all:"environmental monitoring"'),
+    ("auv", 'all:"autonomous underwater vehicle" AND all:"ocean"'),
+    ("usv", 'all:"unmanned surface vehicle" AND all:"ocean"'),
+    ("uuv", 'all:"unmanned underwater vehicle" AND all:"survey"'),
+    ("rov", 'all:"remotely operated vehicle" AND all:"marine"'),
+    ("asv", 'all:"autonomous surface vehicle" AND all:"monitoring"'),
+    ("glider", 'all:"underwater glider"'),
+)
+
 def write_json(path, value):
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
@@ -38,10 +50,15 @@ def collect():
     progress_file = ROOT / "progress.json"
     progress = json.loads(progress_file.read_text()) if progress_file.exists() else {}
     results = []
-    at = datetime.now(timezone.utc).isoformat()
+    now = datetime.now(timezone.utc)
+    at = now.isoformat()
     for source in BASE:
         topic, query = TOPICS[source]
-        state = progress.get(source, {})
+        if source == "arxiv":
+            week = (now.date().toordinal() - 1) // 7
+            topic, query = PLATFORM_SEARCHES[week % len(PLATFORM_SEARCHES)]
+        progress_key = f"{source}:{query}"
+        state = progress.get(progress_key, {})
         page = state.get("page", 1)
         url = url_for(source, query, 3, page, state.get("cursor"))
         if source == "europepmc":
@@ -72,7 +89,7 @@ def collect():
                                           response_sha256=digest, status="METADATA_ONLY")
                         result["added"] += 1
                 more = len(rows) == 3 and page < 20 and (source != "europepmc" or cursor)
-                progress[source] = {"page": page + 1, "cursor": cursor} if more else {"page": 1}
+                progress[progress_key] = {"page": page + 1, "cursor": cursor} if more else {"page": 1}
         except (ValueError, KeyError, TypeError, OSError, AttributeError) as error:
             result["status"] = type(error).__name__
         result["total"] = len(known)
