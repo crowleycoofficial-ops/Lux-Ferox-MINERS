@@ -1,0 +1,29 @@
+name: Scientific metadata collection
+on:
+  schedule:
+    - cron: '41 6 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main, deploy/scientific-collection]
+    paths: ['operations/collect.py', '.github/workflows/collection.yml']
+permissions:
+  contents: write
+concurrency:
+  group: collection-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - run: python3 operations/collect.py
+      - name: Save public metadata and counters together
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add observatory/latest.json observatory/registry.json
+          git commit -m "Update scientific collection report for run $GITHUB_RUN_ID"
+          git push
