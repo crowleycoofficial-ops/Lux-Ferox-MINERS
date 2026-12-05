@@ -66,6 +66,7 @@ def collect():
     now = datetime.now(timezone.utc)
     at = now.isoformat()
     platform_results = []
+    deferred_sources = set()
     for source, topic, query, platform_search in collection_plan(now):
         if platform_search:
             time.sleep(BASE[source][1])
@@ -80,11 +81,17 @@ def collect():
             url = urlunsplit(parts._replace(query=urlencode(args)))
         known = registry.setdefault(source, {})
         result = dict(source=source, topic=topic, query=query, url=url, received=None, added=0, http=None)
+        if source in deferred_sources:
+            result.update(status="deferred_after_rate_limit", total=len(known))
+            (platform_results if platform_search else results).append(result)
+            continue
         try:
             status, _, body = http_fetch(url, {}, 40 if source == "europepmc" else 15)
             result["http"] = status
             if status != 200:
                 result["status"] = "http_error"
+                if status in (429, 503):
+                    deferred_sources.add(source)
             else:
                 rows, cursor = parse(source, body)
                 if len(rows) > 3:
