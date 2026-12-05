@@ -24,6 +24,6 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
-          git add observatory/latest.json observatory/registry.json
+          git add observatory/
           git commit -m "Update scientific collection report for run $GITHUB_RUN_ID"
           git push
