@@ -3,6 +3,7 @@ import hashlib
 import json
 import os
 import sys
+import time
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from datetime import datetime, timezone
 from pathlib import Path
@@ -38,6 +39,16 @@ PLATFORM_SEARCHES = (
     ("glider", 'all:"underwater glider"'),
 )
 
+def collection_plan(now):
+    for source in BASE:
+        topic, query = TOPICS[source]
+        if source == "arxiv":
+            topic, query = PLATFORM_SEARCHES[((now.date().toordinal() - 1) // 7) % len(PLATFORM_SEARCHES)]
+        yield source, topic, query, False
+    for topic, expression in PLATFORM_SEARCHES:
+        query = expression.replace('all:', '').replace(' AND ', ' ').replace('"', '')
+        yield "crossref", topic, query, True
+
 def write_json(path, value):
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
@@ -52,11 +63,10 @@ def collect():
     results = []
     now = datetime.now(timezone.utc)
     at = now.isoformat()
-    for source in BASE:
-        topic, query = TOPICS[source]
-        if source == "arxiv":
-            week = (now.date().toordinal() - 1) // 7
-            topic, query = PLATFORM_SEARCHES[week % len(PLATFORM_SEARCHES)]
+    platform_results = []
+    for source, topic, query, platform_search in collection_plan(now):
+        if platform_search:
+            time.sleep(BASE[source][1])
         progress_key = f"{source}:{query}"
         state = progress.get(progress_key, {})
         page = state.get("page", 1)
@@ -88,15 +98,20 @@ def collect():
                                           query=query, pointer=row["pointer"], first_seen=at,
                                           response_sha256=digest, status="METADATA_ONLY")
                         result["added"] += 1
+                    if topic in {code for code, _ in PLATFORM_SEARCHES}:
+                        matches = known[key].setdefault("platform_queries", {})
+                        matches.setdefault(topic, {"query": query, "first_seen": at, "response_sha256": digest, "pointer": row["pointer"]})
                 more = len(rows) == 3 and page < 20 and (source != "europepmc" or cursor)
                 progress[progress_key] = {"page": page + 1, "cursor": cursor} if more else {"page": 1}
         except (ValueError, KeyError, TypeError, OSError, AttributeError) as error:
             result["status"] = type(error).__name__
         result["total"] = len(known)
-        results.append(result)
+        (platform_results if platform_search else results).append(result)
+    for result in results:
+        result["total"] = len(registry[result["source"]])
     write_json(progress_file, progress)
     write_json(file, registry)
-    write_json(ROOT / "latest.json", dict(schema=1, campaign="skywatch", collected_at=at, sources=results,
+    write_json(ROOT / "latest.json", dict(schema=1, campaign="skywatch", collected_at=at, sources=results, platform_searches=platform_results,
                run_id=os.environ.get("GITHUB_RUN_ID"), total=sum(map(len, registry.values()))))
 
 if __name__ == "__main__":
