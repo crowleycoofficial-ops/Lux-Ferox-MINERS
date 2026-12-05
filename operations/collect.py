@@ -49,7 +49,7 @@ def collection_plan(now):
         query = expression.replace('all:', '').replace(' AND ', ' ').replace('"', '')
         yield "crossref", topic, query, True
         phrase = expression.split(" AND ")[0].removeprefix("all:")
-        yield "zenodo", topic, f\'{phrase} AND (dataset OR measurements OR observations)\', True
+        yield "zenodo", topic, f'{phrase} AND (dataset OR measurements OR observations)', True
 
 def write_json(path, value):
     tmp = path.with_suffix(".tmp")
