@@ -1,0 +1,117 @@
+{
+  "collected_at": "2026-12-05T14:06:06.989447+00:00",
+  "run_id": "47528593702",
+  "schema": 1,
+  "sources": [
+    {
+      "added": 3,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 3,
+      "sha256": "23331c583249f34140dd5b3c7a52c41b8d1b635628bf42112150c895ede959f5",
+      "source": "crossref",
+      "status": "ok",
+      "total": 3,
+      "url": "https://api.crossref.org/works?query=industrial+waste+heat+recovery&rows=3&offset=0"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 3,
+      "sha256": "7f957360565be60d927b57217306bab0fbc0c0956dcd9b68575d47ce4a9b5d3f",
+      "source": "openalex",
+      "status": "ok",
+      "total": 3,
+      "url": "https://api.openalex.org/works?search=industrial+waste+heat+recovery&per_page=3&page=1"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 3,
+      "sha256": "c1039bf97cbf0edb10c7feffc4d3716c9f877472d23c77d1d86c528888dd9827",
+      "source": "zenodo",
+      "status": "ok",
+      "total": 3,
+      "url": "https://zenodo.org/api/records?q=industrial+waste+heat+recovery&size=3&page=1"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "all:\"waste heat recovery\"",
+      "received": 3,
+      "sha256": "04f055784e90209a159b37c2d232be5c82bc0e24c0e39f334d33c642cf31dff1",
+      "source": "arxiv",
+      "status": "ok",
+      "total": 3,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22waste+heat+recovery%22&start=0&max_results=3"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 3,
+      "sha256": "52b2671345be59e398df625c73696aca91e328aaa966e1c715b8dd74788e26af",
+      "source": "hal",
+      "status": "ok",
+      "total": 3,
+      "url": "https://api.archives-ouvertes.fr/search/?q=industrial+waste+heat+recovery&rows=3&start=0&wt=json&fl=docid%2Ctitle_s%2Curi_s%2CdoiId_s%2Cabstract_s"
+    },
+    {
+      "added": 0,
+      "http": null,
+      "query": "industrial waste heat recovery",
+      "received": null,
+      "source": "europepmc",
+      "status": "TimeoutError",
+      "total": 0,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=industrial+waste+heat+recovery&format=json&pageSize=3&cursorMark=%2A&resultType=core"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "waste heat recovery",
+      "received": 3,
+      "sha256": "65fd98f9f986962785b947baf43920adfbc39b974c1b4f6ba5d1ba4b5d5de669",
+      "source": "github",
+      "status": "ok",
+      "total": 3,
+      "url": "https://api.github.com/search/repositories?q=waste+heat+recovery&per_page=3&page=1"
+    },
+    {
+      "added": 3,
+      "http": 200,
+      "query": "\"waste heat recovery\"",
+      "received": 3,
+      "sha256": "4d831dcd8cd05818fc877841d4d3f141d15d50b5a942a34f382fd25b13f7dd57",
+      "source": "internetarchive",
+      "status": "ok",
+      "total": 3,
+      "url": "https://archive.org/advancedsearch.php?q=%22waste+heat+recovery%22&output=json&rows=3&page=1&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=licenseurl"
+    },
+    {
+      "added": 1,
+      "http": 200,
+      "query": "heat-exchanger",
+      "received": 1,
+      "sha256": "4f717f816a6d189295592878218c2fb960966afaee9c6422116599aada308d3d",
+      "source": "softwareheritage",
+      "status": "ok",
+      "total": 1,
+      "url": "https://archive.softwareheritage.org/api/1/origin/search/heat-exchanger/?limit=3&offset=0"
+    },
+    {
+      "added": 0,
+      "http": 200,
+      "query": "industrial waste heat recovery",
+      "received": 0,
+      "sha256": "434af1f18c5198fd3e97a98e69734c0dbd5a35dc13a8a7576d6bc97c06860ada",
+      "source": "nasa",
+      "status": "ok",
+      "total": 0,
+      "url": "https://ntrs.nasa.gov/api/pubspace/search?q=industrial+waste+heat+recovery&page.size=3&page.from=0"
+    }
+  ],
+  "total": 22
+}

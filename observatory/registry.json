@@ -1,0 +1,130 @@
+{
+  "arxiv": {
+    "1912.06558v1": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://arxiv.org/abs/1912.06558v1",
+      "response_sha256": "04f055784e90209a159b37c2d232be5c82bc0e24c0e39f334d33c642cf31dff1"
+    },
+    "2012.04273v1": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://arxiv.org/abs/2012.04273v1",
+      "response_sha256": "04f055784e90209a159b37c2d232be5c82bc0e24c0e39f334d33c642cf31dff1"
+    },
+    "2307.01585v2": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://arxiv.org/abs/2307.01585v2",
+      "response_sha256": "04f055784e90209a159b37c2d232be5c82bc0e24c0e39f334d33c642cf31dff1"
+    }
+  },
+  "crossref": {
+    "10.1142/9789811248405_0004": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.1142/9789811248405_0004",
+      "response_sha256": "23331c583249f34140dd5b3c7a52c41b8d1b635628bf42112150c895ede959f5"
+    },
+    "10.1142/9789811248405_0005": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.1142/9789811248405_0005",
+      "response_sha256": "23331c583249f34140dd5b3c7a52c41b8d1b635628bf42112150c895ede959f5"
+    },
+    "10.4095/311246": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.4095/311246",
+      "response_sha256": "23331c583249f34140dd5b3c7a52c41b8d1b635628bf42112150c895ede959f5"
+    }
+  },
+  "europepmc": {},
+  "github": {
+    "1176386822": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://github.com/cesabici-bit/heatscout",
+      "response_sha256": "65fd98f9f986962785b947baf43920adfbc39b974c1b4f6ba5d1ba4b5d5de669"
+    },
+    "1316913371": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://github.com/dungnotnull/industrial-waste-heat-recovery-agent-skill",
+      "response_sha256": "65fd98f9f986962785b947baf43920adfbc39b974c1b4f6ba5d1ba4b5d5de669"
+    },
+    "360824300": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://github.com/wwtmodels/Wastewater-Heat-Recovery-Models",
+      "response_sha256": "65fd98f9f986962785b947baf43920adfbc39b974c1b4f6ba5d1ba4b5d5de669"
+    }
+  },
+  "hal": {
+    "10.1016/j.apenergy.2022.118854": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://insa-lyon.hal.science/hal-03590637v1",
+      "response_sha256": "52b2671345be59e398df625c73696aca91e328aaa966e1c715b8dd74788e26af"
+    },
+    "10.1016/j.joei.2016.07.012": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://hal.science/hal-02152487v1",
+      "response_sha256": "52b2671345be59e398df625c73696aca91e328aaa966e1c715b8dd74788e26af"
+    },
+    "1462196": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://minesparis-psl.hal.science/hal-01462196v1",
+      "response_sha256": "52b2671345be59e398df625c73696aca91e328aaa966e1c715b8dd74788e26af"
+    }
+  },
+  "internetarchive": {
+    "micro_IA40243223_0982": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://archive.org/details/micro_IA40243223_0982",
+      "response_sha256": "4d831dcd8cd05818fc877841d4d3f141d15d50b5a942a34f382fd25b13f7dd57"
+    },
+    "micro_IA41159421_0738": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://archive.org/details/micro_IA41159421_0738",
+      "response_sha256": "4d831dcd8cd05818fc877841d4d3f141d15d50b5a942a34f382fd25b13f7dd57"
+    },
+    "micro_IA41159437_0450": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://archive.org/details/micro_IA41159437_0450",
+      "response_sha256": "4d831dcd8cd05818fc877841d4d3f141d15d50b5a942a34f382fd25b13f7dd57"
+    }
+  },
+  "nasa": {},
+  "openalex": {
+    "https://doi.org/10.1016/j.apenergy.2015.01.147": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.1016/j.apenergy.2015.01.147",
+      "response_sha256": "7f957360565be60d927b57217306bab0fbc0c0956dcd9b68575d47ce4a9b5d3f"
+    },
+    "https://doi.org/10.1016/j.energy.2018.07.013": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.1016/j.energy.2018.07.013",
+      "response_sha256": "7f957360565be60d927b57217306bab0fbc0c0956dcd9b68575d47ce4a9b5d3f"
+    },
+    "https://doi.org/10.1016/j.seta.2018.07.001": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.1016/j.seta.2018.07.001",
+      "response_sha256": "7f957360565be60d927b57217306bab0fbc0c0956dcd9b68575d47ce4a9b5d3f"
+    }
+  },
+  "softwareheritage": {
+    "https://github.com/LINXUEWEN/Flue-gas-heat-pipe-fin-heat-exchanger-software": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://github.com/LINXUEWEN/Flue-gas-heat-pipe-fin-heat-exchanger-software",
+      "response_sha256": "4f717f816a6d189295592878218c2fb960966afaee9c6422116599aada308d3d"
+    }
+  },
+  "zenodo": {
+    "10.21175/rad.abstr.book.2024.30.1": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.21175/rad.abstr.book.2024.30.1",
+      "response_sha256": "c1039bf97cbf0edb10c7feffc4d3716c9f877472d23c77d1d86c528888dd9827"
+    },
+    "10.5281/zenodo.21575423": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.21575423",
+      "response_sha256": "c1039bf97cbf0edb10c7feffc4d3716c9f877472d23c77d1d86c528888dd9827"
+    },
+    "10.5281/zenodo.23659498": {
+      "first_seen": "2026-12-05T14:06:06.989447+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.23659498",
+      "response_sha256": "c1039bf97cbf0edb10c7feffc4d3716c9f877472d23c77d1d86c528888dd9827"
+    }
+  }
+}
