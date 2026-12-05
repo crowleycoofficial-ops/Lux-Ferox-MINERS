@@ -1,59 +1,60 @@
 {
-  "collected_at": "2026-12-05T14:07:05.186326+00:00",
-  "run_id": "47528683725",
+  "collected_at": "2026-12-05T14:08:06.605348+00:00",
+  "run_id": "47528686912",
   "schema": 1,
   "sources": [
     {
-      "added": 0,
+      "added": 3,
       "http": 200,
       "query": "industrial waste heat recovery",
       "received": 3,
-      "sha256": "f5d1b094c29c3f1fc723d88aa56eeb35d62b46b884c95292a98f39e621ec46c0",
+      "sha256": "6e05414fc3fc20a7290b2459221143ccb0d8ae3ecb6adb26a8eedc571f897d79",
       "source": "crossref",
       "status": "ok",
-      "total": 3,
-      "url": "https://api.crossref.org/works?query=industrial+waste+heat+recovery&rows=3&offset=0"
+      "total": 6,
+      "url": "https://api.crossref.org/works?query=industrial+waste+heat+recovery&rows=3&offset=3"
     },
     {
-      "added": 0,
+      "added": 3,
       "http": 200,
       "query": "industrial waste heat recovery",
       "received": 3,
-      "sha256": "cf6870fb293bcc6c484783b42c7ecb6c0971ea935dec1d906b838ba1742e33f2",
+      "sha256": "b2bc80a9cf8647f0cf11f7e28af318cf12a8bdcc62caa0d945e11188e0181504",
       "source": "openalex",
       "status": "ok",
-      "total": 3,
-      "url": "https://api.openalex.org/works?search=industrial+waste+heat+recovery&per_page=3&page=1"
+      "total": 6,
+      "url": "https://api.openalex.org/works?search=industrial+waste+heat+recovery&per_page=3&page=2"
     },
     {
-      "added": 0,
+      "added": 3,
       "http": 200,
       "query": "industrial waste heat recovery",
       "received": 3,
-      "sha256": "689cc6cd0f54acc2c9a6d5956fb799968161c48183d00787f768b15f79c25165",
+      "sha256": "4ffa0f9fc194facbd1f64ec004e98f7cbad0ce4aceffb42cfddfc8fe18668310",
       "source": "zenodo",
       "status": "ok",
-      "total": 3,
-      "url": "https://zenodo.org/api/records?q=industrial+waste+heat+recovery&size=3&page=1"
+      "total": 6,
+      "url": "https://zenodo.org/api/records?q=industrial+waste+heat+recovery&size=3&page=2"
     },
     {
-      "added": 0,
+      "added": 3,
       "http": 200,
       "query": "all:\"waste heat recovery\"",
       "received": 3,
-      "sha256": "04f055784e90209a159b37c2d232be5c82bc0e24c0e39f334d33c642cf31dff1",
+      "sha256": "09e9acec84cbeb7ce569f9caba04e3244d12046b8edd8b57bea04b9c6f448405",
       "source": "arxiv",
       "status": "ok",
-      "total": 3,
-      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22waste+heat+recovery%22&start=0&max_results=3"
+      "total": 6,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22waste+heat+recovery%22&start=3&max_results=3"
     },
     {
       "added": 0,
-      "http": null,
+      "http": 200,
       "query": "industrial waste heat recovery",
-      "received": null,
+      "received": 3,
+      "sha256": "7e3bc08081d944a538e386ea3d6c3f22a20a7b72d4de2ed43bae031c60f47583",
       "source": "hal",
-      "status": "URLError",
+      "status": "ok",
       "total": 3,
       "url": "https://api.archives-ouvertes.fr/search/?q=industrial+waste+heat+recovery&rows=3&start=0&wt=json&fl=docid%2Ctitle_s%2Curi_s%2CdoiId_s%2Cabstract_s"
     },
@@ -62,33 +63,33 @@
       "http": 200,
       "query": "industrial waste heat recovery",
       "received": 3,
-      "sha256": "cd6afd3a8b5cdb7edb9a4fa9a1cd34a92bba95c083ac447811f6dc9cb7bcdb8d",
+      "sha256": "022f87052424c07f1020f74b51cf64b8be64e7a6a12a3569902f5f5c498b848a",
       "source": "europepmc",
       "status": "ok",
-      "total": 3,
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=industrial+waste+heat+recovery&format=json&pageSize=3&cursorMark=%2A&resultType=lite"
+      "total": 6,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=industrial+waste+heat+recovery&format=json&pageSize=3&cursorMark=AoIIQL8DWSg1NzA0MDcyOA%3D%3D&resultType=lite"
     },
     {
-      "added": 0,
+      "added": 3,
       "http": 200,
       "query": "waste heat recovery",
       "received": 3,
-      "sha256": "65fd98f9f986962785b947baf43920adfbc39b974c1b4f6ba5d1ba4b5d5de669",
+      "sha256": "dbf614bfc1aead6cb8d2058523aae66a12d4b2091012ecb3fbda80f0984cbd36",
       "source": "github",
       "status": "ok",
-      "total": 3,
-      "url": "https://api.github.com/search/repositories?q=waste+heat+recovery&per_page=3&page=1"
+      "total": 6,
+      "url": "https://api.github.com/search/repositories?q=waste+heat+recovery&per_page=3&page=2"
     },
     {
-      "added": 0,
+      "added": 3,
       "http": 200,
       "query": "\"waste heat recovery\"",
       "received": 3,
-      "sha256": "4d831dcd8cd05818fc877841d4d3f141d15d50b5a942a34f382fd25b13f7dd57",
+      "sha256": "491a2245b372d9f4a66b3acfddc82979c4a5fed6daba3dc9cda71233a29bd57f",
       "source": "internetarchive",
       "status": "ok",
-      "total": 3,
-      "url": "https://archive.org/advancedsearch.php?q=%22waste+heat+recovery%22&output=json&rows=3&page=1&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=licenseurl"
+      "total": 6,
+      "url": "https://archive.org/advancedsearch.php?q=%22waste+heat+recovery%22&output=json&rows=3&page=2&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=licenseurl"
     },
     {
       "added": 0,
@@ -106,12 +107,12 @@
       "http": 200,
       "query": "waste heat",
       "received": 3,
-      "sha256": "d71c48265f495fe282f10194230fe90adb7725fdfd13fec92a9554a06fd9e456",
+      "sha256": "872c53084eae3d1b9461d157fb1213ce3eef331b9524619c7b9f5c970e5d00f8",
       "source": "nasa",
       "status": "ok",
-      "total": 3,
-      "url": "https://ntrs.nasa.gov/api/pubspace/search?q=waste+heat&page.size=3&page.from=0"
+      "total": 6,
+      "url": "https://ntrs.nasa.gov/api/pubspace/search?q=waste+heat&page.size=3&page.from=3"
     }
   ],
-  "total": 28
+  "total": 52
 }
