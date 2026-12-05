@@ -5,7 +5,7 @@
   },
   "arxiv:all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"": {
     "cursor": null,
-    "page": 5
+    "page": 6
   },
   "crossref": {
     "cursor": null,
@@ -13,43 +13,43 @@
   },
   "crossref:autonomous surface vehicle monitoring": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "crossref:autonomous underwater vehicle ocean": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "crossref:military industrial complex history": {
     "cursor": null,
-    "page": 5
+    "page": 6
   },
   "crossref:remotely operated vehicle marine": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "crossref:underwater glider": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "crossref:unmanned aerial vehicle environmental monitoring": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "crossref:unmanned surface vehicle ocean": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "crossref:unmanned underwater vehicle survey": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "europepmc": {
     "cursor": "AoIIQOJD4Sg1NjM5Mzc1Ng==",
     "page": 2
   },
   "europepmc:remotely operated vehicle marine ecology": {
-    "cursor": "AoIIQJkMACg1Mzk1ODA1Ng==",
-    "page": 5
+    "cursor": "AoIIQJOkFCg1NTk1MDQ1Ng==",
+    "page": 6
   },
   "github": {
     "cursor": null,
@@ -57,14 +57,15 @@
   },
   "github:archival metadata provenance": {
     "cursor": null,
-    "page": 5
+    "page": 6
   },
   "hal": {
     "cursor": null,
     "page": 2
   },
   "hal:autonomous surface vehicle oceanography": {
-    "page": 1
+    "cursor": null,
+    "page": 2
   },
   "internetarchive": {
     "cursor": null,
@@ -72,7 +73,7 @@
   },
   "internetarchive:\"Church Committee\"": {
     "cursor": null,
-    "page": 5
+    "page": 6
   },
   "nasa": {
     "page": 1
@@ -86,7 +87,7 @@
   },
   "openalex:history intelligence community congressional oversight": {
     "cursor": null,
-    "page": 5
+    "page": 6
   },
   "softwareheritage": {
     "cursor": null,
@@ -94,7 +95,7 @@
   },
   "softwareheritage:openalex": {
     "cursor": null,
-    "page": 5
+    "page": 6
   },
   "zenodo": {
     "cursor": null,
@@ -102,34 +103,33 @@
   },
   "zenodo:\"autonomous surface vehicle\" AND (dataset OR measurements OR observations)": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "zenodo:\"autonomous underwater vehicle\" AND (dataset OR measurements OR observations)": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "zenodo:\"remotely operated vehicle\" AND (dataset OR measurements OR observations)": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "zenodo:\"underwater glider\" AND (dataset OR measurements OR observations)": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "zenodo:\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "zenodo:\"unmanned surface vehicle\" AND (dataset OR measurements OR observations)": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "zenodo:\"unmanned underwater vehicle\" AND (dataset OR measurements OR observations)": {
-    "cursor": null,
-    "page": 2
+    "page": 1
   },
   "zenodo:autonomous underwater vehicle oceanography": {
     "cursor": null,
-    "page": 5
+    "page": 6
   }
 }
