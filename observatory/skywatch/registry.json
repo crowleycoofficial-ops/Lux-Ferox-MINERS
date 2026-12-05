@@ -1,0 +1,321 @@
+{
+  "arxiv": {
+    "2303.08672v1": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://arxiv.org/abs/2303.08672v1",
+      "pointer": "/feed/entry/0",
+      "query": "all:\"underwater glider\"",
+      "response_sha256": "b5b816af543fcccbdc249a7287d1e465cf3e3261ff931cd27c33f1b82d337acd",
+      "status": "METADATA_ONLY",
+      "title": "Soft Fluidic Closed-Loop Controller for Untethered Underwater Gliders",
+      "topic": "underwater-platforms"
+    },
+    "2402.06055v1": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://arxiv.org/abs/2402.06055v1",
+      "pointer": "/feed/entry/1",
+      "query": "all:\"underwater glider\"",
+      "response_sha256": "b5b816af543fcccbdc249a7287d1e465cf3e3261ff931cd27c33f1b82d337acd",
+      "status": "METADATA_ONLY",
+      "title": "Gliding in extreme waters: Dynamic Modeling and Nonlinear Control of an Agile Underwater Glider",
+      "topic": "underwater-platforms"
+    },
+    "2403.08163v1": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://arxiv.org/abs/2403.08163v1",
+      "pointer": "/feed/entry/2",
+      "query": "all:\"underwater glider\"",
+      "response_sha256": "b5b816af543fcccbdc249a7287d1e465cf3e3261ff931cd27c33f1b82d337acd",
+      "status": "METADATA_ONLY",
+      "title": "Effective Underwater Glider Path Planning in Dynamic 3D Environments Using Multi-Point Potential Fields",
+      "topic": "underwater-platforms"
+    },
+    "2407.02693v1": {
+      "first_seen": "2026-12-05T14:43:23.156550+00:00",
+      "locator": "https://arxiv.org/abs/2407.02693v1",
+      "pointer": "/feed/entry/2",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "270d131c905a53c82d882b562a0322f38d027ad57c26341f2dacc427178abfd0",
+      "status": "METADATA_ONLY",
+      "title": "UAV-assisted Distributed Learning for Environmental Monitoring in Rural Environments",
+      "topic": "uav"
+    },
+    "2407.13003v1": {
+      "first_seen": "2026-12-05T14:43:23.156550+00:00",
+      "locator": "https://arxiv.org/abs/2407.13003v1",
+      "pointer": "/feed/entry/0",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "270d131c905a53c82d882b562a0322f38d027ad57c26341f2dacc427178abfd0",
+      "status": "METADATA_ONLY",
+      "title": "Planning and Perception for Unmanned Aerial Vehicles in Object and Environmental Monitoring",
+      "topic": "uav"
+    },
+    "2607.13054v1": {
+      "first_seen": "2026-12-05T14:43:23.156550+00:00",
+      "locator": "https://arxiv.org/abs/2607.13054v1",
+      "pointer": "/feed/entry/1",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "270d131c905a53c82d882b562a0322f38d027ad57c26341f2dacc427178abfd0",
+      "status": "METADATA_ONLY",
+      "title": "Autonomous UAV Route Planning for Coverage Maximization in Environmental Monitoring: A Systematic Literature Review",
+      "topic": "uav"
+    }
+  },
+  "crossref": {
+    "10.1002/9781444315066.ch62": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://doi.org/10.1002/9781444315066.ch62",
+      "pointer": "/message/items/2",
+      "query": "military industrial complex history",
+      "response_sha256": "e6327088a1597edce89136b5ffc3415992e61f2cdb8ed0fcbb4a7d0e16db8ade",
+      "status": "METADATA_ONLY",
+      "title": "The Military–Industrial Complex",
+      "topic": "institutional-history"
+    },
+    "10.2307/3093428": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://doi.org/10.2307/3093428",
+      "pointer": "/message/items/0",
+      "query": "military industrial complex history",
+      "response_sha256": "e6327088a1597edce89136b5ffc3415992e61f2cdb8ed0fcbb4a7d0e16db8ade",
+      "status": "METADATA_ONLY",
+      "title": "The Military-Industrial Complex",
+      "topic": "institutional-history"
+    },
+    "10.4324/9780367199838-recw95-1": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://doi.org/10.4324/9780367199838-recw95-1",
+      "pointer": "/message/items/1",
+      "query": "military industrial complex history",
+      "response_sha256": "e6327088a1597edce89136b5ffc3415992e61f2cdb8ed0fcbb4a7d0e16db8ade",
+      "status": "METADATA_ONLY",
+      "title": "Military-Industrial Complex",
+      "topic": "institutional-history"
+    }
+  },
+  "europepmc": {
+    "10.1002/ecy.70443": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://europepmc.org/article/MED/42725438",
+      "pointer": "/resultList/result/2",
+      "query": "remotely operated vehicle marine ecology",
+      "response_sha256": "901ae999db2e46f9a7e9e8925c4970d462b298687c4dbcfe302dce6b84f7cf23",
+      "status": "METADATA_ONLY",
+      "title": "Hitch-hiking in the deep sea: Amphipods embrace sea spiders in the Southeast Pacific Ocean.",
+      "topic": "underwater-observation"
+    },
+    "10.1038/s41559-026-03220-0": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://europepmc.org/article/MED/43139908",
+      "pointer": "/resultList/result/1",
+      "query": "remotely operated vehicle marine ecology",
+      "response_sha256": "901ae999db2e46f9a7e9e8925c4970d462b298687c4dbcfe302dce6b84f7cf23",
+      "status": "METADATA_ONLY",
+      "title": "Under-ice habitat enables survival of Arctic zooplankton during the polar night. ",
+      "topic": "underwater-observation"
+    },
+    "10.1371/journal.pone.0345687": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://europepmc.org/article/MED/42743370",
+      "pointer": "/resultList/result/0",
+      "query": "remotely operated vehicle marine ecology",
+      "response_sha256": "901ae999db2e46f9a7e9e8925c4970d462b298687c4dbcfe302dce6b84f7cf23",
+      "status": "METADATA_ONLY",
+      "title": "Automated and quantitative characterization of benthic habitat and associated biological communities of an unknown southeast Pacific seamount.",
+      "topic": "underwater-observation"
+    }
+  },
+  "github": {
+    "1297583649": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://github.com/Borealiscodes/NDH-PROVENANCE",
+      "pointer": "/items/2",
+      "query": "archival metadata provenance",
+      "response_sha256": "7afb91eb5626cedb3e33658922a0a880430a83b79a37264116dc2a39b7f984ac",
+      "status": "METADATA_ONLY",
+      "title": "Borealiscodes/NDH-PROVENANCE",
+      "topic": "documentary-methods"
+    },
+    "1350005206": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://github.com/Biswajit1999/cross-archive-provenance",
+      "pointer": "/items/1",
+      "query": "archival metadata provenance",
+      "response_sha256": "7afb91eb5626cedb3e33658922a0a880430a83b79a37264116dc2a39b7f984ac",
+      "status": "METADATA_ONLY",
+      "title": "Biswajit1999/cross-archive-provenance",
+      "topic": "documentary-methods"
+    },
+    "1352700746": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://github.com/osintshifu/filegrail",
+      "pointer": "/items/0",
+      "query": "archival metadata provenance",
+      "response_sha256": "7afb91eb5626cedb3e33658922a0a880430a83b79a37264116dc2a39b7f984ac",
+      "status": "METADATA_ONLY",
+      "title": "osintshifu/filegrail",
+      "topic": "documentary-methods"
+    }
+  },
+  "hal": {
+    "10.1002/lom3.10422": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://hal.inrae.fr/hal-03303946v1",
+      "pointer": "/response/docs/0",
+      "query": "autonomous surface vehicle oceanography",
+      "response_sha256": "6fc420c0e3348bf3dcd2cd93e52ec8a3d9215a9ffbc01f7147e4e0f8fdc729ad",
+      "status": "METADATA_ONLY",
+      "title": "Hydroacoustic Autonomous boat for Remote fish detection in LakE (HARLE ), an unmanned autonomous surface vehicle to monitor fish populations in lakes",
+      "topic": "surface-platforms"
+    },
+    "10.3389/fmars.2023.1192030": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://hal.science/hal-04313841v1",
+      "pointer": "/response/docs/1",
+      "query": "autonomous surface vehicle oceanography",
+      "response_sha256": "6fc420c0e3348bf3dcd2cd93e52ec8a3d9215a9ffbc01f7147e4e0f8fdc729ad",
+      "status": "METADATA_ONLY",
+      "title": "Proposed synergies between oceanography and metrology",
+      "topic": "surface-platforms"
+    },
+    "1148986": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://theses.hal.science/tel-01148986v1",
+      "pointer": "/response/docs/2",
+      "query": "autonomous surface vehicle oceanography",
+      "response_sha256": "6fc420c0e3348bf3dcd2cd93e52ec8a3d9215a9ffbc01f7147e4e0f8fdc729ad",
+      "status": "METADATA_ONLY",
+      "title": "Contribution to the Study of Transfer Processes from the Surface to the Deep Ocean in the Mediterranean Sea using in situ Measurements",
+      "topic": "surface-platforms"
+    }
+  },
+  "internetarchive": {
+    "uudavispodcast_org-2018_01_14_Messages_of_Prophets_New_Voices": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://archive.org/details/uudavispodcast_org-2018_01_14_Messages_of_Prophets_New_Voices",
+      "pointer": "/response/docs/1",
+      "query": "\"Church Committee\"",
+      "response_sha256": "77b7f1930bdea0d01f7251c8897ca1fc63680247d799f82a7af2e0a4553ce99b",
+      "status": "METADATA_ONLY",
+      "title": "King's poor people's march kelly people",
+      "topic": "intelligence-oversight"
+    },
+    "uusf_org-20121014ANComplete": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://archive.org/details/uusf_org-20121014ANComplete",
+      "pointer": "/response/docs/2",
+      "query": "\"Church Committee\"",
+      "response_sha256": "77b7f1930bdea0d01f7251c8897ca1fc63680247d799f82a7af2e0a4553ce99b",
+      "status": "METADATA_ONLY",
+      "title": "The first unitarian universalist society san francisco life",
+      "topic": "intelligence-oversight"
+    },
+    "youtube-srCvlLCZdb0": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://archive.org/details/youtube-srCvlLCZdb0",
+      "pointer": "/response/docs/0",
+      "query": "\"Church Committee\"",
+      "response_sha256": "77b7f1930bdea0d01f7251c8897ca1fc63680247d799f82a7af2e0a4553ce99b",
+      "status": "METADATA_ONLY",
+      "title": "A life devoted to saving children. Meet Dr. Juliette Engel.",
+      "topic": "intelligence-oversight"
+    }
+  },
+  "nasa": {},
+  "openalex": {
+    "https://doi.org/10.11375/kokusaiseiji.167_57": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://doi.org/10.11375/kokusaiseiji.167_57",
+      "pointer": "/results/0",
+      "query": "history intelligence community congressional oversight",
+      "response_sha256": "8bcda420713583400665f80f93f97138f0b66f34cb400bd3615d4482d85c4df3",
+      "status": "METADATA_ONLY",
+      "title": "History, Political Culture, and the Democratic Oversight of Intelligence Community",
+      "topic": "intelligence-oversight"
+    },
+    "https://doi.org/10.4324/9781003164197-19": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://doi.org/10.4324/9781003164197-19",
+      "pointer": "/results/1",
+      "query": "history intelligence community congressional oversight",
+      "response_sha256": "8bcda420713583400665f80f93f97138f0b66f34cb400bd3615d4482d85c4df3",
+      "status": "METADATA_ONLY",
+      "title": "Congressional oversight of US intelligence activities",
+      "topic": "intelligence-oversight"
+    },
+    "https://openalex.org/W1580614166": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://openalex.org/W1580614166",
+      "pointer": "/results/2",
+      "query": "history intelligence community congressional oversight",
+      "response_sha256": "8bcda420713583400665f80f93f97138f0b66f34cb400bd3615d4482d85c4df3",
+      "status": "METADATA_ONLY",
+      "title": "Congressional Oversight of Intelligence: Current Structure and Alternatives",
+      "topic": "intelligence-oversight"
+    }
+  },
+  "softwareheritage": {
+    "https://github.com/colinpate/OPENALexperimentnew": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://github.com/colinpate/OPENALexperimentnew",
+      "pointer": "/2",
+      "query": "openalex",
+      "response_sha256": "7ec8f267446e29a309f3971c73cac0ae37969fc96b6b5b382be144b1bd534d5b",
+      "status": "METADATA_ONLY",
+      "title": "https://github.com/colinpate/OPENALexperimentnew",
+      "topic": "documentary-methods"
+    },
+    "https://github.com/pedro-m-teixeira/citacoes-openalex-semanticscholar": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://github.com/pedro-m-teixeira/citacoes-openalex-semanticscholar",
+      "pointer": "/0",
+      "query": "openalex",
+      "response_sha256": "7ec8f267446e29a309f3971c73cac0ae37969fc96b6b5b382be144b1bd534d5b",
+      "status": "METADATA_ONLY",
+      "title": "https://github.com/pedro-m-teixeira/citacoes-openalex-semanticscholar",
+      "topic": "documentary-methods"
+    },
+    "https://github.com/waterfirst/openalexR": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://github.com/waterfirst/openalexR",
+      "pointer": "/1",
+      "query": "openalex",
+      "response_sha256": "7ec8f267446e29a309f3971c73cac0ae37969fc96b6b5b382be144b1bd534d5b",
+      "status": "METADATA_ONLY",
+      "title": "https://github.com/waterfirst/openalexR",
+      "topic": "documentary-methods"
+    }
+  },
+  "zenodo": {
+    "10.15587/1729-4061.2019.176673": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://doi.org/10.15587/1729-4061.2019.176673",
+      "pointer": "/hits/hits/0",
+      "query": "autonomous underwater vehicle oceanography",
+      "response_sha256": "b37cce0de6ebc5a03b057804ad03337d9d5e6c5f5e982906221f566998ff52a8",
+      "status": "METADATA_ONLY",
+      "title": "MATHEMATICAL MODELING OF AUTONOMOUS UNDERWATER VEHICLE PROPULSION AND STEERING COMPLEX OPERATION IN OBLIQUE (BEVELED) WATER FLOW",
+      "topic": "underwater-platforms"
+    },
+    "10.24868/issn.2515-818X.2020.012": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://doi.org/10.24868/issn.2515-818X.2020.012",
+      "pointer": "/hits/hits/1",
+      "query": "autonomous underwater vehicle oceanography",
+      "response_sha256": "b37cce0de6ebc5a03b057804ad03337d9d5e6c5f5e982906221f566998ff52a8",
+      "status": "METADATA_ONLY",
+      "title": "Large Naval UUVs – Navigating Between Simple and Very Complex",
+      "topic": "underwater-platforms"
+    },
+    "10.5281/zenodo.1468199": {
+      "first_seen": "2026-12-05T14:41:09.418947+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.1468199",
+      "pointer": "/hits/hits/2",
+      "query": "autonomous underwater vehicle oceanography",
+      "response_sha256": "b37cce0de6ebc5a03b057804ad03337d9d5e6c5f5e982906221f566998ff52a8",
+      "status": "METADATA_ONLY",
+      "title": "EXTREMITY OF INDIAN AUTONOMUS UNDERWATER VEHICLE: A SURVEY",
+      "topic": "underwater-platforms"
+    }
+  }
+}

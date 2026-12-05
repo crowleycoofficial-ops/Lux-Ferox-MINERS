@@ -4,7 +4,7 @@ on:
     - cron: '41 6 * * 1'
   workflow_dispatch:
   push:
-    branches: [main, deploy/scientific-collection]
+    branches: [main, deploy/skywatch-documentation]
     paths: ['operations/collect.py', '.github/workflows/collection.yml']
 permissions:
   contents: write
