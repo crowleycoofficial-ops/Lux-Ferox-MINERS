@@ -1,5 +1,10 @@
 {
   "arxiv": {
+    "1804.01625v1": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://arxiv.org/abs/1804.01625v1",
+      "response_sha256": "db64bbd319d1977fbc58fd90115a9e8195a5351b3750bd474313b86de3825f50"
+    },
     "1912.06558v1": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://arxiv.org/abs/1912.06558v1",
@@ -19,6 +24,16 @@
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://arxiv.org/abs/2307.01585v2",
       "response_sha256": "04f055784e90209a159b37c2d232be5c82bc0e24c0e39f334d33c642cf31dff1"
+    },
+    "2409.07254v2": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://arxiv.org/abs/2409.07254v2",
+      "response_sha256": "db64bbd319d1977fbc58fd90115a9e8195a5351b3750bd474313b86de3825f50"
+    },
+    "2512.04636v1": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://arxiv.org/abs/2512.04636v1",
+      "response_sha256": "db64bbd319d1977fbc58fd90115a9e8195a5351b3750bd474313b86de3825f50"
     },
     "2601.00016v1": {
       "first_seen": "2026-12-05T14:08:06.605348+00:00",
@@ -56,6 +71,21 @@
       "first_seen": "2026-12-05T14:08:06.605348+00:00",
       "locator": "https://doi.org/10.1142/9789811248405_0014",
       "response_sha256": "6e05414fc3fc20a7290b2459221143ccb0d8ae3ecb6adb26a8eedc571f897d79"
+    },
+    "10.1142/9789811248405_0017": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://doi.org/10.1142/9789811248405_0017",
+      "response_sha256": "436fcd822d9158b7a5c8cafdb63186d973f87c73b513415442948f90aca729ca"
+    },
+    "10.1142/9789811248405_0018": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://doi.org/10.1142/9789811248405_0018",
+      "response_sha256": "436fcd822d9158b7a5c8cafdb63186d973f87c73b513415442948f90aca729ca"
+    },
+    "10.1142/9789811248405_0019": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://doi.org/10.1142/9789811248405_0019",
+      "response_sha256": "436fcd822d9158b7a5c8cafdb63186d973f87c73b513415442948f90aca729ca"
     },
     "10.4095/311246": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
@@ -96,6 +126,16 @@
     }
   },
   "github": {
+    "1133636981": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://github.com/saikat7123-cloud/Generator-Waste-Heat-Recovery",
+      "response_sha256": "90401ec5a46510c8aebf48b830278f0251c5c31a381787d4b2e60cb63b50aa8d"
+    },
+    "1161908069": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://github.com/louisconnoni/HeatWasteRecovery",
+      "response_sha256": "90401ec5a46510c8aebf48b830278f0251c5c31a381787d4b2e60cb63b50aa8d"
+    },
     "1176386822": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://github.com/cesabici-bit/heatscout",
@@ -116,6 +156,11 @@
       "locator": "https://github.com/dungnotnull/industrial-waste-heat-recovery-agent-skill",
       "response_sha256": "65fd98f9f986962785b947baf43920adfbc39b974c1b4f6ba5d1ba4b5d5de669"
     },
+    "1403793878": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://github.com/harshagarwalnyu/Data-Center-Heat-Reuse",
+      "response_sha256": "90401ec5a46510c8aebf48b830278f0251c5c31a381787d4b2e60cb63b50aa8d"
+    },
     "360824300": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://github.com/wwtmodels/Wastewater-Heat-Recovery-Models",
@@ -133,6 +178,11 @@
       "locator": "https://insa-lyon.hal.science/hal-03590637v1",
       "response_sha256": "52b2671345be59e398df625c73696aca91e328aaa966e1c715b8dd74788e26af"
     },
+    "10.1016/j.egyr.2023.05.243": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://univ-angers.hal.science/hal-05437348v1",
+      "response_sha256": "38d2c7d97fde0e94fe8b0e1a97fb67c3f5f52712706e4ac80c6e2c4d2b4a266c"
+    },
     "10.1016/j.joei.2016.07.012": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://hal.science/hal-02152487v1",
@@ -142,9 +192,19 @@
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://minesparis-psl.hal.science/hal-01462196v1",
       "response_sha256": "52b2671345be59e398df625c73696aca91e328aaa966e1c715b8dd74788e26af"
+    },
+    "1750912": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://hal.univ-lorraine.fr/tel-01750912v1",
+      "response_sha256": "38d2c7d97fde0e94fe8b0e1a97fb67c3f5f52712706e4ac80c6e2c4d2b4a266c"
     }
   },
   "internetarchive": {
+    "DTIC_ADA092797": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://archive.org/details/DTIC_ADA092797",
+      "response_sha256": "740480dbe205c4479c8e25d2a003f72c4ad3dc232329a562481da58ffe81c0f7"
+    },
     "DTIC_ADA1045605": {
       "first_seen": "2026-12-05T14:08:06.605348+00:00",
       "locator": "https://archive.org/details/DTIC_ADA1045605",
@@ -165,6 +225,11 @@
       "locator": "https://archive.org/details/micro_IA40243223_0982",
       "response_sha256": "4d831dcd8cd05818fc877841d4d3f141d15d50b5a942a34f382fd25b13f7dd57"
     },
+    "micro_IA40243510_0269": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://archive.org/details/micro_IA40243510_0269",
+      "response_sha256": "740480dbe205c4479c8e25d2a003f72c4ad3dc232329a562481da58ffe81c0f7"
+    },
     "micro_IA41159421_0738": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://archive.org/details/micro_IA41159421_0738",
@@ -174,6 +239,11 @@
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://archive.org/details/micro_IA41159437_0450",
       "response_sha256": "4d831dcd8cd05818fc877841d4d3f141d15d50b5a942a34f382fd25b13f7dd57"
+    },
+    "nccde-County_Executive_signs_D-PACE_agreement": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://archive.org/details/nccde-County_Executive_signs_D-PACE_agreement",
+      "response_sha256": "740480dbe205c4479c8e25d2a003f72c4ad3dc232329a562481da58ffe81c0f7"
     }
   },
   "nasa": {
@@ -196,6 +266,11 @@
       "first_seen": "2026-12-05T14:07:05.186326+00:00",
       "locator": "https://ntrs.nasa.gov/citations/20000072444",
       "response_sha256": "d71c48265f495fe282f10194230fe90adb7725fdfd13fec92a9554a06fd9e456"
+    },
+    "20140001051": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://ntrs.nasa.gov/citations/20140001051",
+      "response_sha256": "bfafdf3d5335442dcafc02cd00ddcbddf57265696d405495377dd9eea04d8dfd"
     },
     "20250006203": {
       "first_seen": "2026-12-05T14:08:06.605348+00:00",
@@ -224,6 +299,16 @@
       "locator": "https://doi.org/10.1016/j.energy.2018.07.013",
       "response_sha256": "7f957360565be60d927b57217306bab0fbc0c0956dcd9b68575d47ce4a9b5d3f"
     },
+    "https://doi.org/10.1016/j.energy.2019.03.104": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://doi.org/10.1016/j.energy.2019.03.104",
+      "response_sha256": "385732549a7edce171a22cb282b308dff04a0d518ec1c50c1f8c0059b0044882"
+    },
+    "https://doi.org/10.1016/j.jclepro.2021.127494": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://doi.org/10.1016/j.jclepro.2021.127494",
+      "response_sha256": "385732549a7edce171a22cb282b308dff04a0d518ec1c50c1f8c0059b0044882"
+    },
     "https://doi.org/10.1016/j.rser.2025.115598": {
       "first_seen": "2026-12-05T14:08:06.605348+00:00",
       "locator": "https://doi.org/10.1016/j.rser.2025.115598",
@@ -238,6 +323,11 @@
       "first_seen": "2026-12-05T14:08:06.605348+00:00",
       "locator": "https://doi.org/10.2172/1218711",
       "response_sha256": "b2bc80a9cf8647f0cf11f7e28af318cf12a8bdcc62caa0d945e11188e0181504"
+    },
+    "https://openalex.org/W2291805936": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://openalex.org/W2291805936",
+      "response_sha256": "385732549a7edce171a22cb282b308dff04a0d518ec1c50c1f8c0059b0044882"
     }
   },
   "softwareheritage": {
@@ -258,6 +348,11 @@
       "locator": "https://doi.org/10.21175/rad.abstr.book.2024.30.1",
       "response_sha256": "c1039bf97cbf0edb10c7feffc4d3716c9f877472d23c77d1d86c528888dd9827"
     },
+    "10.3390/su151310559": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://doi.org/10.3390/su151310559",
+      "response_sha256": "95e3f33f0bbd3ea1123591ba88afede36f6b73669eba01d9c4a398c583b53660"
+    },
     "10.5281/zenodo.11402640": {
       "first_seen": "2026-12-05T14:08:06.605348+00:00",
       "locator": "https://doi.org/10.5281/zenodo.11402640",
@@ -268,6 +363,11 @@
       "locator": "https://doi.org/10.5281/zenodo.17452702",
       "response_sha256": "4ffa0f9fc194facbd1f64ec004e98f7cbad0ce4aceffb42cfddfc8fe18668310"
     },
+    "10.5281/zenodo.17452709": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.17452709",
+      "response_sha256": "95e3f33f0bbd3ea1123591ba88afede36f6b73669eba01d9c4a398c583b53660"
+    },
     "10.5281/zenodo.21575423": {
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://doi.org/10.5281/zenodo.21575423",
@@ -277,6 +377,11 @@
       "first_seen": "2026-12-05T14:06:06.989447+00:00",
       "locator": "https://doi.org/10.5281/zenodo.23659498",
       "response_sha256": "c1039bf97cbf0edb10c7feffc4d3716c9f877472d23c77d1d86c528888dd9827"
+    },
+    "10.5281/zenodo.4288230": {
+      "first_seen": "2026-12-05T14:11:19.362062+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.4288230",
+      "response_sha256": "95e3f33f0bbd3ea1123591ba88afede36f6b73669eba01d9c4a398c583b53660"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
   "arxiv": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "crossref": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "europepmc": {
     "cursor": "AoIIQLgCSyg1NjUzNDE5Nw==",
@@ -13,29 +13,28 @@
   },
   "github": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "hal": {
     "cursor": null,
-    "page": 2
+    "page": 3
   },
   "internetarchive": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "nasa": {
-    "cursor": null,
-    "page": 3
+    "page": 1
   },
   "openalex": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "softwareheritage": {
     "page": 1
   },
   "zenodo": {
     "cursor": null,
-    "page": 3
+    "page": 4
   }
 }
