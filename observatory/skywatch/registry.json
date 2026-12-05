@@ -29,6 +29,36 @@
       "status": "METADATA_ONLY",
       "title": "Effective Underwater Glider Path Planning in Dynamic 3D Environments Using Multi-Point Potential Fields",
       "topic": "underwater-platforms"
+    },
+    "2407.02693v1": {
+      "first_seen": "2026-12-05T14:43:23.156550+00:00",
+      "locator": "https://arxiv.org/abs/2407.02693v1",
+      "pointer": "/feed/entry/2",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "270d131c905a53c82d882b562a0322f38d027ad57c26341f2dacc427178abfd0",
+      "status": "METADATA_ONLY",
+      "title": "UAV-assisted Distributed Learning for Environmental Monitoring in Rural Environments",
+      "topic": "uav"
+    },
+    "2407.13003v1": {
+      "first_seen": "2026-12-05T14:43:23.156550+00:00",
+      "locator": "https://arxiv.org/abs/2407.13003v1",
+      "pointer": "/feed/entry/0",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "270d131c905a53c82d882b562a0322f38d027ad57c26341f2dacc427178abfd0",
+      "status": "METADATA_ONLY",
+      "title": "Planning and Perception for Unmanned Aerial Vehicles in Object and Environmental Monitoring",
+      "topic": "uav"
+    },
+    "2607.13054v1": {
+      "first_seen": "2026-12-05T14:43:23.156550+00:00",
+      "locator": "https://arxiv.org/abs/2607.13054v1",
+      "pointer": "/feed/entry/1",
+      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "response_sha256": "270d131c905a53c82d882b562a0322f38d027ad57c26341f2dacc427178abfd0",
+      "status": "METADATA_ONLY",
+      "title": "Autonomous UAV Route Planning for Coverage Maximization in Environmental Monitoring: A Systematic Literature Review",
+      "topic": "uav"
     }
   },
   "crossref": {
