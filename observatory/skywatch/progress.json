@@ -5,23 +5,51 @@
   },
   "arxiv:all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "crossref": {
     "cursor": null,
     "page": 2
   },
+  "crossref:autonomous surface vehicle monitoring": {
+    "cursor": null,
+    "page": 2
+  },
+  "crossref:autonomous underwater vehicle ocean": {
+    "cursor": null,
+    "page": 2
+  },
   "crossref:military industrial complex history": {
     "cursor": null,
-    "page": 3
+    "page": 4
+  },
+  "crossref:remotely operated vehicle marine": {
+    "cursor": null,
+    "page": 2
+  },
+  "crossref:underwater glider": {
+    "cursor": null,
+    "page": 2
+  },
+  "crossref:unmanned aerial vehicle environmental monitoring": {
+    "cursor": null,
+    "page": 2
+  },
+  "crossref:unmanned surface vehicle ocean": {
+    "cursor": null,
+    "page": 2
+  },
+  "crossref:unmanned underwater vehicle survey": {
+    "cursor": null,
+    "page": 2
   },
   "europepmc": {
     "cursor": "AoIIQOJD4Sg1NjM5Mzc1Ng==",
     "page": 2
   },
   "europepmc:remotely operated vehicle marine ecology": {
-    "cursor": "AoIIQK6UByg1NDQ0NjQ3MA==",
-    "page": 3
+    "cursor": "AoIIQKGFhig1NDMxNTIwMA==",
+    "page": 4
   },
   "github": {
     "cursor": null,
@@ -29,15 +57,14 @@
   },
   "github:archival metadata provenance": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "hal": {
     "cursor": null,
     "page": 2
   },
   "hal:autonomous surface vehicle oceanography": {
-    "cursor": null,
-    "page": 3
+    "page": 1
   },
   "internetarchive": {
     "cursor": null,
@@ -45,7 +72,7 @@
   },
   "internetarchive:\"Church Committee\"": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "nasa": {
     "page": 1
@@ -59,7 +86,7 @@
   },
   "openalex:history intelligence community congressional oversight": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "softwareheritage": {
     "cursor": null,
@@ -67,7 +94,7 @@
   },
   "softwareheritage:openalex": {
     "cursor": null,
-    "page": 3
+    "page": 4
   },
   "zenodo": {
     "cursor": null,
@@ -75,6 +102,6 @@
   },
   "zenodo:autonomous underwater vehicle oceanography": {
     "cursor": null,
-    "page": 3
+    "page": 4
   }
 }
