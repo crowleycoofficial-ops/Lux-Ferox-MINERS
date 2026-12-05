@@ -1,0 +1,24 @@
+{
+  "batch_units": {
+    "6": 10,
+    "7": 10,
+    "9": 20
+  },
+  "external_reviews": 10,
+  "gap_cases": 44,
+  "physical_validation": false,
+  "routes": {
+    "batch_plan_candidate": 20,
+    "partial_batch_plan_candidate": 20,
+    "request_experimental_resources": 72,
+    "request_fabrication_capability": 80
+  },
+  "scenarios": 192,
+  "schema": "autonomia207.benchmark.v1",
+  "science_sessions": 16,
+  "science_status": {
+    "identified_in_model": 10,
+    "no_informative_feasible_experiment": 6
+  },
+  "verified_reports": 192
+}

@@ -1,0 +1,44 @@
+{
+  "corpus": "synthetic",
+  "first": {
+    "snapshot_id": "8f108331d447746387e206f8385d8e421a01ce5f65cb53f672bf5cde1e814922",
+    "new_snapshots": 1,
+    "new_entries": 25,
+    "entries": 25,
+    "kinds": {
+      "alloy": 3,
+      "bio_pattern": 1,
+      "composition": 1,
+      "interface": 3,
+      "material": 1,
+      "model": 2,
+      "primitive": 2,
+      "profile": 2,
+      "property": 7,
+      "resource": 2,
+      "topology": 1
+    },
+    "terril": 8,
+    "isolated": 1
+  },
+  "replay_new_entries": 0,
+  "replay_new_snapshots": 0,
+  "query": {
+    "quantity": "conductivity_W_mK",
+    "unit": "W/(m·K)",
+    "conditions": "synthetic steady state fixture",
+    "maximum": "0.13",
+    "results": [
+      {
+        "conditions": "synthetic steady state fixture",
+        "maximum": "2/17",
+        "minimum": "4/65",
+        "origin": "model_prediction",
+        "quantity": "conductivity_W_mK",
+        "unit": "W/(m·K)"
+      }
+    ]
+  },
+  "integrity_errors": [],
+  "scientifically_validated": 0
+}

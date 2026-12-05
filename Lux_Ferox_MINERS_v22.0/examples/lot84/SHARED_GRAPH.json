@@ -1,0 +1,926 @@
+{
+  "schema": "graphus.decay.fixed.v1",
+  "mode": "shared",
+  "nodes": [
+    {
+      "op": "const",
+      "args": [],
+      "value": "1",
+      "context": "normalized_initial"
+    },
+    {
+      "op": "const",
+      "args": [],
+      "value": "15/16",
+      "context": "euler:1/16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        0,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:1"
+    },
+    {
+      "op": "mul",
+      "args": [
+        2,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:2"
+    },
+    {
+      "op": "mul",
+      "args": [
+        3,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:3"
+    },
+    {
+      "op": "mul",
+      "args": [
+        4,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:4"
+    },
+    {
+      "op": "mul",
+      "args": [
+        5,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:5"
+    },
+    {
+      "op": "mul",
+      "args": [
+        6,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:6"
+    },
+    {
+      "op": "mul",
+      "args": [
+        7,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:7"
+    },
+    {
+      "op": "mul",
+      "args": [
+        8,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:8"
+    },
+    {
+      "op": "const",
+      "args": [],
+      "value": "20",
+      "context": "thermal:scale"
+    },
+    {
+      "op": "mul",
+      "args": [
+        9,
+        10
+      ],
+      "value": null,
+      "context": "thermal:output:euler:8"
+    },
+    {
+      "op": "const",
+      "args": [],
+      "value": "12",
+      "context": "rc:scale"
+    },
+    {
+      "op": "mul",
+      "args": [
+        9,
+        12
+      ],
+      "value": null,
+      "context": "rc:output:euler:8"
+    },
+    {
+      "op": "const",
+      "args": [],
+      "value": "1",
+      "context": "abstract_decay:scale"
+    },
+    {
+      "op": "mul",
+      "args": [
+        9,
+        14
+      ],
+      "value": null,
+      "context": "abstract_decay:output:euler:8"
+    },
+    {
+      "op": "mul",
+      "args": [
+        9,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:9"
+    },
+    {
+      "op": "mul",
+      "args": [
+        16,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:10"
+    },
+    {
+      "op": "mul",
+      "args": [
+        17,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:11"
+    },
+    {
+      "op": "mul",
+      "args": [
+        18,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:12"
+    },
+    {
+      "op": "mul",
+      "args": [
+        19,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:13"
+    },
+    {
+      "op": "mul",
+      "args": [
+        20,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:14"
+    },
+    {
+      "op": "mul",
+      "args": [
+        21,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:15"
+    },
+    {
+      "op": "mul",
+      "args": [
+        22,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        23,
+        10
+      ],
+      "value": null,
+      "context": "thermal:output:euler:16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        23,
+        12
+      ],
+      "value": null,
+      "context": "rc:output:euler:16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        23,
+        14
+      ],
+      "value": null,
+      "context": "abstract_decay:output:euler:16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        23,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:17"
+    },
+    {
+      "op": "mul",
+      "args": [
+        27,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:18"
+    },
+    {
+      "op": "mul",
+      "args": [
+        28,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:19"
+    },
+    {
+      "op": "mul",
+      "args": [
+        29,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:20"
+    },
+    {
+      "op": "mul",
+      "args": [
+        30,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:21"
+    },
+    {
+      "op": "mul",
+      "args": [
+        31,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:22"
+    },
+    {
+      "op": "mul",
+      "args": [
+        32,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:23"
+    },
+    {
+      "op": "mul",
+      "args": [
+        33,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:24"
+    },
+    {
+      "op": "mul",
+      "args": [
+        34,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:25"
+    },
+    {
+      "op": "mul",
+      "args": [
+        35,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:26"
+    },
+    {
+      "op": "mul",
+      "args": [
+        36,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:27"
+    },
+    {
+      "op": "mul",
+      "args": [
+        37,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:28"
+    },
+    {
+      "op": "mul",
+      "args": [
+        38,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:29"
+    },
+    {
+      "op": "mul",
+      "args": [
+        39,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:30"
+    },
+    {
+      "op": "mul",
+      "args": [
+        40,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:31"
+    },
+    {
+      "op": "mul",
+      "args": [
+        41,
+        1
+      ],
+      "value": null,
+      "context": "euler:step:32"
+    },
+    {
+      "op": "mul",
+      "args": [
+        42,
+        10
+      ],
+      "value": null,
+      "context": "thermal:output:euler:32"
+    },
+    {
+      "op": "mul",
+      "args": [
+        42,
+        12
+      ],
+      "value": null,
+      "context": "rc:output:euler:32"
+    },
+    {
+      "op": "mul",
+      "args": [
+        42,
+        14
+      ],
+      "value": null,
+      "context": "abstract_decay:output:euler:32"
+    },
+    {
+      "op": "const",
+      "args": [],
+      "value": "492523/524288",
+      "context": "rk4:1/16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        0,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:1"
+    },
+    {
+      "op": "mul",
+      "args": [
+        47,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:2"
+    },
+    {
+      "op": "mul",
+      "args": [
+        48,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:3"
+    },
+    {
+      "op": "mul",
+      "args": [
+        49,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:4"
+    },
+    {
+      "op": "mul",
+      "args": [
+        50,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:5"
+    },
+    {
+      "op": "mul",
+      "args": [
+        51,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:6"
+    },
+    {
+      "op": "mul",
+      "args": [
+        52,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:7"
+    },
+    {
+      "op": "mul",
+      "args": [
+        53,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:8"
+    },
+    {
+      "op": "mul",
+      "args": [
+        54,
+        10
+      ],
+      "value": null,
+      "context": "thermal:output:rk4:8"
+    },
+    {
+      "op": "mul",
+      "args": [
+        54,
+        12
+      ],
+      "value": null,
+      "context": "rc:output:rk4:8"
+    },
+    {
+      "op": "mul",
+      "args": [
+        54,
+        14
+      ],
+      "value": null,
+      "context": "abstract_decay:output:rk4:8"
+    },
+    {
+      "op": "mul",
+      "args": [
+        54,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:9"
+    },
+    {
+      "op": "mul",
+      "args": [
+        58,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:10"
+    },
+    {
+      "op": "mul",
+      "args": [
+        59,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:11"
+    },
+    {
+      "op": "mul",
+      "args": [
+        60,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:12"
+    },
+    {
+      "op": "mul",
+      "args": [
+        61,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:13"
+    },
+    {
+      "op": "mul",
+      "args": [
+        62,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:14"
+    },
+    {
+      "op": "mul",
+      "args": [
+        63,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:15"
+    },
+    {
+      "op": "mul",
+      "args": [
+        64,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        65,
+        10
+      ],
+      "value": null,
+      "context": "thermal:output:rk4:16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        65,
+        12
+      ],
+      "value": null,
+      "context": "rc:output:rk4:16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        65,
+        14
+      ],
+      "value": null,
+      "context": "abstract_decay:output:rk4:16"
+    },
+    {
+      "op": "mul",
+      "args": [
+        65,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:17"
+    },
+    {
+      "op": "mul",
+      "args": [
+        69,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:18"
+    },
+    {
+      "op": "mul",
+      "args": [
+        70,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:19"
+    },
+    {
+      "op": "mul",
+      "args": [
+        71,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:20"
+    },
+    {
+      "op": "mul",
+      "args": [
+        72,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:21"
+    },
+    {
+      "op": "mul",
+      "args": [
+        73,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:22"
+    },
+    {
+      "op": "mul",
+      "args": [
+        74,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:23"
+    },
+    {
+      "op": "mul",
+      "args": [
+        75,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:24"
+    },
+    {
+      "op": "mul",
+      "args": [
+        76,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:25"
+    },
+    {
+      "op": "mul",
+      "args": [
+        77,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:26"
+    },
+    {
+      "op": "mul",
+      "args": [
+        78,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:27"
+    },
+    {
+      "op": "mul",
+      "args": [
+        79,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:28"
+    },
+    {
+      "op": "mul",
+      "args": [
+        80,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:29"
+    },
+    {
+      "op": "mul",
+      "args": [
+        81,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:30"
+    },
+    {
+      "op": "mul",
+      "args": [
+        82,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:31"
+    },
+    {
+      "op": "mul",
+      "args": [
+        83,
+        46
+      ],
+      "value": null,
+      "context": "rk4:step:32"
+    },
+    {
+      "op": "mul",
+      "args": [
+        84,
+        10
+      ],
+      "value": null,
+      "context": "thermal:output:rk4:32"
+    },
+    {
+      "op": "mul",
+      "args": [
+        84,
+        12
+      ],
+      "value": null,
+      "context": "rc:output:rk4:32"
+    },
+    {
+      "op": "mul",
+      "args": [
+        84,
+        14
+      ],
+      "value": null,
+      "context": "abstract_decay:output:rk4:32"
+    }
+  ],
+  "outputs": [
+    {
+      "domain": "thermal",
+      "method": "euler",
+      "n": 8,
+      "unit": "K",
+      "time_s": "750",
+      "node": 11
+    },
+    {
+      "domain": "rc",
+      "method": "euler",
+      "n": 8,
+      "unit": "V",
+      "time_s": "5",
+      "node": 13
+    },
+    {
+      "domain": "abstract_decay",
+      "method": "euler",
+      "n": 8,
+      "unit": "1",
+      "time_s": "30",
+      "node": 15
+    },
+    {
+      "domain": "thermal",
+      "method": "euler",
+      "n": 16,
+      "unit": "K",
+      "time_s": "1500",
+      "node": 24
+    },
+    {
+      "domain": "rc",
+      "method": "euler",
+      "n": 16,
+      "unit": "V",
+      "time_s": "10",
+      "node": 25
+    },
+    {
+      "domain": "abstract_decay",
+      "method": "euler",
+      "n": 16,
+      "unit": "1",
+      "time_s": "60",
+      "node": 26
+    },
+    {
+      "domain": "thermal",
+      "method": "euler",
+      "n": 32,
+      "unit": "K",
+      "time_s": "3000",
+      "node": 43
+    },
+    {
+      "domain": "rc",
+      "method": "euler",
+      "n": 32,
+      "unit": "V",
+      "time_s": "20",
+      "node": 44
+    },
+    {
+      "domain": "abstract_decay",
+      "method": "euler",
+      "n": 32,
+      "unit": "1",
+      "time_s": "120",
+      "node": 45
+    },
+    {
+      "domain": "thermal",
+      "method": "rk4",
+      "n": 8,
+      "unit": "K",
+      "time_s": "750",
+      "node": 55
+    },
+    {
+      "domain": "rc",
+      "method": "rk4",
+      "n": 8,
+      "unit": "V",
+      "time_s": "5",
+      "node": 56
+    },
+    {
+      "domain": "abstract_decay",
+      "method": "rk4",
+      "n": 8,
+      "unit": "1",
+      "time_s": "30",
+      "node": 57
+    },
+    {
+      "domain": "thermal",
+      "method": "rk4",
+      "n": 16,
+      "unit": "K",
+      "time_s": "1500",
+      "node": 66
+    },
+    {
+      "domain": "rc",
+      "method": "rk4",
+      "n": 16,
+      "unit": "V",
+      "time_s": "10",
+      "node": 67
+    },
+    {
+      "domain": "abstract_decay",
+      "method": "rk4",
+      "n": 16,
+      "unit": "1",
+      "time_s": "60",
+      "node": 68
+    },
+    {
+      "domain": "thermal",
+      "method": "rk4",
+      "n": 32,
+      "unit": "K",
+      "time_s": "3000",
+      "node": 85
+    },
+    {
+      "domain": "rc",
+      "method": "rk4",
+      "n": 32,
+      "unit": "V",
+      "time_s": "20",
+      "node": 86
+    },
+    {
+      "domain": "abstract_decay",
+      "method": "rk4",
+      "n": 32,
+      "unit": "1",
+      "time_s": "120",
+      "node": 87
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "fixture": "synthetic text, not patent data",
+  "results": [
+    {
+      "scheduled": 0,
+      "imports": 1,
+      "feed_errors": [],
+      "network": {
+        "mode": "offline",
+        "requests": 0,
+        "results": []
+      },
+      "assays": 1,
+      "dispatch": 3,
+      "recovery": 0,
+      "reinject": 0,
+      "byproducts": 1,
+      "elapsed_s": 2.0122033170000577
+    },
+    {
+      "scheduled": 0,
+      "imports": 0,
+      "feed_errors": [],
+      "network": {
+        "mode": "offline",
+        "requests": 0,
+        "results": []
+      },
+      "assays": 0,
+      "dispatch": 0,
+      "recovery": 0,
+      "reinject": 0,
+      "byproducts": 0,
+      "elapsed_s": 0.0007320839999920281
+    },
+    {
+      "scheduled": 0,
+      "imports": 0,
+      "feed_errors": [],
+      "network": {
+        "mode": "offline",
+        "requests": 0,
+        "results": []
+      },
+      "assays": 0,
+      "dispatch": 0,
+      "recovery": 0,
+      "reinject": 0,
+      "byproducts": 0,
+      "elapsed_s": 0.004811655000139581
+    },
+    {
+      "cycles": 3,
+      "requests": 0,
+      "errors": 0,
+      "elapsed_s": 2.0177470560001893,
+      "mode": "offline",
+      "counts": {
+        "jobs": 0,
+        "notices": 0,
+        "documents": 1,
+        "assays": 1,
+        "auto_feeds": 1,
+        "auto_members": 1,
+        "auto_dispatch": 3,
+        "auto_prospects": 1,
+        "auto_recovery": 0,
+        "auto_byproducts": 1,
+        "auto_cycles": 3
+      }
+    }
+  ]
+}

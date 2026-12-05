@@ -1,0 +1,3746 @@
+{
+  "comparison": {
+    "schema": "biosphera.comparison.v1",
+    "control": {
+      "schema": "biosphera.report.v1",
+      "spec": {
+        "model": "biosphera.guilds.v1",
+        "scope": "abstract token ecology, no organism, real kinetics or physical units",
+        "units": {
+          "mass": "material tokens",
+          "energy": "nominal accounting units",
+          "time": "logical tick"
+        },
+        "rules": "start-of-tick inputs; turnover to detritus; producer births from nutrient; recycler births from detritus; recycling catalyzed by surviving recycler population; no same-tick reuse; priority producer births then recycler births then recovery",
+        "physical_validation": false
+      },
+      "parameters": {
+        "detritus": 30,
+        "energy": 600,
+        "nutrient": 240,
+        "producer": 30,
+        "producer_cap": 24,
+        "recovery_cap": 18,
+        "recycle": false,
+        "recycler": 20,
+        "recycler_cap": 12,
+        "shock_percent": 50,
+        "shock_tick": 10,
+        "ticks": 24
+      },
+      "history": [
+        {
+          "tick": 1,
+          "before": {
+            "nutrient": 240,
+            "producer": 30,
+            "recycler": 20,
+            "detritus": 30,
+            "energy": 600,
+            "spent": 0
+          },
+          "after": {
+            "nutrient": 227,
+            "producer": 40,
+            "recycler": 24,
+            "detritus": 29,
+            "energy": 581,
+            "spent": 19
+          },
+          "events": {
+            "producer_births": 13,
+            "recycler_births": 6,
+            "recovered": 0,
+            "turnover": 5,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 2,
+          "before": {
+            "nutrient": 227,
+            "producer": 40,
+            "recycler": 24,
+            "detritus": 29,
+            "energy": 581,
+            "spent": 19
+          },
+          "after": {
+            "nutrient": 209,
+            "producer": 54,
+            "recycler": 28,
+            "detritus": 29,
+            "energy": 556,
+            "spent": 44
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 7,
+            "recovered": 0,
+            "turnover": 7,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 3,
+          "before": {
+            "nutrient": 209,
+            "producer": 54,
+            "recycler": 28,
+            "detritus": 29,
+            "energy": 556,
+            "spent": 44
+          },
+          "after": {
+            "nutrient": 185,
+            "producer": 72,
+            "recycler": 33,
+            "detritus": 30,
+            "energy": 524,
+            "spent": 76
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 8,
+            "recovered": 0,
+            "turnover": 9,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 4,
+          "before": {
+            "nutrient": 185,
+            "producer": 72,
+            "recycler": 33,
+            "detritus": 30,
+            "energy": 524,
+            "spent": 76
+          },
+          "after": {
+            "nutrient": 161,
+            "producer": 88,
+            "recycler": 38,
+            "detritus": 33,
+            "energy": 491,
+            "spent": 109
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 9,
+            "recovered": 0,
+            "turnover": 12,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 5,
+          "before": {
+            "nutrient": 161,
+            "producer": 88,
+            "recycler": 38,
+            "detritus": 33,
+            "energy": 491,
+            "spent": 109
+          },
+          "after": {
+            "nutrient": 137,
+            "producer": 103,
+            "recycler": 45,
+            "detritus": 35,
+            "energy": 456,
+            "spent": 144
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 11,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 6,
+          "before": {
+            "nutrient": 137,
+            "producer": 103,
+            "recycler": 45,
+            "detritus": 35,
+            "energy": 456,
+            "spent": 144
+          },
+          "after": {
+            "nutrient": 113,
+            "producer": 116,
+            "recycler": 52,
+            "detritus": 39,
+            "energy": 420,
+            "spent": 180
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 16,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 7,
+          "before": {
+            "nutrient": 113,
+            "producer": 116,
+            "recycler": 52,
+            "detritus": 39,
+            "energy": 420,
+            "spent": 180
+          },
+          "after": {
+            "nutrient": 89,
+            "producer": 128,
+            "recycler": 58,
+            "detritus": 45,
+            "energy": 384,
+            "spent": 216
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 18,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 8,
+          "before": {
+            "nutrient": 89,
+            "producer": 128,
+            "recycler": 58,
+            "detritus": 45,
+            "energy": 384,
+            "spent": 216
+          },
+          "after": {
+            "nutrient": 65,
+            "producer": 139,
+            "recycler": 64,
+            "detritus": 52,
+            "energy": 348,
+            "spent": 252
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 19,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 9,
+          "before": {
+            "nutrient": 65,
+            "producer": 139,
+            "recycler": 64,
+            "detritus": 52,
+            "energy": 348,
+            "spent": 252
+          },
+          "after": {
+            "nutrient": 41,
+            "producer": 149,
+            "recycler": 69,
+            "detritus": 61,
+            "energy": 312,
+            "spent": 288
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 21,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 10,
+          "before": {
+            "nutrient": 41,
+            "producer": 149,
+            "recycler": 69,
+            "detritus": 61,
+            "energy": 312,
+            "spent": 288
+          },
+          "after": {
+            "nutrient": 17,
+            "producer": 91,
+            "recycler": 41,
+            "detritus": 171,
+            "energy": 278,
+            "spent": 322
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 10,
+            "recovered": 0,
+            "turnover": 22,
+            "shock_loss": 98
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 11,
+          "before": {
+            "nutrient": 17,
+            "producer": 91,
+            "recycler": 41,
+            "detritus": 171,
+            "energy": 278,
+            "spent": 322
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 98,
+            "recycler": 48,
+            "detritus": 174,
+            "energy": 249,
+            "spent": 351
+          },
+          "events": {
+            "producer_births": 17,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 12,
+          "before": {
+            "nutrient": 0,
+            "producer": 98,
+            "recycler": 48,
+            "detritus": 174,
+            "energy": 249,
+            "spent": 351
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 88,
+            "recycler": 55,
+            "detritus": 177,
+            "energy": 237,
+            "spent": 363
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 13,
+          "before": {
+            "nutrient": 0,
+            "producer": 88,
+            "recycler": 55,
+            "detritus": 177,
+            "energy": 237,
+            "spent": 363
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 79,
+            "recycler": 61,
+            "detritus": 180,
+            "energy": 225,
+            "spent": 375
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 14,
+          "before": {
+            "nutrient": 0,
+            "producer": 79,
+            "recycler": 61,
+            "detritus": 180,
+            "energy": 225,
+            "spent": 375
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 71,
+            "recycler": 66,
+            "detritus": 183,
+            "energy": 213,
+            "spent": 387
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 15,
+          "before": {
+            "nutrient": 0,
+            "producer": 71,
+            "recycler": 66,
+            "detritus": 183,
+            "energy": 213,
+            "spent": 387
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 63,
+            "recycler": 71,
+            "detritus": 186,
+            "energy": 201,
+            "spent": 399
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 16,
+          "before": {
+            "nutrient": 0,
+            "producer": 63,
+            "recycler": 71,
+            "detritus": 186,
+            "energy": 201,
+            "spent": 399
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 56,
+            "recycler": 75,
+            "detritus": 189,
+            "energy": 189,
+            "spent": 411
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 17,
+          "before": {
+            "nutrient": 0,
+            "producer": 56,
+            "recycler": 75,
+            "detritus": 189,
+            "energy": 189,
+            "spent": 411
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 50,
+            "recycler": 79,
+            "detritus": 191,
+            "energy": 177,
+            "spent": 423
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 14,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 18,
+          "before": {
+            "nutrient": 0,
+            "producer": 50,
+            "recycler": 79,
+            "detritus": 191,
+            "energy": 177,
+            "spent": 423
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 45,
+            "recycler": 83,
+            "detritus": 192,
+            "energy": 165,
+            "spent": 435
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 19,
+          "before": {
+            "nutrient": 0,
+            "producer": 45,
+            "recycler": 83,
+            "detritus": 192,
+            "energy": 165,
+            "spent": 435
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 40,
+            "recycler": 86,
+            "detritus": 194,
+            "energy": 153,
+            "spent": 447
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 14,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 20,
+          "before": {
+            "nutrient": 0,
+            "producer": 40,
+            "recycler": 86,
+            "detritus": 194,
+            "energy": 153,
+            "spent": 447
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 36,
+            "recycler": 89,
+            "detritus": 195,
+            "energy": 141,
+            "spent": 459
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 21,
+          "before": {
+            "nutrient": 0,
+            "producer": 36,
+            "recycler": 89,
+            "detritus": 195,
+            "energy": 141,
+            "spent": 459
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 32,
+            "recycler": 92,
+            "detritus": 196,
+            "energy": 129,
+            "spent": 471
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 22,
+          "before": {
+            "nutrient": 0,
+            "producer": 32,
+            "recycler": 92,
+            "detritus": 196,
+            "energy": 129,
+            "spent": 471
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 28,
+            "recycler": 94,
+            "detritus": 198,
+            "energy": 117,
+            "spent": 483
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 14,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 23,
+          "before": {
+            "nutrient": 0,
+            "producer": 28,
+            "recycler": 94,
+            "detritus": 198,
+            "energy": 117,
+            "spent": 483
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 25,
+            "recycler": 96,
+            "detritus": 199,
+            "energy": 105,
+            "spent": 495
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 24,
+          "before": {
+            "nutrient": 0,
+            "producer": 25,
+            "recycler": 96,
+            "detritus": 199,
+            "energy": 105,
+            "spent": 495
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 22,
+            "recycler": 98,
+            "detritus": 200,
+            "energy": 93,
+            "spent": 507
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        }
+      ],
+      "final": {
+        "nutrient": 0,
+        "producer": 22,
+        "recycler": 98,
+        "detritus": 200,
+        "energy": 93,
+        "spent": 507
+      },
+      "metrics": {
+        "producer_births": 240,
+        "recycler_births": 267,
+        "recovered": 0,
+        "turnover": 339,
+        "shock_loss": 98,
+        "initial_mass": 320,
+        "final_living": 120,
+        "living_token_ticks": 3258,
+        "coexistence_ticks": 24,
+        "energy_spent": 507,
+        "physical_validations": 0
+      },
+      "residues": [
+        {
+          "kind": "detritus_stock",
+          "tokens": 200,
+          "next": "retain for alternative abstract recovery scenarios"
+        }
+      ],
+      "check_passed": true
+    },
+    "circular": {
+      "schema": "biosphera.report.v1",
+      "spec": {
+        "model": "biosphera.guilds.v1",
+        "scope": "abstract token ecology, no organism, real kinetics or physical units",
+        "units": {
+          "mass": "material tokens",
+          "energy": "nominal accounting units",
+          "time": "logical tick"
+        },
+        "rules": "start-of-tick inputs; turnover to detritus; producer births from nutrient; recycler births from detritus; recycling catalyzed by surviving recycler population; no same-tick reuse; priority producer births then recycler births then recovery",
+        "physical_validation": false
+      },
+      "parameters": {
+        "detritus": 30,
+        "energy": 600,
+        "nutrient": 240,
+        "producer": 30,
+        "producer_cap": 24,
+        "recovery_cap": 18,
+        "recycle": true,
+        "recycler": 20,
+        "recycler_cap": 12,
+        "shock_percent": 50,
+        "shock_tick": 10,
+        "ticks": 24
+      },
+      "history": [
+        {
+          "tick": 1,
+          "before": {
+            "nutrient": 240,
+            "producer": 30,
+            "recycler": 20,
+            "detritus": 30,
+            "energy": 600,
+            "spent": 0
+          },
+          "after": {
+            "nutrient": 236,
+            "producer": 40,
+            "recycler": 24,
+            "detritus": 20,
+            "energy": 572,
+            "spent": 28
+          },
+          "events": {
+            "producer_births": 13,
+            "recycler_births": 6,
+            "recovered": 9,
+            "turnover": 5,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 2,
+          "before": {
+            "nutrient": 236,
+            "producer": 40,
+            "recycler": 24,
+            "detritus": 20,
+            "energy": 572,
+            "spent": 28
+          },
+          "after": {
+            "nutrient": 228,
+            "producer": 54,
+            "recycler": 28,
+            "detritus": 10,
+            "energy": 537,
+            "spent": 63
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 7,
+            "recovered": 10,
+            "turnover": 7,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 3,
+          "before": {
+            "nutrient": 228,
+            "producer": 54,
+            "recycler": 28,
+            "detritus": 10,
+            "energy": 537,
+            "spent": 63
+          },
+          "after": {
+            "nutrient": 206,
+            "producer": 72,
+            "recycler": 33,
+            "detritus": 9,
+            "energy": 503,
+            "spent": 97
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 8,
+            "recovered": 2,
+            "turnover": 9,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 4,
+          "before": {
+            "nutrient": 206,
+            "producer": 72,
+            "recycler": 33,
+            "detritus": 9,
+            "energy": 503,
+            "spent": 97
+          },
+          "after": {
+            "nutrient": 182,
+            "producer": 88,
+            "recycler": 38,
+            "detritus": 12,
+            "energy": 470,
+            "spent": 130
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 9,
+            "recovered": 0,
+            "turnover": 12,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 5,
+          "before": {
+            "nutrient": 182,
+            "producer": 88,
+            "recycler": 38,
+            "detritus": 12,
+            "energy": 470,
+            "spent": 130
+          },
+          "after": {
+            "nutrient": 159,
+            "producer": 103,
+            "recycler": 45,
+            "detritus": 13,
+            "energy": 434,
+            "spent": 166
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 11,
+            "recovered": 1,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 6,
+          "before": {
+            "nutrient": 159,
+            "producer": 103,
+            "recycler": 45,
+            "detritus": 13,
+            "energy": 434,
+            "spent": 166
+          },
+          "after": {
+            "nutrient": 136,
+            "producer": 116,
+            "recycler": 52,
+            "detritus": 16,
+            "energy": 397,
+            "spent": 203
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 1,
+            "turnover": 16,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 7,
+          "before": {
+            "nutrient": 136,
+            "producer": 116,
+            "recycler": 52,
+            "detritus": 16,
+            "energy": 397,
+            "spent": 203
+          },
+          "after": {
+            "nutrient": 116,
+            "producer": 128,
+            "recycler": 58,
+            "detritus": 18,
+            "energy": 357,
+            "spent": 243
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 4,
+            "turnover": 18,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 8,
+          "before": {
+            "nutrient": 116,
+            "producer": 128,
+            "recycler": 58,
+            "detritus": 18,
+            "energy": 357,
+            "spent": 243
+          },
+          "after": {
+            "nutrient": 98,
+            "producer": 139,
+            "recycler": 64,
+            "detritus": 19,
+            "energy": 315,
+            "spent": 285
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 6,
+            "turnover": 19,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 9,
+          "before": {
+            "nutrient": 98,
+            "producer": 139,
+            "recycler": 64,
+            "detritus": 19,
+            "energy": 315,
+            "spent": 285
+          },
+          "after": {
+            "nutrient": 81,
+            "producer": 149,
+            "recycler": 69,
+            "detritus": 21,
+            "energy": 272,
+            "spent": 328
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 7,
+            "turnover": 21,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 10,
+          "before": {
+            "nutrient": 81,
+            "producer": 149,
+            "recycler": 69,
+            "detritus": 21,
+            "energy": 272,
+            "spent": 328
+          },
+          "after": {
+            "nutrient": 68,
+            "producer": 91,
+            "recycler": 41,
+            "detritus": 120,
+            "energy": 227,
+            "spent": 373
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 10,
+            "recovered": 11,
+            "turnover": 22,
+            "shock_loss": 98
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 11,
+          "before": {
+            "nutrient": 68,
+            "producer": 91,
+            "recycler": 41,
+            "detritus": 120,
+            "energy": 227,
+            "spent": 373
+          },
+          "after": {
+            "nutrient": 62,
+            "producer": 105,
+            "recycler": 48,
+            "detritus": 105,
+            "energy": 173,
+            "spent": 427
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 12,
+          "before": {
+            "nutrient": 62,
+            "producer": 105,
+            "recycler": 48,
+            "detritus": 105,
+            "energy": 173,
+            "spent": 427
+          },
+          "after": {
+            "nutrient": 56,
+            "producer": 118,
+            "recycler": 55,
+            "detritus": 91,
+            "energy": 119,
+            "spent": 481
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 16,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 13,
+          "before": {
+            "nutrient": 56,
+            "producer": 118,
+            "recycler": 55,
+            "detritus": 91,
+            "energy": 119,
+            "spent": 481
+          },
+          "after": {
+            "nutrient": 50,
+            "producer": 130,
+            "recycler": 61,
+            "detritus": 79,
+            "energy": 65,
+            "spent": 535
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 18,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 14,
+          "before": {
+            "nutrient": 50,
+            "producer": 130,
+            "recycler": 61,
+            "detritus": 79,
+            "energy": 65,
+            "spent": 535
+          },
+          "after": {
+            "nutrient": 44,
+            "producer": 141,
+            "recycler": 66,
+            "detritus": 69,
+            "energy": 11,
+            "spent": 589
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 20,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 15,
+          "before": {
+            "nutrient": 44,
+            "producer": 141,
+            "recycler": 66,
+            "detritus": 69,
+            "energy": 11,
+            "spent": 589
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 137,
+            "recycler": 59,
+            "detritus": 91,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 11,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 22,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 16,
+          "before": {
+            "nutrient": 33,
+            "producer": 137,
+            "recycler": 59,
+            "detritus": 91,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 123,
+            "recycler": 53,
+            "detritus": 111,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 20,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 17,
+          "before": {
+            "nutrient": 33,
+            "producer": 123,
+            "recycler": 53,
+            "detritus": 111,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 110,
+            "recycler": 47,
+            "detritus": 130,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 19,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 18,
+          "before": {
+            "nutrient": 33,
+            "producer": 110,
+            "recycler": 47,
+            "detritus": 130,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 99,
+            "recycler": 42,
+            "detritus": 146,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 16,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 19,
+          "before": {
+            "nutrient": 33,
+            "producer": 99,
+            "recycler": 42,
+            "detritus": 146,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 89,
+            "recycler": 37,
+            "detritus": 161,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 20,
+          "before": {
+            "nutrient": 33,
+            "producer": 89,
+            "recycler": 37,
+            "detritus": 161,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 80,
+            "recycler": 33,
+            "detritus": 174,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 21,
+          "before": {
+            "nutrient": 33,
+            "producer": 80,
+            "recycler": 33,
+            "detritus": 174,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 72,
+            "recycler": 29,
+            "detritus": 186,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 12,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 22,
+          "before": {
+            "nutrient": 33,
+            "producer": 72,
+            "recycler": 29,
+            "detritus": 186,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 64,
+            "recycler": 26,
+            "detritus": 197,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 11,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 23,
+          "before": {
+            "nutrient": 33,
+            "producer": 64,
+            "recycler": 26,
+            "detritus": 197,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 57,
+            "recycler": 23,
+            "detritus": 207,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 10,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 24,
+          "before": {
+            "nutrient": 33,
+            "producer": 57,
+            "recycler": 23,
+            "detritus": 207,
+            "energy": 0,
+            "spent": 600
+          },
+          "after": {
+            "nutrient": 33,
+            "producer": 51,
+            "recycler": 20,
+            "detritus": 216,
+            "energy": 0,
+            "spent": 600
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 0,
+            "recovered": 0,
+            "turnover": 9,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        }
+      ],
+      "final": {
+        "nutrient": 33,
+        "producer": 51,
+        "recycler": 20,
+        "detritus": 216,
+        "energy": 0,
+        "spent": 600
+      },
+      "metrics": {
+        "producer_births": 330,
+        "recycler_births": 147,
+        "recovered": 123,
+        "turnover": 358,
+        "shock_loss": 98,
+        "initial_mass": 320,
+        "final_living": 71,
+        "living_token_ticks": 3407,
+        "coexistence_ticks": 24,
+        "energy_spent": 600,
+        "physical_validations": 0
+      },
+      "residues": [
+        {
+          "kind": "detritus_stock",
+          "tokens": 216,
+          "next": "retain for alternative abstract recovery scenarios"
+        }
+      ],
+      "check_passed": true
+    },
+    "delta": {
+      "producer_births": 90,
+      "recycler_births": -120,
+      "recovered": 123,
+      "turnover": 19,
+      "shock_loss": 0,
+      "initial_mass": 0,
+      "final_living": -49,
+      "living_token_ticks": 149,
+      "coexistence_ticks": 0,
+      "energy_spent": 93,
+      "physical_validations": 0
+    },
+    "scope": "same initial conditions, single recovery toggle; no inference beyond token model"
+  },
+  "ample_comparison": {
+    "schema": "biosphera.comparison.v1",
+    "control": {
+      "schema": "biosphera.report.v1",
+      "spec": {
+        "model": "biosphera.guilds.v1",
+        "scope": "abstract token ecology, no organism, real kinetics or physical units",
+        "units": {
+          "mass": "material tokens",
+          "energy": "nominal accounting units",
+          "time": "logical tick"
+        },
+        "rules": "start-of-tick inputs; turnover to detritus; producer births from nutrient; recycler births from detritus; recycling catalyzed by surviving recycler population; no same-tick reuse; priority producer births then recycler births then recovery",
+        "physical_validation": false
+      },
+      "parameters": {
+        "detritus": 30,
+        "energy": 1200,
+        "nutrient": 240,
+        "producer": 30,
+        "producer_cap": 24,
+        "recovery_cap": 18,
+        "recycle": false,
+        "recycler": 20,
+        "recycler_cap": 12,
+        "shock_percent": 50,
+        "shock_tick": 10,
+        "ticks": 24
+      },
+      "history": [
+        {
+          "tick": 1,
+          "before": {
+            "nutrient": 240,
+            "producer": 30,
+            "recycler": 20,
+            "detritus": 30,
+            "energy": 1200,
+            "spent": 0
+          },
+          "after": {
+            "nutrient": 227,
+            "producer": 40,
+            "recycler": 24,
+            "detritus": 29,
+            "energy": 1181,
+            "spent": 19
+          },
+          "events": {
+            "producer_births": 13,
+            "recycler_births": 6,
+            "recovered": 0,
+            "turnover": 5,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 2,
+          "before": {
+            "nutrient": 227,
+            "producer": 40,
+            "recycler": 24,
+            "detritus": 29,
+            "energy": 1181,
+            "spent": 19
+          },
+          "after": {
+            "nutrient": 209,
+            "producer": 54,
+            "recycler": 28,
+            "detritus": 29,
+            "energy": 1156,
+            "spent": 44
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 7,
+            "recovered": 0,
+            "turnover": 7,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 3,
+          "before": {
+            "nutrient": 209,
+            "producer": 54,
+            "recycler": 28,
+            "detritus": 29,
+            "energy": 1156,
+            "spent": 44
+          },
+          "after": {
+            "nutrient": 185,
+            "producer": 72,
+            "recycler": 33,
+            "detritus": 30,
+            "energy": 1124,
+            "spent": 76
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 8,
+            "recovered": 0,
+            "turnover": 9,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 4,
+          "before": {
+            "nutrient": 185,
+            "producer": 72,
+            "recycler": 33,
+            "detritus": 30,
+            "energy": 1124,
+            "spent": 76
+          },
+          "after": {
+            "nutrient": 161,
+            "producer": 88,
+            "recycler": 38,
+            "detritus": 33,
+            "energy": 1091,
+            "spent": 109
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 9,
+            "recovered": 0,
+            "turnover": 12,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 5,
+          "before": {
+            "nutrient": 161,
+            "producer": 88,
+            "recycler": 38,
+            "detritus": 33,
+            "energy": 1091,
+            "spent": 109
+          },
+          "after": {
+            "nutrient": 137,
+            "producer": 103,
+            "recycler": 45,
+            "detritus": 35,
+            "energy": 1056,
+            "spent": 144
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 11,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 6,
+          "before": {
+            "nutrient": 137,
+            "producer": 103,
+            "recycler": 45,
+            "detritus": 35,
+            "energy": 1056,
+            "spent": 144
+          },
+          "after": {
+            "nutrient": 113,
+            "producer": 116,
+            "recycler": 52,
+            "detritus": 39,
+            "energy": 1020,
+            "spent": 180
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 16,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 7,
+          "before": {
+            "nutrient": 113,
+            "producer": 116,
+            "recycler": 52,
+            "detritus": 39,
+            "energy": 1020,
+            "spent": 180
+          },
+          "after": {
+            "nutrient": 89,
+            "producer": 128,
+            "recycler": 58,
+            "detritus": 45,
+            "energy": 984,
+            "spent": 216
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 18,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 8,
+          "before": {
+            "nutrient": 89,
+            "producer": 128,
+            "recycler": 58,
+            "detritus": 45,
+            "energy": 984,
+            "spent": 216
+          },
+          "after": {
+            "nutrient": 65,
+            "producer": 139,
+            "recycler": 64,
+            "detritus": 52,
+            "energy": 948,
+            "spent": 252
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 19,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 9,
+          "before": {
+            "nutrient": 65,
+            "producer": 139,
+            "recycler": 64,
+            "detritus": 52,
+            "energy": 948,
+            "spent": 252
+          },
+          "after": {
+            "nutrient": 41,
+            "producer": 149,
+            "recycler": 69,
+            "detritus": 61,
+            "energy": 912,
+            "spent": 288
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 21,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 10,
+          "before": {
+            "nutrient": 41,
+            "producer": 149,
+            "recycler": 69,
+            "detritus": 61,
+            "energy": 912,
+            "spent": 288
+          },
+          "after": {
+            "nutrient": 17,
+            "producer": 91,
+            "recycler": 41,
+            "detritus": 171,
+            "energy": 878,
+            "spent": 322
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 10,
+            "recovered": 0,
+            "turnover": 22,
+            "shock_loss": 98
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 11,
+          "before": {
+            "nutrient": 17,
+            "producer": 91,
+            "recycler": 41,
+            "detritus": 171,
+            "energy": 878,
+            "spent": 322
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 98,
+            "recycler": 48,
+            "detritus": 174,
+            "energy": 849,
+            "spent": 351
+          },
+          "events": {
+            "producer_births": 17,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 12,
+          "before": {
+            "nutrient": 0,
+            "producer": 98,
+            "recycler": 48,
+            "detritus": 174,
+            "energy": 849,
+            "spent": 351
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 88,
+            "recycler": 55,
+            "detritus": 177,
+            "energy": 837,
+            "spent": 363
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 13,
+          "before": {
+            "nutrient": 0,
+            "producer": 88,
+            "recycler": 55,
+            "detritus": 177,
+            "energy": 837,
+            "spent": 363
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 79,
+            "recycler": 61,
+            "detritus": 180,
+            "energy": 825,
+            "spent": 375
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 14,
+          "before": {
+            "nutrient": 0,
+            "producer": 79,
+            "recycler": 61,
+            "detritus": 180,
+            "energy": 825,
+            "spent": 375
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 71,
+            "recycler": 66,
+            "detritus": 183,
+            "energy": 813,
+            "spent": 387
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 15,
+          "before": {
+            "nutrient": 0,
+            "producer": 71,
+            "recycler": 66,
+            "detritus": 183,
+            "energy": 813,
+            "spent": 387
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 63,
+            "recycler": 71,
+            "detritus": 186,
+            "energy": 801,
+            "spent": 399
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 16,
+          "before": {
+            "nutrient": 0,
+            "producer": 63,
+            "recycler": 71,
+            "detritus": 186,
+            "energy": 801,
+            "spent": 399
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 56,
+            "recycler": 75,
+            "detritus": 189,
+            "energy": 789,
+            "spent": 411
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 17,
+          "before": {
+            "nutrient": 0,
+            "producer": 56,
+            "recycler": 75,
+            "detritus": 189,
+            "energy": 789,
+            "spent": 411
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 50,
+            "recycler": 79,
+            "detritus": 191,
+            "energy": 777,
+            "spent": 423
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 14,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 18,
+          "before": {
+            "nutrient": 0,
+            "producer": 50,
+            "recycler": 79,
+            "detritus": 191,
+            "energy": 777,
+            "spent": 423
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 45,
+            "recycler": 83,
+            "detritus": 192,
+            "energy": 765,
+            "spent": 435
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 19,
+          "before": {
+            "nutrient": 0,
+            "producer": 45,
+            "recycler": 83,
+            "detritus": 192,
+            "energy": 765,
+            "spent": 435
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 40,
+            "recycler": 86,
+            "detritus": 194,
+            "energy": 753,
+            "spent": 447
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 14,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 20,
+          "before": {
+            "nutrient": 0,
+            "producer": 40,
+            "recycler": 86,
+            "detritus": 194,
+            "energy": 753,
+            "spent": 447
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 36,
+            "recycler": 89,
+            "detritus": 195,
+            "energy": 741,
+            "spent": 459
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 21,
+          "before": {
+            "nutrient": 0,
+            "producer": 36,
+            "recycler": 89,
+            "detritus": 195,
+            "energy": 741,
+            "spent": 459
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 32,
+            "recycler": 92,
+            "detritus": 196,
+            "energy": 729,
+            "spent": 471
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 22,
+          "before": {
+            "nutrient": 0,
+            "producer": 32,
+            "recycler": 92,
+            "detritus": 196,
+            "energy": 729,
+            "spent": 471
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 28,
+            "recycler": 94,
+            "detritus": 198,
+            "energy": 717,
+            "spent": 483
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 14,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 23,
+          "before": {
+            "nutrient": 0,
+            "producer": 28,
+            "recycler": 94,
+            "detritus": 198,
+            "energy": 717,
+            "spent": 483
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 25,
+            "recycler": 96,
+            "detritus": 199,
+            "energy": 705,
+            "spent": 495
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 24,
+          "before": {
+            "nutrient": 0,
+            "producer": 25,
+            "recycler": 96,
+            "detritus": 199,
+            "energy": 705,
+            "spent": 495
+          },
+          "after": {
+            "nutrient": 0,
+            "producer": 22,
+            "recycler": 98,
+            "detritus": 200,
+            "energy": 693,
+            "spent": 507
+          },
+          "events": {
+            "producer_births": 0,
+            "recycler_births": 12,
+            "recovered": 0,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        }
+      ],
+      "final": {
+        "nutrient": 0,
+        "producer": 22,
+        "recycler": 98,
+        "detritus": 200,
+        "energy": 693,
+        "spent": 507
+      },
+      "metrics": {
+        "producer_births": 240,
+        "recycler_births": 267,
+        "recovered": 0,
+        "turnover": 339,
+        "shock_loss": 98,
+        "initial_mass": 320,
+        "final_living": 120,
+        "living_token_ticks": 3258,
+        "coexistence_ticks": 24,
+        "energy_spent": 507,
+        "physical_validations": 0
+      },
+      "residues": [
+        {
+          "kind": "detritus_stock",
+          "tokens": 200,
+          "next": "retain for alternative abstract recovery scenarios"
+        }
+      ],
+      "check_passed": true
+    },
+    "circular": {
+      "schema": "biosphera.report.v1",
+      "spec": {
+        "model": "biosphera.guilds.v1",
+        "scope": "abstract token ecology, no organism, real kinetics or physical units",
+        "units": {
+          "mass": "material tokens",
+          "energy": "nominal accounting units",
+          "time": "logical tick"
+        },
+        "rules": "start-of-tick inputs; turnover to detritus; producer births from nutrient; recycler births from detritus; recycling catalyzed by surviving recycler population; no same-tick reuse; priority producer births then recycler births then recovery",
+        "physical_validation": false
+      },
+      "parameters": {
+        "detritus": 30,
+        "energy": 1200,
+        "nutrient": 240,
+        "producer": 30,
+        "producer_cap": 24,
+        "recovery_cap": 18,
+        "recycle": true,
+        "recycler": 20,
+        "recycler_cap": 12,
+        "shock_percent": 50,
+        "shock_tick": 10,
+        "ticks": 24
+      },
+      "history": [
+        {
+          "tick": 1,
+          "before": {
+            "nutrient": 240,
+            "producer": 30,
+            "recycler": 20,
+            "detritus": 30,
+            "energy": 1200,
+            "spent": 0
+          },
+          "after": {
+            "nutrient": 236,
+            "producer": 40,
+            "recycler": 24,
+            "detritus": 20,
+            "energy": 1172,
+            "spent": 28
+          },
+          "events": {
+            "producer_births": 13,
+            "recycler_births": 6,
+            "recovered": 9,
+            "turnover": 5,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 2,
+          "before": {
+            "nutrient": 236,
+            "producer": 40,
+            "recycler": 24,
+            "detritus": 20,
+            "energy": 1172,
+            "spent": 28
+          },
+          "after": {
+            "nutrient": 228,
+            "producer": 54,
+            "recycler": 28,
+            "detritus": 10,
+            "energy": 1137,
+            "spent": 63
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 7,
+            "recovered": 10,
+            "turnover": 7,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 3,
+          "before": {
+            "nutrient": 228,
+            "producer": 54,
+            "recycler": 28,
+            "detritus": 10,
+            "energy": 1137,
+            "spent": 63
+          },
+          "after": {
+            "nutrient": 206,
+            "producer": 72,
+            "recycler": 33,
+            "detritus": 9,
+            "energy": 1103,
+            "spent": 97
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 8,
+            "recovered": 2,
+            "turnover": 9,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 4,
+          "before": {
+            "nutrient": 206,
+            "producer": 72,
+            "recycler": 33,
+            "detritus": 9,
+            "energy": 1103,
+            "spent": 97
+          },
+          "after": {
+            "nutrient": 182,
+            "producer": 88,
+            "recycler": 38,
+            "detritus": 12,
+            "energy": 1070,
+            "spent": 130
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 9,
+            "recovered": 0,
+            "turnover": 12,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 5,
+          "before": {
+            "nutrient": 182,
+            "producer": 88,
+            "recycler": 38,
+            "detritus": 12,
+            "energy": 1070,
+            "spent": 130
+          },
+          "after": {
+            "nutrient": 159,
+            "producer": 103,
+            "recycler": 45,
+            "detritus": 13,
+            "energy": 1034,
+            "spent": 166
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 11,
+            "recovered": 1,
+            "turnover": 13,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 6,
+          "before": {
+            "nutrient": 159,
+            "producer": 103,
+            "recycler": 45,
+            "detritus": 13,
+            "energy": 1034,
+            "spent": 166
+          },
+          "after": {
+            "nutrient": 136,
+            "producer": 116,
+            "recycler": 52,
+            "detritus": 16,
+            "energy": 997,
+            "spent": 203
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 1,
+            "turnover": 16,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 7,
+          "before": {
+            "nutrient": 136,
+            "producer": 116,
+            "recycler": 52,
+            "detritus": 16,
+            "energy": 997,
+            "spent": 203
+          },
+          "after": {
+            "nutrient": 116,
+            "producer": 128,
+            "recycler": 58,
+            "detritus": 18,
+            "energy": 957,
+            "spent": 243
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 4,
+            "turnover": 18,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 8,
+          "before": {
+            "nutrient": 116,
+            "producer": 128,
+            "recycler": 58,
+            "detritus": 18,
+            "energy": 957,
+            "spent": 243
+          },
+          "after": {
+            "nutrient": 98,
+            "producer": 139,
+            "recycler": 64,
+            "detritus": 19,
+            "energy": 915,
+            "spent": 285
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 6,
+            "turnover": 19,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 9,
+          "before": {
+            "nutrient": 98,
+            "producer": 139,
+            "recycler": 64,
+            "detritus": 19,
+            "energy": 915,
+            "spent": 285
+          },
+          "after": {
+            "nutrient": 81,
+            "producer": 149,
+            "recycler": 69,
+            "detritus": 21,
+            "energy": 872,
+            "spent": 328
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 7,
+            "turnover": 21,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 10,
+          "before": {
+            "nutrient": 81,
+            "producer": 149,
+            "recycler": 69,
+            "detritus": 21,
+            "energy": 872,
+            "spent": 328
+          },
+          "after": {
+            "nutrient": 68,
+            "producer": 91,
+            "recycler": 41,
+            "detritus": 120,
+            "energy": 827,
+            "spent": 373
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 10,
+            "recovered": 11,
+            "turnover": 22,
+            "shock_loss": 98
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 11,
+          "before": {
+            "nutrient": 68,
+            "producer": 91,
+            "recycler": 41,
+            "detritus": 120,
+            "energy": 827,
+            "spent": 373
+          },
+          "after": {
+            "nutrient": 62,
+            "producer": 105,
+            "recycler": 48,
+            "detritus": 105,
+            "energy": 773,
+            "spent": 427
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 15,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 12,
+          "before": {
+            "nutrient": 62,
+            "producer": 105,
+            "recycler": 48,
+            "detritus": 105,
+            "energy": 773,
+            "spent": 427
+          },
+          "after": {
+            "nutrient": 56,
+            "producer": 118,
+            "recycler": 55,
+            "detritus": 91,
+            "energy": 719,
+            "spent": 481
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 16,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 13,
+          "before": {
+            "nutrient": 56,
+            "producer": 118,
+            "recycler": 55,
+            "detritus": 91,
+            "energy": 719,
+            "spent": 481
+          },
+          "after": {
+            "nutrient": 50,
+            "producer": 130,
+            "recycler": 61,
+            "detritus": 79,
+            "energy": 665,
+            "spent": 535
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 18,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 14,
+          "before": {
+            "nutrient": 50,
+            "producer": 130,
+            "recycler": 61,
+            "detritus": 79,
+            "energy": 665,
+            "spent": 535
+          },
+          "after": {
+            "nutrient": 44,
+            "producer": 141,
+            "recycler": 66,
+            "detritus": 69,
+            "energy": 611,
+            "spent": 589
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 20,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 15,
+          "before": {
+            "nutrient": 44,
+            "producer": 141,
+            "recycler": 66,
+            "detritus": 69,
+            "energy": 611,
+            "spent": 589
+          },
+          "after": {
+            "nutrient": 38,
+            "producer": 150,
+            "recycler": 71,
+            "detritus": 61,
+            "energy": 557,
+            "spent": 643
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 22,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 16,
+          "before": {
+            "nutrient": 38,
+            "producer": 150,
+            "recycler": 71,
+            "detritus": 61,
+            "energy": 557,
+            "spent": 643
+          },
+          "after": {
+            "nutrient": 32,
+            "producer": 159,
+            "recycler": 75,
+            "detritus": 54,
+            "energy": 503,
+            "spent": 697
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 23,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 17,
+          "before": {
+            "nutrient": 32,
+            "producer": 159,
+            "recycler": 75,
+            "detritus": 54,
+            "energy": 503,
+            "spent": 697
+          },
+          "after": {
+            "nutrient": 26,
+            "producer": 167,
+            "recycler": 79,
+            "detritus": 48,
+            "energy": 449,
+            "spent": 751
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 24,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 18,
+          "before": {
+            "nutrient": 26,
+            "producer": 167,
+            "recycler": 79,
+            "detritus": 48,
+            "energy": 449,
+            "spent": 751
+          },
+          "after": {
+            "nutrient": 20,
+            "producer": 174,
+            "recycler": 83,
+            "detritus": 43,
+            "energy": 395,
+            "spent": 805
+          },
+          "events": {
+            "producer_births": 24,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 25,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 19,
+          "before": {
+            "nutrient": 20,
+            "producer": 174,
+            "recycler": 83,
+            "detritus": 43,
+            "energy": 395,
+            "spent": 805
+          },
+          "after": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 86,
+            "detritus": 40,
+            "energy": 345,
+            "spent": 855
+          },
+          "events": {
+            "producer_births": 20,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 27,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 20,
+          "before": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 86,
+            "detritus": 40,
+            "energy": 345,
+            "spent": 855
+          },
+          "after": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 89,
+            "detritus": 37,
+            "energy": 297,
+            "spent": 903
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 27,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 21,
+          "before": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 89,
+            "detritus": 37,
+            "energy": 297,
+            "spent": 903
+          },
+          "after": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 92,
+            "detritus": 34,
+            "energy": 249,
+            "spent": 951
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 27,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 22,
+          "before": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 92,
+            "detritus": 34,
+            "energy": 249,
+            "spent": 951
+          },
+          "after": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 94,
+            "detritus": 32,
+            "energy": 201,
+            "spent": 999
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 28,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 23,
+          "before": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 94,
+            "detritus": 32,
+            "energy": 201,
+            "spent": 999
+          },
+          "after": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 96,
+            "detritus": 30,
+            "energy": 153,
+            "spent": 1047
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 28,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        },
+        {
+          "tick": 24,
+          "before": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 96,
+            "detritus": 30,
+            "energy": 153,
+            "spent": 1047
+          },
+          "after": {
+            "nutrient": 18,
+            "producer": 176,
+            "recycler": 98,
+            "detritus": 28,
+            "energy": 105,
+            "spent": 1095
+          },
+          "events": {
+            "producer_births": 18,
+            "recycler_births": 12,
+            "recovered": 18,
+            "turnover": 28,
+            "shock_loss": 0
+          },
+          "mass_error": 0,
+          "energy_error": 0
+        }
+      ],
+      "final": {
+        "nutrient": 18,
+        "producer": 176,
+        "recycler": 98,
+        "detritus": 28,
+        "energy": 105,
+        "spent": 1095
+      },
+      "metrics": {
+        "producer_births": 525,
+        "recycler_births": 267,
+        "recovered": 303,
+        "turnover": 470,
+        "shock_loss": 98,
+        "initial_mass": 320,
+        "final_living": 274,
+        "living_token_ticks": 4725,
+        "coexistence_ticks": 24,
+        "energy_spent": 1095,
+        "physical_validations": 0
+      },
+      "residues": [
+        {
+          "kind": "detritus_stock",
+          "tokens": 28,
+          "next": "retain for alternative abstract recovery scenarios"
+        }
+      ],
+      "check_passed": true
+    },
+    "delta": {
+      "producer_births": 285,
+      "recycler_births": 0,
+      "recovered": 303,
+      "turnover": 131,
+      "shock_loss": 0,
+      "initial_mass": 0,
+      "final_living": 154,
+      "living_token_ticks": 1467,
+      "coexistence_ticks": 0,
+      "energy_spent": 588,
+      "physical_validations": 0
+    },
+    "scope": "same initial conditions, single recovery toggle; no inference beyond token model"
+  },
+  "unshocked": {
+    "check_passed": true,
+    "final": {
+      "detritus": 217,
+      "energy": 0,
+      "nutrient": 1,
+      "producer": 70,
+      "recycler": 32,
+      "spent": 600
+    },
+    "history": [
+      {
+        "after": {
+          "detritus": 20,
+          "energy": 572,
+          "nutrient": 236,
+          "producer": 40,
+          "recycler": 24,
+          "spent": 28
+        },
+        "before": {
+          "detritus": 30,
+          "energy": 600,
+          "nutrient": 240,
+          "producer": 30,
+          "recycler": 20,
+          "spent": 0
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 13,
+          "recovered": 9,
+          "recycler_births": 6,
+          "shock_loss": 0,
+          "turnover": 5
+        },
+        "mass_error": 0,
+        "tick": 1
+      },
+      {
+        "after": {
+          "detritus": 10,
+          "energy": 537,
+          "nutrient": 228,
+          "producer": 54,
+          "recycler": 28,
+          "spent": 63
+        },
+        "before": {
+          "detritus": 20,
+          "energy": 572,
+          "nutrient": 236,
+          "producer": 40,
+          "recycler": 24,
+          "spent": 28
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 18,
+          "recovered": 10,
+          "recycler_births": 7,
+          "shock_loss": 0,
+          "turnover": 7
+        },
+        "mass_error": 0,
+        "tick": 2
+      },
+      {
+        "after": {
+          "detritus": 9,
+          "energy": 503,
+          "nutrient": 206,
+          "producer": 72,
+          "recycler": 33,
+          "spent": 97
+        },
+        "before": {
+          "detritus": 10,
+          "energy": 537,
+          "nutrient": 228,
+          "producer": 54,
+          "recycler": 28,
+          "spent": 63
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 2,
+          "recycler_births": 8,
+          "shock_loss": 0,
+          "turnover": 9
+        },
+        "mass_error": 0,
+        "tick": 3
+      },
+      {
+        "after": {
+          "detritus": 12,
+          "energy": 470,
+          "nutrient": 182,
+          "producer": 88,
+          "recycler": 38,
+          "spent": 130
+        },
+        "before": {
+          "detritus": 9,
+          "energy": 503,
+          "nutrient": 206,
+          "producer": 72,
+          "recycler": 33,
+          "spent": 97
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 0,
+          "recycler_births": 9,
+          "shock_loss": 0,
+          "turnover": 12
+        },
+        "mass_error": 0,
+        "tick": 4
+      },
+      {
+        "after": {
+          "detritus": 13,
+          "energy": 434,
+          "nutrient": 159,
+          "producer": 103,
+          "recycler": 45,
+          "spent": 166
+        },
+        "before": {
+          "detritus": 12,
+          "energy": 470,
+          "nutrient": 182,
+          "producer": 88,
+          "recycler": 38,
+          "spent": 130
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 1,
+          "recycler_births": 11,
+          "shock_loss": 0,
+          "turnover": 13
+        },
+        "mass_error": 0,
+        "tick": 5
+      },
+      {
+        "after": {
+          "detritus": 16,
+          "energy": 397,
+          "nutrient": 136,
+          "producer": 116,
+          "recycler": 52,
+          "spent": 203
+        },
+        "before": {
+          "detritus": 13,
+          "energy": 434,
+          "nutrient": 159,
+          "producer": 103,
+          "recycler": 45,
+          "spent": 166
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 1,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 16
+        },
+        "mass_error": 0,
+        "tick": 6
+      },
+      {
+        "after": {
+          "detritus": 18,
+          "energy": 357,
+          "nutrient": 116,
+          "producer": 128,
+          "recycler": 58,
+          "spent": 243
+        },
+        "before": {
+          "detritus": 16,
+          "energy": 397,
+          "nutrient": 136,
+          "producer": 116,
+          "recycler": 52,
+          "spent": 203
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 4,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 18
+        },
+        "mass_error": 0,
+        "tick": 7
+      },
+      {
+        "after": {
+          "detritus": 19,
+          "energy": 315,
+          "nutrient": 98,
+          "producer": 139,
+          "recycler": 64,
+          "spent": 285
+        },
+        "before": {
+          "detritus": 18,
+          "energy": 357,
+          "nutrient": 116,
+          "producer": 128,
+          "recycler": 58,
+          "spent": 243
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 6,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 19
+        },
+        "mass_error": 0,
+        "tick": 8
+      },
+      {
+        "after": {
+          "detritus": 21,
+          "energy": 272,
+          "nutrient": 81,
+          "producer": 149,
+          "recycler": 69,
+          "spent": 328
+        },
+        "before": {
+          "detritus": 19,
+          "energy": 315,
+          "nutrient": 98,
+          "producer": 139,
+          "recycler": 64,
+          "spent": 285
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 7,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 21
+        },
+        "mass_error": 0,
+        "tick": 9
+      },
+      {
+        "after": {
+          "detritus": 22,
+          "energy": 227,
+          "nutrient": 66,
+          "producer": 158,
+          "recycler": 74,
+          "spent": 373
+        },
+        "before": {
+          "detritus": 21,
+          "energy": 272,
+          "nutrient": 81,
+          "producer": 149,
+          "recycler": 69,
+          "spent": 328
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 9,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 22
+        },
+        "mass_error": 0,
+        "tick": 10
+      },
+      {
+        "after": {
+          "detritus": 24,
+          "energy": 181,
+          "nutrient": 52,
+          "producer": 166,
+          "recycler": 78,
+          "spent": 419
+        },
+        "before": {
+          "detritus": 22,
+          "energy": 227,
+          "nutrient": 66,
+          "producer": 158,
+          "recycler": 74,
+          "spent": 373
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 10,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 24
+        },
+        "mass_error": 0,
+        "tick": 11
+      },
+      {
+        "after": {
+          "detritus": 25,
+          "energy": 133,
+          "nutrient": 40,
+          "producer": 173,
+          "recycler": 82,
+          "spent": 467
+        },
+        "before": {
+          "detritus": 24,
+          "energy": 181,
+          "nutrient": 52,
+          "producer": 166,
+          "recycler": 78,
+          "spent": 419
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 12,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 25
+        },
+        "mass_error": 0,
+        "tick": 12
+      },
+      {
+        "after": {
+          "detritus": 27,
+          "energy": 84,
+          "nutrient": 29,
+          "producer": 179,
+          "recycler": 85,
+          "spent": 516
+        },
+        "before": {
+          "detritus": 25,
+          "energy": 133,
+          "nutrient": 40,
+          "producer": 173,
+          "recycler": 82,
+          "spent": 467
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 13,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 27
+        },
+        "mass_error": 0,
+        "tick": 13
+      },
+      {
+        "after": {
+          "detritus": 27,
+          "energy": 33,
+          "nutrient": 20,
+          "producer": 185,
+          "recycler": 88,
+          "spent": 567
+        },
+        "before": {
+          "detritus": 27,
+          "energy": 84,
+          "nutrient": 29,
+          "producer": 179,
+          "recycler": 85,
+          "spent": 516
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 24,
+          "recovered": 15,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 27
+        },
+        "mass_error": 0,
+        "tick": 14
+      },
+      {
+        "after": {
+          "detritus": 42,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 186,
+          "recycler": 91,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 27,
+          "energy": 33,
+          "nutrient": 20,
+          "producer": 185,
+          "recycler": 88,
+          "spent": 567
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 20,
+          "recovered": 1,
+          "recycler_births": 12,
+          "shock_loss": 0,
+          "turnover": 28
+        },
+        "mass_error": 0,
+        "tick": 15
+      },
+      {
+        "after": {
+          "detritus": 71,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 167,
+          "recycler": 81,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 42,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 186,
+          "recycler": 91,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 29
+        },
+        "mass_error": 0,
+        "tick": 16
+      },
+      {
+        "after": {
+          "detritus": 97,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 150,
+          "recycler": 72,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 71,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 167,
+          "recycler": 81,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 26
+        },
+        "mass_error": 0,
+        "tick": 17
+      },
+      {
+        "after": {
+          "detritus": 120,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 135,
+          "recycler": 64,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 97,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 150,
+          "recycler": 72,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 23
+        },
+        "mass_error": 0,
+        "tick": 18
+      },
+      {
+        "after": {
+          "detritus": 141,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 121,
+          "recycler": 57,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 120,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 135,
+          "recycler": 64,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 21
+        },
+        "mass_error": 0,
+        "tick": 19
+      },
+      {
+        "after": {
+          "detritus": 160,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 108,
+          "recycler": 51,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 141,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 121,
+          "recycler": 57,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 19
+        },
+        "mass_error": 0,
+        "tick": 20
+      },
+      {
+        "after": {
+          "detritus": 177,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 97,
+          "recycler": 45,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 160,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 108,
+          "recycler": 51,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 17
+        },
+        "mass_error": 0,
+        "tick": 21
+      },
+      {
+        "after": {
+          "detritus": 192,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 87,
+          "recycler": 40,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 177,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 97,
+          "recycler": 45,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 15
+        },
+        "mass_error": 0,
+        "tick": 22
+      },
+      {
+        "after": {
+          "detritus": 205,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 78,
+          "recycler": 36,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 192,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 87,
+          "recycler": 40,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 13
+        },
+        "mass_error": 0,
+        "tick": 23
+      },
+      {
+        "after": {
+          "detritus": 217,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 70,
+          "recycler": 32,
+          "spent": 600
+        },
+        "before": {
+          "detritus": 205,
+          "energy": 0,
+          "nutrient": 1,
+          "producer": 78,
+          "recycler": 36,
+          "spent": 600
+        },
+        "energy_error": 0,
+        "events": {
+          "producer_births": 0,
+          "recovered": 0,
+          "recycler_births": 0,
+          "shock_loss": 0,
+          "turnover": 12
+        },
+        "mass_error": 0,
+        "tick": 24
+      }
+    ],
+    "metrics": {
+      "coexistence_ticks": 24,
+      "energy_spent": 600,
+      "final_living": 102,
+      "initial_mass": 320,
+      "living_token_ticks": 4336,
+      "physical_validations": 0,
+      "producer_births": 339,
+      "recovered": 100,
+      "recycler_births": 161,
+      "shock_loss": 0,
+      "turnover": 448
+    },
+    "parameters": {
+      "detritus": 30,
+      "energy": 600,
+      "nutrient": 240,
+      "producer": 30,
+      "producer_cap": 24,
+      "recovery_cap": 18,
+      "recycle": true,
+      "recycler": 20,
+      "recycler_cap": 12,
+      "shock_percent": 50,
+      "shock_tick": 0,
+      "ticks": 24
+    },
+    "residues": [
+      {
+        "kind": "detritus_stock",
+        "next": "retain for alternative abstract recovery scenarios",
+        "tokens": 217
+      }
+    ],
+    "schema": "biosphera.report.v1",
+    "spec": {
+      "model": "biosphera.guilds.v1",
+      "physical_validation": false,
+      "rules": "start-of-tick inputs; turnover to detritus; producer births from nutrient; recycler births from detritus; recycling catalyzed by surviving recycler population; no same-tick reuse; priority producer births then recycler births then recovery",
+      "scope": "abstract token ecology, no organism, real kinetics or physical units",
+      "units": {
+        "energy": "nominal accounting units",
+        "mass": "material tokens",
+        "time": "logical tick"
+      }
+    }
+  },
+  "receipts": {
+    "main": {
+      "head": "c553464002222a096d703e357804e075ed093cf1de80774577ea9df09ee3261c",
+      "report": "113f12fbb64fa2767630182b0df1132ce6561ce530b8c42cdd4ec59bd4a3f67e",
+      "reused": false,
+      "cost_units": 24
+    },
+    "circular": {
+      "head": "a35cd5e5602a890c69605d52809bfd625af0f49935dd5d0b35150b7e11324d2c",
+      "report": "e475ca1c48df1dd63d706adfb4845f6e968dc89cce84a5ae0059b49344d6a11c",
+      "reused": false,
+      "cost_units": 24
+    },
+    "ample_control": {
+      "head": "cc1b78e540c3d4853bd8cf3e22b1c522fdc04c06e05d835b214eaad1e08e28a9",
+      "report": "7b10684da8ab1a9e4f54405fad5b89d4827d4ffd60b6427c3095ce12c0e2a5d3",
+      "reused": false,
+      "cost_units": 24
+    },
+    "ample_circular": {
+      "head": "bd0547224a8c02dbb822fa3a17e765d8d3cf8db1125c1a104245ee1fefd8656b",
+      "report": "5db92877c537872973e08421e643a9350693c450f478a48a554c141c63251a93",
+      "reused": false,
+      "cost_units": 24
+    },
+    "unshocked": {
+      "head": "26e37426429947e88830dc76dcd6531c6c9c838750ca1bb0afed388665b938ae",
+      "report": "7835db74c0e9d498b5ed2829265287ec5730ce06b370003398333b9756d923bb",
+      "reused": false,
+      "cost_units": 24
+    }
+  },
+  "replay": {
+    "head": "a35cd5e5602a890c69605d52809bfd625af0f49935dd5d0b35150b7e11324d2c",
+    "report": "e475ca1c48df1dd63d706adfb4845f6e968dc89cce84a5ae0059b49344d6a11c",
+    "reused": true,
+    "cost_units": 0
+  },
+  "integrity": {
+    "objects": 16,
+    "states": 6,
+    "branches": {
+      "main": "c553464002222a096d703e357804e075ed093cf1de80774577ea9df09ee3261c",
+      "circular": "a35cd5e5602a890c69605d52809bfd625af0f49935dd5d0b35150b7e11324d2c",
+      "ample_control": "cc1b78e540c3d4853bd8cf3e22b1c522fdc04c06e05d835b214eaad1e08e28a9",
+      "ample_circular": "bd0547224a8c02dbb822fa3a17e765d8d3cf8db1125c1a104245ee1fefd8656b",
+      "unshocked": "26e37426429947e88830dc76dcd6531c6c9c838750ca1bb0afed388665b938ae"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 5,
+    "bio_replay": "PASS"
+  }
+}

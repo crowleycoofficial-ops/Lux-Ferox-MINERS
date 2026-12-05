@@ -1,0 +1,276 @@
+{
+  "schema": "spectralia.fixed.v1",
+  "cases": [
+    {
+      "geometry": "path",
+      "profile": "gradient",
+      "centered_norm_squared": "60",
+      "moment1": "8",
+      "moment2": "2",
+      "moment4": "4",
+      "rayleigh": "2/15"
+    },
+    {
+      "geometry": "path",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "path",
+      "profile": "alternating",
+      "centered_norm_squared": "1280/9",
+      "moment1": "512",
+      "moment2": "1920",
+      "moment4": "27904",
+      "rayleigh": "18/5"
+    },
+    {
+      "geometry": "ring",
+      "profile": "gradient",
+      "centered_norm_squared": "60",
+      "moment1": "72",
+      "moment2": "162",
+      "moment4": "1620",
+      "rayleigh": "6/5"
+    },
+    {
+      "geometry": "ring",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "ring",
+      "profile": "alternating",
+      "centered_norm_squared": "1280/9",
+      "moment1": "512",
+      "moment2": "1920",
+      "moment4": "27904",
+      "rayleigh": "18/5"
+    },
+    {
+      "geometry": "grid",
+      "profile": "gradient",
+      "centered_norm_squared": "60",
+      "moment1": "60",
+      "moment2": "60",
+      "moment4": "60",
+      "rayleigh": "1"
+    },
+    {
+      "geometry": "grid",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "grid",
+      "profile": "alternating",
+      "centered_norm_squared": "1280/9",
+      "moment1": "768",
+      "moment2": "4352",
+      "moment4": "149760",
+      "rayleigh": "27/5"
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "gradient",
+      "centered_norm_squared": "6",
+      "moment1": "6",
+      "moment2": "6",
+      "moment4": "6",
+      "rayleigh": "1"
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "alternating",
+      "centered_norm_squared": "128",
+      "moment1": "384",
+      "moment2": "1152",
+      "moment4": "10368",
+      "rayleigh": "3"
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "gradient",
+      "centered_norm_squared": "224/5",
+      "moment1": "1984/25",
+      "moment2": "3712/25",
+      "moment4": "2816/5",
+      "rayleigh": "62/35"
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "alternating",
+      "centered_norm_squared": "96",
+      "moment1": "448",
+      "moment2": "2176",
+      "moment4": "53504",
+      "rayleigh": "14/3"
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "gradient",
+      "centered_norm_squared": "832/11",
+      "moment1": "768/11",
+      "moment2": "18432/121",
+      "moment4": "184320/121",
+      "rayleigh": "12/13"
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "alternating",
+      "centered_norm_squared": "192",
+      "moment1": "768",
+      "moment2": "3072",
+      "moment4": "49152",
+      "rayleigh": "4"
+    },
+    {
+      "geometry": "path_6",
+      "profile": "gradient",
+      "centered_norm_squared": "224/5",
+      "moment1": "64/5",
+      "moment2": "128/25",
+      "moment4": "256/25",
+      "rayleigh": "2/7"
+    },
+    {
+      "geometry": "path_6",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "path_6",
+      "profile": "alternating",
+      "centered_norm_squared": "96",
+      "moment1": "320",
+      "moment2": "1152",
+      "moment4": "15616",
+      "rayleigh": "10/3"
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "gradient",
+      "centered_norm_squared": "4352/45",
+      "moment1": "4352/75",
+      "moment2": "8704/225",
+      "moment4": "17408/225",
+      "rayleigh": "3/5"
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "alternating",
+      "centered_norm_squared": "256",
+      "moment1": "768",
+      "moment2": "2560",
+      "moment4": "29696",
+      "rayleigh": "3"
+    },
+    {
+      "geometry": "path_5",
+      "profile": "gradient",
+      "centered_norm_squared": "40",
+      "moment1": "16",
+      "moment2": "8",
+      "moment4": "16",
+      "rayleigh": "2/5"
+    },
+    {
+      "geometry": "path_5",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "path_5",
+      "profile": "alternating",
+      "centered_norm_squared": "384/5",
+      "moment1": "256",
+      "moment2": "896",
+      "moment4": "11520",
+      "rayleigh": "10/3"
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "gradient",
+      "centered_norm_squared": "384/7",
+      "moment1": "640/7",
+      "moment2": "8448/49",
+      "moment4": "33280/49",
+      "rayleigh": "5/3"
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "uniform",
+      "centered_norm_squared": "0",
+      "moment1": "0",
+      "moment2": "0",
+      "moment4": "0",
+      "rayleigh": null
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "alternating",
+      "centered_norm_squared": "128",
+      "moment1": "384",
+      "moment2": "1280",
+      "moment4": "14848",
+      "rayleigh": "3"
+    }
+  ],
+  "note": "Exact moments of a symmetric Laplacian: v^T L^k v; component-centered mass; not an eigenvalue certificate."
+}

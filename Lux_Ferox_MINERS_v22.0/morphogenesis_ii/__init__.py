@@ -1,0 +1,1 @@
+"""Fixed offline mathematical laboratory."""

@@ -1,0 +1,2 @@
+# ORCHESTRATIO OFFICINARUM — lot 197 / v20.7
+`build(order, concept, process, transfer=4)` reuses lot 194 operations, separates preparation and assembly and adds three four-minute transfers on a shared logistics station. `schedule(ops, stations, skills)` checks dependencies, cycles, equipment and declared skills. Deterministic nonpreemptive earliest-start list schedule with ID tie-break. One station per resource; skills are not separately booked people. No calendars, downtime, real distances or global optimality. All durations synthetic.

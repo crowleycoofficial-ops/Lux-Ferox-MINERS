@@ -1,0 +1,2 @@
+# REPARABILITAS — lot 164
+Four fixed policies: whole-unit replacement, qualified module replacement, no repair, whole-unit fallback if the module is unqualified. Expired housing requires whole-unit replacement under maintenance policies. A 2 kg module may be replaced while retaining the 8 kg housing. All removed components stay in TERRIL with no recycling credit. Costs, downtime and compatibility are assumptions.

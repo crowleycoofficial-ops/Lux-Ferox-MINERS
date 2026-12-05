@@ -1,0 +1,2 @@
+# LOGISTICA MATERIALIS — lot 196 / v20.6
+Local SQLite integer-resource ledger (grams for raw_g, units for parts). `Ledger(path)`, `seed(mapping)` once, `reserve(id, mapping)`, `inventory()`, `finish(id, 'released'|'consumed')`. BEGIN IMMEDIATE serializes writes. All-or-nothing reservations, idempotent same-ID/same-payload replay, irreversible terminal states. Consumption changes declared stock, not physical proof. No replenishment, physical lot traceability, expiry, distributed deployment or authentication. Tests use temporary databases and synthetic inventory.

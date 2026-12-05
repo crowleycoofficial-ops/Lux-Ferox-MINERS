@@ -1,0 +1,539 @@
+{
+  "schema": "obsolescentia168.v1",
+  "scope": "Contract eligibility differs from physical functionality. Break-even excludes financing, discount and differing service; not a recommendation.",
+  "counts": {
+    "nominal": {
+      "physical_h": 282000,
+      "qualified_h": 282000,
+      "protocol_only_years": 0,
+      "efficiency_only_years": 0,
+      "both_years": 0
+    },
+    "protocol_retired": {
+      "physical_h": 282000,
+      "qualified_h": 246900,
+      "protocol_only_years": 36,
+      "efficiency_only_years": 0,
+      "both_years": 0
+    },
+    "efficiency_requirement": {
+      "physical_h": 282000,
+      "qualified_h": 246900,
+      "protocol_only_years": 0,
+      "efficiency_only_years": 36,
+      "both_years": 0
+    },
+    "unqualified": {
+      "physical_h": 282800,
+      "qualified_h": 282800,
+      "protocol_only_years": 0,
+      "efficiency_only_years": 0,
+      "both_years": 0
+    },
+    "combined": {
+      "physical_h": 282800,
+      "qualified_h": 142400,
+      "protocol_only_years": 0,
+      "efficiency_only_years": 0,
+      "both_years": 144
+    }
+  },
+  "comparisons": [
+    {
+      "regime": "mild",
+      "scenario": "nominal",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "469",
+      "extra_purchase_eur": "120",
+      "undiscounted_break_even_eur_kwh": "120/469",
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "mild",
+      "scenario": "nominal",
+      "policy": "early_module",
+      "energy_saving_kwh": "771",
+      "extra_purchase_eur": "340",
+      "undiscounted_break_even_eur_kwh": "340/771",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": -50
+    },
+    {
+      "regime": "mild",
+      "scenario": "nominal",
+      "policy": "early_whole",
+      "energy_saving_kwh": "778",
+      "extra_purchase_eur": "780",
+      "undiscounted_break_even_eur_kwh": "390/389",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": -100
+    },
+    {
+      "regime": "mild",
+      "scenario": "protocol_retired",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "469",
+      "extra_purchase_eur": "120",
+      "undiscounted_break_even_eur_kwh": "120/469",
+      "same_physical_service": true,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5950
+    },
+    {
+      "regime": "mild",
+      "scenario": "protocol_retired",
+      "policy": "early_module",
+      "energy_saving_kwh": "771",
+      "extra_purchase_eur": "340",
+      "undiscounted_break_even_eur_kwh": "340/771",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5900
+    },
+    {
+      "regime": "mild",
+      "scenario": "protocol_retired",
+      "policy": "early_whole",
+      "energy_saving_kwh": "778",
+      "extra_purchase_eur": "780",
+      "undiscounted_break_even_eur_kwh": "390/389",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5850
+    },
+    {
+      "regime": "mild",
+      "scenario": "efficiency_requirement",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "469",
+      "extra_purchase_eur": "120",
+      "undiscounted_break_even_eur_kwh": "120/469",
+      "same_physical_service": true,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5950
+    },
+    {
+      "regime": "mild",
+      "scenario": "efficiency_requirement",
+      "policy": "early_module",
+      "energy_saving_kwh": "771",
+      "extra_purchase_eur": "340",
+      "undiscounted_break_even_eur_kwh": "340/771",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5900
+    },
+    {
+      "regime": "mild",
+      "scenario": "efficiency_requirement",
+      "policy": "early_whole",
+      "energy_saving_kwh": "778",
+      "extra_purchase_eur": "780",
+      "undiscounted_break_even_eur_kwh": "390/389",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5850
+    },
+    {
+      "regime": "mild",
+      "scenario": "unqualified",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "mild",
+      "scenario": "unqualified",
+      "policy": "early_module",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "mild",
+      "scenario": "unqualified",
+      "policy": "early_whole",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "mild",
+      "scenario": "combined",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "mild",
+      "scenario": "combined",
+      "policy": "early_module",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "mild",
+      "scenario": "combined",
+      "policy": "early_whole",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "nominal",
+      "scenario": "nominal",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "595",
+      "extra_purchase_eur": "240",
+      "undiscounted_break_even_eur_kwh": "48/119",
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "nominal",
+      "scenario": "nominal",
+      "policy": "early_module",
+      "energy_saving_kwh": "762",
+      "extra_purchase_eur": "460",
+      "undiscounted_break_even_eur_kwh": "230/381",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": -50
+    },
+    {
+      "regime": "nominal",
+      "scenario": "nominal",
+      "policy": "early_whole",
+      "energy_saving_kwh": "752",
+      "extra_purchase_eur": "680",
+      "undiscounted_break_even_eur_kwh": "85/94",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": -50
+    },
+    {
+      "regime": "nominal",
+      "scenario": "protocol_retired",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "595",
+      "extra_purchase_eur": "240",
+      "undiscounted_break_even_eur_kwh": "48/119",
+      "same_physical_service": true,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5800
+    },
+    {
+      "regime": "nominal",
+      "scenario": "protocol_retired",
+      "policy": "early_module",
+      "energy_saving_kwh": "762",
+      "extra_purchase_eur": "460",
+      "undiscounted_break_even_eur_kwh": "230/381",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5750
+    },
+    {
+      "regime": "nominal",
+      "scenario": "protocol_retired",
+      "policy": "early_whole",
+      "energy_saving_kwh": "752",
+      "extra_purchase_eur": "680",
+      "undiscounted_break_even_eur_kwh": "85/94",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5750
+    },
+    {
+      "regime": "nominal",
+      "scenario": "efficiency_requirement",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "595",
+      "extra_purchase_eur": "240",
+      "undiscounted_break_even_eur_kwh": "48/119",
+      "same_physical_service": true,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5800
+    },
+    {
+      "regime": "nominal",
+      "scenario": "efficiency_requirement",
+      "policy": "early_module",
+      "energy_saving_kwh": "762",
+      "extra_purchase_eur": "460",
+      "undiscounted_break_even_eur_kwh": "230/381",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5750
+    },
+    {
+      "regime": "nominal",
+      "scenario": "efficiency_requirement",
+      "policy": "early_whole",
+      "energy_saving_kwh": "752",
+      "extra_purchase_eur": "680",
+      "undiscounted_break_even_eur_kwh": "85/94",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5750
+    },
+    {
+      "regime": "nominal",
+      "scenario": "unqualified",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "nominal",
+      "scenario": "unqualified",
+      "policy": "early_module",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "nominal",
+      "scenario": "unqualified",
+      "policy": "early_whole",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "nominal",
+      "scenario": "combined",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "nominal",
+      "scenario": "combined",
+      "policy": "early_module",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "nominal",
+      "scenario": "combined",
+      "policy": "early_whole",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "severe",
+      "scenario": "nominal",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "682",
+      "extra_purchase_eur": "300",
+      "undiscounted_break_even_eur_kwh": "150/341",
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "severe",
+      "scenario": "nominal",
+      "policy": "early_module",
+      "energy_saving_kwh": "789",
+      "extra_purchase_eur": "520",
+      "undiscounted_break_even_eur_kwh": "520/789",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": -50
+    },
+    {
+      "regime": "severe",
+      "scenario": "nominal",
+      "policy": "early_whole",
+      "energy_saving_kwh": "796",
+      "extra_purchase_eur": "960",
+      "undiscounted_break_even_eur_kwh": "240/199",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": -100
+    },
+    {
+      "regime": "severe",
+      "scenario": "protocol_retired",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "682",
+      "extra_purchase_eur": "300",
+      "undiscounted_break_even_eur_kwh": "150/341",
+      "same_physical_service": true,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5800
+    },
+    {
+      "regime": "severe",
+      "scenario": "protocol_retired",
+      "policy": "early_module",
+      "energy_saving_kwh": "789",
+      "extra_purchase_eur": "520",
+      "undiscounted_break_even_eur_kwh": "520/789",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5750
+    },
+    {
+      "regime": "severe",
+      "scenario": "protocol_retired",
+      "policy": "early_whole",
+      "energy_saving_kwh": "796",
+      "extra_purchase_eur": "960",
+      "undiscounted_break_even_eur_kwh": "240/199",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5700
+    },
+    {
+      "regime": "severe",
+      "scenario": "efficiency_requirement",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "682",
+      "extra_purchase_eur": "300",
+      "undiscounted_break_even_eur_kwh": "150/341",
+      "same_physical_service": true,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5800
+    },
+    {
+      "regime": "severe",
+      "scenario": "efficiency_requirement",
+      "policy": "early_module",
+      "energy_saving_kwh": "789",
+      "extra_purchase_eur": "520",
+      "undiscounted_break_even_eur_kwh": "520/789",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5750
+    },
+    {
+      "regime": "severe",
+      "scenario": "efficiency_requirement",
+      "policy": "early_whole",
+      "energy_saving_kwh": "796",
+      "extra_purchase_eur": "960",
+      "undiscounted_break_even_eur_kwh": "240/199",
+      "same_physical_service": false,
+      "same_qualified_service": false,
+      "qualified_service_delta_h": 5700
+    },
+    {
+      "regime": "severe",
+      "scenario": "unqualified",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "severe",
+      "scenario": "unqualified",
+      "policy": "early_module",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "severe",
+      "scenario": "unqualified",
+      "policy": "early_whole",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "severe",
+      "scenario": "combined",
+      "policy": "at_expiry",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "severe",
+      "scenario": "combined",
+      "policy": "early_module",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    },
+    {
+      "regime": "severe",
+      "scenario": "combined",
+      "policy": "early_whole",
+      "energy_saving_kwh": "0",
+      "extra_purchase_eur": "0",
+      "undiscounted_break_even_eur_kwh": null,
+      "same_physical_service": true,
+      "same_qualified_service": true,
+      "qualified_service_delta_h": 0
+    }
+  ],
+  "physical_validation": false
+}

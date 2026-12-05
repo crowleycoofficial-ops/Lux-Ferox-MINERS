@@ -1,0 +1,1240 @@
+{
+  "receipt": {
+    "head": "35553a70b0ca347e14f4b75bc43005ed5a56f8cabc28ca07cad5b83d81641127",
+    "report": "a62b86836dbfc2f4180d42cae7dfad1111d01a283d890223199e4280ef32ee70",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "35553a70b0ca347e14f4b75bc43005ed5a56f8cabc28ca07cad5b83d81641127",
+    "report": "a62b86836dbfc2f4180d42cae7dfad1111d01a283d890223199e4280ef32ee70",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "maturitas_technologica": {
+      "dossiers": {
+        "A": {
+          "disposition": "EVIDENCE_MISSING",
+          "evidence": {
+            "financial": "hypothetical project cashflows; no credit offer or verified costs",
+            "legal": "unresolved applicability; see legal register",
+            "numerical": "synthetic exact rational heat model and bounded synthetic observations",
+            "owner": "no identified project owner or approval",
+            "physical": "no material specimen, calibration or site measurements"
+          },
+          "gates": {
+            "financial": "UNKNOWN",
+            "legal": "UNKNOWN",
+            "numerical": "PASS",
+            "owner": "UNKNOWN",
+            "physical": "UNKNOWN"
+          },
+          "simulation_economic_screen": {
+            "adverse_dscr_target_met": false,
+            "adverse_npv_positive": false,
+            "central_conservative_dscr_target_met": false,
+            "central_conservative_npv_positive": true,
+            "central_dscr_target_met": true,
+            "central_npv_positive": true
+          },
+          "source_sha256": {
+            "metrology": "b6eb2e9b6c0e08de33dd9bfd9faaa8c4cdf404bd776008490446aec68a280541",
+            "praxis": "ce4cd08a08d7c19bd8fa01a42624e0bca3a95bcf3e68343cbf76f4f28d72d765"
+          },
+          "stakeholder_questions": {
+            "beneficiary": "What measurable service improvement and costs will the project deliver?",
+            "competent_authority": "Which actual provisions apply to the location, product and use?",
+            "lender": "What are verified capital costs, savings, downside cash flows and actual credit terms?",
+            "scientific_reviewer": "Is the predicted U supported by calibrated measurements and a documented uncertainty budget?",
+            "technical_owner": "What are installation, moisture, fire, durability and maintenance requirements?"
+          }
+        },
+        "B": {
+          "disposition": "EVIDENCE_MISSING",
+          "evidence": {
+            "financial": "hypothetical project cashflows; no credit offer or verified costs",
+            "legal": "unresolved applicability; see legal register",
+            "numerical": "synthetic exact rational heat model and bounded synthetic observations",
+            "owner": "no identified project owner or approval",
+            "physical": "no material specimen, calibration or site measurements"
+          },
+          "gates": {
+            "financial": "UNKNOWN",
+            "legal": "UNKNOWN",
+            "numerical": "PASS",
+            "owner": "UNKNOWN",
+            "physical": "UNKNOWN"
+          },
+          "simulation_economic_screen": {
+            "adverse_dscr_target_met": false,
+            "adverse_npv_positive": false,
+            "central_conservative_dscr_target_met": false,
+            "central_conservative_npv_positive": true,
+            "central_dscr_target_met": false,
+            "central_npv_positive": true
+          },
+          "source_sha256": {
+            "metrology": "180d87e989390b5e2e5b6f605886ab30ad3b545b835becb7ac56e62c252cb98b",
+            "praxis": "544977a3028cd38e59e8565fb6be3e82e7eac8dac08b08668e35b166ae1b31b3"
+          },
+          "stakeholder_questions": {
+            "beneficiary": "What measurable service improvement and costs will the project deliver?",
+            "competent_authority": "Which actual provisions apply to the location, product and use?",
+            "lender": "What are verified capital costs, savings, downside cash flows and actual credit terms?",
+            "scientific_reviewer": "Is the predicted U supported by calibrated measurements and a documented uncertainty budget?",
+            "technical_owner": "What are installation, moisture, fire, durability and maintenance requirements?"
+          }
+        },
+        "C": {
+          "disposition": "EVIDENCE_MISSING",
+          "evidence": {
+            "financial": "hypothetical project cashflows; no credit offer or verified costs",
+            "legal": "unresolved applicability; see legal register",
+            "numerical": "synthetic exact rational heat model and bounded synthetic observations",
+            "owner": "no identified project owner or approval",
+            "physical": "no material specimen, calibration or site measurements"
+          },
+          "gates": {
+            "financial": "UNKNOWN",
+            "legal": "UNKNOWN",
+            "numerical": "PASS",
+            "owner": "UNKNOWN",
+            "physical": "UNKNOWN"
+          },
+          "simulation_economic_screen": {
+            "adverse_dscr_target_met": false,
+            "adverse_npv_positive": false,
+            "central_conservative_dscr_target_met": false,
+            "central_conservative_npv_positive": false,
+            "central_dscr_target_met": false,
+            "central_npv_positive": false
+          },
+          "source_sha256": {
+            "metrology": "7e9d429f39ffb4e4d933d2367c8cf3d96449307ec01316d66cdd627d0308a5ef",
+            "praxis": "6f2e6f9c8d8eb305d2a24b6b5ba2236d3b2d401dbf1294e470148158d588f861"
+          },
+          "stakeholder_questions": {
+            "beneficiary": "What measurable service improvement and costs will the project deliver?",
+            "competent_authority": "Which actual provisions apply to the location, product and use?",
+            "lender": "What are verified capital costs, savings, downside cash flows and actual credit terms?",
+            "scientific_reviewer": "Is the predicted U supported by calibrated measurements and a documented uncertainty budget?",
+            "technical_owner": "What are installation, moisture, fire, durability and maintenance requirements?"
+          }
+        }
+      },
+      "legal_register": [
+        {
+          "applicability": "UNDETERMINED",
+          "checked_date": "2026-12-04",
+          "evidence_needed": "actual product, intended use, applicable technical specifications and relevant performance/conformity documentation",
+          "id": "EU-CPR",
+          "instrument": "Regulation (EU) 2024/3110 of 27 November 2024",
+          "jurisdiction": "EU",
+          "scope": "marketing of construction products; applicable product-specific specifications and transitional rules to be determined",
+          "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj?locale=fr",
+          "status": "UNRESOLVED"
+        },
+        {
+          "applicability": "UNDETERMINED",
+          "checked_date": "2026-12-04",
+          "evidence_needed": "project location, building category, work scope and applicable national provisions",
+          "id": "EU-EPBD",
+          "instrument": "Directive (EU) 2024/1275 of 24 April 2024",
+          "jurisdiction": "EU / relevant Member State",
+          "scope": "energy performance of buildings; national implementing rules and project scope to be determined",
+          "source": "https://eur-lex.europa.eu/eli/dir/2024/1275/oj?locale=fr",
+          "status": "UNRESOLVED"
+        },
+        {
+          "applicability": "UNDETERMINED",
+          "checked_date": null,
+          "evidence_needed": "site, actual product, applicable rules, professional review",
+          "id": "LOCAL",
+          "instrument": null,
+          "jurisdiction": "project site not selected",
+          "scope": "site-specific permissions, fire, moisture and installation requirements to be assessed by qualified parties",
+          "source": null,
+          "status": "UNRESOLVED"
+        }
+      ],
+      "negative_controls": [
+        {
+          "decision": "REVIEW_FAILED_CRITERION",
+          "gates": {
+            "financial": "PASS",
+            "legal": "PASS",
+            "numerical": "FAIL",
+            "owner": "PASS",
+            "physical": "PASS"
+          }
+        },
+        {
+          "decision": "EVIDENCE_MISSING",
+          "gates": {
+            "financial": "PASS",
+            "legal": "PASS",
+            "numerical": "UNKNOWN",
+            "owner": "PASS",
+            "physical": "PASS"
+          }
+        },
+        {
+          "decision": "REVIEW_FAILED_CRITERION",
+          "gates": {
+            "financial": "PASS",
+            "legal": "PASS",
+            "numerical": "PASS",
+            "owner": "PASS",
+            "physical": "FAIL"
+          }
+        },
+        {
+          "decision": "EVIDENCE_MISSING",
+          "gates": {
+            "financial": "PASS",
+            "legal": "PASS",
+            "numerical": "PASS",
+            "owner": "PASS",
+            "physical": "UNKNOWN"
+          }
+        },
+        {
+          "decision": "REVIEW_FAILED_CRITERION",
+          "gates": {
+            "financial": "PASS",
+            "legal": "FAIL",
+            "numerical": "PASS",
+            "owner": "PASS",
+            "physical": "PASS"
+          }
+        },
+        {
+          "decision": "EVIDENCE_MISSING",
+          "gates": {
+            "financial": "PASS",
+            "legal": "UNKNOWN",
+            "numerical": "PASS",
+            "owner": "PASS",
+            "physical": "PASS"
+          }
+        },
+        {
+          "decision": "REVIEW_FAILED_CRITERION",
+          "gates": {
+            "financial": "FAIL",
+            "legal": "PASS",
+            "numerical": "PASS",
+            "owner": "PASS",
+            "physical": "PASS"
+          }
+        },
+        {
+          "decision": "EVIDENCE_MISSING",
+          "gates": {
+            "financial": "UNKNOWN",
+            "legal": "PASS",
+            "numerical": "PASS",
+            "owner": "PASS",
+            "physical": "PASS"
+          }
+        },
+        {
+          "decision": "REVIEW_FAILED_CRITERION",
+          "gates": {
+            "financial": "PASS",
+            "legal": "PASS",
+            "numerical": "PASS",
+            "owner": "FAIL",
+            "physical": "PASS"
+          }
+        },
+        {
+          "decision": "EVIDENCE_MISSING",
+          "gates": {
+            "financial": "PASS",
+            "legal": "PASS",
+            "numerical": "PASS",
+            "owner": "UNKNOWN",
+            "physical": "PASS"
+          }
+        }
+      ],
+      "physical_validation": false,
+      "prior_sha256": "ac3d5ca69e18fc53c0790c5d23890e25f6171a885f6a0fc8351c048aae91f5c3",
+      "real_approval": false,
+      "residues": [
+        "A positive ROI does not establish liquidity or debt coverage.",
+        "Synthetic intervals cannot certify a real measurement or material.",
+        "Legal applicability and third-party approval require project-specific evidence.",
+        "A numerical improvement does not substitute for a missing requirement."
+      ],
+      "schema": "maturitas153.v1"
+    },
+    "metrologia_ii": {
+      "bounds": {
+        "delta_t_k": "1/2",
+        "flux_w_m2": "2/5",
+        "target_reduction": "1/4"
+      },
+      "conservative_finance_nominal_bounds": {
+        "A": {
+          "adverse": {
+            "annual_debt_service_eur": "372825327987/2605442705",
+            "annual_heat_saved_kwh": "1836000/3599",
+            "annual_net_eur": "221415/3599",
+            "capex_eur": "1380",
+            "dscr_project_only": "192294698842525/447266118475071",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "-4201270059240436339740507495/6036456372886327605428224",
+            "npv_positive": false,
+            "roi_15yr_undiscounted": "-109693/331108",
+            "simple_payback_years": "331108/14761"
+          },
+          "central": {
+            "annual_debt_service_eur": "64839187476/521088541",
+            "annual_heat_saved_kwh": "2754000/3599",
+            "annual_net_eur": "496815/3599",
+            "capex_eur": "1200",
+            "dscr_project_only": "86294867832305/77785411908708",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "2021066733288756045372207825/6036456372886327605428224",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "41779/57584",
+            "simple_payback_years": "287920/33121"
+          },
+          "favorable": {
+            "annual_debt_service_eur": "64839187476/521088541",
+            "annual_heat_saved_kwh": "3672000/3599",
+            "annual_net_eur": "1047615/3599",
+            "capex_eur": "1200",
+            "dscr_project_only": "181966723959905/77785411908708",
+            "dscr_target_met": true,
+            "independent_npv": true,
+            "npv_eur": "12292616024108062877643477825/6036456372886327605428224",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "151939/57584",
+            "simple_payback_years": "287920/69841"
+          }
+        },
+        "B": {
+          "adverse": {
+            "annual_debt_service_eur": "745650655974/2605442705",
+            "annual_heat_saved_kwh": "2934000/3599",
+            "annual_net_eur": "350125/3599",
+            "capex_eur": "2760",
+            "dscr_project_only": "912230627088125/2683596710850426",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "-10131341819652629832505176365/6036456372886327605428224",
+            "npv_positive": false,
+            "roi_15yr_undiscounted": "-312091/662216",
+            "simple_payback_years": "1986648/70025"
+          },
+          "central": {
+            "annual_debt_service_eur": "129678374952/521088541",
+            "annual_heat_saved_kwh": "4401000/3599",
+            "annual_net_eur": "790225/3599",
+            "capex_eur": "2400",
+            "dscr_project_only": "411777192311725/466712471452248",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "248951760878345231234361775/6036456372886327605428224",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "42877/115168",
+            "simple_payback_years": "345504/31609"
+          },
+          "favorable": {
+            "annual_debt_service_eur": "129678374952/521088541",
+            "annual_heat_saved_kwh": "5868000/3599",
+            "annual_net_eur": "1670425/3599",
+            "capex_eur": "2400",
+            "dscr_project_only": "870439326099925/466712471452248",
+            "dscr_target_met": true,
+            "independent_npv": true,
+            "npv_eur": "16663290333462139482805116775/6036456372886327605428224",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "218917/115168",
+            "simple_payback_years": "345504/66817"
+          }
+        },
+        "C": {
+          "adverse": {
+            "annual_debt_service_eur": "2609777295909/5210885410",
+            "annual_heat_saved_kwh": "4032000/3599",
+            "annual_net_eur": "460840/3599",
+            "capex_eur": "4830",
+            "dscr_project_only": "2401384432344400/9392588487976491",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "-2570268347589005240809631365/754557046610790950678528",
+            "npv_positive": false,
+            "roi_15yr_undiscounted": "-349019/579439",
+            "simple_payback_years": "1738317/46084"
+          },
+          "central": {
+            "annual_debt_service_eur": "226937156166/521088541",
+            "annual_heat_saved_kwh": "6048000/3599",
+            "annual_net_eur": "1065640/3599",
+            "capex_eur": "4200",
+            "dscr_project_only": "277646396415620/408373412520717",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "-685076917327439337452768725/754557046610790950678528",
+            "npv_positive": false,
+            "roi_15yr_undiscounted": "1448/25193",
+            "simple_payback_years": "377895/26641"
+          },
+          "favorable": {
+            "annual_debt_service_eur": "226937156166/521088541",
+            "annual_heat_saved_kwh": "8064000/3599",
+            "annual_net_eur": "2275240/3599",
+            "capex_eur": "4200",
+            "dscr_project_only": "592800746012420/408373412520717",
+            "dscr_target_met": true,
+            "independent_npv": true,
+            "npv_eur": "2134564064466095871406011275/754557046610790950678528",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "31688/25193",
+            "simple_payback_years": "377895/56881"
+          }
+        }
+      },
+      "consistent_sets": 8,
+      "measurement_count": 36,
+      "note": "Interval intersection assumes one constant U and bounded errors. Consistency does not prove calibration or physical validity.",
+      "physical_validation": false,
+      "profiles": {
+        "bounded_bias": {
+          "A": {
+            "consistent": true,
+            "intersection": [
+              "478/615",
+              "494/595"
+            ],
+            "reference_in_all": true,
+            "rows": [
+              {
+                "observed_delta_t_k": "41/4",
+                "observed_flux_w_m2": "83/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "158/215",
+                  "58/65"
+                ]
+              },
+              {
+                "observed_delta_t_k": "81/4",
+                "observed_flux_w_m2": "163/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "318/415",
+                  "334/395"
+                ]
+              },
+              {
+                "observed_delta_t_k": "121/4",
+                "observed_flux_w_m2": "243/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "478/615",
+                  "494/595"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "B": {
+            "consistent": true,
+            "intersection": [
+              "358/615",
+              "22/35"
+            ],
+            "reference_in_all": true,
+            "rows": [
+              {
+                "observed_delta_t_k": "41/4",
+                "observed_flux_w_m2": "63/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "118/215",
+                  "134/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "81/4",
+                "observed_flux_w_m2": "123/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "238/415",
+                  "254/395"
+                ]
+              },
+              {
+                "observed_delta_t_k": "121/4",
+                "observed_flux_w_m2": "183/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "358/615",
+                  "22/35"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "C": {
+            "consistent": true,
+            "intersection": [
+              "238/615",
+              "254/595"
+            ],
+            "reference_in_all": true,
+            "rows": [
+              {
+                "observed_delta_t_k": "41/4",
+                "observed_flux_w_m2": "43/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "78/215",
+                  "94/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "81/4",
+                "observed_flux_w_m2": "83/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "158/415",
+                  "174/395"
+                ]
+              },
+              {
+                "observed_delta_t_k": "121/4",
+                "observed_flux_w_m2": "123/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "238/615",
+                  "254/595"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "baseline": {
+            "consistent": true,
+            "intersection": [
+              "718/615",
+              "734/595"
+            ],
+            "reference_in_all": true,
+            "rows": [
+              {
+                "observed_delta_t_k": "41/4",
+                "observed_flux_w_m2": "123/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "238/215",
+                  "254/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "81/4",
+                "observed_flux_w_m2": "243/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "478/415",
+                  "494/395"
+                ]
+              },
+              {
+                "observed_delta_t_k": "121/4",
+                "observed_flux_w_m2": "363/10",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "718/615",
+                  "734/595"
+                ]
+              }
+            ],
+            "synthetic": true
+          }
+        },
+        "gross_error": {
+          "A": {
+            "consistent": false,
+            "intersection": null,
+            "reference_in_all": false,
+            "rows": [
+              {
+                "observed_delta_t_k": "10",
+                "observed_flux_w_m2": "8",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "76/105",
+                  "84/95"
+                ]
+              },
+              {
+                "observed_delta_t_k": "20",
+                "observed_flux_w_m2": "19",
+                "reference_in_interval": false,
+                "u_interval": [
+                  "186/205",
+                  "194/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "30",
+                "observed_flux_w_m2": "24",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "236/305",
+                  "244/295"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "B": {
+            "consistent": false,
+            "intersection": null,
+            "reference_in_all": false,
+            "rows": [
+              {
+                "observed_delta_t_k": "10",
+                "observed_flux_w_m2": "6",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "8/15",
+                  "64/95"
+                ]
+              },
+              {
+                "observed_delta_t_k": "20",
+                "observed_flux_w_m2": "15",
+                "reference_in_interval": false,
+                "u_interval": [
+                  "146/205",
+                  "154/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "30",
+                "observed_flux_w_m2": "18",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "176/305",
+                  "184/295"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "C": {
+            "consistent": false,
+            "intersection": null,
+            "reference_in_all": false,
+            "rows": [
+              {
+                "observed_delta_t_k": "10",
+                "observed_flux_w_m2": "4",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "12/35",
+                  "44/95"
+                ]
+              },
+              {
+                "observed_delta_t_k": "20",
+                "observed_flux_w_m2": "11",
+                "reference_in_interval": false,
+                "u_interval": [
+                  "106/205",
+                  "38/65"
+                ]
+              },
+              {
+                "observed_delta_t_k": "30",
+                "observed_flux_w_m2": "12",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "116/305",
+                  "124/295"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "baseline": {
+            "consistent": false,
+            "intersection": null,
+            "reference_in_all": false,
+            "rows": [
+              {
+                "observed_delta_t_k": "10",
+                "observed_flux_w_m2": "12",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "116/105",
+                  "124/95"
+                ]
+              },
+              {
+                "observed_delta_t_k": "20",
+                "observed_flux_w_m2": "27",
+                "reference_in_interval": false,
+                "u_interval": [
+                  "266/205",
+                  "274/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "30",
+                "observed_flux_w_m2": "36",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "356/305",
+                  "364/295"
+                ]
+              }
+            ],
+            "synthetic": true
+          }
+        },
+        "nominal": {
+          "A": {
+            "consistent": true,
+            "intersection": [
+              "236/305",
+              "244/295"
+            ],
+            "reference_in_all": true,
+            "rows": [
+              {
+                "observed_delta_t_k": "10",
+                "observed_flux_w_m2": "8",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "76/105",
+                  "84/95"
+                ]
+              },
+              {
+                "observed_delta_t_k": "20",
+                "observed_flux_w_m2": "16",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "156/205",
+                  "164/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "30",
+                "observed_flux_w_m2": "24",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "236/305",
+                  "244/295"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "B": {
+            "consistent": true,
+            "intersection": [
+              "176/305",
+              "184/295"
+            ],
+            "reference_in_all": true,
+            "rows": [
+              {
+                "observed_delta_t_k": "10",
+                "observed_flux_w_m2": "6",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "8/15",
+                  "64/95"
+                ]
+              },
+              {
+                "observed_delta_t_k": "20",
+                "observed_flux_w_m2": "12",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "116/205",
+                  "124/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "30",
+                "observed_flux_w_m2": "18",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "176/305",
+                  "184/295"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "C": {
+            "consistent": true,
+            "intersection": [
+              "116/305",
+              "124/295"
+            ],
+            "reference_in_all": true,
+            "rows": [
+              {
+                "observed_delta_t_k": "10",
+                "observed_flux_w_m2": "4",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "12/35",
+                  "44/95"
+                ]
+              },
+              {
+                "observed_delta_t_k": "20",
+                "observed_flux_w_m2": "8",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "76/205",
+                  "28/65"
+                ]
+              },
+              {
+                "observed_delta_t_k": "30",
+                "observed_flux_w_m2": "12",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "116/305",
+                  "124/295"
+                ]
+              }
+            ],
+            "synthetic": true
+          },
+          "baseline": {
+            "consistent": true,
+            "intersection": [
+              "356/305",
+              "364/295"
+            ],
+            "reference_in_all": true,
+            "rows": [
+              {
+                "observed_delta_t_k": "10",
+                "observed_flux_w_m2": "12",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "116/105",
+                  "124/95"
+                ]
+              },
+              {
+                "observed_delta_t_k": "20",
+                "observed_flux_w_m2": "24",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "236/205",
+                  "244/195"
+                ]
+              },
+              {
+                "observed_delta_t_k": "30",
+                "observed_flux_w_m2": "36",
+                "reference_in_interval": true,
+                "u_interval": [
+                  "356/305",
+                  "364/295"
+                ]
+              }
+            ],
+            "synthetic": true
+          }
+        }
+      },
+      "reductions": {
+        "bounded_bias": {
+          "A": {
+            "delta_u_lower": "4936/14637",
+            "delta_u_upper": "6680/14637",
+            "lower_reduction": "12340/42721",
+            "status": "SYNTHETIC_TARGET_MET",
+            "upper_reduction": "16700/45141"
+          },
+          "B": {
+            "delta_u_lower": "464/861",
+            "delta_u_upper": "9536/14637",
+            "lower_reduction": "1160/2513",
+            "status": "SYNTHETIC_TARGET_MET",
+            "upper_reduction": "23840/45141"
+          },
+          "C": {
+            "delta_u_lower": "10840/14637",
+            "delta_u_upper": "12392/14637",
+            "lower_reduction": "27100/42721",
+            "status": "SYNTHETIC_TARGET_MET",
+            "upper_reduction": "30980/45141"
+          }
+        },
+        "gross_error": {
+          "A": {
+            "lower_reduction": null,
+            "status": "INCONSISTENT",
+            "upper_reduction": null
+          },
+          "B": {
+            "lower_reduction": null,
+            "status": "INCONSISTENT",
+            "upper_reduction": null
+          },
+          "C": {
+            "lower_reduction": null,
+            "status": "INCONSISTENT",
+            "upper_reduction": null
+          }
+        },
+        "nominal": {
+          "A": {
+            "delta_u_lower": "1224/3599",
+            "delta_u_upper": "1656/3599",
+            "lower_reduction": "1530/5251",
+            "status": "SYNTHETIC_TARGET_MET",
+            "upper_reduction": "2070/5551"
+          },
+          "B": {
+            "delta_u_lower": "1956/3599",
+            "delta_u_upper": "2364/3599",
+            "lower_reduction": "2445/5251",
+            "status": "SYNTHETIC_TARGET_MET",
+            "upper_reduction": "2955/5551"
+          },
+          "C": {
+            "delta_u_lower": "2688/3599",
+            "delta_u_upper": "3072/3599",
+            "lower_reduction": "3360/5251",
+            "status": "SYNTHETIC_TARGET_MET",
+            "upper_reduction": "3840/5551"
+          }
+        }
+      },
+      "reference_interval_hits": 32,
+      "schema": "metrologia.ii152.v1"
+    },
+    "praxis": {
+      "actual_credit_decision": false,
+      "application": "synthetic improvement of steady-state heat transmission across 50 m\u00b2 of a civil building envelope",
+      "assumptions": {
+        "area_m2": "50",
+        "baseline_u_w_m2k": "6/5",
+        "debt_fraction": "3/5",
+        "debt_rate": "1/20",
+        "debt_years": 7,
+        "discount": "1/25",
+        "hypothetical_dscr_threshold": "6/5",
+        "life_years": 15,
+        "scenarios": {
+          "adverse": [
+            "30000",
+            "3/20",
+            "23/20"
+          ],
+          "central": [
+            "45000",
+            "1/5",
+            "1"
+          ],
+          "favorable": [
+            "60000",
+            "3/10",
+            "1"
+          ]
+        },
+        "variants": {
+          "A": [
+            "4/5",
+            "1200",
+            "15"
+          ],
+          "B": [
+            "3/5",
+            "2400",
+            "25"
+          ],
+          "C": [
+            "2/5",
+            "4200",
+            "40"
+          ]
+        }
+      },
+      "npv_crosschecks": 9,
+      "physical_validation": false,
+      "rows": {
+        "A": {
+          "adverse": {
+            "annual_debt_service_eur": "372825327987/2605442705",
+            "annual_heat_saved_kwh": "600",
+            "annual_net_eur": "75",
+            "capex_eur": "1380",
+            "dscr_project_only": "65136067625/124275109329",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "-915986452972587883735755/1677259342285725925376",
+            "npv_positive": false,
+            "roi_15yr_undiscounted": "-17/92",
+            "simple_payback_years": "92/5"
+          },
+          "central": {
+            "annual_debt_service_eur": "64839187476/521088541",
+            "annual_heat_saved_kwh": "900",
+            "annual_net_eur": "165",
+            "capex_eur": "1200",
+            "dscr_project_only": "28659869755/21613062492",
+            "dscr_target_met": true,
+            "independent_npv": true,
+            "npv_eur": "1064277955896899454771675/1677259342285725925376",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "17/16",
+            "simple_payback_years": "80/11"
+          },
+          "favorable": {
+            "annual_debt_service_eur": "64839187476/521088541",
+            "annual_heat_saved_kwh": "1200",
+            "annual_net_eur": "345",
+            "capex_eur": "1200",
+            "dscr_project_only": "59925182215/21613062492",
+            "dscr_target_met": true,
+            "independent_npv": true,
+            "npv_eur": "4420993410413012798651175/1677259342285725925376",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "53/16",
+            "simple_payback_years": "80/23"
+          }
+        },
+        "B": {
+          "adverse": {
+            "annual_debt_service_eur": "745650655974/2605442705",
+            "annual_heat_saved_kwh": "900",
+            "annual_net_eur": "110",
+            "capex_eur": "2760",
+            "dscr_project_only": "143299348775/372825327987",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "-1288954836807711588611255/838629671142862962688",
+            "npv_positive": false,
+            "roi_15yr_undiscounted": "-37/92",
+            "simple_payback_years": "276/11"
+          },
+          "central": {
+            "annual_debt_service_eur": "129678374952/521088541",
+            "annual_heat_saved_kwh": "1350",
+            "annual_net_eur": "245",
+            "capex_eur": "2400",
+            "dscr_project_only": "2605442705/2646497448",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "543440280494523163822475/1677259342285725925376",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "17/32",
+            "simple_payback_years": "480/49"
+          },
+          "favorable": {
+            "annual_debt_service_eur": "129678374952/521088541",
+            "annual_heat_saved_kwh": "1800",
+            "annual_net_eur": "515",
+            "capex_eur": "2400",
+            "dscr_project_only": "268360598615/129678374952",
+            "dscr_target_met": true,
+            "independent_npv": true,
+            "npv_eur": "5578513462268693179641725/1677259342285725925376",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "71/32",
+            "simple_payback_years": "480/103"
+          }
+        },
+        "C": {
+          "adverse": {
+            "annual_debt_service_eur": "2609777295909/5210885410",
+            "annual_heat_saved_kwh": "1200",
+            "annual_net_eur": "140",
+            "capex_eur": "4830",
+            "dscr_project_only": "104217708200/372825327987",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "-1372595984098547571359395/419314835571431481344",
+            "npv_positive": false,
+            "roi_15yr_undiscounted": "-13/23",
+            "simple_payback_years": "69/2"
+          },
+          "central": {
+            "annual_debt_service_eur": "226937156166/521088541",
+            "annual_heat_saved_kwh": "1800",
+            "annual_net_eur": "320",
+            "capex_eur": "4200",
+            "dscr_project_only": "83374166560/113468578083",
+            "dscr_target_met": false,
+            "independent_npv": true,
+            "npv_eur": "-16828048378719837633925/26207177223214467584",
+            "npv_positive": false,
+            "roi_15yr_undiscounted": "1/7",
+            "simple_payback_years": "105/8"
+          },
+          "favorable": {
+            "annual_debt_service_eur": "226937156166/521088541",
+            "annual_heat_saved_kwh": "2400",
+            "annual_net_eur": "680",
+            "capex_eur": "4200",
+            "dscr_project_only": "177170103940/113468578083",
+            "dscr_target_met": true,
+            "independent_npv": true,
+            "npv_eur": "704554476599269634898475/209657417785715740672",
+            "npv_positive": true,
+            "roi_15yr_undiscounted": "10/7",
+            "simple_payback_years": "105/17"
+          }
+        }
+      },
+      "schema": "praxis151.v1"
+    },
+    "prior_report": "41f6bb237ebb8fe547dfaf80be88fafd40966f9eaa9c4c62ab9ad1fece09c95b",
+    "schema": "praxis.campaign153.v1"
+  },
+  "integrity": {
+    "objects": 148,
+    "states": 27,
+    "branches": {
+      "main": "35553a70b0ca347e14f4b75bc43005ed5a56f8cabc28ca07cad5b83d81641127"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS",
+    "resolution_reports": 1,
+    "resolution_replay": "PASS",
+    "crucis_reports": 1,
+    "crucis_replay": "PASS",
+    "synthesis102_reports": 1,
+    "synthesis102_replay": "PASS",
+    "composita105_reports": 1,
+    "composita105_replay": "PASS",
+    "universitas108_reports": 1,
+    "universitas108_replay": "PASS",
+    "morphismus111_reports": 1,
+    "morphismus111_replay": "PASS",
+    "ignis114_reports": 1,
+    "ignis114_replay": "PASS",
+    "polyphonia117_reports": 1,
+    "polyphonia117_replay": "PASS",
+    "pressio120_reports": 1,
+    "pressio120_replay": "PASS",
+    "dynamica123_reports": 1,
+    "dynamica123_replay": "PASS",
+    "discontinuitas126_reports": 1,
+    "discontinuitas126_replay": "PASS",
+    "abductio129_reports": 1,
+    "abductio129_replay": "PASS",
+    "causal132_reports": 1,
+    "causal132_replay": "PASS",
+    "exploratio135_reports": 1,
+    "exploratio135_replay": "PASS",
+    "robustitas138_reports": 1,
+    "robustitas138_replay": "PASS",
+    "plasticitas141_reports": 1,
+    "plasticitas141_replay": "PASS",
+    "metacognitio144_reports": 1,
+    "metacognitio144_replay": "PASS",
+    "reflexiva147_reports": 1,
+    "reflexiva147_replay": "PASS",
+    "epistemologia150_reports": 1,
+    "epistemologia150_replay": "PASS",
+    "praxis153_reports": 1,
+    "praxis153_replay": "PASS"
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "cases": [
+    {
+      "checks": [
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 8
+        }
+      ],
+      "graph": "cycle",
+      "profile": "uniform"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "2",
+            "2",
+            "2",
+            "6"
+          ],
+          "quadratic": "48",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "1",
+            "2",
+            "1",
+            "4"
+          ],
+          "quadratic": "22",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "1/128",
+            "6433/16384",
+            "1/128",
+            "6689/16384"
+          ],
+          "quadratic": "43079489/134217728",
+          "step": 8
+        }
+      ],
+      "graph": "cycle",
+      "profile": "gradient"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "8",
+            "-8",
+            "8",
+            "8"
+          ],
+          "quadratic": "256",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "4",
+            "-4",
+            "4",
+            "4"
+          ],
+          "quadratic": "64",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "1/32",
+            "-1/32",
+            "1/32",
+            "1/32"
+          ],
+          "quadratic": "1/256",
+          "step": 8
+        }
+      ],
+      "graph": "cycle",
+      "profile": "alternating"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "-8",
+            "0",
+            "0",
+            "-8"
+          ],
+          "quadratic": "128",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "-5",
+            "-1",
+            "1",
+            "-5"
+          ],
+          "quadratic": "52",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "-6817/16384",
+            "-6305/16384",
+            "6305/16384",
+            "-6817/16384"
+          ],
+          "quadratic": "43112257/67108864",
+          "step": 8
+        }
+      ],
+      "graph": "cycle",
+      "profile": "impulse"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 8
+        }
+      ],
+      "graph": "path",
+      "profile": "uniform"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "2",
+            "2",
+            "2"
+          ],
+          "quadratic": "12",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "7/4",
+            "2",
+            "7/4"
+          ],
+          "quadratic": "81/8",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "488905/524288",
+            "686353/524288",
+            "488905/524288"
+          ],
+          "quadratic": "949136638659/274877906944",
+          "step": 8
+        }
+      ],
+      "graph": "path",
+      "profile": "gradient"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "8",
+            "-8",
+            "8"
+          ],
+          "quadratic": "192",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "5",
+            "-4",
+            "5"
+          ],
+          "quadratic": "66",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "94009/131072",
+            "103439/131072",
+            "94009/131072"
+          ],
+          "quadratic": "28375010883/17179869184",
+          "step": 8
+        }
+      ],
+      "graph": "path",
+      "profile": "alternating"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "-8",
+            "0",
+            "0"
+          ],
+          "quadratic": "64",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "-6",
+            "-1",
+            "0"
+          ],
+          "quadratic": "37",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "-396433/262144",
+            "-24681/16384",
+            "-186481/262144"
+          ],
+          "quadratic": "173938568833/34359738368",
+          "step": 8
+        }
+      ],
+      "graph": "path",
+      "profile": "impulse"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 8
+        }
+      ],
+      "graph": "complete",
+      "profile": "uniform"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "2",
+            "4",
+            "6",
+            "2",
+            "4",
+            "2"
+          ],
+          "quadratic": "80",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "1",
+            "2",
+            "3",
+            "1",
+            "2",
+            "1"
+          ],
+          "quadratic": "20",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "1/128",
+            "1/64",
+            "3/128",
+            "1/128",
+            "1/64",
+            "1/128"
+          ],
+          "quadratic": "5/4096",
+          "step": 8
+        }
+      ],
+      "graph": "complete",
+      "profile": "gradient"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "8",
+            "0",
+            "8",
+            "-8",
+            "0",
+            "8"
+          ],
+          "quadratic": "256",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "4",
+            "0",
+            "4",
+            "-4",
+            "0",
+            "4"
+          ],
+          "quadratic": "64",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "1/32",
+            "0",
+            "1/32",
+            "-1/32",
+            "0",
+            "1/32"
+          ],
+          "quadratic": "1/256",
+          "step": 8
+        }
+      ],
+      "graph": "complete",
+      "profile": "alternating"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "-8",
+            "-8",
+            "-8",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "192",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "-4",
+            "-4",
+            "-4",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "48",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "-1/32",
+            "-1/32",
+            "-1/32",
+            "0",
+            "0",
+            "0"
+          ],
+          "quadratic": "3/1024",
+          "step": 8
+        }
+      ],
+      "graph": "complete",
+      "profile": "impulse"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "0",
+            "0"
+          ],
+          "quadratic": "0",
+          "step": 8
+        }
+      ],
+      "graph": "matching",
+      "profile": "uniform"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "2",
+            "2"
+          ],
+          "quadratic": "8",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "3/2",
+            "3/2"
+          ],
+          "quadratic": "9/2",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "6561/32768",
+            "6561/32768"
+          ],
+          "quadratic": "43046721/536870912",
+          "step": 8
+        }
+      ],
+      "graph": "matching",
+      "profile": "gradient"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "8",
+            "8"
+          ],
+          "quadratic": "128",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "6",
+            "6"
+          ],
+          "quadratic": "72",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "6561/8192",
+            "6561/8192"
+          ],
+          "quadratic": "43046721/33554432",
+          "step": 8
+        }
+      ],
+      "graph": "matching",
+      "profile": "alternating"
+    },
+    {
+      "checks": [
+        {
+          "gradient": [
+            "-8",
+            "0"
+          ],
+          "quadratic": "64",
+          "step": 0
+        },
+        {
+          "gradient": [
+            "-6",
+            "0"
+          ],
+          "quadratic": "36",
+          "step": 1
+        },
+        {
+          "gradient": [
+            "-6561/8192",
+            "0"
+          ],
+          "quadratic": "43046721/67108864",
+          "step": 8
+        }
+      ],
+      "graph": "matching",
+      "profile": "impulse"
+    }
+  ],
+  "constant_kernel": true,
+  "cycle_counterexample": {
+    "circulation": "4",
+    "edge_values": [
+      "1",
+      "1",
+      "1",
+      "-1"
+    ]
+  },
+  "exact_checks": 48,
+  "physical_validation": false,
+  "schema": "dualitas.fixed.v1"
+}

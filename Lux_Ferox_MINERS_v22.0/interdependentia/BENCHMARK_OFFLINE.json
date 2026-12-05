@@ -1,0 +1,102 @@
+{
+  "graph": {
+    "control": [
+      "supply"
+    ],
+    "drive": [
+      "supply",
+      "control"
+    ],
+    "housing": [],
+    "service": [
+      "drive",
+      "housing"
+    ],
+    "supply": []
+  },
+  "physical_validation": false,
+  "rows": [
+    {
+      "direct": [],
+      "indirect": [],
+      "service_available": true,
+      "unavailable": []
+    },
+    {
+      "direct": [
+        "supply"
+      ],
+      "indirect": [
+        "control",
+        "drive",
+        "service"
+      ],
+      "service_available": false,
+      "unavailable": [
+        "control",
+        "drive",
+        "service",
+        "supply"
+      ]
+    },
+    {
+      "direct": [
+        "control"
+      ],
+      "indirect": [
+        "drive",
+        "service"
+      ],
+      "service_available": false,
+      "unavailable": [
+        "control",
+        "drive",
+        "service"
+      ]
+    },
+    {
+      "direct": [
+        "drive"
+      ],
+      "indirect": [
+        "service"
+      ],
+      "service_available": false,
+      "unavailable": [
+        "drive",
+        "service"
+      ]
+    },
+    {
+      "direct": [
+        "housing"
+      ],
+      "indirect": [
+        "service"
+      ],
+      "service_available": false,
+      "unavailable": [
+        "housing",
+        "service"
+      ]
+    },
+    {
+      "direct": [
+        "control",
+        "housing"
+      ],
+      "indirect": [
+        "drive",
+        "service"
+      ],
+      "service_available": false,
+      "unavailable": [
+        "control",
+        "drive",
+        "housing",
+        "service"
+      ]
+    }
+  ],
+  "schema": "interdependentia173.v1"
+}

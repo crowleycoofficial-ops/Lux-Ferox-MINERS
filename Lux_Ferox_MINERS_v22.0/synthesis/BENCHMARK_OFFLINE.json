@@ -1,0 +1,4288 @@
+{
+  "schema": "synthesis.benchmark.v1",
+  "receipt": {
+    "head": "2ba845263a89dafff062a2256d52c484a668a2835dac8680c100d3e3f566bdf0",
+    "report": "dde596ec469f3d315f792c2f8e3984bc549555ad666cc215bf3c3a795b45df19",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat_receipt": {
+    "head": "2ba845263a89dafff062a2256d52c484a668a2835dac8680c100d3e3f566bdf0",
+    "report": "dde596ec469f3d315f792c2f8e3984bc549555ad666cc215bf3c3a795b45df19",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "capacities_J_per_K": [
+      "2",
+      "3"
+    ],
+    "experiments": [
+      {
+        "ambient_rate_per_s": "0",
+        "case": "isolated",
+        "conductance_W_per_K": "0",
+        "discrete_mode_factors": [
+          "1",
+          "1"
+        ],
+        "history": [
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 0
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 1
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 2
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 3
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 4
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 5
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 6
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 7
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 8
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 9
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 10
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 11
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 12
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 13
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 14
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 15
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 16
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 17
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 18
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 19
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 20
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 21
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 22
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 23
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "global_residual_J": "0",
+            "step": 24
+          }
+        ],
+        "metrics": {
+          "ambient_energy_J": 0.0,
+          "continuous_final_excess_K": [
+            20.0,
+            0.0
+          ],
+          "exact_discrete_mode_check": true,
+          "final_energy_J": 40.0,
+          "final_excess_K": [
+            20.0,
+            0.0
+          ],
+          "final_gap_K": 20.0,
+          "global_residual_J": 0,
+          "initial_energy_J": "40",
+          "max_discretization_error_K": 0.0,
+          "max_local_residual_J": 0
+        },
+        "mode_rates_per_s": [
+          "0",
+          "0"
+        ],
+        "profile": "gradient"
+      },
+      {
+        "ambient_rate_per_s": "0",
+        "case": "isolated",
+        "conductance_W_per_K": "0",
+        "discrete_mode_factors": [
+          "1",
+          "1"
+        ],
+        "history": [
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 0
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 1
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 2
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 3
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 4
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 5
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 6
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 7
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 8
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 9
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 10
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 11
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 12
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 13
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 14
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 15
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 16
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 17
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 18
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 19
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 20
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 21
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 22
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 23
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "global_residual_J": "0",
+            "step": 24
+          }
+        ],
+        "metrics": {
+          "ambient_energy_J": 0.0,
+          "continuous_final_excess_K": [
+            8.0,
+            8.0
+          ],
+          "exact_discrete_mode_check": true,
+          "final_energy_J": 40.0,
+          "final_excess_K": [
+            8.0,
+            8.0
+          ],
+          "final_gap_K": 0.0,
+          "global_residual_J": 0,
+          "initial_energy_J": "40",
+          "max_discretization_error_K": 0.0,
+          "max_local_residual_J": 0
+        },
+        "mode_rates_per_s": [
+          "0",
+          "0"
+        ],
+        "profile": "uniform"
+      },
+      {
+        "ambient_rate_per_s": "0",
+        "case": "coupled",
+        "conductance_W_per_K": "1/4",
+        "discrete_mode_factors": [
+          "1",
+          "19/24"
+        ],
+        "history": [
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "5",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 0
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "35/2",
+              "5/3"
+            ],
+            "exchange_A_to_B_J": "95/24",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 1
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "745/48",
+              "215/72"
+            ],
+            "exchange_A_to_B_J": "1805/576",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 2
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "16075/1152",
+              "6965/1728"
+            ],
+            "exchange_A_to_B_J": "34295/13824",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 3
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "351505/27648",
+              "201455/41472"
+            ],
+            "exchange_A_to_B_J": "651605/331776",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 4
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "7784515/663552",
+              "5486525/995328"
+            ],
+            "exchange_A_to_B_J": "12380495/7962624",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 5
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "174447865/15925248",
+              "144057095/23887872"
+            ],
+            "exchange_A_to_B_J": "235229405/191102976",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 6
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "3951519355/382205952",
+              "3692599685/573308928"
+            ],
+            "exchange_A_to_B_J": "4469358695/4586471424",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 7
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "90367105825/9172942848",
+              "93091751135/13759414272"
+            ],
+            "exchange_A_to_B_J": "84917815205/110075314176",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 8
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "2083892724595/220150628352",
+              "2319119842445/330225942528"
+            ],
+            "exchange_A_to_B_J": "1613438488895/2641807540224",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 9
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "48399986901385/5283615080448",
+              "57272314707575/7925422620672"
+            ],
+            "exchange_A_to_B_J": "30655331289005/63403380965376",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 10
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "1130944354344235/126806761930752",
+              "1405190884270805/190210142896128"
+            ],
+            "exchange_A_to_B_J": "582451294491095/1521681143169024",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 11
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "26560213209770545/3043362286338048",
+              "34307032516990415/4565043429507072"
+            ],
+            "exchange_A_to_B_J": "11066574595330805/36520347436056576",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 12
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "626378542439162275/73040694872113152",
+              "834435355003100765/109561042308169728"
+            ],
+            "exchange_A_to_B_J": "210264917311285295/876488338465357824",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 13
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "14822820101228609305/1752976676930715648",
+              "20236713437385703655/2629465015396073472"
+            ],
+            "exchange_A_to_B_J": "3995033428914420605/21035720123168587776",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 14
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "351752649000572202715/42071440246337175552",
+              "489676155926171308325/63107160369505763328"
+            ],
+            "exchange_A_to_B_J": "75905635149373991495/504857282956046106624",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 15
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8366157940864358873665/1009714565912092213248",
+              "11828133377377485391295/1514571848868138319872"
+            ],
+            "exchange_A_to_B_J": "1442207067838105838405/12116574790945106558976",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 16
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "199345583512906507129555/24233149581890213117952",
+              "285317408124897755229485/36349724372835319676928"
+            ],
+            "exchange_A_to_B_J": "27401934288924010929695/290797794982682557415424",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 17
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "4756892070020832160179625/581595589965365114830848",
+              "6875019729286470136437335/872393384948047672246272"
+            ],
+            "exchange_A_to_B_J": "520636751489556207664205/6979147079584381377970176",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 18
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "113644772929010415636646795/13958294159168762755940352",
+              "165521110254364839482160245/20937441238753144133910528"
+            ],
+            "exchange_A_to_B_J": "9892098278301567945619895/167499529910025153071284224",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 19
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "2717582452017948407333903185/334999059820050306142568448",
+              "3982398744383057715517465775/502498589730075459213852672"
+            ],
+            "exchange_A_to_B_J": "187949867287729790966778005/4019988717840603673710821376",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 20
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "65034028981143031985046898435/8039977435681207347421642752",
+              "95765519732481114963385956605/12059966153521811021132464128"
+            ],
+            "exchange_A_to_B_J": "3571047478466866028368782095/96479729228174488169059713024",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 21
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "1557245648068965901612756780345/192959458456348976338119426048",
+              "2301943521058013625149631740615/289439187684523464507179139072"
+            ],
+            "exchange_A_to_B_J": "67849902090870454539006859805/2315513501476187716057433112576",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 22
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "37306045651564311184167155868475/4631027002952375432114866225152",
+              "55314494407483197458130168634565/6946540504428563148172299337728"
+            ],
+            "exchange_A_to_B_J": "1289148139726538636241130336295/55572324035428505185378394701824",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 23
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "energy_J": "40",
+            "excess_K": [
+              "894055947497816929783770610507105/111144648070857010370756789403648",
+              "1328837013919323277631365177565855/166716972106285515556135184105472"
+            ],
+            "global_residual_J": "0",
+            "step": 24
+          }
+        ],
+        "metrics": {
+          "ambient_energy_J": 0.0,
+          "continuous_final_excess_K": [
+            8.080855363989025,
+            7.946096424007316
+          ],
+          "exact_discrete_mode_check": true,
+          "final_energy_J": 40.0,
+          "final_excess_K": [
+            8.044075562935229,
+            7.970616291376515
+          ],
+          "final_gap_K": 0.07345927155871365,
+          "global_residual_J": 0,
+          "initial_energy_J": "40",
+          "max_discretization_error_K": 0.036779801053796746,
+          "max_local_residual_J": 0
+        },
+        "mode_rates_per_s": [
+          "0",
+          "5/24"
+        ],
+        "profile": "gradient"
+      },
+      {
+        "ambient_rate_per_s": "0",
+        "case": "coupled",
+        "conductance_W_per_K": "1/4",
+        "discrete_mode_factors": [
+          "1",
+          "19/24"
+        ],
+        "history": [
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 0
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 1
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 2
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 3
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 4
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 5
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 6
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 7
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 8
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 9
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 10
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 11
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 12
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 13
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 14
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 15
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 16
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 17
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 18
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 19
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 20
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 21
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 22
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "0",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 23
+          },
+          {
+            "ambient_cumulative_J": "0",
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "global_residual_J": "0",
+            "step": 24
+          }
+        ],
+        "metrics": {
+          "ambient_energy_J": 0.0,
+          "continuous_final_excess_K": [
+            8.0,
+            8.0
+          ],
+          "exact_discrete_mode_check": true,
+          "final_energy_J": 40.0,
+          "final_excess_K": [
+            8.0,
+            8.0
+          ],
+          "final_gap_K": 0.0,
+          "global_residual_J": 0,
+          "initial_energy_J": "40",
+          "max_discretization_error_K": 0.0,
+          "max_local_residual_J": 0
+        },
+        "mode_rates_per_s": [
+          "0",
+          "5/24"
+        ],
+        "profile": "uniform"
+      },
+      {
+        "ambient_rate_per_s": "1/8",
+        "case": "ambient",
+        "conductance_W_per_K": "0",
+        "discrete_mode_factors": [
+          "7/8",
+          "7/8"
+        ],
+        "history": [
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "5",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 0
+          },
+          {
+            "ambient_cumulative_J": "5",
+            "ambient_step_J": [
+              "35/8",
+              "0"
+            ],
+            "energy_J": "35",
+            "excess_K": [
+              "35/2",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 1
+          },
+          {
+            "ambient_cumulative_J": "75/8",
+            "ambient_step_J": [
+              "245/64",
+              "0"
+            ],
+            "energy_J": "245/8",
+            "excess_K": [
+              "245/16",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 2
+          },
+          {
+            "ambient_cumulative_J": "845/64",
+            "ambient_step_J": [
+              "1715/512",
+              "0"
+            ],
+            "energy_J": "1715/64",
+            "excess_K": [
+              "1715/128",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 3
+          },
+          {
+            "ambient_cumulative_J": "8475/512",
+            "ambient_step_J": [
+              "12005/4096",
+              "0"
+            ],
+            "energy_J": "12005/512",
+            "excess_K": [
+              "12005/1024",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 4
+          },
+          {
+            "ambient_cumulative_J": "79805/4096",
+            "ambient_step_J": [
+              "84035/32768",
+              "0"
+            ],
+            "energy_J": "84035/4096",
+            "excess_K": [
+              "84035/8192",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 5
+          },
+          {
+            "ambient_cumulative_J": "722475/32768",
+            "ambient_step_J": [
+              "588245/262144",
+              "0"
+            ],
+            "energy_J": "588245/32768",
+            "excess_K": [
+              "588245/65536",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 6
+          },
+          {
+            "ambient_cumulative_J": "6368045/262144",
+            "ambient_step_J": [
+              "4117715/2097152",
+              "0"
+            ],
+            "energy_J": "4117715/262144",
+            "excess_K": [
+              "4117715/524288",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 7
+          },
+          {
+            "ambient_cumulative_J": "55062075/2097152",
+            "ambient_step_J": [
+              "28824005/16777216",
+              "0"
+            ],
+            "energy_J": "28824005/2097152",
+            "excess_K": [
+              "28824005/4194304",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 8
+          },
+          {
+            "ambient_cumulative_J": "469320605/16777216",
+            "ambient_step_J": [
+              "201768035/134217728",
+              "0"
+            ],
+            "energy_J": "201768035/16777216",
+            "excess_K": [
+              "201768035/33554432",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 9
+          },
+          {
+            "ambient_cumulative_J": "3956332875/134217728",
+            "ambient_step_J": [
+              "1412376245/1073741824",
+              "0"
+            ],
+            "energy_J": "1412376245/134217728",
+            "excess_K": [
+              "1412376245/268435456",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 10
+          },
+          {
+            "ambient_cumulative_J": "33063039245/1073741824",
+            "ambient_step_J": [
+              "9886633715/8589934592",
+              "0"
+            ],
+            "energy_J": "9886633715/1073741824",
+            "excess_K": [
+              "9886633715/2147483648",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 11
+          },
+          {
+            "ambient_cumulative_J": "274390947675/8589934592",
+            "ambient_step_J": [
+              "69206436005/68719476736",
+              "0"
+            ],
+            "energy_J": "69206436005/8589934592",
+            "excess_K": [
+              "69206436005/17179869184",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 12
+          },
+          {
+            "ambient_cumulative_J": "2264334017405/68719476736",
+            "ambient_step_J": [
+              "484445052035/549755813888",
+              "0"
+            ],
+            "energy_J": "484445052035/68719476736",
+            "excess_K": [
+              "484445052035/137438953472",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 13
+          },
+          {
+            "ambient_cumulative_J": "18599117191275/549755813888",
+            "ambient_step_J": [
+              "3391115364245/4398046511104",
+              "0"
+            ],
+            "energy_J": "3391115364245/549755813888",
+            "excess_K": [
+              "3391115364245/1099511627776",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 14
+          },
+          {
+            "ambient_cumulative_J": "152184052894445/4398046511104",
+            "ambient_step_J": [
+              "23737807549715/35184372088832",
+              "0"
+            ],
+            "energy_J": "23737807549715/4398046511104",
+            "excess_K": [
+              "23737807549715/8796093022208",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 15
+          },
+          {
+            "ambient_cumulative_J": "1241210230705275/35184372088832",
+            "ambient_step_J": [
+              "166164652848005/281474976710656",
+              "0"
+            ],
+            "energy_J": "166164652848005/35184372088832",
+            "excess_K": [
+              "166164652848005/70368744177664",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 16
+          },
+          {
+            "ambient_cumulative_J": "10095846498490205/281474976710656",
+            "ambient_step_J": [
+              "1163152569936035/2251799813685248",
+              "0"
+            ],
+            "energy_J": "1163152569936035/281474976710656",
+            "excess_K": [
+              "1163152569936035/562949953421312",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 17
+          },
+          {
+            "ambient_cumulative_J": "81929924557857675/2251799813685248",
+            "ambient_step_J": [
+              "8142067989552245/18014398509481984",
+              "0"
+            ],
+            "energy_J": "8142067989552245/2251799813685248",
+            "excess_K": [
+              "8142067989552245/4503599627370496",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 18
+          },
+          {
+            "ambient_cumulative_J": "663581464452413645/18014398509481984",
+            "ambient_step_J": [
+              "56994475926865715/144115188075855872",
+              "0"
+            ],
+            "energy_J": "56994475926865715/18014398509481984",
+            "excess_K": [
+              "56994475926865715/36028797018963968",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 19
+          },
+          {
+            "ambient_cumulative_J": "5365646191546174875/144115188075855872",
+            "ambient_step_J": [
+              "398961331488060005/1152921504606846976",
+              "0"
+            ],
+            "energy_J": "398961331488060005/144115188075855872",
+            "excess_K": [
+              "398961331488060005/288230376151711744",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 20
+          },
+          {
+            "ambient_cumulative_J": "43324130863857459005/1152921504606846976",
+            "ambient_step_J": [
+              "2792729320416420035/9223372036854775808",
+              "0"
+            ],
+            "energy_J": "2792729320416420035/1152921504606846976",
+            "excess_K": [
+              "2792729320416420035/2305843009213693952",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 21
+          },
+          {
+            "ambient_cumulative_J": "349385776231276092075/9223372036854775808",
+            "ambient_step_J": [
+              "19549105242914940245/73786976294838206464",
+              "0"
+            ],
+            "energy_J": "19549105242914940245/9223372036854775808",
+            "excess_K": [
+              "19549105242914940245/18446744073709551616",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 22
+          },
+          {
+            "ambient_cumulative_J": "2814635315093123676845/73786976294838206464",
+            "ambient_step_J": [
+              "136843736700404581715/590295810358705651712",
+              "0"
+            ],
+            "energy_J": "136843736700404581715/73786976294838206464",
+            "excess_K": [
+              "136843736700404581715/147573952589676412928",
+              "0"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 23
+          },
+          {
+            "ambient_cumulative_J": "22653926257445393996475/590295810358705651712",
+            "energy_J": "957906156902832072005/590295810358705651712",
+            "excess_K": [
+              "957906156902832072005/1180591620717411303424",
+              "0"
+            ],
+            "global_residual_J": "0",
+            "step": 24
+          }
+        ],
+        "metrics": {
+          "ambient_energy_J": 38.377243849451105,
+          "continuous_final_excess_K": [
+            0.9957413673572788,
+            -5.551115123125783e-17
+          ],
+          "exact_discrete_mode_check": true,
+          "final_energy_J": 1.622756150548892,
+          "final_excess_K": [
+            0.811378075274446,
+            0.0
+          ],
+          "final_gap_K": 0.811378075274446,
+          "global_residual_J": 0,
+          "initial_energy_J": "40",
+          "max_discretization_error_K": 0.18436329208283275,
+          "max_local_residual_J": 0
+        },
+        "mode_rates_per_s": [
+          "1/8",
+          "1/8"
+        ],
+        "profile": "gradient"
+      },
+      {
+        "ambient_rate_per_s": "1/8",
+        "case": "ambient",
+        "conductance_W_per_K": "0",
+        "discrete_mode_factors": [
+          "7/8",
+          "7/8"
+        ],
+        "history": [
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "2",
+              "3"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 0
+          },
+          {
+            "ambient_cumulative_J": "5",
+            "ambient_step_J": [
+              "7/4",
+              "21/8"
+            ],
+            "energy_J": "35",
+            "excess_K": [
+              "7",
+              "7"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 1
+          },
+          {
+            "ambient_cumulative_J": "75/8",
+            "ambient_step_J": [
+              "49/32",
+              "147/64"
+            ],
+            "energy_J": "245/8",
+            "excess_K": [
+              "49/8",
+              "49/8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 2
+          },
+          {
+            "ambient_cumulative_J": "845/64",
+            "ambient_step_J": [
+              "343/256",
+              "1029/512"
+            ],
+            "energy_J": "1715/64",
+            "excess_K": [
+              "343/64",
+              "343/64"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 3
+          },
+          {
+            "ambient_cumulative_J": "8475/512",
+            "ambient_step_J": [
+              "2401/2048",
+              "7203/4096"
+            ],
+            "energy_J": "12005/512",
+            "excess_K": [
+              "2401/512",
+              "2401/512"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 4
+          },
+          {
+            "ambient_cumulative_J": "79805/4096",
+            "ambient_step_J": [
+              "16807/16384",
+              "50421/32768"
+            ],
+            "energy_J": "84035/4096",
+            "excess_K": [
+              "16807/4096",
+              "16807/4096"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 5
+          },
+          {
+            "ambient_cumulative_J": "722475/32768",
+            "ambient_step_J": [
+              "117649/131072",
+              "352947/262144"
+            ],
+            "energy_J": "588245/32768",
+            "excess_K": [
+              "117649/32768",
+              "117649/32768"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 6
+          },
+          {
+            "ambient_cumulative_J": "6368045/262144",
+            "ambient_step_J": [
+              "823543/1048576",
+              "2470629/2097152"
+            ],
+            "energy_J": "4117715/262144",
+            "excess_K": [
+              "823543/262144",
+              "823543/262144"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 7
+          },
+          {
+            "ambient_cumulative_J": "55062075/2097152",
+            "ambient_step_J": [
+              "5764801/8388608",
+              "17294403/16777216"
+            ],
+            "energy_J": "28824005/2097152",
+            "excess_K": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 8
+          },
+          {
+            "ambient_cumulative_J": "469320605/16777216",
+            "ambient_step_J": [
+              "40353607/67108864",
+              "121060821/134217728"
+            ],
+            "energy_J": "201768035/16777216",
+            "excess_K": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 9
+          },
+          {
+            "ambient_cumulative_J": "3956332875/134217728",
+            "ambient_step_J": [
+              "282475249/536870912",
+              "847425747/1073741824"
+            ],
+            "energy_J": "1412376245/134217728",
+            "excess_K": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 10
+          },
+          {
+            "ambient_cumulative_J": "33063039245/1073741824",
+            "ambient_step_J": [
+              "1977326743/4294967296",
+              "5931980229/8589934592"
+            ],
+            "energy_J": "9886633715/1073741824",
+            "excess_K": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 11
+          },
+          {
+            "ambient_cumulative_J": "274390947675/8589934592",
+            "ambient_step_J": [
+              "13841287201/34359738368",
+              "41523861603/68719476736"
+            ],
+            "energy_J": "69206436005/8589934592",
+            "excess_K": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 12
+          },
+          {
+            "ambient_cumulative_J": "2264334017405/68719476736",
+            "ambient_step_J": [
+              "96889010407/274877906944",
+              "290667031221/549755813888"
+            ],
+            "energy_J": "484445052035/68719476736",
+            "excess_K": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 13
+          },
+          {
+            "ambient_cumulative_J": "18599117191275/549755813888",
+            "ambient_step_J": [
+              "678223072849/2199023255552",
+              "2034669218547/4398046511104"
+            ],
+            "energy_J": "3391115364245/549755813888",
+            "excess_K": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 14
+          },
+          {
+            "ambient_cumulative_J": "152184052894445/4398046511104",
+            "ambient_step_J": [
+              "4747561509943/17592186044416",
+              "14242684529829/35184372088832"
+            ],
+            "energy_J": "23737807549715/4398046511104",
+            "excess_K": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 15
+          },
+          {
+            "ambient_cumulative_J": "1241210230705275/35184372088832",
+            "ambient_step_J": [
+              "33232930569601/140737488355328",
+              "99698791708803/281474976710656"
+            ],
+            "energy_J": "166164652848005/35184372088832",
+            "excess_K": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 16
+          },
+          {
+            "ambient_cumulative_J": "10095846498490205/281474976710656",
+            "ambient_step_J": [
+              "232630513987207/1125899906842624",
+              "697891541961621/2251799813685248"
+            ],
+            "energy_J": "1163152569936035/281474976710656",
+            "excess_K": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 17
+          },
+          {
+            "ambient_cumulative_J": "81929924557857675/2251799813685248",
+            "ambient_step_J": [
+              "1628413597910449/9007199254740992",
+              "4885240793731347/18014398509481984"
+            ],
+            "energy_J": "8142067989552245/2251799813685248",
+            "excess_K": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 18
+          },
+          {
+            "ambient_cumulative_J": "663581464452413645/18014398509481984",
+            "ambient_step_J": [
+              "11398895185373143/72057594037927936",
+              "34196685556119429/144115188075855872"
+            ],
+            "energy_J": "56994475926865715/18014398509481984",
+            "excess_K": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 19
+          },
+          {
+            "ambient_cumulative_J": "5365646191546174875/144115188075855872",
+            "ambient_step_J": [
+              "79792266297612001/576460752303423488",
+              "239376798892836003/1152921504606846976"
+            ],
+            "energy_J": "398961331488060005/144115188075855872",
+            "excess_K": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 20
+          },
+          {
+            "ambient_cumulative_J": "43324130863857459005/1152921504606846976",
+            "ambient_step_J": [
+              "558545864083284007/4611686018427387904",
+              "1675637592249852021/9223372036854775808"
+            ],
+            "energy_J": "2792729320416420035/1152921504606846976",
+            "excess_K": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 21
+          },
+          {
+            "ambient_cumulative_J": "349385776231276092075/9223372036854775808",
+            "ambient_step_J": [
+              "3909821048582988049/36893488147419103232",
+              "11729463145748964147/73786976294838206464"
+            ],
+            "energy_J": "19549105242914940245/9223372036854775808",
+            "excess_K": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 22
+          },
+          {
+            "ambient_cumulative_J": "2814635315093123676845/73786976294838206464",
+            "ambient_step_J": [
+              "27368747340080916343/295147905179352825856",
+              "82106242020242749029/590295810358705651712"
+            ],
+            "energy_J": "136843736700404581715/73786976294838206464",
+            "excess_K": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 23
+          },
+          {
+            "ambient_cumulative_J": "22653926257445393996475/590295810358705651712",
+            "energy_J": "957906156902832072005/590295810358705651712",
+            "excess_K": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ],
+            "global_residual_J": "0",
+            "step": 24
+          }
+        ],
+        "metrics": {
+          "ambient_energy_J": 38.377243849451105,
+          "continuous_final_excess_K": [
+            0.39829654694291156,
+            0.39829654694291156
+          ],
+          "exact_discrete_mode_check": true,
+          "final_energy_J": 1.622756150548892,
+          "final_excess_K": [
+            0.32455123010977843,
+            0.32455123010977843
+          ],
+          "final_gap_K": 0.0,
+          "global_residual_J": 0,
+          "initial_energy_J": "40",
+          "max_discretization_error_K": 0.07374531683313312,
+          "max_local_residual_J": 0
+        },
+        "mode_rates_per_s": [
+          "1/8",
+          "1/8"
+        ],
+        "profile": "uniform"
+      },
+      {
+        "ambient_rate_per_s": "1/8",
+        "case": "composite",
+        "conductance_W_per_K": "1/4",
+        "discrete_mode_factors": [
+          "7/8",
+          "2/3"
+        ],
+        "history": [
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "5",
+              "0"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "20",
+              "0"
+            ],
+            "exchange_A_to_B_J": "5",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 0
+          },
+          {
+            "ambient_cumulative_J": "5",
+            "ambient_step_J": [
+              "15/4",
+              "5/8"
+            ],
+            "energy_J": "35",
+            "excess_K": [
+              "15",
+              "5/3"
+            ],
+            "exchange_A_to_B_J": "10/3",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 1
+          },
+          {
+            "ambient_cumulative_J": "75/8",
+            "ambient_step_J": [
+              "275/96",
+              "185/192"
+            ],
+            "energy_J": "245/8",
+            "excess_K": [
+              "275/24",
+              "185/72"
+            ],
+            "exchange_A_to_B_J": "20/9",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 2
+          },
+          {
+            "ambient_cumulative_J": "845/64",
+            "ambient_step_J": [
+              "5135/2304",
+              "5165/4608"
+            ],
+            "energy_J": "1715/64",
+            "excess_K": [
+              "5135/576",
+              "5165/1728"
+            ],
+            "exchange_A_to_B_J": "40/27",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 3
+          },
+          {
+            "ambient_cumulative_J": "8475/512",
+            "ambient_step_J": [
+              "97595/55296",
+              "128945/110592"
+            ],
+            "energy_J": "12005/512",
+            "excess_K": [
+              "97595/13824",
+              "128945/41472"
+            ],
+            "exchange_A_to_B_J": "80/81",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 4
+          },
+          {
+            "ambient_cumulative_J": "79805/4096",
+            "ambient_step_J": [
+              "1885655/1327104",
+              "3035525/2654208"
+            ],
+            "energy_J": "84035/4096",
+            "excess_K": [
+              "1885655/331776",
+              "3035525/995328"
+            ],
+            "exchange_A_to_B_J": "160/243",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 5
+          },
+          {
+            "ambient_cumulative_J": "722475/32768",
+            "ambient_step_J": [
+              "36977315/31850496",
+              "68988905/63700992"
+            ],
+            "energy_J": "588245/32768",
+            "excess_K": [
+              "36977315/7962624",
+              "68988905/23887872"
+            ],
+            "exchange_A_to_B_J": "320/729",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 6
+          },
+          {
+            "ambient_cumulative_J": "6368045/262144",
+            "ambient_step_J": [
+              "734580575/764411904",
+              "1532653085/1528823808"
+            ],
+            "energy_J": "4117715/262144",
+            "excess_K": [
+              "734580575/191102976",
+              "1532653085/573308928"
+            ],
+            "exchange_A_to_B_J": "640/2187",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 7
+          },
+          {
+            "ambient_cumulative_J": "55062075/2097152",
+            "ambient_step_J": [
+              "14755103435/18345885696",
+              "33527892065/36691771392"
+            ],
+            "energy_J": "28824005/2097152",
+            "excess_K": [
+              "14755103435/4586471424",
+              "33527892065/13759414272"
+            ],
+            "exchange_A_to_B_J": "1280/6561",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 8
+          },
+          {
+            "ambient_cumulative_J": "469320605/16777216",
+            "ambient_step_J": [
+              "299119753895/440301256704",
+              "725560569845/880602513408"
+            ],
+            "energy_J": "201768035/16777216",
+            "excess_K": [
+              "299119753895/110075314176",
+              "725560569845/330225942528"
+            ],
+            "exchange_A_to_B_J": "2560/19683",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 9
+          },
+          {
+            "ambient_cumulative_J": "3956332875/134217728",
+            "ambient_step_J": [
+              "6109716139955/10567230160896",
+              "15580369350425/21134460321792"
+            ],
+            "energy_J": "1412376245/134217728",
+            "excess_K": [
+              "6109716139955/2641807540224",
+              "15580369350425/7925422620672"
+            ],
+            "exchange_A_to_B_J": "5120/59049",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 10
+          },
+          {
+            "ambient_cumulative_J": "33063039245/1073741824",
+            "ambient_step_J": [
+              "125555259869615/253613523861504",
+              "332685314497805/507227047723008"
+            ],
+            "energy_J": "9886633715/1073741824",
+            "excess_K": [
+              "125555259869615/63403380965376",
+              "332685314497805/190210142896128"
+            ],
+            "exchange_A_to_B_J": "10240/177147",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 11
+          },
+          {
+            "ambient_cumulative_J": "274390947675/8589934592",
+            "ambient_step_J": [
+              "2592679992150875/6086724572676096",
+              "7074352534675985/12173449145352192"
+            ],
+            "energy_J": "69206436005/8589934592",
+            "excess_K": [
+              "2592679992150875/1521681143169024",
+              "7074352534675985/4565043429507072"
+            ],
+            "exchange_A_to_B_J": "20480/531441",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 12
+          },
+          {
+            "ambient_cumulative_J": "2264334017405/68719476736",
+            "ambient_step_J": [
+              "53742592393391735/146081389744226304",
+              "149968778111748965/292162779488452608"
+            ],
+            "energy_J": "484445052035/68719476736",
+            "excess_K": [
+              "53742592393391735/36520347436056576",
+              "149968778111748965/109561042308169728"
+            ],
+            "exchange_A_to_B_J": "40960/1594323",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 13
+          },
+          {
+            "ambient_cumulative_J": "18599117191275/549755813888",
+            "ambient_step_J": [
+              "1117335441192800195/3505953353861431296",
+              "3171862338483580745/7011906707722862592"
+            ],
+            "energy_J": "3391115364245/549755813888",
+            "excess_K": [
+              "1117335441192800195/876488338465357824",
+              "3171862338483580745/2629465015396073472"
+            ],
+            "exchange_A_to_B_J": "81920/4782969",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 14
+          },
+          {
+            "ambient_cumulative_J": "152184052894445/4398046511104",
+            "ambient_step_J": [
+              "23283900279953984255/84142880492674351104",
+              "66969397078344835325/168285760985348702208"
+            ],
+            "energy_J": "23737807549715/4398046511104",
+            "excess_K": [
+              "23283900279953984255/21035720123168587776",
+              "66969397078344835325/63107160369505763328"
+            ],
+            "exchange_A_to_B_J": "163840/14348907",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 15
+          },
+          {
+            "ambient_cumulative_J": "1241210230705275/35184372088832",
+            "ambient_step_J": [
+              "486079602117516551915/2019429131824184426496",
+              "1412121946168275776705/4038858263648368852992"
+            ],
+            "energy_J": "166164652848005/35184372088832",
+            "excess_K": [
+              "486079602117516551915/504857282956046106624",
+              "1412121946168275776705/1514571848868138319872"
+            ],
+            "exchange_A_to_B_J": "327680/43046721",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 16
+          },
+          {
+            "ambient_cumulative_J": "10095846498490205/281474976710656",
+            "ambient_step_J": [
+              "10161554784283573711175/48466299163780426235904",
+              "29746794589902339068885/96932598327560852471808"
+            ],
+            "energy_J": "1163152569936035/281474976710656",
+            "excess_K": [
+              "10161554784283573711175/12116574790945106558976",
+              "29746794589902339068885/36349724372835319676928"
+            ],
+            "exchange_A_to_B_J": "655360/129140163",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 17
+          },
+          {
+            "ambient_cumulative_J": "81929924557857675/2251799813685248",
+            "ambient_step_J": [
+              "212654780707006665870035/1163191179930730229661696",
+              "626158425913845884575865/2326382359861460459323392"
+            ],
+            "energy_J": "8142067989552245/2251799813685248",
+            "excess_K": [
+              "212654780707006665870035/290797794982682557415424",
+              "626158425913845884575865/872393384948047672246272"
+            ],
+            "exchange_A_to_B_J": "1310720/387420489",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 18
+          },
+          {
+            "ambient_cumulative_J": "663581464452413645/18014398509481984",
+            "ambient_step_J": [
+              "4453944478639965870236495/27916588318337525511880704",
+              "13172938776605111802161645/55833176636675051023761408"
+            ],
+            "energy_J": "56994475926865715/18014398509481984",
+            "excess_K": [
+              "4453944478639965870236495/6979147079584381377970176",
+              "13172938776605111802161645/20937441238753144133910528"
+            ],
+            "exchange_A_to_B_J": "2621440/1162261467",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 19
+          },
+          {
+            "ambient_cumulative_J": "5365646191546174875/144115188075855872",
+            "ambient_step_J": [
+              "93343939392124497466418555/669998119640100612285136896",
+              "277009503627336919462490225/1339996239280201224570273792"
+            ],
+            "energy_J": "398961331488060005/144115188075855872",
+            "excess_K": [
+              "93343939392124497466418555/167499529910025153071284224",
+              "277009503627336919462490225/502498589730075459213852672"
+            ],
+            "exchange_A_to_B_J": "5242880/3486784401",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 20
+          },
+          {
+            "ambient_cumulative_J": "43324130863857459005/1152921504606846976",
+            "ambient_step_J": [
+              "1957200412685577873858024215/16079954871362414694843285504",
+              "5823244205272148454585825605/32159909742724829389686571008"
+            ],
+            "energy_J": "2792729320416420035/1152921504606846976",
+            "excess_K": [
+              "1957200412685577873858024215/4019988717840603673710821376",
+              "5823244205272148454585825605/12059966153521811021132464128"
+            ],
+            "exchange_A_to_B_J": "10485760/10460353203",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 21
+          },
+          {
+            "ambient_cumulative_J": "349385776231276092075/9223372036854775808",
+            "ambient_step_J": [
+              "41052851633612550184030261475/385918916912697952676238852096",
+              "122384842376284287880278831785/771837833825395905352477704192"
+            ],
+            "energy_J": "19549105242914940245/9223372036854775808",
+            "excess_K": [
+              "41052851633612550184030261475/96479729228174488169059713024",
+              "122384842376284287880278831785/289439187684523464507179139072"
+            ],
+            "exchange_A_to_B_J": "20971520/31381059609",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 22
+          },
+          {
+            "ambient_cumulative_J": "2814635315093123676845/73786976294838206464",
+            "ambient_step_J": [
+              "861336171781310191192823538335/9262054005904750864229732450304",
+              "2571629114951076770829479372765/18524108011809501728459464900608"
+            ],
+            "energy_J": "136843736700404581715/73786976294838206464",
+            "excess_K": [
+              "861336171781310191192823538335/2315513501476187716057433112576",
+              "2571629114951076770829479372765/6946540504428563148172299337728"
+            ],
+            "exchange_A_to_B_J": "41943040/94143178827",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 23
+          },
+          {
+            "ambient_cumulative_J": "22653926257445393996475/590295810358705651712",
+            "energy_J": "957906156902832072005/590295810358705651712",
+            "excess_K": [
+              "18075680207014660212300303062795/55572324035428505185378394701824",
+              "54028970214758319792917049312545/166716972106285515556135184105472"
+            ],
+            "global_residual_J": "0",
+            "step": 24
+          }
+        ],
+        "metrics": {
+          "ambient_energy_J": 38.377243849451105,
+          "continuous_final_excess_K": [
+            0.4023220984777417,
+            0.3956128459196915
+          ],
+          "exact_discrete_mode_check": true,
+          "final_energy_J": 1.622756150548892,
+          "final_excess_K": [
+            0.32526406841454103,
+            0.32407600457327007
+          ],
+          "final_gap_K": 0.0011880638412709826,
+          "global_residual_J": 0,
+          "initial_energy_J": "40",
+          "max_discretization_error_K": 0.07705803006320067,
+          "max_local_residual_J": 0
+        },
+        "mode_rates_per_s": [
+          "1/8",
+          "1/3"
+        ],
+        "profile": "gradient"
+      },
+      {
+        "ambient_rate_per_s": "1/8",
+        "case": "composite",
+        "conductance_W_per_K": "1/4",
+        "discrete_mode_factors": [
+          "7/8",
+          "2/3"
+        ],
+        "history": [
+          {
+            "ambient_cumulative_J": "0",
+            "ambient_step_J": [
+              "2",
+              "3"
+            ],
+            "energy_J": "40",
+            "excess_K": [
+              "8",
+              "8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 0
+          },
+          {
+            "ambient_cumulative_J": "5",
+            "ambient_step_J": [
+              "7/4",
+              "21/8"
+            ],
+            "energy_J": "35",
+            "excess_K": [
+              "7",
+              "7"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 1
+          },
+          {
+            "ambient_cumulative_J": "75/8",
+            "ambient_step_J": [
+              "49/32",
+              "147/64"
+            ],
+            "energy_J": "245/8",
+            "excess_K": [
+              "49/8",
+              "49/8"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 2
+          },
+          {
+            "ambient_cumulative_J": "845/64",
+            "ambient_step_J": [
+              "343/256",
+              "1029/512"
+            ],
+            "energy_J": "1715/64",
+            "excess_K": [
+              "343/64",
+              "343/64"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 3
+          },
+          {
+            "ambient_cumulative_J": "8475/512",
+            "ambient_step_J": [
+              "2401/2048",
+              "7203/4096"
+            ],
+            "energy_J": "12005/512",
+            "excess_K": [
+              "2401/512",
+              "2401/512"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 4
+          },
+          {
+            "ambient_cumulative_J": "79805/4096",
+            "ambient_step_J": [
+              "16807/16384",
+              "50421/32768"
+            ],
+            "energy_J": "84035/4096",
+            "excess_K": [
+              "16807/4096",
+              "16807/4096"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 5
+          },
+          {
+            "ambient_cumulative_J": "722475/32768",
+            "ambient_step_J": [
+              "117649/131072",
+              "352947/262144"
+            ],
+            "energy_J": "588245/32768",
+            "excess_K": [
+              "117649/32768",
+              "117649/32768"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 6
+          },
+          {
+            "ambient_cumulative_J": "6368045/262144",
+            "ambient_step_J": [
+              "823543/1048576",
+              "2470629/2097152"
+            ],
+            "energy_J": "4117715/262144",
+            "excess_K": [
+              "823543/262144",
+              "823543/262144"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 7
+          },
+          {
+            "ambient_cumulative_J": "55062075/2097152",
+            "ambient_step_J": [
+              "5764801/8388608",
+              "17294403/16777216"
+            ],
+            "energy_J": "28824005/2097152",
+            "excess_K": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 8
+          },
+          {
+            "ambient_cumulative_J": "469320605/16777216",
+            "ambient_step_J": [
+              "40353607/67108864",
+              "121060821/134217728"
+            ],
+            "energy_J": "201768035/16777216",
+            "excess_K": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 9
+          },
+          {
+            "ambient_cumulative_J": "3956332875/134217728",
+            "ambient_step_J": [
+              "282475249/536870912",
+              "847425747/1073741824"
+            ],
+            "energy_J": "1412376245/134217728",
+            "excess_K": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 10
+          },
+          {
+            "ambient_cumulative_J": "33063039245/1073741824",
+            "ambient_step_J": [
+              "1977326743/4294967296",
+              "5931980229/8589934592"
+            ],
+            "energy_J": "9886633715/1073741824",
+            "excess_K": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 11
+          },
+          {
+            "ambient_cumulative_J": "274390947675/8589934592",
+            "ambient_step_J": [
+              "13841287201/34359738368",
+              "41523861603/68719476736"
+            ],
+            "energy_J": "69206436005/8589934592",
+            "excess_K": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 12
+          },
+          {
+            "ambient_cumulative_J": "2264334017405/68719476736",
+            "ambient_step_J": [
+              "96889010407/274877906944",
+              "290667031221/549755813888"
+            ],
+            "energy_J": "484445052035/68719476736",
+            "excess_K": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 13
+          },
+          {
+            "ambient_cumulative_J": "18599117191275/549755813888",
+            "ambient_step_J": [
+              "678223072849/2199023255552",
+              "2034669218547/4398046511104"
+            ],
+            "energy_J": "3391115364245/549755813888",
+            "excess_K": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 14
+          },
+          {
+            "ambient_cumulative_J": "152184052894445/4398046511104",
+            "ambient_step_J": [
+              "4747561509943/17592186044416",
+              "14242684529829/35184372088832"
+            ],
+            "energy_J": "23737807549715/4398046511104",
+            "excess_K": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 15
+          },
+          {
+            "ambient_cumulative_J": "1241210230705275/35184372088832",
+            "ambient_step_J": [
+              "33232930569601/140737488355328",
+              "99698791708803/281474976710656"
+            ],
+            "energy_J": "166164652848005/35184372088832",
+            "excess_K": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 16
+          },
+          {
+            "ambient_cumulative_J": "10095846498490205/281474976710656",
+            "ambient_step_J": [
+              "232630513987207/1125899906842624",
+              "697891541961621/2251799813685248"
+            ],
+            "energy_J": "1163152569936035/281474976710656",
+            "excess_K": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 17
+          },
+          {
+            "ambient_cumulative_J": "81929924557857675/2251799813685248",
+            "ambient_step_J": [
+              "1628413597910449/9007199254740992",
+              "4885240793731347/18014398509481984"
+            ],
+            "energy_J": "8142067989552245/2251799813685248",
+            "excess_K": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 18
+          },
+          {
+            "ambient_cumulative_J": "663581464452413645/18014398509481984",
+            "ambient_step_J": [
+              "11398895185373143/72057594037927936",
+              "34196685556119429/144115188075855872"
+            ],
+            "energy_J": "56994475926865715/18014398509481984",
+            "excess_K": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 19
+          },
+          {
+            "ambient_cumulative_J": "5365646191546174875/144115188075855872",
+            "ambient_step_J": [
+              "79792266297612001/576460752303423488",
+              "239376798892836003/1152921504606846976"
+            ],
+            "energy_J": "398961331488060005/144115188075855872",
+            "excess_K": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 20
+          },
+          {
+            "ambient_cumulative_J": "43324130863857459005/1152921504606846976",
+            "ambient_step_J": [
+              "558545864083284007/4611686018427387904",
+              "1675637592249852021/9223372036854775808"
+            ],
+            "energy_J": "2792729320416420035/1152921504606846976",
+            "excess_K": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 21
+          },
+          {
+            "ambient_cumulative_J": "349385776231276092075/9223372036854775808",
+            "ambient_step_J": [
+              "3909821048582988049/36893488147419103232",
+              "11729463145748964147/73786976294838206464"
+            ],
+            "energy_J": "19549105242914940245/9223372036854775808",
+            "excess_K": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 22
+          },
+          {
+            "ambient_cumulative_J": "2814635315093123676845/73786976294838206464",
+            "ambient_step_J": [
+              "27368747340080916343/295147905179352825856",
+              "82106242020242749029/590295810358705651712"
+            ],
+            "energy_J": "136843736700404581715/73786976294838206464",
+            "excess_K": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ],
+            "exchange_A_to_B_J": "0",
+            "global_residual_J": "0",
+            "local_residual_J": [
+              "0",
+              "0"
+            ],
+            "step": 23
+          },
+          {
+            "ambient_cumulative_J": "22653926257445393996475/590295810358705651712",
+            "energy_J": "957906156902832072005/590295810358705651712",
+            "excess_K": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ],
+            "global_residual_J": "0",
+            "step": 24
+          }
+        ],
+        "metrics": {
+          "ambient_energy_J": 38.377243849451105,
+          "continuous_final_excess_K": [
+            0.39829654694291156,
+            0.39829654694291156
+          ],
+          "exact_discrete_mode_check": true,
+          "final_energy_J": 1.622756150548892,
+          "final_excess_K": [
+            0.32455123010977843,
+            0.32455123010977843
+          ],
+          "final_gap_K": 0.0,
+          "global_residual_J": 0,
+          "initial_energy_J": "40",
+          "max_discretization_error_K": 0.07374531683313312,
+          "max_local_residual_J": 0
+        },
+        "mode_rates_per_s": [
+          "1/8",
+          "1/3"
+        ],
+        "profile": "uniform"
+      }
+    ],
+    "formal_thermal_sha256": "5525c82a56b6145e747f994df91510fa54b5f12ba9cdd6d769998e5daa4ab642",
+    "interfaces": [
+      {
+        "case": "matching",
+        "compatible": true,
+        "sink": {
+          "direction": "in",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      },
+      {
+        "case": "wrong_unit",
+        "compatible": false,
+        "sink": {
+          "direction": "in",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "W"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      },
+      {
+        "case": "wrong_clock",
+        "compatible": false,
+        "sink": {
+          "direction": "in",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 2,
+          "unit": "J"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      },
+      {
+        "case": "wrong_direction",
+        "compatible": false,
+        "sink": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      },
+      {
+        "case": "wrong_reference",
+        "compatible": false,
+        "sink": {
+          "direction": "in",
+          "quantity": "heat_energy",
+          "reference": "other",
+          "step_s": 1,
+          "unit": "J"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      }
+    ],
+    "metrics": {
+      "exact_mode_checks": 200,
+      "experiments": 8,
+      "rejected_interfaces": 4,
+      "transitions": 192
+    },
+    "mode_method": "analogia.prediction/heuristica.closed_form",
+    "model": "synthesis.passive_cells.v1",
+    "parameters": {
+      "suite": "fixed_passive_v1"
+    },
+    "physical_validation": false,
+    "residues": [
+      {
+        "case": "wrong_unit",
+        "kind": "INTERFACE_MISMATCH",
+        "sink": {
+          "direction": "in",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "W"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      },
+      {
+        "case": "wrong_clock",
+        "kind": "INTERFACE_MISMATCH",
+        "sink": {
+          "direction": "in",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 2,
+          "unit": "J"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      },
+      {
+        "case": "wrong_direction",
+        "kind": "INTERFACE_MISMATCH",
+        "sink": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      },
+      {
+        "case": "wrong_reference",
+        "kind": "INTERFACE_MISMATCH",
+        "sink": {
+          "direction": "in",
+          "quantity": "heat_energy",
+          "reference": "other",
+          "step_s": 1,
+          "unit": "J"
+        },
+        "source": {
+          "direction": "out",
+          "quantity": "heat_energy",
+          "reference": "ambient_293K",
+          "step_s": 1,
+          "unit": "J"
+        }
+      },
+      {
+        "case": "coupled",
+        "kind": "DISCRETIZATION_ERROR",
+        "max_error_K": 0.036779801053796746,
+        "profile": "gradient"
+      },
+      {
+        "case": "ambient",
+        "kind": "DISCRETIZATION_ERROR",
+        "max_error_K": 0.18436329208283275,
+        "profile": "gradient"
+      },
+      {
+        "case": "ambient",
+        "kind": "DISCRETIZATION_ERROR",
+        "max_error_K": 0.07374531683313312,
+        "profile": "uniform"
+      },
+      {
+        "case": "composite",
+        "kind": "DISCRETIZATION_ERROR",
+        "max_error_K": 0.07705803006320067,
+        "profile": "gradient"
+      },
+      {
+        "case": "composite",
+        "kind": "DISCRETIZATION_ERROR",
+        "max_error_K": 0.07374531683313312,
+        "profile": "uniform"
+      },
+      {
+        "kind": "SCOPE",
+        "note": "Fixed two-cell passive synthetic model, same ambient, proportional ambient rates, no automatic composition or physical validation. Exact balances are discrete only."
+      }
+    ],
+    "schema": "synthesis.report.v1",
+    "step_s": 1,
+    "steps": 24
+  },
+  "integrity": {
+    "objects": 13,
+    "states": 2,
+    "branches": {
+      "main": "2ba845263a89dafff062a2256d52c484a668a2835dac8680c100d3e3f566bdf0"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 1,
+    "synthesis_replay": "PASS"
+  }
+}

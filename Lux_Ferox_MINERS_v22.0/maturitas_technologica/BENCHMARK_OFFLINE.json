@@ -1,0 +1,259 @@
+{
+  "dossiers": {
+    "A": {
+      "disposition": "EVIDENCE_MISSING",
+      "evidence": {
+        "financial": "hypothetical project cashflows; no credit offer or verified costs",
+        "legal": "unresolved applicability; see legal register",
+        "numerical": "synthetic exact rational heat model and bounded synthetic observations",
+        "owner": "no identified project owner or approval",
+        "physical": "no material specimen, calibration or site measurements"
+      },
+      "gates": {
+        "financial": "UNKNOWN",
+        "legal": "UNKNOWN",
+        "numerical": "PASS",
+        "owner": "UNKNOWN",
+        "physical": "UNKNOWN"
+      },
+      "simulation_economic_screen": {
+        "adverse_dscr_target_met": false,
+        "adverse_npv_positive": false,
+        "central_conservative_dscr_target_met": false,
+        "central_conservative_npv_positive": true,
+        "central_dscr_target_met": true,
+        "central_npv_positive": true
+      },
+      "source_sha256": {
+        "metrology": "b6eb2e9b6c0e08de33dd9bfd9faaa8c4cdf404bd776008490446aec68a280541",
+        "praxis": "ce4cd08a08d7c19bd8fa01a42624e0bca3a95bcf3e68343cbf76f4f28d72d765"
+      },
+      "stakeholder_questions": {
+        "beneficiary": "What measurable service improvement and costs will the project deliver?",
+        "competent_authority": "Which actual provisions apply to the location, product and use?",
+        "lender": "What are verified capital costs, savings, downside cash flows and actual credit terms?",
+        "scientific_reviewer": "Is the predicted U supported by calibrated measurements and a documented uncertainty budget?",
+        "technical_owner": "What are installation, moisture, fire, durability and maintenance requirements?"
+      }
+    },
+    "B": {
+      "disposition": "EVIDENCE_MISSING",
+      "evidence": {
+        "financial": "hypothetical project cashflows; no credit offer or verified costs",
+        "legal": "unresolved applicability; see legal register",
+        "numerical": "synthetic exact rational heat model and bounded synthetic observations",
+        "owner": "no identified project owner or approval",
+        "physical": "no material specimen, calibration or site measurements"
+      },
+      "gates": {
+        "financial": "UNKNOWN",
+        "legal": "UNKNOWN",
+        "numerical": "PASS",
+        "owner": "UNKNOWN",
+        "physical": "UNKNOWN"
+      },
+      "simulation_economic_screen": {
+        "adverse_dscr_target_met": false,
+        "adverse_npv_positive": false,
+        "central_conservative_dscr_target_met": false,
+        "central_conservative_npv_positive": true,
+        "central_dscr_target_met": false,
+        "central_npv_positive": true
+      },
+      "source_sha256": {
+        "metrology": "180d87e989390b5e2e5b6f605886ab30ad3b545b835becb7ac56e62c252cb98b",
+        "praxis": "544977a3028cd38e59e8565fb6be3e82e7eac8dac08b08668e35b166ae1b31b3"
+      },
+      "stakeholder_questions": {
+        "beneficiary": "What measurable service improvement and costs will the project deliver?",
+        "competent_authority": "Which actual provisions apply to the location, product and use?",
+        "lender": "What are verified capital costs, savings, downside cash flows and actual credit terms?",
+        "scientific_reviewer": "Is the predicted U supported by calibrated measurements and a documented uncertainty budget?",
+        "technical_owner": "What are installation, moisture, fire, durability and maintenance requirements?"
+      }
+    },
+    "C": {
+      "disposition": "EVIDENCE_MISSING",
+      "evidence": {
+        "financial": "hypothetical project cashflows; no credit offer or verified costs",
+        "legal": "unresolved applicability; see legal register",
+        "numerical": "synthetic exact rational heat model and bounded synthetic observations",
+        "owner": "no identified project owner or approval",
+        "physical": "no material specimen, calibration or site measurements"
+      },
+      "gates": {
+        "financial": "UNKNOWN",
+        "legal": "UNKNOWN",
+        "numerical": "PASS",
+        "owner": "UNKNOWN",
+        "physical": "UNKNOWN"
+      },
+      "simulation_economic_screen": {
+        "adverse_dscr_target_met": false,
+        "adverse_npv_positive": false,
+        "central_conservative_dscr_target_met": false,
+        "central_conservative_npv_positive": false,
+        "central_dscr_target_met": false,
+        "central_npv_positive": false
+      },
+      "source_sha256": {
+        "metrology": "7e9d429f39ffb4e4d933d2367c8cf3d96449307ec01316d66cdd627d0308a5ef",
+        "praxis": "6f2e6f9c8d8eb305d2a24b6b5ba2236d3b2d401dbf1294e470148158d588f861"
+      },
+      "stakeholder_questions": {
+        "beneficiary": "What measurable service improvement and costs will the project deliver?",
+        "competent_authority": "Which actual provisions apply to the location, product and use?",
+        "lender": "What are verified capital costs, savings, downside cash flows and actual credit terms?",
+        "scientific_reviewer": "Is the predicted U supported by calibrated measurements and a documented uncertainty budget?",
+        "technical_owner": "What are installation, moisture, fire, durability and maintenance requirements?"
+      }
+    }
+  },
+  "legal_register": [
+    {
+      "applicability": "UNDETERMINED",
+      "checked_date": "2026-12-04",
+      "evidence_needed": "actual product, intended use, applicable technical specifications and relevant performance/conformity documentation",
+      "id": "EU-CPR",
+      "instrument": "Regulation (EU) 2024/3110 of 27 November 2024",
+      "jurisdiction": "EU",
+      "scope": "marketing of construction products; applicable product-specific specifications and transitional rules to be determined",
+      "source": "https://eur-lex.europa.eu/eli/reg/2024/3110/oj?locale=fr",
+      "status": "UNRESOLVED"
+    },
+    {
+      "applicability": "UNDETERMINED",
+      "checked_date": "2026-12-04",
+      "evidence_needed": "project location, building category, work scope and applicable national provisions",
+      "id": "EU-EPBD",
+      "instrument": "Directive (EU) 2024/1275 of 24 April 2024",
+      "jurisdiction": "EU / relevant Member State",
+      "scope": "energy performance of buildings; national implementing rules and project scope to be determined",
+      "source": "https://eur-lex.europa.eu/eli/dir/2024/1275/oj?locale=fr",
+      "status": "UNRESOLVED"
+    },
+    {
+      "applicability": "UNDETERMINED",
+      "checked_date": null,
+      "evidence_needed": "site, actual product, applicable rules, professional review",
+      "id": "LOCAL",
+      "instrument": null,
+      "jurisdiction": "project site not selected",
+      "scope": "site-specific permissions, fire, moisture and installation requirements to be assessed by qualified parties",
+      "source": null,
+      "status": "UNRESOLVED"
+    }
+  ],
+  "negative_controls": [
+    {
+      "decision": "REVIEW_FAILED_CRITERION",
+      "gates": {
+        "financial": "PASS",
+        "legal": "PASS",
+        "numerical": "FAIL",
+        "owner": "PASS",
+        "physical": "PASS"
+      }
+    },
+    {
+      "decision": "EVIDENCE_MISSING",
+      "gates": {
+        "financial": "PASS",
+        "legal": "PASS",
+        "numerical": "UNKNOWN",
+        "owner": "PASS",
+        "physical": "PASS"
+      }
+    },
+    {
+      "decision": "REVIEW_FAILED_CRITERION",
+      "gates": {
+        "financial": "PASS",
+        "legal": "PASS",
+        "numerical": "PASS",
+        "owner": "PASS",
+        "physical": "FAIL"
+      }
+    },
+    {
+      "decision": "EVIDENCE_MISSING",
+      "gates": {
+        "financial": "PASS",
+        "legal": "PASS",
+        "numerical": "PASS",
+        "owner": "PASS",
+        "physical": "UNKNOWN"
+      }
+    },
+    {
+      "decision": "REVIEW_FAILED_CRITERION",
+      "gates": {
+        "financial": "PASS",
+        "legal": "FAIL",
+        "numerical": "PASS",
+        "owner": "PASS",
+        "physical": "PASS"
+      }
+    },
+    {
+      "decision": "EVIDENCE_MISSING",
+      "gates": {
+        "financial": "PASS",
+        "legal": "UNKNOWN",
+        "numerical": "PASS",
+        "owner": "PASS",
+        "physical": "PASS"
+      }
+    },
+    {
+      "decision": "REVIEW_FAILED_CRITERION",
+      "gates": {
+        "financial": "FAIL",
+        "legal": "PASS",
+        "numerical": "PASS",
+        "owner": "PASS",
+        "physical": "PASS"
+      }
+    },
+    {
+      "decision": "EVIDENCE_MISSING",
+      "gates": {
+        "financial": "UNKNOWN",
+        "legal": "PASS",
+        "numerical": "PASS",
+        "owner": "PASS",
+        "physical": "PASS"
+      }
+    },
+    {
+      "decision": "REVIEW_FAILED_CRITERION",
+      "gates": {
+        "financial": "PASS",
+        "legal": "PASS",
+        "numerical": "PASS",
+        "owner": "FAIL",
+        "physical": "PASS"
+      }
+    },
+    {
+      "decision": "EVIDENCE_MISSING",
+      "gates": {
+        "financial": "PASS",
+        "legal": "PASS",
+        "numerical": "PASS",
+        "owner": "UNKNOWN",
+        "physical": "PASS"
+      }
+    }
+  ],
+  "physical_validation": false,
+  "prior_sha256": "ac3d5ca69e18fc53c0790c5d23890e25f6171a885f6a0fc8351c048aae91f5c3",
+  "real_approval": false,
+  "residues": [
+    "A positive ROI does not establish liquidity or debt coverage.",
+    "Synthetic intervals cannot certify a real measurement or material.",
+    "Legal applicability and third-party approval require project-specific evidence.",
+    "A numerical improvement does not substitute for a missing requirement."
+  ],
+  "schema": "maturitas153.v1"
+}

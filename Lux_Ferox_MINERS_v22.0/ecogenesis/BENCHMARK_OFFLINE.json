@@ -1,0 +1,804 @@
+{
+  "comparison": {
+    "schema": "ecogenesis.comparison.v1",
+    "linear": {
+      "schema": "ecogenesis.report.v1",
+      "spec": {
+        "model": "ecogenesis.paper.v1",
+        "scope": "synthetic paper-material accounting, not an actual manufacturing process",
+        "units": {
+          "mass": "g",
+          "energy": "nominal accounting units",
+          "time": "logical tick"
+        },
+        "batch": {
+          "feed_g": 100,
+          "product_g": 80,
+          "scrap_g": 20,
+          "cost": 4
+        },
+        "recovery": {
+          "scrap_g": 20,
+          "recovered_g": 15,
+          "residue_g": 5,
+          "cost": 2
+        },
+        "scheduling": "synchronous inputs from start of tick; production first for shared energy; recovered feed first",
+        "physical_validation": false
+      },
+      "parameters": {
+        "circular": false,
+        "energy_units": 100,
+        "initial_g": 1000,
+        "production_capacity": 2,
+        "recovery_capacity": 3,
+        "ticks": 12
+      },
+      "history": [
+        {
+          "tick": 1,
+          "before": {
+            "virgin": 1000,
+            "recovered": 0,
+            "product": 0,
+            "scrap": 0,
+            "residue": 0,
+            "energy": 100,
+            "spent": 0
+          },
+          "after": {
+            "virgin": 800,
+            "recovered": 0,
+            "product": 160,
+            "scrap": 40,
+            "residue": 0,
+            "energy": 92,
+            "spent": 8
+          },
+          "production_batches": 2,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 2,
+          "before": {
+            "virgin": 800,
+            "recovered": 0,
+            "product": 160,
+            "scrap": 40,
+            "residue": 0,
+            "energy": 92,
+            "spent": 8
+          },
+          "after": {
+            "virgin": 600,
+            "recovered": 0,
+            "product": 320,
+            "scrap": 80,
+            "residue": 0,
+            "energy": 84,
+            "spent": 16
+          },
+          "production_batches": 2,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 3,
+          "before": {
+            "virgin": 600,
+            "recovered": 0,
+            "product": 320,
+            "scrap": 80,
+            "residue": 0,
+            "energy": 84,
+            "spent": 16
+          },
+          "after": {
+            "virgin": 400,
+            "recovered": 0,
+            "product": 480,
+            "scrap": 120,
+            "residue": 0,
+            "energy": 76,
+            "spent": 24
+          },
+          "production_batches": 2,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 4,
+          "before": {
+            "virgin": 400,
+            "recovered": 0,
+            "product": 480,
+            "scrap": 120,
+            "residue": 0,
+            "energy": 76,
+            "spent": 24
+          },
+          "after": {
+            "virgin": 200,
+            "recovered": 0,
+            "product": 640,
+            "scrap": 160,
+            "residue": 0,
+            "energy": 68,
+            "spent": 32
+          },
+          "production_batches": 2,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 5,
+          "before": {
+            "virgin": 200,
+            "recovered": 0,
+            "product": 640,
+            "scrap": 160,
+            "residue": 0,
+            "energy": 68,
+            "spent": 32
+          },
+          "after": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "production_batches": 2,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 6,
+          "before": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "after": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 7,
+          "before": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "after": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 8,
+          "before": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "after": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 9,
+          "before": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "after": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 10,
+          "before": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "after": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 11,
+          "before": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "after": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 12,
+          "before": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "after": {
+            "virgin": 0,
+            "recovered": 0,
+            "product": 800,
+            "scrap": 200,
+            "residue": 0,
+            "energy": 60,
+            "spent": 40
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        }
+      ],
+      "final": {
+        "virgin": 0,
+        "recovered": 0,
+        "product": 800,
+        "scrap": 200,
+        "residue": 0,
+        "energy": 60,
+        "spent": 40
+      },
+      "metrics": {
+        "production_batches": 10,
+        "recovery_batches": 0,
+        "reused_g": 0,
+        "virgin_consumed_g": 1000,
+        "product_g": 800,
+        "unprocessed_scrap_g": 200,
+        "residue_g": 0,
+        "energy_spent_units": 40,
+        "physical_validations": 0
+      },
+      "residues": [
+        {
+          "kind": "scrap",
+          "grams": 200,
+          "next": "retain as separately classified material; no assumed recovery"
+        }
+      ],
+      "check_passed": true
+    },
+    "circular": {
+      "schema": "ecogenesis.report.v1",
+      "spec": {
+        "model": "ecogenesis.paper.v1",
+        "scope": "synthetic paper-material accounting, not an actual manufacturing process",
+        "units": {
+          "mass": "g",
+          "energy": "nominal accounting units",
+          "time": "logical tick"
+        },
+        "batch": {
+          "feed_g": 100,
+          "product_g": 80,
+          "scrap_g": 20,
+          "cost": 4
+        },
+        "recovery": {
+          "scrap_g": 20,
+          "recovered_g": 15,
+          "residue_g": 5,
+          "cost": 2
+        },
+        "scheduling": "synchronous inputs from start of tick; production first for shared energy; recovered feed first",
+        "physical_validation": false
+      },
+      "parameters": {
+        "circular": true,
+        "energy_units": 100,
+        "initial_g": 1000,
+        "production_capacity": 2,
+        "recovery_capacity": 3,
+        "ticks": 12
+      },
+      "history": [
+        {
+          "tick": 1,
+          "before": {
+            "virgin": 1000,
+            "recovered": 0,
+            "product": 0,
+            "scrap": 0,
+            "residue": 0,
+            "energy": 100,
+            "spent": 0
+          },
+          "after": {
+            "virgin": 800,
+            "recovered": 0,
+            "product": 160,
+            "scrap": 40,
+            "residue": 0,
+            "energy": 92,
+            "spent": 8
+          },
+          "production_batches": 2,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 2,
+          "before": {
+            "virgin": 800,
+            "recovered": 0,
+            "product": 160,
+            "scrap": 40,
+            "residue": 0,
+            "energy": 92,
+            "spent": 8
+          },
+          "after": {
+            "virgin": 600,
+            "recovered": 30,
+            "product": 320,
+            "scrap": 40,
+            "residue": 10,
+            "energy": 80,
+            "spent": 20
+          },
+          "production_batches": 2,
+          "recovery_batches": 2,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 3,
+          "before": {
+            "virgin": 600,
+            "recovered": 30,
+            "product": 320,
+            "scrap": 40,
+            "residue": 10,
+            "energy": 80,
+            "spent": 20
+          },
+          "after": {
+            "virgin": 430,
+            "recovered": 30,
+            "product": 480,
+            "scrap": 40,
+            "residue": 20,
+            "energy": 68,
+            "spent": 32
+          },
+          "production_batches": 2,
+          "recovery_batches": 2,
+          "reused_g": 30,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 4,
+          "before": {
+            "virgin": 430,
+            "recovered": 30,
+            "product": 480,
+            "scrap": 40,
+            "residue": 20,
+            "energy": 68,
+            "spent": 32
+          },
+          "after": {
+            "virgin": 260,
+            "recovered": 30,
+            "product": 640,
+            "scrap": 40,
+            "residue": 30,
+            "energy": 56,
+            "spent": 44
+          },
+          "production_batches": 2,
+          "recovery_batches": 2,
+          "reused_g": 30,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 5,
+          "before": {
+            "virgin": 260,
+            "recovered": 30,
+            "product": 640,
+            "scrap": 40,
+            "residue": 30,
+            "energy": 56,
+            "spent": 44
+          },
+          "after": {
+            "virgin": 90,
+            "recovered": 30,
+            "product": 800,
+            "scrap": 40,
+            "residue": 40,
+            "energy": 44,
+            "spent": 56
+          },
+          "production_batches": 2,
+          "recovery_batches": 2,
+          "reused_g": 30,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 6,
+          "before": {
+            "virgin": 90,
+            "recovered": 30,
+            "product": 800,
+            "scrap": 40,
+            "residue": 40,
+            "energy": 44,
+            "spent": 56
+          },
+          "after": {
+            "virgin": 20,
+            "recovered": 30,
+            "product": 880,
+            "scrap": 20,
+            "residue": 50,
+            "energy": 36,
+            "spent": 64
+          },
+          "production_batches": 1,
+          "recovery_batches": 2,
+          "reused_g": 30,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 7,
+          "before": {
+            "virgin": 20,
+            "recovered": 30,
+            "product": 880,
+            "scrap": 20,
+            "residue": 50,
+            "energy": 36,
+            "spent": 64
+          },
+          "after": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "production_batches": 0,
+          "recovery_batches": 1,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 8,
+          "before": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "after": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 9,
+          "before": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "after": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 10,
+          "before": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "after": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 11,
+          "before": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "after": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        },
+        {
+          "tick": 12,
+          "before": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "after": {
+            "virgin": 20,
+            "recovered": 45,
+            "product": 880,
+            "scrap": 0,
+            "residue": 55,
+            "energy": 34,
+            "spent": 66
+          },
+          "production_batches": 0,
+          "recovery_batches": 0,
+          "reused_g": 0,
+          "mass_error_g": 0,
+          "energy_accounting_error": 0
+        }
+      ],
+      "final": {
+        "virgin": 20,
+        "recovered": 45,
+        "product": 880,
+        "scrap": 0,
+        "residue": 55,
+        "energy": 34,
+        "spent": 66
+      },
+      "metrics": {
+        "production_batches": 11,
+        "recovery_batches": 11,
+        "reused_g": 120,
+        "virgin_consumed_g": 980,
+        "product_g": 880,
+        "unprocessed_scrap_g": 0,
+        "residue_g": 55,
+        "energy_spent_units": 66,
+        "physical_validations": 0
+      },
+      "residues": [
+        {
+          "kind": "residue",
+          "grams": 55,
+          "next": "retain as separately classified material; no assumed recovery"
+        },
+        {
+          "kind": "recovered_stock",
+          "grams": 45,
+          "next": "available for subsequent modeled batches"
+        }
+      ],
+      "check_passed": true
+    },
+    "delta": {
+      "production_batches": 1,
+      "recovery_batches": 11,
+      "reused_g": 120,
+      "virgin_consumed_g": -20,
+      "product_g": 80,
+      "unprocessed_scrap_g": -200,
+      "residue_g": 55,
+      "energy_spent_units": 26,
+      "physical_validations": 0
+    },
+    "scope": "fixed initial mass, energy and horizon; no physical validation"
+  },
+  "linear_receipt": {
+    "head": "1cf1c410ff1792b8d828172ff6981be1b063c9e3fdbbf565940bc462db5e1915",
+    "report": "0ee3de4c1d0d0bc85f6467c6c9b3b38c5acf1de17c679809122e94c0e5c78b3a",
+    "reused": false,
+    "cost_units": 12
+  },
+  "circular_receipt": {
+    "head": "8987589ad6845b3c8ac3d1d846cf19f4824d3abbdfbad6dcfe5bd6a586d75989",
+    "report": "4209aaafeaab0fe63bb88e1ab5f1d77c7d4a15735574e3945d5e023ddddb039e",
+    "reused": false,
+    "cost_units": 12
+  },
+  "replay": {
+    "head": "8987589ad6845b3c8ac3d1d846cf19f4824d3abbdfbad6dcfe5bd6a586d75989",
+    "report": "4209aaafeaab0fe63bb88e1ab5f1d77c7d4a15735574e3945d5e023ddddb039e",
+    "reused": true,
+    "cost_units": 0
+  },
+  "integrity": {
+    "objects": 8,
+    "states": 3,
+    "branches": {
+      "main": "1cf1c410ff1792b8d828172ff6981be1b063c9e3fdbbf565940bc462db5e1915",
+      "circular": "8987589ad6845b3c8ac3d1d846cf19f4824d3abbdfbad6dcfe5bd6a586d75989"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 2,
+    "eco_replay": "PASS"
+  }
+}

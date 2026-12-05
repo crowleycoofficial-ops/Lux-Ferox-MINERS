@@ -1,0 +1,4 @@
+[
+  {"model":"thermal.panel.v1","parameters":{"width":1.0,"thickness":0.1,"fraction":0.5,"k1":0.1,"k2":0.25,"cells":16,"topology":"series"}},
+  {"model":"electronic.rc.v1","parameters":{"R":1000.0,"C":0.000001,"V":1.0,"duration":0.005}}
+]

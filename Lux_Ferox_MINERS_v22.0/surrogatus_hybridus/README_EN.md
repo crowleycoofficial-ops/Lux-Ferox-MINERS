@@ -1,0 +1,5 @@
+# Lot 93 — SURROGATUS HYBRIDUS
+
+Fixed offline benchmark. A=I-L/8, B=I-L/4; A²-B=L²/64. A² and B commute and are infinity-norm contractions. Telescoping their fourth powers yields ||A^8 v-B^4 v||inf <= ||L²v||inf/16. The engine evaluates L v and L² v before comparing this bound to 0.25 K. If sufficient, it completes B^4 v using two more applications; otherwise it completes A^8 v using six more. Selection never uses reference output, which is only used for benchmarking. Both initial applications are counted in either route. Four residues enter TERRIL and the report is verified after reopening NIDUS. The bound is conservative and rejects ten otherwise adequate approximations in this benchmark.
+
+Commands: `python -m surrogatus_hybridus.campaign`; `python -m unittest discover -s tests -p test_hybrid_campaign.py -v`. TIMING.json: local rational-arithmetic measurements including setup and decision, precomputed legacy fit, excluding persistence and external verification. No energy measurement. Illustrative tolerance, constant parameters, fixed graphs, discrete model only. No neural model, live equipment or physical validation.

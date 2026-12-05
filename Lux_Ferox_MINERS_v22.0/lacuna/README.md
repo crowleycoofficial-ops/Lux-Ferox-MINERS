@@ -1,0 +1,7 @@
+# LACUNA — lot 51 / v6.0
+
+Audit de couverture du banc spatial abstrait : trois modes (2, 3, 4), cinq grilles (24, 48, 72, 96, 144), deux types d'observation (spectre linéaire et trajectoire non linéaire archivée). Les références proviennent des benchmarks SPATIAL VERITAS, REVALORISATIO, MORPHOSTASIS et ADAPTATIO. Les trajectoires retenues utilisent les coefficients de diffusion [0.05, 1.0] et le profil exact du mode. Les sources ADAPTATIO sont vérifiées par leur empreinte déclarée. La source MORPHOGENESIS II documente séparément l'absence de validation physique des polylignes.
+
+15/15 cases spectrales et 6/15 cases non linéaires sont documentées. Neuf cases sans trajectoire dans ces sources (les trois modes sur les grilles 72, 96, 144) et une limite de validation physique sont conservées dans TERRIL. L'absence documentaire n'est pas une preuve d'inexistence ; aucune nouvelle simulation PDE n'est lancée. Les critères sont déclarés manuellement, et non inférés automatiquement. Couverture ne signifie ni convergence démontrée ni validation.
+
+`python -m lacuna.campaign` construit, conserve et rejoue le rapport composite des lots 49–51 dans une base NIDUS temporaire. `examples/lot51/REPORT.json` conserve un exemple intégral. Le coût nominal d'une unité n'est ni temps CPU ni joules ; une réutilisation idempotente vérifie encore le rapport. Pas de service, d'accès réseau ni de validation physique. `python -m unittest discover -s tests -p test_archive_map.py -v` exécute les tests spécifiques.

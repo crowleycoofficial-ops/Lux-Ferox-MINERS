@@ -1,0 +1,318 @@
+{
+  "conditional_ancestral_sets": [
+    {
+      "assumption": "hypothetical common ancestor; arbitrary losses; additions bounded independently per witness; not a transmission-tree fit",
+      "candidate_ancestors": [
+        [
+          "dot_group",
+          "grid_decoration",
+          "repeated_band",
+          "spiral_decoration"
+        ]
+      ],
+      "count": 1,
+      "max_additions_per_witness": 0
+    },
+    {
+      "assumption": "hypothetical common ancestor; arbitrary losses; additions bounded independently per witness; not a transmission-tree fit",
+      "candidate_ancestors": [
+        [
+          "dot_group",
+          "grid_decoration",
+          "spiral_decoration"
+        ],
+        [
+          "grid_decoration",
+          "repeated_band"
+        ],
+        [
+          "grid_decoration",
+          "repeated_band",
+          "spiral_decoration"
+        ],
+        [
+          "dot_group",
+          "repeated_band"
+        ],
+        [
+          "dot_group",
+          "repeated_band",
+          "spiral_decoration"
+        ],
+        [
+          "dot_group",
+          "grid_decoration",
+          "repeated_band"
+        ],
+        [
+          "dot_group",
+          "grid_decoration",
+          "repeated_band",
+          "spiral_decoration"
+        ]
+      ],
+      "count": 7,
+      "max_additions_per_witness": 1
+    },
+    {
+      "assumption": "hypothetical common ancestor; arbitrary losses; additions bounded independently per witness; not a transmission-tree fit",
+      "candidate_ancestors": [
+        [],
+        [
+          "spiral_decoration"
+        ],
+        [
+          "grid_decoration"
+        ],
+        [
+          "grid_decoration",
+          "spiral_decoration"
+        ],
+        [
+          "dot_group"
+        ],
+        [
+          "dot_group",
+          "spiral_decoration"
+        ],
+        [
+          "dot_group",
+          "grid_decoration"
+        ],
+        [
+          "dot_group",
+          "grid_decoration",
+          "spiral_decoration"
+        ],
+        [
+          "repeated_band"
+        ],
+        [
+          "repeated_band",
+          "spiral_decoration"
+        ],
+        [
+          "grid_decoration",
+          "repeated_band"
+        ],
+        [
+          "grid_decoration",
+          "repeated_band",
+          "spiral_decoration"
+        ],
+        [
+          "dot_group",
+          "repeated_band"
+        ],
+        [
+          "dot_group",
+          "repeated_band",
+          "spiral_decoration"
+        ],
+        [
+          "dot_group",
+          "grid_decoration",
+          "repeated_band"
+        ],
+        [
+          "dot_group",
+          "grid_decoration",
+          "repeated_band",
+          "spiral_decoration"
+        ]
+      ],
+      "count": 16,
+      "max_additions_per_witness": 4
+    }
+  ],
+  "features": [
+    {
+      "documentary_roots_not_feature_origins": [
+        "object_D",
+        "oral_C",
+        "text_A"
+      ],
+      "earliest_witness": {
+        "id": "object_D",
+        "interval": [
+          -1500,
+          -1400
+        ]
+      },
+      "feature": "repeated_band",
+      "independence": "NOT_ESTABLISHED",
+      "negative": [],
+      "origin": "UNKNOWN",
+      "positive": [
+        "text_A",
+        "text_B",
+        "oral_C",
+        "object_D"
+      ],
+      "roots_attesting_feature": [
+        "text_A",
+        "oral_C",
+        "object_D"
+      ],
+      "unknown": []
+    },
+    {
+      "documentary_roots_not_feature_origins": [
+        "text_A"
+      ],
+      "earliest_witness": {
+        "id": "text_A",
+        "interval": [
+          -900,
+          -800
+        ]
+      },
+      "feature": "dot_group",
+      "independence": "NOT_ESTABLISHED",
+      "negative": [],
+      "origin": "UNKNOWN",
+      "positive": [
+        "text_A",
+        "text_B"
+      ],
+      "roots_attesting_feature": [
+        "text_A"
+      ],
+      "unknown": [
+        "oral_C",
+        "object_D"
+      ]
+    },
+    {
+      "documentary_roots_not_feature_origins": [
+        "text_A"
+      ],
+      "earliest_witness": {
+        "id": "text_B",
+        "interval": [
+          -400,
+          -300
+        ]
+      },
+      "feature": "grid_decoration",
+      "independence": "NOT_ESTABLISHED",
+      "negative": [],
+      "origin": "UNKNOWN",
+      "positive": [
+        "text_B"
+      ],
+      "roots_attesting_feature": [],
+      "unknown": [
+        "text_A",
+        "oral_C",
+        "object_D"
+      ]
+    },
+    {
+      "documentary_roots_not_feature_origins": [
+        "oral_C"
+      ],
+      "earliest_witness": {
+        "id": "oral_C",
+        "interval": [
+          1900,
+          1920
+        ]
+      },
+      "feature": "spiral_decoration",
+      "independence": "NOT_ESTABLISHED",
+      "negative": [],
+      "origin": "UNKNOWN",
+      "positive": [
+        "oral_C"
+      ],
+      "roots_attesting_feature": [
+        "oral_C"
+      ],
+      "unknown": [
+        "text_A",
+        "text_B",
+        "object_D"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "composition": [
+        -1200,
+        -1100
+      ],
+      "id": "text_A",
+      "medium": "written",
+      "observations": {
+        "dot_group": true,
+        "repeated_band": true
+      },
+      "parents": [],
+      "witness": [
+        -900,
+        -800
+      ]
+    },
+    {
+      "composition": [
+        -700,
+        -600
+      ],
+      "id": "text_B",
+      "medium": "written",
+      "observations": {
+        "dot_group": true,
+        "grid_decoration": true,
+        "repeated_band": true
+      },
+      "parents": [
+        "text_A"
+      ],
+      "witness": [
+        -400,
+        -300
+      ]
+    },
+    {
+      "composition": null,
+      "id": "oral_C",
+      "medium": "oral_recording",
+      "observations": {
+        "repeated_band": true,
+        "spiral_decoration": true
+      },
+      "parents": [],
+      "witness": [
+        1900,
+        1920
+      ]
+    },
+    {
+      "composition": null,
+      "id": "object_D",
+      "medium": "material",
+      "observations": {
+        "repeated_band": true
+      },
+      "parents": [],
+      "witness": [
+        -1500,
+        -1400
+      ]
+    }
+  ],
+  "residues": [
+    {
+      "kind": "ORAL_PREHISTORY_UNDATED",
+      "record": "oral_C"
+    },
+    {
+      "kind": "ANCESTRAL_COHERENCE_NOT_ESTABLISHED",
+      "scope": "union of attestations is not a single ancestral tradition"
+    }
+  ],
+  "schema": "genealogia_historica.report.v1",
+  "source_sha256": "6af9223bf5a86eb2aea060ccdef9fb556a91a463c7cae5dbcee3d7f54daf93df",
+  "synthetic": true
+}

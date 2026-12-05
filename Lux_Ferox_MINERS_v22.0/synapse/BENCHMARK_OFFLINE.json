@@ -1,0 +1,816 @@
+{
+  "schema": "synapse.benchmark.v1",
+  "synthetic": true,
+  "runs": [
+    {
+      "head": "3bfc309d502c64a8a59ba32ea477338c4c771fe1252800c47d70457282a11a48",
+      "assessment_id": "b56111ad27a1be01b0936c15e41fe7704486b3f7efc34dadff1940d056eadef6",
+      "assessment": {
+        "schema": "synapse.assessment.v1",
+        "plan": {
+          "direction": "decrease",
+          "factor": "topology",
+          "fixed_parameters": {
+            "cells": 16,
+            "fraction": 0.5,
+            "k1": 0.1,
+            "k2": 0.25,
+            "thickness": 0.1,
+            "width": 1.0
+          },
+          "jobs": [
+            {
+              "model": "thermal.panel.v1",
+              "parameters": {
+                "cells": 16,
+                "fraction": 0.5,
+                "k1": 0.1,
+                "k2": 0.25,
+                "thickness": 0.1,
+                "topology": "parallel",
+                "width": 1.0
+              }
+            },
+            {
+              "model": "thermal.panel.v1",
+              "parameters": {
+                "cells": 16,
+                "fraction": 0.5,
+                "k1": 0.1,
+                "k2": 0.25,
+                "thickness": 0.1,
+                "topology": "series",
+                "width": 1.0
+              }
+            }
+          ],
+          "levels": [
+            "parallel",
+            "series"
+          ],
+          "min_effect": 0.01,
+          "observable": "conductance",
+          "roles": [
+            "PROPOSER",
+            "CRITIC",
+            "RECORDER"
+          ],
+          "schema": "synapse.plan.v1",
+          "scope": "deterministic civil model contrast; no physical validation",
+          "template": "laminate_orientation",
+          "unit": "W/(m2 K)"
+        },
+        "plan_id": "191efe07109b52790f66fee942d8fd85aaf1dfa06e6d9158ffd2e1cfdc023935",
+        "result_ids": [
+          "620a7a55c589a34234d6a441d26b54ba645354b7186189d952ba6c2f3cd10094",
+          "c90978c8ee705c25a64f550fbe82b59128638f6d36cfc17ab1dee4a329e592ac"
+        ],
+        "values": [
+          1.749999999999974,
+          1.4285714285713946
+        ],
+        "delta": -0.3214285714285794,
+        "signed_effect": 0.3214285714285794,
+        "verdict": "SUPPORTED_IN_MODEL",
+        "critic": {
+          "failed_controls": [],
+          "single_factor_contrast": true,
+          "independent_physical_evidence": false,
+          "causality_scope": "intervention within fixed deterministic model only",
+          "uncertainty": "not estimated"
+        },
+        "physical_validation": false
+      },
+      "new_results": 2,
+      "reused_assessment": false,
+      "cost_units": 8
+    },
+    {
+      "head": "eef6b1cebec4a062e90289685046ed60ab6722408100c1bca63e98fe8f2e62d3",
+      "assessment_id": "f60b363573470c54deb921512e73bb0d4dad5dc7162fcb5c61250b698965936f",
+      "assessment": {
+        "schema": "synapse.assessment.v1",
+        "plan": {
+          "direction": "increase",
+          "factor": "topology",
+          "fixed_parameters": {
+            "cells": 16,
+            "fraction": 0.5,
+            "k1": 0.1,
+            "k2": 0.25,
+            "thickness": 0.1,
+            "width": 1.0
+          },
+          "jobs": [
+            {
+              "model": "thermal.panel.v1",
+              "parameters": {
+                "cells": 16,
+                "fraction": 0.5,
+                "k1": 0.1,
+                "k2": 0.25,
+                "thickness": 0.1,
+                "topology": "parallel",
+                "width": 1.0
+              }
+            },
+            {
+              "model": "thermal.panel.v1",
+              "parameters": {
+                "cells": 16,
+                "fraction": 0.5,
+                "k1": 0.1,
+                "k2": 0.25,
+                "thickness": 0.1,
+                "topology": "series",
+                "width": 1.0
+              }
+            }
+          ],
+          "levels": [
+            "parallel",
+            "series"
+          ],
+          "min_effect": 0.01,
+          "observable": "conductance",
+          "roles": [
+            "PROPOSER",
+            "CRITIC",
+            "RECORDER"
+          ],
+          "schema": "synapse.plan.v1",
+          "scope": "deterministic civil model contrast; no physical validation",
+          "template": "laminate_orientation",
+          "unit": "W/(m2 K)"
+        },
+        "plan_id": "69a1f583677b4dbbedf34d1e7c3ef66e769f4ffd5c22b446e86bf47a0c5bfec1",
+        "result_ids": [
+          "620a7a55c589a34234d6a441d26b54ba645354b7186189d952ba6c2f3cd10094",
+          "c90978c8ee705c25a64f550fbe82b59128638f6d36cfc17ab1dee4a329e592ac"
+        ],
+        "values": [
+          1.749999999999974,
+          1.4285714285713946
+        ],
+        "delta": -0.3214285714285794,
+        "signed_effect": -0.3214285714285794,
+        "verdict": "CONTRADICTED_IN_MODEL",
+        "critic": {
+          "failed_controls": [],
+          "single_factor_contrast": true,
+          "independent_physical_evidence": false,
+          "causality_scope": "intervention within fixed deterministic model only",
+          "uncertainty": "not estimated"
+        },
+        "physical_validation": false
+      },
+      "new_results": 0,
+      "reused_assessment": false,
+      "cost_units": 0
+    },
+    {
+      "head": "794e36a0c184eada64eaf898489f004123d662910d2a996f49984886b0cdff4f",
+      "assessment_id": "b4a790343c90916e9c566999d46395c863c62eea780833cc87d7859249237afa",
+      "assessment": {
+        "schema": "synapse.assessment.v1",
+        "plan": {
+          "direction": "decrease",
+          "factor": "topology",
+          "fixed_parameters": {
+            "cells": 16,
+            "fraction": 0.5,
+            "k1": 0.1,
+            "k2": 0.25,
+            "thickness": 0.1,
+            "width": 1.0
+          },
+          "jobs": [
+            {
+              "model": "thermal.panel.v1",
+              "parameters": {
+                "cells": 16,
+                "fraction": 0.5,
+                "k1": 0.1,
+                "k2": 0.25,
+                "thickness": 0.1,
+                "topology": "parallel",
+                "width": 1.0
+              }
+            },
+            {
+              "model": "thermal.panel.v1",
+              "parameters": {
+                "cells": 16,
+                "fraction": 0.5,
+                "k1": 0.1,
+                "k2": 0.25,
+                "thickness": 0.1,
+                "topology": "series",
+                "width": 1.0
+              }
+            }
+          ],
+          "levels": [
+            "parallel",
+            "series"
+          ],
+          "min_effect": 0.5,
+          "observable": "conductance",
+          "roles": [
+            "PROPOSER",
+            "CRITIC",
+            "RECORDER"
+          ],
+          "schema": "synapse.plan.v1",
+          "scope": "deterministic civil model contrast; no physical validation",
+          "template": "laminate_orientation",
+          "unit": "W/(m2 K)"
+        },
+        "plan_id": "e0a745bc1332d8fd7f1e13ef11e25cf05ee9917f560660aeb0f5824dc3a14e33",
+        "result_ids": [
+          "620a7a55c589a34234d6a441d26b54ba645354b7186189d952ba6c2f3cd10094",
+          "c90978c8ee705c25a64f550fbe82b59128638f6d36cfc17ab1dee4a329e592ac"
+        ],
+        "values": [
+          1.749999999999974,
+          1.4285714285713946
+        ],
+        "delta": -0.3214285714285794,
+        "signed_effect": 0.3214285714285794,
+        "verdict": "INCONCLUSIVE_EFFECT",
+        "critic": {
+          "failed_controls": [],
+          "single_factor_contrast": true,
+          "independent_physical_evidence": false,
+          "causality_scope": "intervention within fixed deterministic model only",
+          "uncertainty": "not estimated"
+        },
+        "physical_validation": false
+      },
+      "new_results": 0,
+      "reused_assessment": false,
+      "cost_units": 0
+    },
+    {
+      "head": "238c6b2c0f6c245e8745e6d4fd7952389635361f13570c91055635eb67b3cabb",
+      "assessment_id": "6465e1c094699410dc6f0f10a9ebc576056133cd60d5d0148f2cb9d6a8755dfd",
+      "assessment": {
+        "schema": "synapse.assessment.v1",
+        "plan": {
+          "direction": "increase",
+          "factor": "closed",
+          "fixed_parameters": {
+            "T_ambient": 19.0,
+            "T_initial": 26.0,
+            "area": 1.0,
+            "duration": 3600.0,
+            "fraction": 0.5,
+            "heat_capacity": 30000.0,
+            "k1": 0.1,
+            "k2": 0.25,
+            "tau": 600.0,
+            "thickness": 0.1,
+            "topology": "series",
+            "total_water": 0.04,
+            "vapor_initial": 0.008,
+            "width": 1.0
+          },
+          "jobs": [
+            {
+              "model": "physical.indoor_buffer.v1",
+              "parameters": {
+                "T_ambient": 19.0,
+                "T_initial": 26.0,
+                "area": 1.0,
+                "closed": false,
+                "duration": 3600.0,
+                "fraction": 0.5,
+                "heat_capacity": 30000.0,
+                "k1": 0.1,
+                "k2": 0.25,
+                "tau": 600.0,
+                "thickness": 0.1,
+                "topology": "series",
+                "total_water": 0.04,
+                "vapor_initial": 0.008,
+                "width": 1.0
+              }
+            },
+            {
+              "model": "physical.indoor_buffer.v1",
+              "parameters": {
+                "T_ambient": 19.0,
+                "T_initial": 26.0,
+                "area": 1.0,
+                "closed": true,
+                "duration": 3600.0,
+                "fraction": 0.5,
+                "heat_capacity": 30000.0,
+                "k1": 0.1,
+                "k2": 0.25,
+                "tau": 600.0,
+                "thickness": 0.1,
+                "topology": "series",
+                "total_water": 0.04,
+                "vapor_initial": 0.008,
+                "width": 1.0
+              }
+            }
+          ],
+          "levels": [
+            false,
+            true
+          ],
+          "min_effect": 0.01,
+          "observable": "T_final",
+          "roles": [
+            "PROPOSER",
+            "CRITIC",
+            "RECORDER"
+          ],
+          "schema": "synapse.plan.v1",
+          "scope": "deterministic civil model contrast; no physical validation",
+          "template": "indoor_boundary",
+          "unit": "degC"
+        },
+        "plan_id": "f3ea8b2a34b9389b7027f76ff172f38d8da6d0a587f2abb841de62096ee22205",
+        "result_ids": [
+          "7c2f9ca20009c12c5eb692ab2e15293737553d8d5c21af990654b5c070818f0c",
+          "89ca5d6a0a961e926e8adb1b804ca1372882a0d9d6fbcb14efe7f16b8b1ff421"
+        ],
+        "values": [
+          24.085544831392326,
+          25.02087791143705
+        ],
+        "delta": 0.9353330800447246,
+        "signed_effect": 0.9353330800447246,
+        "verdict": "SUPPORTED_IN_MODEL",
+        "critic": {
+          "failed_controls": [],
+          "single_factor_contrast": true,
+          "independent_physical_evidence": false,
+          "causality_scope": "intervention within fixed deterministic model only",
+          "uncertainty": "not estimated"
+        },
+        "physical_validation": false
+      },
+      "new_results": 2,
+      "reused_assessment": false,
+      "cost_units": 16
+    }
+  ],
+  "replay": {
+    "head": "794e36a0c184eada64eaf898489f004123d662910d2a996f49984886b0cdff4f",
+    "assessment_id": "b56111ad27a1be01b0936c15e41fe7704486b3f7efc34dadff1940d056eadef6",
+    "assessment": {
+      "critic": {
+        "causality_scope": "intervention within fixed deterministic model only",
+        "failed_controls": [],
+        "independent_physical_evidence": false,
+        "single_factor_contrast": true,
+        "uncertainty": "not estimated"
+      },
+      "delta": -0.3214285714285794,
+      "physical_validation": false,
+      "plan": {
+        "direction": "decrease",
+        "factor": "topology",
+        "fixed_parameters": {
+          "cells": 16,
+          "fraction": 0.5,
+          "k1": 0.1,
+          "k2": 0.25,
+          "thickness": 0.1,
+          "width": 1.0
+        },
+        "jobs": [
+          {
+            "model": "thermal.panel.v1",
+            "parameters": {
+              "cells": 16,
+              "fraction": 0.5,
+              "k1": 0.1,
+              "k2": 0.25,
+              "thickness": 0.1,
+              "topology": "parallel",
+              "width": 1.0
+            }
+          },
+          {
+            "model": "thermal.panel.v1",
+            "parameters": {
+              "cells": 16,
+              "fraction": 0.5,
+              "k1": 0.1,
+              "k2": 0.25,
+              "thickness": 0.1,
+              "topology": "series",
+              "width": 1.0
+            }
+          }
+        ],
+        "levels": [
+          "parallel",
+          "series"
+        ],
+        "min_effect": 0.01,
+        "observable": "conductance",
+        "roles": [
+          "PROPOSER",
+          "CRITIC",
+          "RECORDER"
+        ],
+        "schema": "synapse.plan.v1",
+        "scope": "deterministic civil model contrast; no physical validation",
+        "template": "laminate_orientation",
+        "unit": "W/(m2 K)"
+      },
+      "plan_id": "191efe07109b52790f66fee942d8fd85aaf1dfa06e6d9158ffd2e1cfdc023935",
+      "result_ids": [
+        "620a7a55c589a34234d6a441d26b54ba645354b7186189d952ba6c2f3cd10094",
+        "c90978c8ee705c25a64f550fbe82b59128638f6d36cfc17ab1dee4a329e592ac"
+      ],
+      "schema": "synapse.assessment.v1",
+      "signed_effect": 0.3214285714285794,
+      "values": [
+        1.749999999999974,
+        1.4285714285713946
+      ],
+      "verdict": "SUPPORTED_IN_MODEL"
+    },
+    "new_results": 0,
+    "reused_assessment": true,
+    "cost_units": 0
+  },
+  "knowledge": {
+    "main": {
+      "schema": "synapse.knowledge.v1",
+      "head": "794e36a0c184eada64eaf898489f004123d662910d2a996f49984886b0cdff4f",
+      "assessments": [
+        {
+          "id": "b56111ad27a1be01b0936c15e41fe7704486b3f7efc34dadff1940d056eadef6",
+          "critic": {
+            "causality_scope": "intervention within fixed deterministic model only",
+            "failed_controls": [],
+            "independent_physical_evidence": false,
+            "single_factor_contrast": true,
+            "uncertainty": "not estimated"
+          },
+          "delta": -0.3214285714285794,
+          "physical_validation": false,
+          "plan": {
+            "direction": "decrease",
+            "factor": "topology",
+            "fixed_parameters": {
+              "cells": 16,
+              "fraction": 0.5,
+              "k1": 0.1,
+              "k2": 0.25,
+              "thickness": 0.1,
+              "width": 1.0
+            },
+            "jobs": [
+              {
+                "model": "thermal.panel.v1",
+                "parameters": {
+                  "cells": 16,
+                  "fraction": 0.5,
+                  "k1": 0.1,
+                  "k2": 0.25,
+                  "thickness": 0.1,
+                  "topology": "parallel",
+                  "width": 1.0
+                }
+              },
+              {
+                "model": "thermal.panel.v1",
+                "parameters": {
+                  "cells": 16,
+                  "fraction": 0.5,
+                  "k1": 0.1,
+                  "k2": 0.25,
+                  "thickness": 0.1,
+                  "topology": "series",
+                  "width": 1.0
+                }
+              }
+            ],
+            "levels": [
+              "parallel",
+              "series"
+            ],
+            "min_effect": 0.01,
+            "observable": "conductance",
+            "roles": [
+              "PROPOSER",
+              "CRITIC",
+              "RECORDER"
+            ],
+            "schema": "synapse.plan.v1",
+            "scope": "deterministic civil model contrast; no physical validation",
+            "template": "laminate_orientation",
+            "unit": "W/(m2 K)"
+          },
+          "plan_id": "191efe07109b52790f66fee942d8fd85aaf1dfa06e6d9158ffd2e1cfdc023935",
+          "result_ids": [
+            "620a7a55c589a34234d6a441d26b54ba645354b7186189d952ba6c2f3cd10094",
+            "c90978c8ee705c25a64f550fbe82b59128638f6d36cfc17ab1dee4a329e592ac"
+          ],
+          "schema": "synapse.assessment.v1",
+          "signed_effect": 0.3214285714285794,
+          "values": [
+            1.749999999999974,
+            1.4285714285713946
+          ],
+          "verdict": "SUPPORTED_IN_MODEL"
+        },
+        {
+          "id": "f60b363573470c54deb921512e73bb0d4dad5dc7162fcb5c61250b698965936f",
+          "critic": {
+            "causality_scope": "intervention within fixed deterministic model only",
+            "failed_controls": [],
+            "independent_physical_evidence": false,
+            "single_factor_contrast": true,
+            "uncertainty": "not estimated"
+          },
+          "delta": -0.3214285714285794,
+          "physical_validation": false,
+          "plan": {
+            "direction": "increase",
+            "factor": "topology",
+            "fixed_parameters": {
+              "cells": 16,
+              "fraction": 0.5,
+              "k1": 0.1,
+              "k2": 0.25,
+              "thickness": 0.1,
+              "width": 1.0
+            },
+            "jobs": [
+              {
+                "model": "thermal.panel.v1",
+                "parameters": {
+                  "cells": 16,
+                  "fraction": 0.5,
+                  "k1": 0.1,
+                  "k2": 0.25,
+                  "thickness": 0.1,
+                  "topology": "parallel",
+                  "width": 1.0
+                }
+              },
+              {
+                "model": "thermal.panel.v1",
+                "parameters": {
+                  "cells": 16,
+                  "fraction": 0.5,
+                  "k1": 0.1,
+                  "k2": 0.25,
+                  "thickness": 0.1,
+                  "topology": "series",
+                  "width": 1.0
+                }
+              }
+            ],
+            "levels": [
+              "parallel",
+              "series"
+            ],
+            "min_effect": 0.01,
+            "observable": "conductance",
+            "roles": [
+              "PROPOSER",
+              "CRITIC",
+              "RECORDER"
+            ],
+            "schema": "synapse.plan.v1",
+            "scope": "deterministic civil model contrast; no physical validation",
+            "template": "laminate_orientation",
+            "unit": "W/(m2 K)"
+          },
+          "plan_id": "69a1f583677b4dbbedf34d1e7c3ef66e769f4ffd5c22b446e86bf47a0c5bfec1",
+          "result_ids": [
+            "620a7a55c589a34234d6a441d26b54ba645354b7186189d952ba6c2f3cd10094",
+            "c90978c8ee705c25a64f550fbe82b59128638f6d36cfc17ab1dee4a329e592ac"
+          ],
+          "schema": "synapse.assessment.v1",
+          "signed_effect": -0.3214285714285794,
+          "values": [
+            1.749999999999974,
+            1.4285714285713946
+          ],
+          "verdict": "CONTRADICTED_IN_MODEL"
+        },
+        {
+          "id": "b4a790343c90916e9c566999d46395c863c62eea780833cc87d7859249237afa",
+          "critic": {
+            "causality_scope": "intervention within fixed deterministic model only",
+            "failed_controls": [],
+            "independent_physical_evidence": false,
+            "single_factor_contrast": true,
+            "uncertainty": "not estimated"
+          },
+          "delta": -0.3214285714285794,
+          "physical_validation": false,
+          "plan": {
+            "direction": "decrease",
+            "factor": "topology",
+            "fixed_parameters": {
+              "cells": 16,
+              "fraction": 0.5,
+              "k1": 0.1,
+              "k2": 0.25,
+              "thickness": 0.1,
+              "width": 1.0
+            },
+            "jobs": [
+              {
+                "model": "thermal.panel.v1",
+                "parameters": {
+                  "cells": 16,
+                  "fraction": 0.5,
+                  "k1": 0.1,
+                  "k2": 0.25,
+                  "thickness": 0.1,
+                  "topology": "parallel",
+                  "width": 1.0
+                }
+              },
+              {
+                "model": "thermal.panel.v1",
+                "parameters": {
+                  "cells": 16,
+                  "fraction": 0.5,
+                  "k1": 0.1,
+                  "k2": 0.25,
+                  "thickness": 0.1,
+                  "topology": "series",
+                  "width": 1.0
+                }
+              }
+            ],
+            "levels": [
+              "parallel",
+              "series"
+            ],
+            "min_effect": 0.5,
+            "observable": "conductance",
+            "roles": [
+              "PROPOSER",
+              "CRITIC",
+              "RECORDER"
+            ],
+            "schema": "synapse.plan.v1",
+            "scope": "deterministic civil model contrast; no physical validation",
+            "template": "laminate_orientation",
+            "unit": "W/(m2 K)"
+          },
+          "plan_id": "e0a745bc1332d8fd7f1e13ef11e25cf05ee9917f560660aeb0f5824dc3a14e33",
+          "result_ids": [
+            "620a7a55c589a34234d6a441d26b54ba645354b7186189d952ba6c2f3cd10094",
+            "c90978c8ee705c25a64f550fbe82b59128638f6d36cfc17ab1dee4a329e592ac"
+          ],
+          "schema": "synapse.assessment.v1",
+          "signed_effect": 0.3214285714285794,
+          "values": [
+            1.749999999999974,
+            1.4285714285713946
+          ],
+          "verdict": "INCONCLUSIVE_EFFECT"
+        }
+      ],
+      "physical_validation": false
+    },
+    "boundary": {
+      "schema": "synapse.knowledge.v1",
+      "head": "238c6b2c0f6c245e8745e6d4fd7952389635361f13570c91055635eb67b3cabb",
+      "assessments": [
+        {
+          "id": "6465e1c094699410dc6f0f10a9ebc576056133cd60d5d0148f2cb9d6a8755dfd",
+          "critic": {
+            "causality_scope": "intervention within fixed deterministic model only",
+            "failed_controls": [],
+            "independent_physical_evidence": false,
+            "single_factor_contrast": true,
+            "uncertainty": "not estimated"
+          },
+          "delta": 0.9353330800447246,
+          "physical_validation": false,
+          "plan": {
+            "direction": "increase",
+            "factor": "closed",
+            "fixed_parameters": {
+              "T_ambient": 19.0,
+              "T_initial": 26.0,
+              "area": 1.0,
+              "duration": 3600.0,
+              "fraction": 0.5,
+              "heat_capacity": 30000.0,
+              "k1": 0.1,
+              "k2": 0.25,
+              "tau": 600.0,
+              "thickness": 0.1,
+              "topology": "series",
+              "total_water": 0.04,
+              "vapor_initial": 0.008,
+              "width": 1.0
+            },
+            "jobs": [
+              {
+                "model": "physical.indoor_buffer.v1",
+                "parameters": {
+                  "T_ambient": 19.0,
+                  "T_initial": 26.0,
+                  "area": 1.0,
+                  "closed": false,
+                  "duration": 3600.0,
+                  "fraction": 0.5,
+                  "heat_capacity": 30000.0,
+                  "k1": 0.1,
+                  "k2": 0.25,
+                  "tau": 600.0,
+                  "thickness": 0.1,
+                  "topology": "series",
+                  "total_water": 0.04,
+                  "vapor_initial": 0.008,
+                  "width": 1.0
+                }
+              },
+              {
+                "model": "physical.indoor_buffer.v1",
+                "parameters": {
+                  "T_ambient": 19.0,
+                  "T_initial": 26.0,
+                  "area": 1.0,
+                  "closed": true,
+                  "duration": 3600.0,
+                  "fraction": 0.5,
+                  "heat_capacity": 30000.0,
+                  "k1": 0.1,
+                  "k2": 0.25,
+                  "tau": 600.0,
+                  "thickness": 0.1,
+                  "topology": "series",
+                  "total_water": 0.04,
+                  "vapor_initial": 0.008,
+                  "width": 1.0
+                }
+              }
+            ],
+            "levels": [
+              false,
+              true
+            ],
+            "min_effect": 0.01,
+            "observable": "T_final",
+            "roles": [
+              "PROPOSER",
+              "CRITIC",
+              "RECORDER"
+            ],
+            "schema": "synapse.plan.v1",
+            "scope": "deterministic civil model contrast; no physical validation",
+            "template": "indoor_boundary",
+            "unit": "degC"
+          },
+          "plan_id": "f3ea8b2a34b9389b7027f76ff172f38d8da6d0a587f2abb841de62096ee22205",
+          "result_ids": [
+            "7c2f9ca20009c12c5eb692ab2e15293737553d8d5c21af990654b5c070818f0c",
+            "89ca5d6a0a961e926e8adb1b804ca1372882a0d9d6fbcb14efe7f16b8b1ff421"
+          ],
+          "schema": "synapse.assessment.v1",
+          "signed_effect": 0.9353330800447246,
+          "values": [
+            24.085544831392326,
+            25.02087791143705
+          ],
+          "verdict": "SUPPORTED_IN_MODEL"
+        }
+      ],
+      "physical_validation": false
+    }
+  },
+  "integrity": {
+    "objects": 25,
+    "states": 11,
+    "branches": {
+      "main": "794e36a0c184eada64eaf898489f004123d662910d2a996f49984886b0cdff4f",
+      "boundary": "238c6b2c0f6c245e8745e6d4fd7952389635361f13570c91055635eb67b3cabb"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 10
+  },
+  "metrics": {
+    "assessments": 4,
+    "new_solver_results": 4,
+    "cost_units": 24,
+    "residues": 2,
+    "verdicts": {
+      "SUPPORTED_IN_MODEL": 2,
+      "CONTRADICTED_IN_MODEL": 1,
+      "INCONCLUSIVE_EFFECT": 1,
+      "INCONCLUSIVE_NUMERICAL_CONTROL": 0
+    },
+    "physical_validations": 0
+  }
+}

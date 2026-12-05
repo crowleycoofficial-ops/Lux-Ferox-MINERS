@@ -1,0 +1,871 @@
+{
+  "seed": {
+    "head": "a3164539ac07cd6705bd85587672708c853f3031d5975c95ab35a881665a7065",
+    "reused": false,
+    "new_checkpoints": 4,
+    "recurrence_updates": 16
+  },
+  "after_reopen": {
+    "head": "fafd9e1584043b30e883e1f2b75416d9d0d702c340183ac168656800004e9f32",
+    "reused": false,
+    "new_checkpoints": 4,
+    "recurrence_updates": 48
+  },
+  "repeat": {
+    "head": "fafd9e1584043b30e883e1f2b75416d9d0d702c340183ac168656800004e9f32",
+    "reused": true,
+    "new_checkpoints": 0,
+    "recurrence_updates": 0
+  },
+  "checkpoint_branch_assets": 5,
+  "catalogue": [
+    {
+      "slot": "actum81bis:certificate:abstract_decay",
+      "id": "0b58686f75e94c015e69fc5f63a4c6c1e14b803367b24de530f823fa762e269c",
+      "object": {
+        "chain_rule_coefficient": "-1",
+        "domain": "abstract_decay",
+        "external_prover": false,
+        "formal_record": {
+          "assumptions": [
+            "S",
+            "k"
+          ],
+          "canonical": [
+            {
+              "coefficient": "-1",
+              "monomial": [
+                [
+                  "y",
+                  1
+                ]
+              ]
+            }
+          ],
+          "dimension_order": [
+            "kg",
+            "m",
+            "s",
+            "A",
+            "K",
+            "mol",
+            "cd"
+          ],
+          "meaning": "dimensionless population fraction",
+          "name": "abstract_decay",
+          "normalization": {
+            "physical_rhs_ast": [
+              "*",
+              [
+                "n",
+                -1
+              ],
+              [
+                "*",
+                [
+                  "v",
+                  "k"
+                ],
+                [
+                  "v",
+                  "X"
+                ]
+              ]
+            ],
+            "state_scale": "S",
+            "state_symbol": "X",
+            "time_scale_ast": [
+              "^",
+              [
+                "v",
+                "k"
+              ],
+              -1
+            ]
+          },
+          "raw": [
+            {
+              "coefficient": "-1",
+              "monomial": [
+                [
+                  "X",
+                  1
+                ],
+                [
+                  "k",
+                  1
+                ]
+              ]
+            }
+          ],
+          "raw_dimension": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+          "status": "NORMALIZED"
+        },
+        "formal_sha256": "3362401bb74bd9aef49d1c250f5e33b57b737db886fb5af371a7853ec21bf6cc",
+        "normalized_initial": "1",
+        "physical_coefficient_per_s": "-1/60",
+        "schema": "isomorphia.formal_certificate.v1",
+        "state_scale": 1,
+        "status": "EXACT_FIXED_ALGEBRA",
+        "time_scale_s": 60,
+        "unit": "1"
+      }
+    },
+    {
+      "slot": "actum81bis:certificate:rc",
+      "id": "03dfea6776bd6de7dcd6c7dfb89e92f4e9294d4f1dc50d75dda8bcdff0126a89",
+      "object": {
+        "chain_rule_coefficient": "-1",
+        "domain": "rc",
+        "external_prover": false,
+        "formal_record": {
+          "assumptions": [
+            "Cap",
+            "R",
+            "S"
+          ],
+          "canonical": [
+            {
+              "coefficient": "-1",
+              "monomial": [
+                [
+                  "y",
+                  1
+                ]
+              ]
+            }
+          ],
+          "dimension_order": [
+            "kg",
+            "m",
+            "s",
+            "A",
+            "K",
+            "mol",
+            "cd"
+          ],
+          "meaning": "voltage",
+          "name": "rc",
+          "normalization": {
+            "physical_rhs_ast": [
+              "*",
+              [
+                "n",
+                -1
+              ],
+              [
+                "*",
+                [
+                  "v",
+                  "U"
+                ],
+                [
+                  "^",
+                  [
+                    "*",
+                    [
+                      "v",
+                      "R"
+                    ],
+                    [
+                      "v",
+                      "Cap"
+                    ]
+                  ],
+                  -1
+                ]
+              ]
+            ],
+            "state_scale": "S",
+            "state_symbol": "U",
+            "time_scale_ast": [
+              "*",
+              [
+                "v",
+                "R"
+              ],
+              [
+                "v",
+                "Cap"
+              ]
+            ]
+          },
+          "raw": [
+            {
+              "coefficient": "-1",
+              "monomial": [
+                [
+                  "Cap",
+                  -1
+                ],
+                [
+                  "R",
+                  -1
+                ],
+                [
+                  "U",
+                  1
+                ]
+              ]
+            }
+          ],
+          "raw_dimension": [
+            1,
+            2,
+            -4,
+            -1,
+            0,
+            0,
+            0
+          ],
+          "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+          "status": "NORMALIZED"
+        },
+        "formal_sha256": "ad545127ea4437eee7b9bc16afa39d8a3594945210de8f340fc95b6328e99553",
+        "normalized_initial": "1",
+        "physical_coefficient_per_s": "-1/10",
+        "schema": "isomorphia.formal_certificate.v1",
+        "state_scale": 12,
+        "status": "EXACT_FIXED_ALGEBRA",
+        "time_scale_s": 10,
+        "unit": "V"
+      }
+    },
+    {
+      "slot": "actum81bis:certificate:thermal",
+      "id": "18455ba1aa9a40705628f29f1217e849f0184cf3df6a85bfb5e168c1ec3efe18",
+      "object": {
+        "chain_rule_coefficient": "-1",
+        "domain": "thermal",
+        "external_prover": false,
+        "formal_record": {
+          "assumptions": [
+            "C",
+            "G",
+            "S"
+          ],
+          "canonical": [
+            {
+              "coefficient": "-1",
+              "monomial": [
+                [
+                  "y",
+                  1
+                ]
+              ]
+            }
+          ],
+          "dimension_order": [
+            "kg",
+            "m",
+            "s",
+            "A",
+            "K",
+            "mol",
+            "cd"
+          ],
+          "meaning": "temperature difference",
+          "name": "thermal",
+          "normalization": {
+            "physical_rhs_ast": [
+              "*",
+              [
+                "n",
+                -1
+              ],
+              [
+                "*",
+                [
+                  "*",
+                  [
+                    "v",
+                    "G"
+                  ],
+                  [
+                    "v",
+                    "T"
+                  ]
+                ],
+                [
+                  "^",
+                  [
+                    "v",
+                    "C"
+                  ],
+                  -1
+                ]
+              ]
+            ],
+            "state_scale": "S",
+            "state_symbol": "T",
+            "time_scale_ast": [
+              "*",
+              [
+                "v",
+                "C"
+              ],
+              [
+                "^",
+                [
+                  "v",
+                  "G"
+                ],
+                -1
+              ]
+            ]
+          },
+          "raw": [
+            {
+              "coefficient": "-1",
+              "monomial": [
+                [
+                  "C",
+                  -1
+                ],
+                [
+                  "G",
+                  1
+                ],
+                [
+                  "T",
+                  1
+                ]
+              ]
+            }
+          ],
+          "raw_dimension": [
+            0,
+            0,
+            -1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+          "status": "NORMALIZED"
+        },
+        "formal_sha256": "5525c82a56b6145e747f994df91510fa54b5f12ba9cdd6d769998e5daa4ab642",
+        "normalized_initial": "1",
+        "physical_coefficient_per_s": "-1/1500",
+        "schema": "isomorphia.formal_certificate.v1",
+        "state_scale": 20,
+        "status": "EXACT_FIXED_ALGEBRA",
+        "time_scale_s": 1500,
+        "unit": "K"
+      }
+    },
+    {
+      "slot": "actum81bis:euler:0",
+      "id": "95e03174b176737f8b44d1316c590d5eee9dc76a79ddaba855c79075e5f9f21e",
+      "object": {
+        "assumptions": [
+          "fixed autonomous scalar y_prime=-y",
+          "exact rational discrete recurrence"
+        ],
+        "dependencies": [],
+        "h": "1/16",
+        "initial": "1",
+        "kernel": "scalar_decay_fraction.v1",
+        "method": "euler",
+        "n": 0,
+        "physical_validation": false,
+        "schema": "actum.decay.v1",
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "PARTIAL",
+        "updates": 0,
+        "value": "1"
+      }
+    },
+    {
+      "slot": "actum81bis:euler:16",
+      "id": "085b7bc8d7015148d53a07ac3e10071bb0059411181360ef342c8a5111ef307b",
+      "object": {
+        "assumptions": [
+          "fixed autonomous scalar y_prime=-y",
+          "exact rational discrete recurrence"
+        ],
+        "dependencies": [
+          "c9c1001ea4a8fb4da7faa8a97c3e7b6e59b76357f31b8282458de08f5824cc1a"
+        ],
+        "h": "1/16",
+        "initial": "1",
+        "kernel": "scalar_decay_fraction.v1",
+        "method": "euler",
+        "n": 16,
+        "physical_validation": false,
+        "schema": "actum.decay.v1",
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "PARTIAL",
+        "updates": 8,
+        "value": "6568408355712890625/18446744073709551616"
+      }
+    },
+    {
+      "slot": "actum81bis:euler:32",
+      "id": "339f07b9e4d633ea765add8fe856cc107b536f17cc522e8d9914be770f9ee639",
+      "object": {
+        "assumptions": [
+          "fixed autonomous scalar y_prime=-y",
+          "exact rational discrete recurrence"
+        ],
+        "dependencies": [
+          "085b7bc8d7015148d53a07ac3e10071bb0059411181360ef342c8a5111ef307b"
+        ],
+        "h": "1/16",
+        "initial": "1",
+        "kernel": "scalar_decay_fraction.v1",
+        "method": "euler",
+        "n": 32,
+        "physical_validation": false,
+        "schema": "actum.decay.v1",
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "COMPLETE",
+        "updates": 16,
+        "value": "43143988327398919500410556793212890625/340282366920938463463374607431768211456"
+      }
+    },
+    {
+      "slot": "actum81bis:euler:8",
+      "id": "c9c1001ea4a8fb4da7faa8a97c3e7b6e59b76357f31b8282458de08f5824cc1a",
+      "object": {
+        "assumptions": [
+          "fixed autonomous scalar y_prime=-y",
+          "exact rational discrete recurrence"
+        ],
+        "dependencies": [
+          "95e03174b176737f8b44d1316c590d5eee9dc76a79ddaba855c79075e5f9f21e"
+        ],
+        "h": "1/16",
+        "initial": "1",
+        "kernel": "scalar_decay_fraction.v1",
+        "method": "euler",
+        "n": 8,
+        "physical_validation": false,
+        "schema": "actum.decay.v1",
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "PARTIAL",
+        "updates": 8,
+        "value": "2562890625/4294967296"
+      }
+    },
+    {
+      "slot": "actum81bis:rejected",
+      "id": "84bf43271f4a76fb9a05cfb0068480d904bc7955dc3b9ab593f5161f71a1ce39",
+      "object": {
+        "dependencies": [],
+        "formal_record": {
+          "assumptions": [
+            "S",
+            "k"
+          ],
+          "canonical": [
+            {
+              "coefficient": "-1",
+              "monomial": [
+                [
+                  "y",
+                  2
+                ]
+              ]
+            }
+          ],
+          "dimension_order": [
+            "kg",
+            "m",
+            "s",
+            "A",
+            "K",
+            "mol",
+            "cd"
+          ],
+          "meaning": "dimensionless state; S fixed to 1",
+          "name": "quadratic",
+          "normalization": {
+            "physical_rhs_ast": [
+              "*",
+              [
+                "n",
+                -1
+              ],
+              [
+                "*",
+                [
+                  "v",
+                  "k"
+                ],
+                [
+                  "^",
+                  [
+                    "v",
+                    "X"
+                  ],
+                  2
+                ]
+              ]
+            ],
+            "state_scale": 1,
+            "state_symbol": "X",
+            "time_scale_ast": [
+              "^",
+              [
+                "v",
+                "k"
+              ],
+              -1
+            ]
+          },
+          "raw": [
+            {
+              "coefficient": "-1",
+              "monomial": [
+                [
+                  "X",
+                  2
+                ],
+                [
+                  "k",
+                  1
+                ]
+              ]
+            }
+          ],
+          "raw_dimension": [
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "signature": "6e28327b09d7b47951318ae446ad1087c2dd626006ed370aca4f0cf39c8c0d0f",
+          "status": "NORMALIZED"
+        },
+        "physical_validation": false,
+        "reason": "DIFFERENT_NORMALIZED_RHS",
+        "schema": "actum.rejection.v1",
+        "specimen": "quadratic",
+        "status": "REJECTED"
+      }
+    },
+    {
+      "slot": "actum81bis:rk4:0",
+      "id": "437f9273342e8012686cd8f289c8cf669b75907536d1f3f4fe10e3b80d5628c1",
+      "object": {
+        "assumptions": [
+          "fixed autonomous scalar y_prime=-y",
+          "exact rational discrete recurrence"
+        ],
+        "dependencies": [],
+        "h": "1/16",
+        "initial": "1",
+        "kernel": "scalar_decay_fraction.v1",
+        "method": "rk4",
+        "n": 0,
+        "physical_validation": false,
+        "schema": "actum.decay.v1",
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "PARTIAL",
+        "updates": 0,
+        "value": "1"
+      }
+    },
+    {
+      "slot": "actum81bis:rk4:16",
+      "id": "e7ffa0d778533689cbf8fd65983881dc326b1917e95a77a49dfcbaae087310e6",
+      "object": {
+        "assumptions": [
+          "fixed autonomous scalar y_prime=-y",
+          "exact rational discrete recurrence"
+        ],
+        "dependencies": [
+          "c7c131eff3792a5337091f530a0ca6aaa8b5acd7749fe68cf3372cad9c07345d"
+        ],
+        "h": "1/16",
+        "initial": "1",
+        "kernel": "scalar_decay_fraction.v1",
+        "method": "rk4",
+        "n": 16,
+        "physical_validation": false,
+        "schema": "actum.decay.v1",
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "PARTIAL",
+        "updates": 8,
+        "value": "11990140112119775043369217033912424554081216405608577694520861916980855720874431807131808961/32592575621351777380295131014550050576823494298654980010178247189670100796213387298934358016"
+      }
+    },
+    {
+      "slot": "actum81bis:rk4:32",
+      "id": "9f819dd480af9074f4fc2811ea2bbb6b13e930ddc836a716affb6ca60bc4604d",
+      "object": {
+        "assumptions": [
+          "fixed autonomous scalar y_prime=-y",
+          "exact rational discrete recurrence"
+        ],
+        "dependencies": [
+          "e7ffa0d778533689cbf8fd65983881dc326b1917e95a77a49dfcbaae087310e6"
+        ],
+        "h": "1/16",
+        "initial": "1",
+        "kernel": "scalar_decay_fraction.v1",
+        "method": "rk4",
+        "n": 32,
+        "physical_validation": false,
+        "schema": "actum.decay.v1",
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "COMPLETE",
+        "updates": 16,
+        "value": "143763459908263611647849923629708149703488519697809493876855231943780652263667611194804358824526911899103108634132539032566965140557981951187966108259832764012014984909418656199899521/1062275985633534197379176413104937254659186235454063846398888276400807119721704485478325004530458571337778658972493002030693158675305414478819039957533174703887662541670786438063456256"
+      }
+    },
+    {
+      "slot": "actum81bis:rk4:8",
+      "id": "c7c131eff3792a5337091f530a0ca6aaa8b5acd7749fe68cf3372cad9c07345d",
+      "object": {
+        "assumptions": [
+          "fixed autonomous scalar y_prime=-y",
+          "exact rational discrete recurrence"
+        ],
+        "dependencies": [
+          "437f9273342e8012686cd8f289c8cf669b75907536d1f3f4fe10e3b80d5628c1"
+        ],
+        "h": "1/16",
+        "initial": "1",
+        "kernel": "scalar_decay_fraction.v1",
+        "method": "rk4",
+        "n": 8,
+        "physical_validation": false,
+        "schema": "actum.decay.v1",
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "PARTIAL",
+        "updates": 8,
+        "value": "3462678170451272972787645716717563925747165281/5708990770823839524233143877797980545530986496"
+      }
+    }
+  ],
+  "report": {
+    "certificate_count": 3,
+    "checkpoint_count": 8,
+    "checkpoint_updates": 64,
+    "complete_count": 2,
+    "partial_count": 6,
+    "physical_coordinate_checks": [
+      {
+        "asset": "339f07b9e4d633ea765add8fe856cc107b536f17cc522e8d9914be770f9ee639",
+        "certificate": "18455ba1aa9a40705628f29f1217e849f0184cf3df6a85bfb5e168c1ec3efe18",
+        "domain": "thermal",
+        "status": "PASS_DISCRETE_COORDINATES",
+        "time_s": "3000",
+        "unit": "K",
+        "value": "215719941636994597502052783966064453125/85070591730234615865843651857942052864"
+      },
+      {
+        "asset": "339f07b9e4d633ea765add8fe856cc107b536f17cc522e8d9914be770f9ee639",
+        "certificate": "03dfea6776bd6de7dcd6c7dfb89e92f4e9294d4f1dc50d75dda8bcdff0126a89",
+        "domain": "rc",
+        "status": "PASS_DISCRETE_COORDINATES",
+        "time_s": "20",
+        "unit": "V",
+        "value": "129431964982196758501231670379638671875/85070591730234615865843651857942052864"
+      },
+      {
+        "asset": "339f07b9e4d633ea765add8fe856cc107b536f17cc522e8d9914be770f9ee639",
+        "certificate": "0b58686f75e94c015e69fc5f63a4c6c1e14b803367b24de530f823fa762e269c",
+        "domain": "abstract_decay",
+        "status": "PASS_DISCRETE_COORDINATES",
+        "time_s": "120",
+        "unit": "1",
+        "value": "43143988327398919500410556793212890625/340282366920938463463374607431768211456"
+      },
+      {
+        "asset": "9f819dd480af9074f4fc2811ea2bbb6b13e930ddc836a716affb6ca60bc4604d",
+        "certificate": "18455ba1aa9a40705628f29f1217e849f0184cf3df6a85bfb5e168c1ec3efe18",
+        "domain": "thermal",
+        "status": "PASS_DISCRETE_COORDINATES",
+        "time_s": "3000",
+        "unit": "K",
+        "value": "718817299541318058239249618148540748517442598489047469384276159718903261318338055974021794122634559495515543170662695162834825702789909755939830541299163820060074924547093280999497605/265568996408383549344794103276234313664796558863515961599722069100201779930426121369581251132614642834444664743123250507673289668826353619704759989383293675971915635417696609515864064"
+      },
+      {
+        "asset": "9f819dd480af9074f4fc2811ea2bbb6b13e930ddc836a716affb6ca60bc4604d",
+        "certificate": "03dfea6776bd6de7dcd6c7dfb89e92f4e9294d4f1dc50d75dda8bcdff0126a89",
+        "domain": "rc",
+        "status": "PASS_DISCRETE_COORDINATES",
+        "time_s": "20",
+        "unit": "V",
+        "value": "431290379724790834943549770889124449110465559093428481630565695831341956791002833584413076473580735697309325902397617097700895421673945853563898324779498292036044954728255968599698563/265568996408383549344794103276234313664796558863515961599722069100201779930426121369581251132614642834444664743123250507673289668826353619704759989383293675971915635417696609515864064"
+      },
+      {
+        "asset": "9f819dd480af9074f4fc2811ea2bbb6b13e930ddc836a716affb6ca60bc4604d",
+        "certificate": "0b58686f75e94c015e69fc5f63a4c6c1e14b803367b24de530f823fa762e269c",
+        "domain": "abstract_decay",
+        "status": "PASS_DISCRETE_COORDINATES",
+        "time_s": "120",
+        "unit": "1",
+        "value": "143763459908263611647849923629708149703488519697809493876855231943780652263667611194804358824526911899103108634132539032566965140557981951187966108259832764012014984909418656199899521/1062275985633534197379176413104937254659186235454063846398888276400807119721704485478325004530458571337778658972493002030693158675305414478819039957533174703887662541670786438063456256"
+      }
+    ],
+    "physical_validation": false,
+    "receipts": [
+      {
+        "asset": "95e03174b176737f8b44d1316c590d5eee9dc76a79ddaba855c79075e5f9f21e",
+        "method": "exact_discrete_power",
+        "physical_validation": false,
+        "status": "PASS"
+      },
+      {
+        "asset": "c9c1001ea4a8fb4da7faa8a97c3e7b6e59b76357f31b8282458de08f5824cc1a",
+        "method": "exact_discrete_power",
+        "physical_validation": false,
+        "status": "PASS"
+      },
+      {
+        "asset": "085b7bc8d7015148d53a07ac3e10071bb0059411181360ef342c8a5111ef307b",
+        "method": "exact_discrete_power",
+        "physical_validation": false,
+        "status": "PASS"
+      },
+      {
+        "asset": "339f07b9e4d633ea765add8fe856cc107b536f17cc522e8d9914be770f9ee639",
+        "method": "exact_discrete_power",
+        "physical_validation": false,
+        "status": "PASS"
+      },
+      {
+        "asset": "437f9273342e8012686cd8f289c8cf669b75907536d1f3f4fe10e3b80d5628c1",
+        "method": "exact_discrete_power",
+        "physical_validation": false,
+        "status": "PASS"
+      },
+      {
+        "asset": "c7c131eff3792a5337091f530a0ca6aaa8b5acd7749fe68cf3372cad9c07345d",
+        "method": "exact_discrete_power",
+        "physical_validation": false,
+        "status": "PASS"
+      },
+      {
+        "asset": "e7ffa0d778533689cbf8fd65983881dc326b1917e95a77a49dfcbaae087310e6",
+        "method": "exact_discrete_power",
+        "physical_validation": false,
+        "status": "PASS"
+      },
+      {
+        "asset": "9f819dd480af9074f4fc2811ea2bbb6b13e930ddc836a716affb6ca60bc4604d",
+        "method": "exact_discrete_power",
+        "physical_validation": false,
+        "status": "PASS"
+      }
+    ],
+    "rejected_count": 1,
+    "residues": [
+      {
+        "kind": "DISCRETE_ONLY",
+        "note": "Exact discrete arithmetic, not continuous or physical validation."
+      },
+      {
+        "kind": "REJECTED_MAPPING",
+        "note": "Quadratic normalized RHS is not the fixed linear class."
+      },
+      {
+        "kind": "LOCAL_ONLY",
+        "note": "SQLite persistence and hashes; no signatures, ZK proofs, remote execution or distributed consensus."
+      }
+    ],
+    "schema": "actum.campaign.v1"
+  },
+  "integrity": {
+    "objects": 19,
+    "states": 3,
+    "branches": {
+      "main": "fafd9e1584043b30e883e1f2b75416d9d0d702c340183ac168656800004e9f32",
+      "checkpoint8": "a3164539ac07cd6705bd85587672708c853f3031d5975c95ab35a881665a7065"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS"
+  }
+}

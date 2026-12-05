@@ -1,0 +1,2504 @@
+{
+  "external_reviews": [
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "0",
+          "status": "not_independent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-60",
+          "status": "not_independent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-20",
+          "status": "not_independent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-70",
+          "status": "not_independent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": null,
+      "experiment": "high",
+      "independence_declared": false,
+      "knowledge_promoted": false,
+      "observation": "20",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "0",
+          "status": "consistent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-60",
+          "status": "inconsistent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-20",
+          "status": "inconsistent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-70",
+          "status": "inconsistent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": [
+        "motor_loss"
+      ],
+      "experiment": "high",
+      "independence_declared": true,
+      "knowledge_promoted": false,
+      "observation": "20",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "20",
+          "status": "not_independent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-40",
+          "status": "not_independent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "0",
+          "status": "not_independent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-50",
+          "status": "not_independent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": null,
+      "experiment": "high",
+      "independence_declared": false,
+      "knowledge_promoted": false,
+      "observation": "40",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "20",
+          "status": "inconsistent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-40",
+          "status": "inconsistent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "0",
+          "status": "consistent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-50",
+          "status": "inconsistent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": [
+        "restriction"
+      ],
+      "experiment": "high",
+      "independence_declared": true,
+      "knowledge_promoted": false,
+      "observation": "40",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "60",
+          "status": "not_independent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "0",
+          "status": "not_independent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "40",
+          "status": "not_independent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-10",
+          "status": "not_independent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": null,
+      "experiment": "high",
+      "independence_declared": false,
+      "knowledge_promoted": false,
+      "observation": "80",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "60",
+          "status": "inconsistent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "0",
+          "status": "consistent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "40",
+          "status": "inconsistent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "-10",
+          "status": "inconsistent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": [
+        "nominal"
+      ],
+      "experiment": "high",
+      "independence_declared": true,
+      "knowledge_promoted": false,
+      "observation": "80",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "70",
+          "status": "not_independent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "10",
+          "status": "not_independent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "50",
+          "status": "not_independent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "0",
+          "status": "not_independent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": null,
+      "experiment": "high",
+      "independence_declared": false,
+      "knowledge_promoted": false,
+      "observation": "90",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "70",
+          "status": "inconsistent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "10",
+          "status": "inconsistent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "50",
+          "status": "inconsistent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "0",
+          "status": "consistent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": [
+        "sensor_bias"
+      ],
+      "experiment": "high",
+      "independence_declared": true,
+      "knowledge_promoted": false,
+      "observation": "90",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "979",
+          "status": "not_independent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "919",
+          "status": "not_independent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "959",
+          "status": "not_independent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "909",
+          "status": "not_independent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": null,
+      "experiment": "high",
+      "independence_declared": false,
+      "knowledge_promoted": false,
+      "observation": "999",
+      "physical_validation": false,
+      "status": "external_review_required"
+    },
+    {
+      "assessments": {
+        "motor_loss": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "979",
+          "status": "inconsistent"
+        },
+        "nominal": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "919",
+          "status": "inconsistent"
+        },
+        "restriction": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "959",
+          "status": "inconsistent"
+        },
+        "sensor_bias": {
+          "physical_validation": false,
+          "provenance": "external_unverified",
+          "residual": "909",
+          "status": "inconsistent"
+        }
+      },
+      "bound": "2",
+      "conditional_candidates": [],
+      "experiment": "high",
+      "independence_declared": true,
+      "knowledge_promoted": false,
+      "observation": "999",
+      "physical_validation": false,
+      "status": "external_review_required"
+    }
+  ],
+  "sessions": [
+    {
+      "available": [
+        "idle",
+        "low",
+        "high",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                5
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                4,
+                2,
+                2
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            2,
+            3
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "nominal"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "nominal"
+      ],
+      "initial_resources": [
+        2,
+        2,
+        3
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "40",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+          "synthetic_truth": "nominal",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "ac1a47de6e761cb015935f5038bf2d9dffe94411e3ec6f355df780c4ea8a2203",
+      "status": "identified_in_model",
+      "truth": "nominal"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                5
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                4,
+                2,
+                2
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            2,
+            3
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "nominal"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "nominal"
+      ],
+      "initial_resources": [
+        2,
+        2,
+        3
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "40",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+          "synthetic_truth": "nominal",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "e8ec4f2ff87a20f67906706229a7980151c1a5e4b6b9a2b1d08173da94771f78",
+      "status": "identified_in_model",
+      "truth": "nominal"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "high",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "high",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                0
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            4,
+            3,
+            8
+          ],
+          "selected": "high",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "nominal"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "nominal"
+      ],
+      "initial_resources": [
+        4,
+        3,
+        8
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 4,
+          "duration_min": 3,
+          "energy_wh": 8,
+          "experiment": "high",
+          "observation": "80",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "67b39d3e37e569cdd4b5775b19d08367e1952135e54b2b544fce67281e61c17f",
+          "synthetic_truth": "nominal",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "9ec95adec11f7b415b844d856ee99f903ac93a20a9449a81e355319c73bf0eff",
+      "status": "identified_in_model",
+      "truth": "nominal"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                0
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            4,
+            3,
+            8
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "nominal"
+          ],
+          "resources": [
+            2,
+            1,
+            5
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "nominal"
+      ],
+      "initial_resources": [
+        4,
+        3,
+        8
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "40",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+          "synthetic_truth": "nominal",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        2,
+        1,
+        5
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "0cc77fafb899d69e32d6504e607807102d841af10622af91fd110abfa5477be5",
+      "status": "identified_in_model",
+      "truth": "nominal"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "high",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                5
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                4,
+                2,
+                2
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            2,
+            3
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [
+            {
+              "deficit": [
+                4,
+                3,
+                8
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 1,
+              "worst_remaining": 1
+            }
+          ],
+          "hypotheses": [
+            "restriction",
+            "motor_loss"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "no_informative_feasible_experiment",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "initial_resources": [
+        2,
+        2,
+        3
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "20",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+          "synthetic_truth": "restriction",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "47092c3ee719b37d7f4a9e18b6bcc8465e719f773d5db62c40e74d0c2c72a01c",
+      "status": "no_informative_feasible_experiment",
+      "truth": "restriction"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                5
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                4,
+                2,
+                2
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            2,
+            3
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [
+            {
+              "deficit": [
+                4,
+                3,
+                8
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 1,
+              "worst_remaining": 1
+            }
+          ],
+          "hypotheses": [
+            "restriction",
+            "motor_loss"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "no_informative_feasible_experiment",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "initial_resources": [
+        2,
+        2,
+        3
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "20",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+          "synthetic_truth": "restriction",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "f3af6f94aaecf84c233a7b9770846f8b88edf6268737b2ba621fa436236b1854",
+      "status": "no_informative_feasible_experiment",
+      "truth": "restriction"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "high",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "high",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                0
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            4,
+            3,
+            8
+          ],
+          "selected": "high",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "restriction"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "restriction"
+      ],
+      "initial_resources": [
+        4,
+        3,
+        8
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 4,
+          "duration_min": 3,
+          "energy_wh": 8,
+          "experiment": "high",
+          "observation": "40",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "44baf9c00b2b3e2222aba4de95468066f9b0f5b9ae976bda4087b250b1e1aa83",
+          "synthetic_truth": "restriction",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "64aad2461881574ea0964ee2e3d3d583597be7907e539367fe5944ca288127a5",
+      "status": "identified_in_model",
+      "truth": "restriction"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                0
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            4,
+            3,
+            8
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [
+            {
+              "deficit": [
+                2,
+                2,
+                3
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 1,
+              "worst_remaining": 1
+            }
+          ],
+          "hypotheses": [
+            "restriction",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            1,
+            5
+          ],
+          "selected": null,
+          "status": "no_informative_feasible_experiment",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "initial_resources": [
+        4,
+        3,
+        8
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "20",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+          "synthetic_truth": "restriction",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        2,
+        1,
+        5
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "f5aa8728567dc2f9e2ea83c3a782a0f710d379fa069963ae2185203fbdfa6c50",
+      "status": "no_informative_feasible_experiment",
+      "truth": "restriction"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "high",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                5
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                4,
+                2,
+                2
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            2,
+            3
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "sensor_bias"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "sensor_bias"
+      ],
+      "initial_resources": [
+        2,
+        2,
+        3
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "50",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+          "synthetic_truth": "sensor_bias",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "3c255a445280a0086fb00f2d4c0221e4558b9047da18a6aef15d1deb3d39f146",
+      "status": "identified_in_model",
+      "truth": "sensor_bias"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                5
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                4,
+                2,
+                2
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            2,
+            3
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "sensor_bias"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "sensor_bias"
+      ],
+      "initial_resources": [
+        2,
+        2,
+        3
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "50",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+          "synthetic_truth": "sensor_bias",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "d66b66e748c352202c26f95a012f16cc88ec79b9429c5600b4c088e2e397ece0",
+      "status": "identified_in_model",
+      "truth": "sensor_bias"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "high",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "high",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                0
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            4,
+            3,
+            8
+          ],
+          "selected": "high",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "sensor_bias"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "sensor_bias"
+      ],
+      "initial_resources": [
+        4,
+        3,
+        8
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 4,
+          "duration_min": 3,
+          "energy_wh": 8,
+          "experiment": "high",
+          "observation": "90",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "ad796c688809a23889f7fa538d5657802f4bf3252fb1c60c212eeaa657409232",
+          "synthetic_truth": "sensor_bias",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "5bf9e28e6e7693ddd01cf589ece3fd80f3cc8e1eec0ede580863640da376b916",
+      "status": "identified_in_model",
+      "truth": "sensor_bias"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                0
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            4,
+            3,
+            8
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "sensor_bias"
+          ],
+          "resources": [
+            2,
+            1,
+            5
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "sensor_bias"
+      ],
+      "initial_resources": [
+        4,
+        3,
+        8
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "50",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+          "synthetic_truth": "sensor_bias",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        2,
+        1,
+        5
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "08452f4c04b3164697940211005739d14526907e9b44dd613210c275e65bca0b",
+      "status": "identified_in_model",
+      "truth": "sensor_bias"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "high",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                5
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                4,
+                2,
+                2
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            2,
+            3
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [
+            {
+              "deficit": [
+                4,
+                3,
+                8
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 1,
+              "worst_remaining": 1
+            }
+          ],
+          "hypotheses": [
+            "restriction",
+            "motor_loss"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "no_informative_feasible_experiment",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "initial_resources": [
+        2,
+        2,
+        3
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "20",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+          "synthetic_truth": "motor_loss",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "ac38dc4a4e08d5a89b6c3d649446736f7a72c71cbde00e85163b6ef2b6152454",
+      "status": "no_informative_feasible_experiment",
+      "truth": "motor_loss"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                5
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                4,
+                2,
+                2
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            2,
+            3
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [
+            {
+              "deficit": [
+                4,
+                3,
+                8
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 1,
+              "worst_remaining": 1
+            }
+          ],
+          "hypotheses": [
+            "restriction",
+            "motor_loss"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "no_informative_feasible_experiment",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "initial_resources": [
+        2,
+        2,
+        3
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "20",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+          "synthetic_truth": "motor_loss",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "9b337d7b0e92ea65b512e0b87169ec75c2ce331fd90c6be71e8379aa62270001",
+      "status": "no_informative_feasible_experiment",
+      "truth": "motor_loss"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "high",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "high",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                0
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            4,
+            3,
+            8
+          ],
+          "selected": "high",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [],
+          "hypotheses": [
+            "motor_loss"
+          ],
+          "resources": [
+            0,
+            0,
+            0
+          ],
+          "selected": null,
+          "status": "identified_in_model",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "motor_loss"
+      ],
+      "initial_resources": [
+        4,
+        3,
+        8
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 4,
+          "duration_min": 3,
+          "energy_wh": 8,
+          "experiment": "high",
+          "observation": "20",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "20f408386ed12f6e1917cd9fffe6beb62bc3113643d78df73c6fec74c998a6b1",
+          "synthetic_truth": "motor_loss",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        0,
+        0,
+        0
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "3a2d20a6c918ab671e77d85735bbd1edb638525028de2e330534d1a4b027c059",
+      "status": "identified_in_model",
+      "truth": "motor_loss"
+    },
+    {
+      "available": [
+        "idle",
+        "low",
+        "reference"
+      ],
+      "chain_valid": true,
+      "history": [
+        {
+          "experiments": [
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "idle",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 3,
+              "worst_remaining": 3
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "low",
+              "feasible": true,
+              "missing_capability": false,
+              "separated_pairs": 5,
+              "worst_remaining": 2
+            },
+            {
+              "deficit": [
+                0,
+                0,
+                0
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 6,
+              "worst_remaining": 1
+            },
+            {
+              "deficit": [
+                2,
+                1,
+                0
+              ],
+              "experiment": "reference",
+              "feasible": false,
+              "missing_capability": false,
+              "separated_pairs": 4,
+              "worst_remaining": 2
+            }
+          ],
+          "hypotheses": [
+            "nominal",
+            "restriction",
+            "sensor_bias",
+            "motor_loss"
+          ],
+          "resources": [
+            4,
+            3,
+            8
+          ],
+          "selected": "low",
+          "status": "selected",
+          "structurally_indistinguishable": []
+        },
+        {
+          "experiments": [
+            {
+              "deficit": [
+                2,
+                2,
+                3
+              ],
+              "experiment": "high",
+              "feasible": false,
+              "missing_capability": true,
+              "separated_pairs": 1,
+              "worst_remaining": 1
+            }
+          ],
+          "hypotheses": [
+            "restriction",
+            "motor_loss"
+          ],
+          "resources": [
+            2,
+            1,
+            5
+          ],
+          "selected": null,
+          "status": "no_informative_feasible_experiment",
+          "structurally_indistinguishable": []
+        }
+      ],
+      "hypotheses": [
+        "restriction",
+        "motor_loss"
+      ],
+      "initial_resources": [
+        4,
+        3,
+        8
+      ],
+      "knowledge_promoted": false,
+      "physical_validation": false,
+      "provenance": "synthetic",
+      "records": [
+        {
+          "cost_eur": 2,
+          "duration_min": 2,
+          "energy_wh": 3,
+          "experiment": "low",
+          "observation": "20",
+          "parent": null,
+          "physical_validation": false,
+          "provenance": "synthetic",
+          "schema": "laboratorium188.v1",
+          "sequence": 1,
+          "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+          "synthetic_truth": "motor_loss",
+          "unit": "m3/h"
+        }
+      ],
+      "remaining_resources": [
+        2,
+        1,
+        5
+      ],
+      "schema": "circuitus206.v1",
+      "sha256": "13ccff0fd216950619b69a1248809f3eb43941fb32e9db9e2240f7395366566c",
+      "status": "no_informative_feasible_experiment",
+      "truth": "motor_loss"
+    }
+  ]
+}

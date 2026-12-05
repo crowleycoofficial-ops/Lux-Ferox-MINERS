@@ -1,0 +1,606 @@
+{
+  "schema": "inventio.benchmark.v1",
+  "variants": {
+    "repeat_A": {
+      "receipt": {
+        "head": "0f8db8cda9771e4cc8038efbd7d65608b8d26d5048b30aa8fb7071061ef5b1ed",
+        "report": "4c5279b13cdd9a4726ad73c08ecd140275a9c04fddc5700763f67f1c298c6efd",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.35850011700039763,
+        "expected_map_accuracy": 0.5303124614796515,
+        "expected_posterior_entropy_bits": 1.2264623837207584,
+        "observationally_equivalent_pairs": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.5315945030737608,
+        "realized_posterior_entropy_bits": 1.0533679976473953,
+        "unique_sensor_types": 1
+      },
+      "posterior": {
+        "A": 0.496484088226406,
+        "B": 0.496484088226406,
+        "C": 0.007031823547188023
+      },
+      "observations": [
+        {
+          "analog_synthetic": 299.08175500412483,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.19537794774374,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.7105366487112,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.8211735207732,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.7882572931814,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 298.753275842229,
+          "binary": 1,
+          "sensor": "late_temperature"
+        }
+      ]
+    },
+    "repeat_B": {
+      "receipt": {
+        "head": "62135061616ea99ed685b3f7d5fd121217ad280607b55284536706d58bcdeed8",
+        "report": "f07fc9c79f34928a8599bb26bdaab1720492bfe0c9343796ded94932fabecb16",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.35850011700039763,
+        "expected_map_accuracy": 0.5303124614796515,
+        "expected_posterior_entropy_bits": 1.2264623837207584,
+        "observationally_equivalent_pairs": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.5315945030737608,
+        "realized_posterior_entropy_bits": 1.0533679976473953,
+        "unique_sensor_types": 1
+      },
+      "posterior": {
+        "A": 0.496484088226406,
+        "B": 0.496484088226406,
+        "C": 0.007031823547188023
+      },
+      "observations": [
+        {
+          "analog_synthetic": 299.08175500412483,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.19537794774374,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.7105366487112,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.8211735207732,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.7882572931814,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 298.753275842229,
+          "binary": 1,
+          "sensor": "late_temperature"
+        }
+      ]
+    },
+    "repeat_C": {
+      "receipt": {
+        "head": "ae4c339adff896c4f9accc8c5c959015d965b82b4127e29312c434b17ce68429",
+        "report": "fd03ea31dcdcac2790beb88227a480038c4e726dbec46a7614cbb4f4bf1b728b",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.35850011700039763,
+        "expected_map_accuracy": 0.5303124614796515,
+        "expected_posterior_entropy_bits": 1.2264623837207584,
+        "observationally_equivalent_pairs": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.0,
+        "realized_posterior_entropy_bits": 1.584962500721156,
+        "unique_sensor_types": 1
+      },
+      "posterior": {
+        "A": 0.33333333333333337,
+        "B": 0.33333333333333337,
+        "C": 0.33333333333333326
+      },
+      "observations": [
+        {
+          "analog_synthetic": 298.40057680519783,
+          "binary": 0,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 298.51419974881674,
+          "binary": 0,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.0293584497842,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.1399953218462,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 299.1070790942544,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 298.072097643302,
+          "binary": 0,
+          "sensor": "late_temperature"
+        }
+      ]
+    },
+    "diverse_temperature_A": {
+      "receipt": {
+        "head": "ec4dd4bbbbd4846fa701d7aa87ef02fa828f1cf6181eaa5d494ed581f4dec5de",
+        "report": "ffe0c7e84ab71986ecb53871fd0acba9c90f2be345c9aaf17653e51a8346a37d",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.2992069835743745,
+        "expected_map_accuracy": 0.5188939342117543,
+        "expected_posterior_entropy_bits": 1.2857555171467816,
+        "observationally_equivalent_pairs": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.5048127856048759,
+        "realized_posterior_entropy_bits": 1.0801497151162802,
+        "unique_sensor_types": 2
+      },
+      "posterior": {
+        "A": 0.49415126393665354,
+        "B": 0.49415126393665354,
+        "C": 0.011697472126692919
+      },
+      "observations": [
+        {
+          "analog_synthetic": 306.4642716865936,
+          "binary": 1,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 299.19537794774374,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 307.09305333117993,
+          "binary": 1,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 299.8211735207732,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 307.17077397565015,
+          "binary": 1,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 298.753275842229,
+          "binary": 1,
+          "sensor": "late_temperature"
+        }
+      ]
+    },
+    "diverse_temperature_B": {
+      "receipt": {
+        "head": "bb22b2e35b208e566e0ce24bdb0ad2ffd327ae813c102b8f07b7b94bf27e6e15",
+        "report": "437649f7a64252742944eda997695442ce32fe39ecd569ca01df6489773ee732",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.2992069835743745,
+        "expected_map_accuracy": 0.5188939342117543,
+        "expected_posterior_entropy_bits": 1.2857555171467816,
+        "observationally_equivalent_pairs": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.5048127856048759,
+        "realized_posterior_entropy_bits": 1.0801497151162802,
+        "unique_sensor_types": 2
+      },
+      "posterior": {
+        "A": 0.49415126393665354,
+        "B": 0.49415126393665354,
+        "C": 0.011697472126692919
+      },
+      "observations": [
+        {
+          "analog_synthetic": 306.4642716865936,
+          "binary": 1,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 299.19537794774374,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 307.09305333117993,
+          "binary": 1,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 299.8211735207732,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 307.17077397565015,
+          "binary": 1,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 298.753275842229,
+          "binary": 1,
+          "sensor": "late_temperature"
+        }
+      ]
+    },
+    "diverse_temperature_C": {
+      "receipt": {
+        "head": "03a15488b79f1263f337184dea61ebc9b46059de3ac39c384866db8a883d543a",
+        "report": "6bd34ebcc8098af067c74150b710116e7afece88f45d21e7173eade517fb7bbd",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.2992069835743745,
+        "expected_map_accuracy": 0.5188939342117543,
+        "expected_posterior_entropy_bits": 1.2857555171467816,
+        "observationally_equivalent_pairs": [
+          [
+            "A",
+            "B"
+          ]
+        ],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.004865401359902544,
+        "realized_posterior_entropy_bits": 1.5800970993612535,
+        "unique_sensor_types": 2
+      },
+      "posterior": {
+        "A": 0.313800064629414,
+        "B": 0.313800064629414,
+        "C": 0.3723998707411721
+      },
+      "observations": [
+        {
+          "analog_synthetic": 305.9385991875436,
+          "binary": 0,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 298.51419974881674,
+          "binary": 0,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 306.56738083212997,
+          "binary": 1,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 299.1399953218462,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 306.6451014766002,
+          "binary": 1,
+          "sensor": "early_temperature"
+        },
+        {
+          "analog_synthetic": 298.072097643302,
+          "binary": 0,
+          "sensor": "late_temperature"
+        }
+      ]
+    },
+    "mixed_A": {
+      "receipt": {
+        "head": "8438bbb89956f3b1175ad4235e016658f879986fe4287110f949d8a4063cf081",
+        "report": "7031cb453fa14fbff4121c3f46b98a4e4609d744d2da8898971dd6e23f7acccb",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.6495160524947543,
+        "expected_map_accuracy": 0.7092302478251515,
+        "expected_posterior_entropy_bits": 0.9354464482264018,
+        "observationally_equivalent_pairs": [],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.6013553838664712,
+        "realized_posterior_entropy_bits": 0.9836071168546848,
+        "unique_sensor_types": 2
+      },
+      "posterior": {
+        "A": 0.7559896555463681,
+        "B": 0.05178464159925903,
+        "C": 0.19222570285437285
+      },
+      "observations": [
+        {
+          "analog_synthetic": 299.08175500412483,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1711432.633310659,
+          "binary": 1,
+          "sensor": "late_heat"
+        },
+        {
+          "analog_synthetic": 299.7105366487112,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1836591.7479165518,
+          "binary": 1,
+          "sensor": "late_heat"
+        },
+        {
+          "analog_synthetic": 299.7882572931814,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1623012.2122077176,
+          "binary": 1,
+          "sensor": "late_heat"
+        }
+      ]
+    },
+    "mixed_B": {
+      "receipt": {
+        "head": "bf3a3ebff1983add928d37a5243bd74447f7118bb7023a7bdff19004ddc749ca",
+        "report": "c386ece94552342df53bb1a090e707689abd7c12679b59b1ef10b1fc5c0e5867",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.6495160524947543,
+        "expected_map_accuracy": 0.7092302478251515,
+        "expected_posterior_entropy_bits": 0.9354464482264018,
+        "observationally_equivalent_pairs": [],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.6824183490354261,
+        "realized_posterior_entropy_bits": 0.90254415168573,
+        "unique_sensor_types": 2
+      },
+      "posterior": {
+        "A": 0.28922888648509154,
+        "B": 0.7068815149387604,
+        "C": 0.0038895985761480427
+      },
+      "observations": [
+        {
+          "analog_synthetic": 299.08175500412483,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1543719.2441695877,
+          "binary": 0,
+          "sensor": "late_heat"
+        },
+        {
+          "analog_synthetic": 299.7105366487112,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1668878.3587754804,
+          "binary": 1,
+          "sensor": "late_heat"
+        },
+        {
+          "analog_synthetic": 299.7882572931814,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1455298.8230666462,
+          "binary": 0,
+          "sensor": "late_heat"
+        }
+      ]
+    },
+    "mixed_C": {
+      "receipt": {
+        "head": "dbc76a135e3e3c248fc9788a58e6cb69f6038bc670a520da2f97d445508f86b7",
+        "report": "3bcdf239adfd8dfe1945a5f95d1b0c69b514319c9b94625acc531c6e466986a0",
+        "reused": false,
+        "cost_units": 6
+      },
+      "metrics": {
+        "expected_information_gain_bits": 0.6495160524947543,
+        "expected_map_accuracy": 0.7092302478251515,
+        "expected_posterior_entropy_bits": 0.9354464482264018,
+        "observationally_equivalent_pairs": [],
+        "observations": 6,
+        "outcomes_enumerated": 64,
+        "prior_entropy_bits": 1.584962500721156,
+        "probability_mass": 1.0,
+        "realized_entropy_change_bits": 0.4118183276719085,
+        "realized_posterior_entropy_bits": 1.1731441730492476,
+        "unique_sensor_types": 2
+      },
+      "posterior": {
+        "A": 0.4718246576815568,
+        "B": 0.032319583497573266,
+        "C": 0.49585575882087
+      },
+      "observations": [
+        {
+          "analog_synthetic": 298.40057680519783,
+          "binary": 0,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1793174.017181907,
+          "binary": 1,
+          "sensor": "late_heat"
+        },
+        {
+          "analog_synthetic": 299.0293584497842,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1918333.1317877998,
+          "binary": 1,
+          "sensor": "late_heat"
+        },
+        {
+          "analog_synthetic": 299.1070790942544,
+          "binary": 1,
+          "sensor": "late_temperature"
+        },
+        {
+          "analog_synthetic": 1704753.5960789656,
+          "binary": 1,
+          "sensor": "late_heat"
+        }
+      ]
+    }
+  },
+  "integrity": {
+    "objects": 43,
+    "states": 10,
+    "branches": {
+      "main": "0f8db8cda9771e4cc8038efbd7d65608b8d26d5048b30aa8fb7071061ef5b1ed",
+      "repeat_B": "62135061616ea99ed685b3f7d5fd121217ad280607b55284536706d58bcdeed8",
+      "repeat_C": "ae4c339adff896c4f9accc8c5c959015d965b82b4127e29312c434b17ce68429",
+      "diverse_temperature_A": "ec4dd4bbbbd4846fa701d7aa87ef02fa828f1cf6181eaa5d494ed581f4dec5de",
+      "diverse_temperature_B": "bb22b2e35b208e566e0ce24bdb0ad2ffd327ae813c102b8f07b7b94bf27e6e15",
+      "diverse_temperature_C": "03a15488b79f1263f337184dea61ebc9b46059de3ac39c384866db8a883d543a",
+      "mixed_A": "8438bbb89956f3b1175ad4235e016658f879986fe4287110f949d8a4063cf081",
+      "mixed_B": "bf3a3ebff1983add928d37a5243bd74447f7118bb7023a7bdff19004ddc749ca",
+      "mixed_C": "dbc76a135e3e3c248fc9788a58e6cb69f6038bc670a520da2f97d445508f86b7"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 9,
+    "inventio_replay": "PASS"
+  }
+}

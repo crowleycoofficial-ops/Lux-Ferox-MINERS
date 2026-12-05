@@ -1,0 +1,2 @@
+# ANOMALIA — lot 125 (v13.5)
+For each mixed signature, retain one pair of graphs with opposite outcomes, exact matrix defects and a noncommutation witness. Such a collision precludes perfect deterministic classification from that signature alone. 14 global, 3 aggregate, 0 relational collisions. Witnesses may overlap across representations and are not 17 independent proofs. See `BENCHMARK_OFFLINE.json`.

@@ -1,0 +1,149 @@
+{
+  "cost_scope": "two noiseless pixel queries, not physical measurement cost",
+  "protocols": {
+    "cross_fragment": {
+      "expected_posterior_entropy_bits": 0.0,
+      "gain_bits": 1.0,
+      "outcomes": [
+        {
+          "classes": {
+            "SAME_PATTERN": 1
+          },
+          "count": 1,
+          "pixels": [
+            0,
+            0
+          ]
+        },
+        {
+          "classes": {
+            "DIFFERENT_PATTERN": 1
+          },
+          "count": 1,
+          "pixels": [
+            0,
+            1
+          ]
+        },
+        {
+          "classes": {
+            "DIFFERENT_PATTERN": 1
+          },
+          "count": 1,
+          "pixels": [
+            1,
+            0
+          ]
+        },
+        {
+          "classes": {
+            "SAME_PATTERN": 1
+          },
+          "count": 1,
+          "pixels": [
+            1,
+            1
+          ]
+        }
+      ],
+      "points": [
+        [
+          "A",
+          1,
+          0
+        ],
+        [
+          "B",
+          1,
+          0
+        ]
+      ],
+      "prior_entropy_bits": 1.0
+    },
+    "repeat_A": {
+      "expected_posterior_entropy_bits": 1.0,
+      "gain_bits": 0.0,
+      "outcomes": [
+        {
+          "classes": {
+            "DIFFERENT_PATTERN": 1,
+            "SAME_PATTERN": 1
+          },
+          "count": 2,
+          "pixels": [
+            0,
+            0
+          ]
+        },
+        {
+          "classes": {
+            "DIFFERENT_PATTERN": 1,
+            "SAME_PATTERN": 1
+          },
+          "count": 2,
+          "pixels": [
+            1,
+            1
+          ]
+        }
+      ],
+      "points": [
+        [
+          "A",
+          1,
+          0
+        ],
+        [
+          "A",
+          1,
+          0
+        ]
+      ],
+      "prior_entropy_bits": 1.0
+    },
+    "two_A": {
+      "expected_posterior_entropy_bits": 1.0,
+      "gain_bits": 0.0,
+      "outcomes": [
+        {
+          "classes": {
+            "DIFFERENT_PATTERN": 1,
+            "SAME_PATTERN": 1
+          },
+          "count": 2,
+          "pixels": [
+            0,
+            0
+          ]
+        },
+        {
+          "classes": {
+            "DIFFERENT_PATTERN": 1,
+            "SAME_PATTERN": 1
+          },
+          "count": 2,
+          "pixels": [
+            1,
+            1
+          ]
+        }
+      ],
+      "points": [
+        [
+          "A",
+          1,
+          0
+        ],
+        [
+          "A",
+          3,
+          0
+        ]
+      ],
+      "prior_entropy_bits": 1.0
+    }
+  },
+  "schema": "discriminatio.report.v1",
+  "source_sha256": "136da02a6be4b468a8f0a45adeb5090e198dd6907d80a83b06bffb9e9d6ea09e",
+  "synthetic": true
+}

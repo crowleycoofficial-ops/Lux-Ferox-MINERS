@@ -1,0 +1,7991 @@
+{
+  "counts": {
+    "eligible": 18,
+    "qualified": 10,
+    "total": 504
+  },
+  "physical_validation": false,
+  "rows": [
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": true,
+      "specific_wh_m3": "1",
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": "1",
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": "1",
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 100,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": true,
+      "specific_wh_m3": "4/5",
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 100,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": true,
+      "specific_wh_m3": "4/5",
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 100,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": "4/5",
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": true,
+      "specific_wh_m3": "1",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": "1",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": "1",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 100,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": true,
+      "specific_wh_m3": "4/5",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 100,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": true,
+      "specific_wh_m3": "4/5",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 100,
+      "interface_status": "compatible",
+      "power_w": 80,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": "4/5",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "nominal",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 110,
+      "profile": "high_flow",
+      "qualified": true,
+      "specific_wh_m3": "11/8",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 110,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": "11/8",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 80,
+      "interface_status": "compatible",
+      "power_w": 110,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": "11/8",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 120,
+      "interface_status": "compatible",
+      "power_w": 110,
+      "profile": "high_flow",
+      "qualified": true,
+      "specific_wh_m3": "11/12",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 120,
+      "interface_status": "compatible",
+      "power_w": 110,
+      "profile": "high_flow",
+      "qualified": true,
+      "specific_wh_m3": "11/12",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": true,
+      "event": [],
+      "flow_m3_h": 120,
+      "interface_status": "compatible",
+      "power_w": 110,
+      "profile": "high_flow",
+      "qualified": true,
+      "specific_wh_m3": "11/12",
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "compatible",
+      "power_w": null,
+      "profile": "high_flow",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_function",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "wrong_voltage",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "incompatible",
+      "power_w": null,
+      "profile": "oversize",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 80
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 80,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": true,
+      "eligible": false,
+      "event": [],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "supply"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "drive"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 80,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 100,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    },
+    {
+      "control_capacity": 120,
+      "demand": 120,
+      "dependency_service_available": false,
+      "eligible": false,
+      "event": [
+        "control",
+        "housing"
+      ],
+      "flow_m3_h": null,
+      "interface_status": "unknown",
+      "power_w": null,
+      "profile": "unknown_protocol",
+      "qualified": false,
+      "specific_wh_m3": null,
+      "supply_w": 120
+    }
+  ],
+  "schema": "integratio174.v1"
+}

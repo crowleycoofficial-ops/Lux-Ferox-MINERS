@@ -1,0 +1,5533 @@
+{
+  "metrics": [
+    {
+      "counterexamples": 4,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:011",
+        "4:014",
+        "4:018",
+        "4:000",
+        "4:016",
+        "4:010",
+        "4:002"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 7,
+      "first_counterexample": 5,
+      "ids": [
+        "4:011",
+        "4:005",
+        "4:017",
+        "4:018",
+        "4:009",
+        "4:000",
+        "4:016",
+        "4:001"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "4:007",
+        "4:006",
+        "4:014",
+        "4:008",
+        "4:018",
+        "4:005",
+        "4:009",
+        "4:000"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:008",
+        "4:003",
+        "4:006",
+        "4:005",
+        "4:015",
+        "4:016",
+        "4:002",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "4:016",
+        "4:005",
+        "4:014",
+        "4:013",
+        "4:011",
+        "4:010",
+        "4:017",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "4:004",
+        "4:009",
+        "4:006",
+        "4:005",
+        "4:014",
+        "4:017",
+        "4:018",
+        "4:001"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "4:004",
+        "4:001",
+        "4:011",
+        "4:003",
+        "4:012",
+        "4:013",
+        "4:006",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 2,
+      "ids": [
+        "4:011",
+        "4:002",
+        "4:018",
+        "4:017",
+        "4:007",
+        "4:006",
+        "4:016",
+        "4:003"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "4:015",
+        "4:010",
+        "4:013",
+        "4:006",
+        "4:016",
+        "4:005",
+        "4:018",
+        "4:009"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:006",
+        "4:017",
+        "4:012",
+        "4:015",
+        "4:018",
+        "4:001"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:005",
+        "4:010",
+        "4:008",
+        "4:012",
+        "4:014",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 7,
+      "first_counterexample": 2,
+      "ids": [
+        "4:005",
+        "4:004",
+        "4:006",
+        "4:001",
+        "4:012",
+        "4:011",
+        "4:000",
+        "4:010"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 2,
+      "ids": [
+        "4:018",
+        "4:014",
+        "4:017",
+        "4:001",
+        "4:013",
+        "4:012",
+        "4:009",
+        "4:003"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "4:018",
+        "4:006",
+        "4:004",
+        "4:015",
+        "4:000",
+        "4:017",
+        "4:016",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "4:002",
+        "4:015",
+        "4:010",
+        "4:000",
+        "4:006",
+        "4:018",
+        "4:005",
+        "4:009"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "regular_necessary"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 5,
+      "feature_strata": 6,
+      "first_counterexample": 2,
+      "ids": [
+        "4:018",
+        "4:004",
+        "4:015",
+        "4:008",
+        "4:007",
+        "4:009",
+        "4:011",
+        "4:013"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "4:001",
+        "4:010",
+        "4:012",
+        "4:016",
+        "4:005",
+        "4:002",
+        "4:018",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "4:007",
+        "4:006",
+        "4:018",
+        "4:017",
+        "4:005",
+        "4:003",
+        "4:010",
+        "4:000"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "4:008",
+        "4:000",
+        "4:006",
+        "4:018",
+        "4:001",
+        "4:009",
+        "4:013",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 6,
+      "first_counterexample": 2,
+      "ids": [
+        "4:013",
+        "4:007",
+        "4:000",
+        "4:012",
+        "4:014",
+        "4:017",
+        "4:010",
+        "4:018"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:015",
+        "4:012",
+        "4:017",
+        "4:005",
+        "4:018",
+        "4:016",
+        "4:007",
+        "4:013"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:004",
+        "4:001",
+        "4:011",
+        "4:015",
+        "4:018",
+        "4:000",
+        "4:006",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 5,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:017",
+        "4:018",
+        "4:008",
+        "4:006",
+        "4:016",
+        "4:015",
+        "4:003"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "4:011",
+        "4:010",
+        "4:013",
+        "4:015",
+        "4:012",
+        "4:001",
+        "4:016",
+        "4:007"
+      ],
+      "n": 4,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 5,
+      "first_counterexample": 7,
+      "ids": [
+        "4:011",
+        "4:017",
+        "4:006",
+        "4:018",
+        "4:000",
+        "4:013",
+        "4:016",
+        "4:010"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 6,
+      "first_counterexample": 8,
+      "ids": [
+        "4:011",
+        "4:017",
+        "4:006",
+        "4:018",
+        "4:000",
+        "4:013",
+        "4:005",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:006",
+        "4:011",
+        "4:017",
+        "4:018",
+        "4:000",
+        "4:013",
+        "4:007",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:006",
+        "4:011",
+        "4:017",
+        "4:000",
+        "4:013",
+        "4:018",
+        "4:008",
+        "4:003"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:011",
+        "4:017",
+        "4:006",
+        "4:013",
+        "4:000",
+        "4:018",
+        "4:016",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:011",
+        "4:018",
+        "4:013",
+        "4:000",
+        "4:004",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:011",
+        "4:006",
+        "4:017",
+        "4:013",
+        "4:000",
+        "4:018",
+        "4:004",
+        "4:003"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:011",
+        "4:017",
+        "4:006",
+        "4:018",
+        "4:000",
+        "4:013",
+        "4:007",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 5,
+      "first_counterexample": 8,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:011",
+        "4:013",
+        "4:018",
+        "4:000",
+        "4:010",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 5,
+      "first_counterexample": 7,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:011",
+        "4:018",
+        "4:000",
+        "4:013",
+        "4:003",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 0,
+      "feature_strata": 6,
+      "first_counterexample": null,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:011",
+        "4:000",
+        "4:013",
+        "4:018",
+        "4:005",
+        "4:010"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "regular_necessary"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 6,
+      "first_counterexample": 8,
+      "ids": [
+        "4:006",
+        "4:011",
+        "4:017",
+        "4:000",
+        "4:013",
+        "4:018",
+        "4:005",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 5,
+      "first_counterexample": 7,
+      "ids": [
+        "4:017",
+        "4:006",
+        "4:011",
+        "4:018",
+        "4:013",
+        "4:000",
+        "4:012",
+        "4:003"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:011",
+        "4:018",
+        "4:000",
+        "4:013",
+        "4:004",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 0,
+      "feature_strata": 6,
+      "first_counterexample": null,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:011",
+        "4:000",
+        "4:018",
+        "4:013",
+        "4:010",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "regular_necessary"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 5,
+      "first_counterexample": 7,
+      "ids": [
+        "4:011",
+        "4:017",
+        "4:006",
+        "4:018",
+        "4:013",
+        "4:000",
+        "4:004",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 5,
+      "first_counterexample": 8,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:011",
+        "4:018",
+        "4:013",
+        "4:000",
+        "4:010",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 5,
+      "first_counterexample": 7,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:011",
+        "4:018",
+        "4:000",
+        "4:013",
+        "4:007",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 5,
+      "first_counterexample": 7,
+      "ids": [
+        "4:006",
+        "4:011",
+        "4:017",
+        "4:000",
+        "4:018",
+        "4:013",
+        "4:008",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:017",
+        "4:011",
+        "4:006",
+        "4:013",
+        "4:000",
+        "4:018",
+        "4:007",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:017",
+        "4:011",
+        "4:006",
+        "4:018",
+        "4:013",
+        "4:000",
+        "4:012",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:011",
+        "4:006",
+        "4:017",
+        "4:018",
+        "4:000",
+        "4:013",
+        "4:004",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 6,
+      "first_counterexample": 7,
+      "ids": [
+        "4:017",
+        "4:006",
+        "4:011",
+        "4:018",
+        "4:013",
+        "4:000",
+        "4:008",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 1,
+      "feature_strata": 5,
+      "first_counterexample": 8,
+      "ids": [
+        "4:011",
+        "4:017",
+        "4:006",
+        "4:013",
+        "4:018",
+        "4:000",
+        "4:010",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:014",
+        "4:005",
+        "4:007",
+        "4:001",
+        "4:002",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:005",
+        "4:001",
+        "4:014",
+        "4:007",
+        "4:015",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 3,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:007",
+        "4:014",
+        "4:005",
+        "4:001",
+        "4:008",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:005",
+        "4:001",
+        "4:014",
+        "4:007",
+        "4:008",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 4,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:005",
+        "4:014",
+        "4:001",
+        "4:007",
+        "4:004",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:005",
+        "4:014",
+        "4:001",
+        "4:007",
+        "4:004",
+        "4:002"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 5,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:001",
+        "4:005",
+        "4:007",
+        "4:014",
+        "4:004",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:007",
+        "4:005",
+        "4:014",
+        "4:001",
+        "4:002",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:005",
+        "4:014",
+        "4:001",
+        "4:007",
+        "4:015",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 4,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:001",
+        "4:007",
+        "4:005",
+        "4:014",
+        "4:015",
+        "4:002"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:005",
+        "4:014",
+        "4:007",
+        "4:001",
+        "4:008",
+        "4:002"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:005",
+        "4:001",
+        "4:007",
+        "4:014",
+        "4:004",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:014",
+        "4:001",
+        "4:007",
+        "4:005",
+        "4:004",
+        "4:002"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:001",
+        "4:014",
+        "4:007",
+        "4:005",
+        "4:004",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 5,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:005",
+        "4:001",
+        "4:014",
+        "4:007",
+        "4:002",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:007",
+        "4:005",
+        "4:014",
+        "4:001",
+        "4:004",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:001",
+        "4:005",
+        "4:014",
+        "4:007",
+        "4:002",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:007",
+        "4:005",
+        "4:001",
+        "4:014",
+        "4:008",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 4,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:001",
+        "4:007",
+        "4:014",
+        "4:005",
+        "4:008",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:007",
+        "4:014",
+        "4:005",
+        "4:001",
+        "4:002",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 4,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:005",
+        "4:007",
+        "4:014",
+        "4:001",
+        "4:015",
+        "4:002"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "4:000",
+        "4:006",
+        "4:001",
+        "4:014",
+        "4:007",
+        "4:005",
+        "4:004",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:005",
+        "4:001",
+        "4:014",
+        "4:007",
+        "4:008",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "4:006",
+        "4:000",
+        "4:001",
+        "4:007",
+        "4:005",
+        "4:014",
+        "4:015",
+        "4:004"
+      ],
+      "n": 4,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:011",
+        "4:014",
+        "4:018",
+        "4:000",
+        "4:016",
+        "4:002",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 4,
+      "ids": [
+        "4:011",
+        "4:005",
+        "4:018",
+        "4:009",
+        "4:000",
+        "4:016",
+        "4:001",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 5,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:007",
+        "4:006",
+        "4:014",
+        "4:008",
+        "4:018",
+        "4:009",
+        "4:000",
+        "4:003"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:008",
+        "4:003",
+        "4:006",
+        "4:005",
+        "4:015",
+        "4:000",
+        "4:001",
+        "4:013"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:016",
+        "4:005",
+        "4:014",
+        "4:013",
+        "4:011",
+        "4:004",
+        "4:006",
+        "4:000"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:004",
+        "4:009",
+        "4:006",
+        "4:005",
+        "4:014",
+        "4:017",
+        "4:018",
+        "4:002"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:004",
+        "4:001",
+        "4:011",
+        "4:003",
+        "4:013",
+        "4:006",
+        "4:005",
+        "4:009"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 8,
+      "first_counterexample": 2,
+      "ids": [
+        "4:011",
+        "4:002",
+        "4:018",
+        "4:007",
+        "4:006",
+        "4:016",
+        "4:000",
+        "4:009"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:015",
+        "4:010",
+        "4:013",
+        "4:006",
+        "4:005",
+        "4:009",
+        "4:008",
+        "4:014"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:006",
+        "4:017",
+        "4:015",
+        "4:018",
+        "4:001",
+        "4:007"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 5,
+      "ids": [
+        "4:006",
+        "4:017",
+        "4:005",
+        "4:010",
+        "4:008",
+        "4:014",
+        "4:002",
+        "4:000"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 2,
+      "ids": [
+        "4:005",
+        "4:004",
+        "4:006",
+        "4:001",
+        "4:012",
+        "4:011",
+        "4:000",
+        "4:015"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 5,
+      "feature_strata": 8,
+      "first_counterexample": 2,
+      "ids": [
+        "4:018",
+        "4:014",
+        "4:017",
+        "4:012",
+        "4:009",
+        "4:004",
+        "4:007",
+        "4:000"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 3,
+      "ids": [
+        "4:018",
+        "4:006",
+        "4:004",
+        "4:015",
+        "4:000",
+        "4:017",
+        "4:016",
+        "4:001"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:002",
+        "4:010",
+        "4:000",
+        "4:006",
+        "4:018",
+        "4:005",
+        "4:009",
+        "4:017"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "regular_necessary"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 5,
+      "feature_strata": 8,
+      "first_counterexample": 2,
+      "ids": [
+        "4:018",
+        "4:004",
+        "4:015",
+        "4:007",
+        "4:009",
+        "4:011",
+        "4:014",
+        "4:010"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 2,
+      "feature_strata": 8,
+      "first_counterexample": 4,
+      "ids": [
+        "4:001",
+        "4:010",
+        "4:005",
+        "4:002",
+        "4:018",
+        "4:008",
+        "4:000",
+        "4:006"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:007",
+        "4:006",
+        "4:018",
+        "4:017",
+        "4:003",
+        "4:000",
+        "4:001",
+        "4:008"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:008",
+        "4:000",
+        "4:006",
+        "4:018",
+        "4:001",
+        "4:009",
+        "4:011",
+        "4:002"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 5,
+      "feature_strata": 8,
+      "first_counterexample": 2,
+      "ids": [
+        "4:013",
+        "4:007",
+        "4:000",
+        "4:012",
+        "4:014",
+        "4:017",
+        "4:002",
+        "4:009"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:015",
+        "4:012",
+        "4:017",
+        "4:005",
+        "4:018",
+        "4:014",
+        "4:006",
+        "4:000"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:004",
+        "4:001",
+        "4:011",
+        "4:015",
+        "4:018",
+        "4:000",
+        "4:006",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:017",
+        "4:018",
+        "4:008",
+        "4:006",
+        "4:016",
+        "4:015",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 3,
+      "feature_strata": 8,
+      "first_counterexample": 4,
+      "ids": [
+        "4:011",
+        "4:010",
+        "4:013",
+        "4:015",
+        "4:001",
+        "4:007",
+        "4:004",
+        "4:006"
+      ],
+      "n": 4,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:002",
+        "4:004",
+        "4:015",
+        "4:008",
+        "4:014",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:015",
+        "4:008",
+        "4:002",
+        "4:004",
+        "4:005",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:008",
+        "4:004",
+        "4:015",
+        "4:002",
+        "4:007",
+        "4:014"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:008",
+        "4:015",
+        "4:002",
+        "4:004",
+        "4:005",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:004",
+        "4:008",
+        "4:015",
+        "4:002",
+        "4:016",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:004",
+        "4:002",
+        "4:015",
+        "4:008",
+        "4:005",
+        "4:014"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:004",
+        "4:008",
+        "4:015",
+        "4:002",
+        "4:001",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:002",
+        "4:008",
+        "4:015",
+        "4:004",
+        "4:007",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 4,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:015",
+        "4:008",
+        "4:002",
+        "4:004",
+        "4:010",
+        "4:016"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:015",
+        "4:002",
+        "4:004",
+        "4:008",
+        "4:012",
+        "4:001"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:008",
+        "4:002",
+        "4:004",
+        "4:015",
+        "4:005",
+        "4:010"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:004",
+        "4:015",
+        "4:002",
+        "4:008",
+        "4:005",
+        "4:001"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:004",
+        "4:002",
+        "4:008",
+        "4:015",
+        "4:014",
+        "4:001"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 4,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:004",
+        "4:015",
+        "4:002",
+        "4:008",
+        "4:016",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:002",
+        "4:015",
+        "4:004",
+        "4:008",
+        "4:010",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:004",
+        "4:015",
+        "4:008",
+        "4:002",
+        "4:007",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:002",
+        "4:008",
+        "4:004",
+        "4:015",
+        "4:001",
+        "4:010"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:008",
+        "4:015",
+        "4:002",
+        "4:004",
+        "4:007",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:008",
+        "4:004",
+        "4:002",
+        "4:015",
+        "4:001",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:002",
+        "4:004",
+        "4:008",
+        "4:015",
+        "4:007",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:015",
+        "4:002",
+        "4:008",
+        "4:004",
+        "4:012",
+        "4:005"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:004",
+        "4:015",
+        "4:002",
+        "4:008",
+        "4:001",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 4,
+      "first_counterexample": 1,
+      "ids": [
+        "4:009",
+        "4:003",
+        "4:008",
+        "4:015",
+        "4:002",
+        "4:004",
+        "4:016",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 4,
+      "first_counterexample": 1,
+      "ids": [
+        "4:003",
+        "4:009",
+        "4:015",
+        "4:004",
+        "4:008",
+        "4:002",
+        "4:010",
+        "4:012"
+      ],
+      "n": 4,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:008",
+        "6:007",
+        "6:029",
+        "6:044",
+        "6:019",
+        "6:011",
+        "6:026",
+        "6:078"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:053",
+        "6:074",
+        "6:004",
+        "6:030",
+        "6:073",
+        "6:047",
+        "6:065",
+        "6:024"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:012",
+        "6:000",
+        "6:051",
+        "6:013",
+        "6:083",
+        "6:006",
+        "6:042",
+        "6:068"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:054",
+        "6:022",
+        "6:021",
+        "6:039",
+        "6:044",
+        "6:062",
+        "6:032",
+        "6:053"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "6:044",
+        "6:039",
+        "6:077",
+        "6:075",
+        "6:065",
+        "6:079",
+        "6:057",
+        "6:004"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "6:057",
+        "6:037",
+        "6:080",
+        "6:044",
+        "6:085",
+        "6:087",
+        "6:005",
+        "6:017"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "6:017",
+        "6:079",
+        "6:038",
+        "6:080",
+        "6:035",
+        "6:071",
+        "6:043",
+        "6:087"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 5,
+      "first_counterexample": 1,
+      "ids": [
+        "6:039",
+        "6:017",
+        "6:032",
+        "6:000",
+        "6:088",
+        "6:045",
+        "6:033",
+        "6:024"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 2,
+      "ids": [
+        "6:001",
+        "6:072",
+        "6:025",
+        "6:000",
+        "6:086",
+        "6:044",
+        "6:032",
+        "6:035"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:051",
+        "6:033",
+        "6:041",
+        "6:052",
+        "6:029",
+        "6:045",
+        "6:073",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:006",
+        "6:072",
+        "6:047",
+        "6:022",
+        "6:070",
+        "6:076",
+        "6:067",
+        "6:003"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "6:080",
+        "6:010",
+        "6:039",
+        "6:053",
+        "6:064",
+        "6:077",
+        "6:036",
+        "6:086"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "6:057",
+        "6:004",
+        "6:082",
+        "6:086",
+        "6:031",
+        "6:055",
+        "6:046",
+        "6:024"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:005",
+        "6:002",
+        "6:075",
+        "6:064",
+        "6:084",
+        "6:026",
+        "6:060",
+        "6:079"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:056",
+        "6:085",
+        "6:048",
+        "6:086",
+        "6:018",
+        "6:064",
+        "6:027",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "6:086",
+        "6:013",
+        "6:055",
+        "6:058",
+        "6:000",
+        "6:003",
+        "6:024",
+        "6:019"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:073",
+        "6:008",
+        "6:076",
+        "6:087",
+        "6:013",
+        "6:054",
+        "6:004",
+        "6:012"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:039",
+        "6:052",
+        "6:078",
+        "6:033",
+        "6:047",
+        "6:084",
+        "6:074",
+        "6:012"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:002",
+        "6:010",
+        "6:078",
+        "6:039",
+        "6:001",
+        "6:060",
+        "6:056",
+        "6:075"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "6:030",
+        "6:045",
+        "6:011",
+        "6:062",
+        "6:047",
+        "6:082",
+        "6:064",
+        "6:068"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:045",
+        "6:028",
+        "6:049",
+        "6:037",
+        "6:031",
+        "6:070",
+        "6:024",
+        "6:046"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:082",
+        "6:051",
+        "6:058",
+        "6:020",
+        "6:066",
+        "6:032",
+        "6:028",
+        "6:003"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "6:020",
+        "6:067",
+        "6:004",
+        "6:082",
+        "6:005",
+        "6:080",
+        "6:064",
+        "6:028"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 7,
+      "first_counterexample": 1,
+      "ids": [
+        "6:038",
+        "6:000",
+        "6:043",
+        "6:006",
+        "6:032",
+        "6:019",
+        "6:015",
+        "6:031"
+      ],
+      "n": 6,
+      "profile": "random",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:008",
+        "6:007",
+        "6:029",
+        "6:044",
+        "6:019",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:074",
+        "6:030",
+        "6:047",
+        "6:065",
+        "6:024",
+        "6:068"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:012",
+        "6:051",
+        "6:013",
+        "6:006",
+        "6:042",
+        "6:068"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:022",
+        "6:021",
+        "6:039",
+        "6:044",
+        "6:062",
+        "6:032"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:044",
+        "6:039",
+        "6:065",
+        "6:079",
+        "6:057",
+        "6:041"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 8,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:057",
+        "6:037",
+        "6:044",
+        "6:005",
+        "6:017",
+        "6:071"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:017",
+        "6:079",
+        "6:038",
+        "6:035",
+        "6:071",
+        "6:043"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 5,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:039",
+        "6:017",
+        "6:032",
+        "6:045",
+        "6:033",
+        "6:024"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:025",
+        "6:044",
+        "6:032",
+        "6:035",
+        "6:019",
+        "6:022"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:051",
+        "6:033",
+        "6:041",
+        "6:029",
+        "6:045",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 5,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:006",
+        "6:047",
+        "6:022",
+        "6:003",
+        "6:016",
+        "6:050"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:010",
+        "6:039",
+        "6:036",
+        "6:047",
+        "6:025",
+        "6:045"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:057",
+        "6:031",
+        "6:055",
+        "6:046",
+        "6:024",
+        "6:037"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 8,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:005",
+        "6:026",
+        "6:079",
+        "6:013",
+        "6:025",
+        "6:021"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:048",
+        "6:018",
+        "6:014",
+        "6:079",
+        "6:030",
+        "6:010"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 5,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:013",
+        "6:055",
+        "6:058",
+        "6:003",
+        "6:024",
+        "6:019"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:008",
+        "6:013",
+        "6:012",
+        "6:006",
+        "6:017",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:039",
+        "6:033",
+        "6:047",
+        "6:074",
+        "6:012",
+        "6:018"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:010",
+        "6:039",
+        "6:026",
+        "6:008",
+        "6:040",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:030",
+        "6:045",
+        "6:011",
+        "6:062",
+        "6:047",
+        "6:068"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:045",
+        "6:028",
+        "6:037",
+        "6:031",
+        "6:024",
+        "6:046"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:051",
+        "6:058",
+        "6:020",
+        "6:066",
+        "6:032",
+        "6:028"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:020",
+        "6:005",
+        "6:028",
+        "6:008",
+        "6:045",
+        "6:079"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 7,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:038",
+        "6:043",
+        "6:006",
+        "6:032",
+        "6:019",
+        "6:015"
+      ],
+      "n": 6,
+      "profile": "classicus",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:001",
+        "6:006",
+        "6:084",
+        "6:003",
+        "6:011",
+        "6:085"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:084",
+        "6:006",
+        "6:001",
+        "6:003",
+        "6:005",
+        "6:085"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:006",
+        "6:084",
+        "6:001",
+        "6:003",
+        "6:005",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 4,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:003",
+        "6:084",
+        "6:006",
+        "6:001",
+        "6:005",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:006",
+        "6:001",
+        "6:084",
+        "6:003",
+        "6:085",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:084",
+        "6:001",
+        "6:006",
+        "6:003",
+        "6:085",
+        "6:005"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 3,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:084",
+        "6:003",
+        "6:001",
+        "6:006",
+        "6:005",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:001",
+        "6:084",
+        "6:003",
+        "6:006",
+        "6:060",
+        "6:005"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 4,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:001",
+        "6:006",
+        "6:084",
+        "6:003",
+        "6:060",
+        "6:085"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:001",
+        "6:003",
+        "6:084",
+        "6:006",
+        "6:011",
+        "6:085"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 3,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:006",
+        "6:003",
+        "6:084",
+        "6:001",
+        "6:085",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 3,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:006",
+        "6:003",
+        "6:001",
+        "6:084",
+        "6:005",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:006",
+        "6:003",
+        "6:001",
+        "6:084",
+        "6:011",
+        "6:085"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:084",
+        "6:006",
+        "6:001",
+        "6:003",
+        "6:005",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 4,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:003",
+        "6:084",
+        "6:006",
+        "6:001",
+        "6:085",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:003",
+        "6:006",
+        "6:084",
+        "6:001",
+        "6:011",
+        "6:085"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:084",
+        "6:006",
+        "6:003",
+        "6:001",
+        "6:085",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 3,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:084",
+        "6:006",
+        "6:001",
+        "6:003",
+        "6:085",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:001",
+        "6:003",
+        "6:006",
+        "6:084",
+        "6:060",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 5,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:003",
+        "6:001",
+        "6:006",
+        "6:084",
+        "6:011",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:001",
+        "6:006",
+        "6:084",
+        "6:003",
+        "6:085",
+        "6:005"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:003",
+        "6:084",
+        "6:006",
+        "6:001",
+        "6:085",
+        "6:011"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 6,
+      "first_counterexample": 4,
+      "ids": [
+        "6:004",
+        "6:000",
+        "6:001",
+        "6:084",
+        "6:006",
+        "6:003",
+        "6:005",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 4,
+      "feature_strata": 5,
+      "first_counterexample": 3,
+      "ids": [
+        "6:000",
+        "6:004",
+        "6:006",
+        "6:084",
+        "6:003",
+        "6:001",
+        "6:085",
+        "6:060"
+      ],
+      "n": 6,
+      "profile": "mad_scientist",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:008",
+        "6:007",
+        "6:029",
+        "6:044",
+        "6:019",
+        "6:078",
+        "6:041",
+        "6:057"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:053",
+        "6:074",
+        "6:004",
+        "6:030",
+        "6:073",
+        "6:024",
+        "6:068",
+        "6:020"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:012",
+        "6:000",
+        "6:051",
+        "6:083",
+        "6:006",
+        "6:068",
+        "6:067",
+        "6:009"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:054",
+        "6:022",
+        "6:021",
+        "6:039",
+        "6:044",
+        "6:062",
+        "6:014",
+        "6:081"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:044",
+        "6:039",
+        "6:077",
+        "6:075",
+        "6:065",
+        "6:057",
+        "6:004",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:057",
+        "6:037",
+        "6:080",
+        "6:044",
+        "6:085",
+        "6:005",
+        "6:017",
+        "6:071"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:017",
+        "6:079",
+        "6:038",
+        "6:080",
+        "6:035",
+        "6:055",
+        "6:083",
+        "6:072"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:039",
+        "6:017",
+        "6:000",
+        "6:088",
+        "6:033",
+        "6:021",
+        "6:057",
+        "6:001"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 8,
+      "first_counterexample": 2,
+      "ids": [
+        "6:001",
+        "6:072",
+        "6:025",
+        "6:000",
+        "6:086",
+        "6:032",
+        "6:035",
+        "6:019"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:051",
+        "6:033",
+        "6:052",
+        "6:029",
+        "6:073",
+        "6:011",
+        "6:085",
+        "6:035"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:006",
+        "6:072",
+        "6:047",
+        "6:022",
+        "6:070",
+        "6:067",
+        "6:016",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:080",
+        "6:010",
+        "6:039",
+        "6:053",
+        "6:064",
+        "6:036",
+        "6:086",
+        "6:047"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:057",
+        "6:004",
+        "6:082",
+        "6:086",
+        "6:031",
+        "6:046",
+        "6:024",
+        "6:037"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:005",
+        "6:002",
+        "6:075",
+        "6:064",
+        "6:084",
+        "6:026",
+        "6:060",
+        "6:079"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:056",
+        "6:085",
+        "6:048",
+        "6:018",
+        "6:064",
+        "6:027",
+        "6:069",
+        "6:014"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 6,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:086",
+        "6:013",
+        "6:055",
+        "6:000",
+        "6:003",
+        "6:024",
+        "6:019",
+        "6:015"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:073",
+        "6:008",
+        "6:087",
+        "6:013",
+        "6:054",
+        "6:004",
+        "6:084",
+        "6:006"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:039",
+        "6:052",
+        "6:078",
+        "6:033",
+        "6:047",
+        "6:084",
+        "6:074",
+        "6:012"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:002",
+        "6:010",
+        "6:078",
+        "6:039",
+        "6:001",
+        "6:060",
+        "6:026",
+        "6:008"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:030",
+        "6:045",
+        "6:011",
+        "6:062",
+        "6:082",
+        "6:064",
+        "6:068",
+        "6:072"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:045",
+        "6:028",
+        "6:049",
+        "6:037",
+        "6:070",
+        "6:024",
+        "6:072",
+        "6:055"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:082",
+        "6:051",
+        "6:058",
+        "6:020",
+        "6:032",
+        "6:003",
+        "6:049",
+        "6:070"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient",
+        "regular_necessary"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:020",
+        "6:067",
+        "6:004",
+        "6:082",
+        "6:005",
+        "6:080",
+        "6:064",
+        "6:045"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 7,
+      "feature_strata": 8,
+      "first_counterexample": 1,
+      "ids": [
+        "6:038",
+        "6:000",
+        "6:006",
+        "6:032",
+        "6:019",
+        "6:015",
+        "6:031",
+        "6:021"
+      ],
+      "n": 6,
+      "profile": "transversalis",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 23
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:034",
+        "6:066",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 0
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:066",
+        "6:064",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 1
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:066",
+        "6:034",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 2
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:066",
+        "6:034",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 3
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:064",
+        "6:034",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 4
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:066",
+        "6:034",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 5
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:064",
+        "6:066",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 6
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:066",
+        "6:034",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 7
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:066",
+        "6:034",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 8
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:066",
+        "6:064",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 9
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:064",
+        "6:034",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 10
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:064",
+        "6:034",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 11
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:064",
+        "6:066",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 12
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:064",
+        "6:034",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 13
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:064",
+        "6:066",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 14
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:064",
+        "6:034",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 15
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:034",
+        "6:064",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 16
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:034",
+        "6:064",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 17
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:034",
+        "6:064",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 18
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:064",
+        "6:034",
+        "6:066"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 19
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:066",
+        "6:064",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 20
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:066",
+        "6:034",
+        "6:064"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 21
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:052",
+        "6:021",
+        "6:049",
+        "6:064",
+        "6:066",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 22
+    },
+    {
+      "counterexamples": 8,
+      "feature_strata": 6,
+      "first_counterexample": 1,
+      "ids": [
+        "6:027",
+        "6:025",
+        "6:021",
+        "6:052",
+        "6:049",
+        "6:066",
+        "6:064",
+        "6:034"
+      ],
+      "n": 6,
+      "profile": "falsificator",
+      "refuted": [
+        "all_commute",
+        "connected_sufficient"
+      ],
+      "seed": 23
+    }
+  ],
+  "physical_validation": false,
+  "residues": [
+    {
+      "case": "4:002",
+      "hypothesis": "all_commute",
+      "kind": "counterexample"
+    },
+    {
+      "case": "4:003",
+      "hypothesis": "connected_sufficient",
+      "kind": "counterexample"
+    },
+    {
+      "case": "4:001",
+      "hypothesis": "regular_necessary",
+      "kind": "counterexample"
+    }
+  ],
+  "schema": "ignis.fixed.v1",
+  "scope": "24 tie/order seeds on each of two fixed corpora, not independent samples of scientific domains",
+  "summary": [
+    {
+      "all_three_refuted": 19,
+      "mean_counterexamples": "29/8",
+      "mean_refuted": "67/24",
+      "mean_strata": "19/3",
+      "n": 4,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "random"
+    },
+    {
+      "all_three_refuted": 10,
+      "mean_counterexamples": "17/12",
+      "mean_refuted": "7/3",
+      "mean_strata": "45/8",
+      "n": 4,
+      "no_counterexample": 2,
+      "panels": 24,
+      "profile": "classicus"
+    },
+    {
+      "all_three_refuted": 24,
+      "mean_counterexamples": "4",
+      "mean_refuted": "3",
+      "mean_strata": "137/24",
+      "n": 4,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "mad_scientist"
+    },
+    {
+      "all_three_refuted": 19,
+      "mean_counterexamples": "7/2",
+      "mean_refuted": "67/24",
+      "mean_strata": "8",
+      "n": 4,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "transversalis"
+    },
+    {
+      "all_three_refuted": 18,
+      "mean_counterexamples": "85/12",
+      "mean_refuted": "11/4",
+      "mean_strata": "119/24",
+      "n": 4,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "falsificator"
+    },
+    {
+      "all_three_refuted": 6,
+      "mean_counterexamples": "22/3",
+      "mean_refuted": "9/4",
+      "mean_strata": "155/24",
+      "n": 6,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "random"
+    },
+    {
+      "all_three_refuted": 2,
+      "mean_counterexamples": "71/12",
+      "mean_refuted": "25/12",
+      "mean_strata": "53/8",
+      "n": 6,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "classicus"
+    },
+    {
+      "all_three_refuted": 24,
+      "mean_counterexamples": "4",
+      "mean_refuted": "3",
+      "mean_strata": "17/3",
+      "n": 6,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "mad_scientist"
+    },
+    {
+      "all_three_refuted": 7,
+      "mean_counterexamples": "175/24",
+      "mean_refuted": "55/24",
+      "mean_strata": "8",
+      "n": 6,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "transversalis"
+    },
+    {
+      "all_three_refuted": 0,
+      "mean_counterexamples": "8",
+      "mean_refuted": "2",
+      "mean_strata": "6",
+      "n": 6,
+      "no_counterexample": 0,
+      "panels": 24,
+      "profile": "falsificator"
+    }
+  ]
+}

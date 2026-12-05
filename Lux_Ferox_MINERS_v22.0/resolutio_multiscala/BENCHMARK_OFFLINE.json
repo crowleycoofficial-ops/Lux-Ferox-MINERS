@@ -1,0 +1,713 @@
+{
+  "schema": "resolutio.fixed.v1",
+  "cases": [
+    {
+      "geometry": "path",
+      "profile": "gradient",
+      "partition": "prior",
+      "steps": 2,
+      "bound_method": "telescopic",
+      "bound_K": 0.1875,
+      "error_K": 0.051080942153930664,
+      "result_exact": [
+        "3/4",
+        "5/4",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "27/4",
+        "29/4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "path",
+      "profile": "uniform",
+      "partition": "prior",
+      "steps": 2,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "path",
+      "profile": "alternating",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "5960157/2097152",
+        "3574281/1048576",
+        "3972091/1048576",
+        "4167537/1048576",
+        "4166457/1048576",
+        "4167537/1048576",
+        "3972091/1048576",
+        "3574281/1048576",
+        "5960157/2097152"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "ring",
+      "profile": "gradient",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "53641413/16777216",
+        "9350539/4194304",
+        "9754781/4194304",
+        "12828675/4194304",
+        "4",
+        "20725757/4194304",
+        "23799651/4194304",
+        "24203893/4194304",
+        "80576315/16777216"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "ring",
+      "profile": "uniform",
+      "partition": "prior",
+      "steps": 2,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "ring",
+      "profile": "alternating",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "5960157/2097152",
+        "3574281/1048576",
+        "3972091/1048576",
+        "4167537/1048576",
+        "4166457/1048576",
+        "4167537/1048576",
+        "3972091/1048576",
+        "3574281/1048576",
+        "5960157/2097152"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "grid",
+      "profile": "gradient",
+      "partition": "prior",
+      "steps": 4,
+      "bound_method": "telescopic",
+      "bound_K": 0.25,
+      "error_K": 0.1088106632232666,
+      "result_exact": [
+        "175/64",
+        "781/256",
+        "431/128",
+        "943/256",
+        "4",
+        "1105/256",
+        "593/128",
+        "1267/256",
+        "337/64"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "grid",
+      "profile": "uniform",
+      "partition": "prior",
+      "steps": 4,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "grid",
+      "profile": "alternating",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "3684839/1048576",
+        "7500057/2097152",
+        "3684839/1048576",
+        "7500057/2097152",
+        "1907481/524288",
+        "7500057/2097152",
+        "3684839/1048576",
+        "7500057/2097152",
+        "3684839/1048576"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "gradient",
+      "partition": "prior",
+      "steps": 2,
+      "bound_method": "telescopic",
+      "bound_K": 0.1875,
+      "error_K": 0.09360891580581665,
+      "result_exact": [
+        "3/4",
+        "1",
+        "5/4",
+        "15/4",
+        "4",
+        "17/4",
+        "27/4",
+        "7",
+        "29/4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "uniform",
+      "partition": "prior",
+      "steps": 2,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "three_rows",
+      "profile": "alternating",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "5462197/2097152",
+        "2926411/1048576",
+        "5462197/2097152",
+        "11315019/2097152",
+        "5462197/1048576",
+        "11315019/2097152",
+        "5462197/2097152",
+        "2926411/1048576",
+        "5462197/2097152"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "gradient",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "6731763/2097152",
+        "307997/81920",
+        "45188417/10485760",
+        "38697663/10485760",
+        "347363/81920",
+        "10045453/2097152"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "uniform",
+      "partition": "prior",
+      "steps": 4,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "grid_2x3",
+      "profile": "alternating",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "8106485/2097152",
+        "4056523/1048576",
+        "8106485/2097152",
+        "8670731/2097152",
+        "4332085/1048576",
+        "8670731/2097152"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "gradient",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "17880471/5767168",
+        "11069287/5767168",
+        "10210319/5767168",
+        "1173981/524288",
+        "2102213/720896",
+        "2621821/720896",
+        "3145347/720896",
+        "3664955/720896",
+        "3020323/524288",
+        "35927025/5767168",
+        "35068057/5767168",
+        "28256873/5767168"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "uniform",
+      "partition": "prior",
+      "steps": 2,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "ring_12",
+      "profile": "alternating",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "path_6",
+      "profile": "gradient",
+      "partition": "prior",
+      "steps": 4,
+      "bound_method": "telescopic",
+      "bound_K": 0.1,
+      "error_K": 0.023716449737548828,
+      "result_exact": [
+        "187/160",
+        "313/160",
+        "261/80",
+        "379/80",
+        "967/160",
+        "1093/160"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "path_6",
+      "profile": "uniform",
+      "partition": "prior",
+      "steps": 2,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "path_6",
+      "profile": "alternating",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "5961173/2097152",
+        "7160027/2097152",
+        "4014781/1048576",
+        "4373827/1048576",
+        "9617189/2097152",
+        "10816043/2097152"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "gradient",
+      "partition": "prior",
+      "steps": 4,
+      "bound_method": "telescopic",
+      "bound_K": 0.16666666666666666,
+      "error_K": 0.053592681884765625,
+      "result_exact": [
+        "31/16",
+        "523/240",
+        "121/48",
+        "221/80",
+        "697/240",
+        "151/48",
+        "279/80",
+        "179/48",
+        "205/48",
+        "361/80",
+        "233/48",
+        "1223/240",
+        "419/80",
+        "263/48",
+        "1397/240",
+        "97/16"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "uniform",
+      "partition": "prior",
+      "steps": 4,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": 4
+    },
+    {
+      "geometry": "grid_4x4",
+      "profile": "alternating",
+      "partition": "prior",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144"
+      ],
+      "prior_hybrid_steps": 8
+    },
+    {
+      "geometry": "path_5",
+      "profile": "gradient",
+      "partition": "new",
+      "steps": 4,
+      "bound_method": "telescopic",
+      "bound_K": 0.125,
+      "error_K": 0.03151428699493408,
+      "result_exact": [
+        "187/128",
+        "39/16",
+        "4",
+        "89/16",
+        "837/128"
+      ],
+      "prior_hybrid_steps": null
+    },
+    {
+      "geometry": "path_5",
+      "profile": "uniform",
+      "partition": "new",
+      "steps": 2,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": null
+    },
+    {
+      "geometry": "path_5",
+      "profile": "alternating",
+      "partition": "new",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "5947725/2097152",
+        "7063183/2097152",
+        "941577/262144",
+        "7063183/2097152",
+        "5947725/2097152"
+      ],
+      "prior_hybrid_steps": null
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "gradient",
+      "partition": "new",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "5255965/1835008",
+        "6233775/1835008",
+        "7606481/1835008",
+        "8584291/1835008",
+        "6095773/1835008",
+        "7073583/1835008",
+        "8446289/1835008",
+        "9424099/1835008"
+      ],
+      "prior_hybrid_steps": null
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "uniform",
+      "partition": "new",
+      "steps": 4,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "prior_hybrid_steps": null
+    },
+    {
+      "geometry": "grid_2x4",
+      "profile": "alternating",
+      "partition": "new",
+      "steps": 8,
+      "bound_method": "telescopic",
+      "bound_K": 0.0,
+      "error_K": 0.0,
+      "result_exact": [
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144"
+      ],
+      "prior_hybrid_steps": null
+    }
+  ],
+  "applications": 160,
+  "reference_applications": 240,
+  "prior_applications": 126,
+  "prior_hybrid_applications": 140,
+  "max_error_K": 0.1088106632232666,
+  "residues": [
+    {
+      "kind": "TEMPORAL_ONLY",
+      "note": "Fixed spatial graph; resolution is number of time steps, not mesh refinement."
+    },
+    {
+      "kind": "REFERENCE_DISCRETIZATION",
+      "note": "Bounds refer to eight-step discrete model, not continuous physics."
+    },
+    {
+      "kind": "REFERENCE_FALLBACK",
+      "cases": [
+        [
+          "path",
+          "alternating"
+        ],
+        [
+          "ring",
+          "gradient"
+        ],
+        [
+          "ring",
+          "alternating"
+        ],
+        [
+          "grid",
+          "alternating"
+        ],
+        [
+          "three_rows",
+          "alternating"
+        ],
+        [
+          "grid_2x3",
+          "gradient"
+        ],
+        [
+          "grid_2x3",
+          "alternating"
+        ],
+        [
+          "ring_12",
+          "gradient"
+        ],
+        [
+          "ring_12",
+          "alternating"
+        ],
+        [
+          "path_6",
+          "alternating"
+        ],
+        [
+          "grid_4x4",
+          "alternating"
+        ],
+        [
+          "path_5",
+          "alternating"
+        ],
+        [
+          "grid_2x4",
+          "gradient"
+        ],
+        [
+          "grid_2x4",
+          "alternating"
+        ]
+      ]
+    },
+    {
+      "kind": "ENERGY_UNMEASURED",
+      "note": "Operator counts not energy or total computational cost."
+    }
+  ],
+  "physical_validation": false
+}

@@ -1,0 +1,132 @@
+{
+  "assumptions": {
+    "blank_kg": 5,
+    "cut_recovery_fraction": "3/4",
+    "nominal_thickness_mm": 50,
+    "offsets": {
+      "series": [
+        0,
+        2,
+        -2,
+        4,
+        -4,
+        6,
+        -6,
+        8,
+        -8,
+        10,
+        -10,
+        1,
+        -1,
+        3,
+        -3,
+        5,
+        -5,
+        7,
+        12,
+        -12
+      ],
+      "volume": [
+        0,
+        2,
+        -2,
+        4,
+        -4,
+        6,
+        -6,
+        8,
+        -8,
+        10,
+        -10,
+        1,
+        -1,
+        3,
+        -3,
+        5,
+        -5,
+        7,
+        -7,
+        12
+      ],
+      "workshop": [
+        0,
+        4,
+        -3,
+        8,
+        -8,
+        10,
+        -10,
+        0,
+        3,
+        -4,
+        6,
+        -6,
+        9,
+        -9,
+        12,
+        -14,
+        16,
+        -18,
+        20,
+        -22
+      ]
+    },
+    "panel_kg": 4,
+    "rejected_recovery_fraction": "1/2",
+    "scope": "synthetic measurements; recovery candidates only, no demonstrated recycling or product certification",
+    "tolerance_tenths_mm": 10,
+    "uncertainty_tenths_mm": 2
+  },
+  "physical_validation": false,
+  "rows": [
+    {
+      "accepted_fraction": "1/2",
+      "counts": {
+        "accepted": 50,
+        "indeterminate": 25,
+        "rejected": 25
+      },
+      "good_kg": 200,
+      "input_kg": 500,
+      "mass_yield": "2/5",
+      "process": "workshop",
+      "quarantine_kg": 100,
+      "recovery_candidate_kg": "125",
+      "residue_kg": "75",
+      "starts": 100
+    },
+    {
+      "accepted_fraction": "4/5",
+      "counts": {
+        "accepted": 80,
+        "indeterminate": 20,
+        "rejected": 0
+      },
+      "good_kg": 320,
+      "input_kg": 500,
+      "mass_yield": "16/25",
+      "process": "series",
+      "quarantine_kg": 80,
+      "recovery_candidate_kg": "75",
+      "residue_kg": "25",
+      "starts": 100
+    },
+    {
+      "accepted_fraction": "17/20",
+      "counts": {
+        "accepted": 85,
+        "indeterminate": 15,
+        "rejected": 0
+      },
+      "good_kg": 340,
+      "input_kg": 500,
+      "mass_yield": "17/25",
+      "process": "volume",
+      "quarantine_kg": 60,
+      "recovery_candidate_kg": "75",
+      "residue_kg": "25",
+      "starts": 100
+    }
+  ],
+  "schema": "fabricabilitas158.v1"
+}

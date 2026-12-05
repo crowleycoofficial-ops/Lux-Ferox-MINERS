@@ -1,0 +1,48 @@
+{
+  "physical_validation": false,
+  "rows": [
+    {
+      "channels": [
+        "total"
+      ],
+      "classes": 5,
+      "max_ambiguity": 8,
+      "states": 24,
+      "unique_states": 1
+    },
+    {
+      "channels": [
+        "total",
+        "supply"
+      ],
+      "classes": 8,
+      "max_ambiguity": 4,
+      "states": 24,
+      "unique_states": 2
+    },
+    {
+      "channels": [
+        "total",
+        "a",
+        "b"
+      ],
+      "classes": 12,
+      "max_ambiguity": 5,
+      "states": 24,
+      "unique_states": 9
+    },
+    {
+      "channels": [
+        "total",
+        "a",
+        "b",
+        "supply"
+      ],
+      "classes": 15,
+      "max_ambiguity": 4,
+      "states": 24,
+      "unique_states": 12
+    }
+  ],
+  "schema": "observabilitas178.v1"
+}

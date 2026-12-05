@@ -1,0 +1,7 @@
+# 81 bis — CALCULUS VERITAS (v9.1)
+
+Le calcul initial multiplie la valeur précédente par un facteur discret exact; le contrôle utilise une puissance rationnelle indépendante, avec le polynôme de Taylor RK4 construit séparément. Huit points de reprise sont vérifiés. Les deux résultats finaux sont ensuite contrôlés dans trois coordonnées physiques à l'aide des évaluations directes d'étages du lot 81 (six comparaisons exactes). Cela teste la cohérence du modèle discret, pas la réalité physique. Les tests incluent un objet dont la valeur est fausse mais dont l'empreinte est valide: l'intégrité de base passe, la vérification sémantique échoue.
+
+`python -m calculus_veritas.campaign` exécute la campagne. `examples/lot81bis/REPORT.json` contient le rapport et les actifs; `WORLD.sqlite3` est une base exemple persistante. `from calculus_veritas.campaign import ActumWorld`; `ActumWorld('examples/lot81bis/WORLD.sqlite3').verify_actum()` vérifie la base. Pour l'utiliser comme exemple sans modifier l'original, copier le fichier avant toute écriture.
+
+Les vérifications sont recalculées localement; aucune preuve ZK, signature, fédération, autorité externe ou consensus distribué n'est implémenté. Le contrôle arithmétique peut coûter plus cher que la récurrence économisée; pas de chronométrage ni mesure énergétique dans cette extension. Le manifeste ne s'inclut pas lui-même et n'est pas signé. Aucun déploiement.

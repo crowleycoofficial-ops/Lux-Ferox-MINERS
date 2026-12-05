@@ -1,0 +1,54 @@
+{
+  "1": {
+    "counts": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "cost": 1,
+    "draws": 1,
+    "expected_entropy_bits": 1.9512050593046013,
+    "information_bits": 0.04879494069539869,
+    "map_accuracy": "5/16"
+  },
+  "2": {
+    "counts": [
+      0,
+      2,
+      0,
+      0
+    ],
+    "cost": 2,
+    "draws": 2,
+    "expected_entropy_bits": 1.9056008031803038,
+    "information_bits": 0.09439919681969622,
+    "map_accuracy": "21/64"
+  },
+  "4": {
+    "counts": [
+      0,
+      2,
+      0,
+      1
+    ],
+    "cost": 4,
+    "draws": 3,
+    "expected_entropy_bits": 1.871157716987059,
+    "information_bits": 0.12884228301294098,
+    "map_accuracy": "3/8"
+  },
+  "8": {
+    "counts": [
+      0,
+      6,
+      0,
+      1
+    ],
+    "cost": 8,
+    "draws": 7,
+    "expected_entropy_bits": 1.7165216619822175,
+    "information_bits": 0.28347833801778255,
+    "map_accuracy": "13749/32768"
+  }
+}

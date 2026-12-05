@@ -1,0 +1,707 @@
+{
+  "schema": "critica.externa149.v1",
+  "rows": {
+    "constant": {
+      "reference": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "modes": [
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "models": {
+        "HOLD": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        },
+        "LINEAR": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        },
+        "GEOMETRIC": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        },
+        "TWO_MODES": {
+          "status": "OUTSIDE_DOMAIN"
+        }
+      }
+    },
+    "mono_half": {
+      "reference": [
+        "1",
+        "1/2",
+        "1/4",
+        "1/8",
+        "1/16",
+        "1/32"
+      ],
+      "modes": [
+        [
+          "1",
+          "1/2"
+        ]
+      ],
+      "models": {
+        "HOLD": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": false,
+          "test_exact": false,
+          "mae": "113/128",
+          "max_error": "31/32",
+          "passive_bounds": true
+        },
+        "LINEAR": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1/2",
+            "0",
+            "-1/2",
+            "-1",
+            "-3/2"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "111/128",
+          "max_error": "49/32",
+          "passive_bounds": false
+        },
+        "GEOMETRIC": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        },
+        "TWO_MODES": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        }
+      }
+    },
+    "mono_three_quarters": {
+      "reference": [
+        "1",
+        "3/4",
+        "9/16",
+        "27/64",
+        "81/256",
+        "243/1024"
+      ],
+      "modes": [
+        [
+          "1",
+          "3/4"
+        ]
+      ],
+      "models": {
+        "HOLD": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": false,
+          "test_exact": false,
+          "mae": "2521/4096",
+          "max_error": "781/1024",
+          "passive_bounds": true
+        },
+        "LINEAR": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "3/4",
+            "1/2",
+            "1/4",
+            "0",
+            "-1/4"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "1063/4096",
+          "max_error": "499/1024",
+          "passive_bounds": false
+        },
+        "GEOMETRIC": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "3/4",
+            "9/16",
+            "27/64",
+            "81/256",
+            "243/1024"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        },
+        "TWO_MODES": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "3/4",
+            "9/16",
+            "27/64",
+            "81/256",
+            "243/1024"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        }
+      }
+    },
+    "mono_five_eighths": {
+      "reference": [
+        "1",
+        "5/8",
+        "25/64",
+        "125/512",
+        "625/4096",
+        "3125/32768"
+      ],
+      "modes": [
+        [
+          "1",
+          "5/8"
+        ]
+      ],
+      "models": {
+        "HOLD": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": false,
+          "test_exact": false,
+          "mae": "102147/131072",
+          "max_error": "29643/32768",
+          "passive_bounds": true
+        },
+        "LINEAR": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "1/4",
+            "-1/8",
+            "-1/2",
+            "-7/8"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "69885/131072",
+          "max_error": "31797/32768",
+          "passive_bounds": false
+        },
+        "GEOMETRIC": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "25/64",
+            "125/512",
+            "625/4096",
+            "3125/32768"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        },
+        "TWO_MODES": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "13/32",
+            "35/128",
+            "97/512",
+            "275/2048"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "3955/131072",
+          "max_error": "1275/32768",
+          "passive_bounds": true
+        }
+      }
+    },
+    "mixture_equal": {
+      "reference": [
+        "1",
+        "5/8",
+        "13/32",
+        "35/128",
+        "97/512",
+        "275/2048"
+      ],
+      "modes": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ]
+      ],
+      "models": {
+        "HOLD": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": false,
+          "test_exact": false,
+          "mae": "6137/8192",
+          "max_error": "1773/2048",
+          "passive_bounds": true
+        },
+        "LINEAR": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "1/4",
+            "-1/8",
+            "-1/2",
+            "-7/8"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "4615/8192",
+          "max_error": "2067/2048",
+          "passive_bounds": false
+        },
+        "GEOMETRIC": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "25/64",
+            "125/512",
+            "625/4096",
+            "3125/32768"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "3955/131072",
+          "max_error": "1275/32768",
+          "passive_bounds": true
+        },
+        "TWO_MODES": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "13/32",
+            "35/128",
+            "97/512",
+            "275/2048"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        }
+      }
+    },
+    "mixture_quarter": {
+      "reference": [
+        "1",
+        "11/16",
+        "31/64",
+        "89/256",
+        "259/1024",
+        "761/4096"
+      ],
+      "modes": [
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "3/4",
+          "3/4"
+        ]
+      ],
+      "models": {
+        "HOLD": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": false,
+          "test_exact": false,
+          "mae": "11179/16384",
+          "max_error": "3335/4096",
+          "passive_bounds": true
+        },
+        "LINEAR": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "11/16",
+            "3/8",
+            "1/16",
+            "-1/4",
+            "-9/16"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "6741/16384",
+          "max_error": "3065/4096",
+          "passive_bounds": false
+        },
+        "GEOMETRIC": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "11/16",
+            "121/256",
+            "1331/4096",
+            "14641/65536",
+            "161051/1048576"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "100821/4194304",
+          "max_error": "33765/1048576",
+          "passive_bounds": true
+        },
+        "TWO_MODES": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "11/16",
+            "31/64",
+            "89/256",
+            "259/1024",
+            "761/4096"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        }
+      }
+    },
+    "mixture_other_rates": {
+      "reference": [
+        "1",
+        "5/8",
+        "31/64",
+        "209/512",
+        "1447/4096",
+        "10097/32768"
+      ],
+      "modes": [
+        [
+          "2/5",
+          "1/4"
+        ],
+        [
+          "3/5",
+          "7/8"
+        ]
+      ],
+      "models": {
+        "HOLD": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": false,
+          "test_exact": false,
+          "mae": "80151/131072",
+          "max_error": "22671/32768",
+          "passive_bounds": true
+        },
+        "LINEAR": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "1/4",
+            "-1/8",
+            "-1/2",
+            "-7/8"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "91881/131072",
+          "max_error": "38769/32768",
+          "passive_bounds": false
+        },
+        "GEOMETRIC": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "25/64",
+            "125/512",
+            "625/4096",
+            "3125/32768"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "5499/32768",
+          "max_error": "1743/8192",
+          "passive_bounds": true
+        },
+        "TWO_MODES": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "5/8",
+            "13/32",
+            "35/128",
+            "97/512",
+            "275/2048"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "18041/131072",
+          "max_error": "5697/32768",
+          "passive_bounds": true
+        }
+      }
+    },
+    "mono_seven_eighths": {
+      "reference": [
+        "1",
+        "7/8",
+        "49/64",
+        "343/512",
+        "2401/4096",
+        "16807/32768"
+      ],
+      "modes": [
+        [
+          "1",
+          "7/8"
+        ]
+      ],
+      "models": {
+        "HOLD": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          "fit_exact": false,
+          "test_exact": false,
+          "mae": "48017/131072",
+          "max_error": "15961/32768",
+          "passive_bounds": true
+        },
+        "LINEAR": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "7/8",
+            "3/4",
+            "5/8",
+            "1/2",
+            "3/8"
+          ],
+          "fit_exact": true,
+          "test_exact": false,
+          "mae": "9327/131072",
+          "max_error": "4519/32768",
+          "passive_bounds": true
+        },
+        "GEOMETRIC": {
+          "status": "EVALUATED",
+          "prediction": [
+            "1",
+            "7/8",
+            "49/64",
+            "343/512",
+            "2401/4096",
+            "16807/32768"
+          ],
+          "fit_exact": true,
+          "test_exact": true,
+          "mae": "0",
+          "max_error": "0",
+          "passive_bounds": true
+        },
+        "TWO_MODES": {
+          "status": "OUTSIDE_DOMAIN"
+        }
+      }
+    }
+  },
+  "summary": {
+    "HOLD": {
+      "evaluated": 8,
+      "abstentions": 0,
+      "fit_exact": 1,
+      "test_exact": 1,
+      "bounds_violations": 0,
+      "mean_mae_applicable": "614323/1048576"
+    },
+    "LINEAR": {
+      "evaluated": 8,
+      "abstentions": 0,
+      "fit_exact": 8,
+      "test_exact": 1,
+      "bounds_violations": 6,
+      "mean_mae_applicable": "446541/1048576"
+    },
+    "GEOMETRIC": {
+      "evaluated": 8,
+      "abstentions": 0,
+      "fit_exact": 8,
+      "test_exact": 5,
+      "bounds_violations": 0,
+      "mean_mae_applicable": "931253/33554432"
+    },
+    "TWO_MODES": {
+      "evaluated": 6,
+      "abstentions": 2,
+      "fit_exact": 6,
+      "test_exact": 4,
+      "bounds_violations": 0,
+      "mean_mae_applicable": "1833/65536"
+    }
+  },
+  "collisions": [
+    {
+      "observations": [
+        "1",
+        "5/8"
+      ],
+      "cases": [
+        "mono_five_eighths",
+        "mixture_equal",
+        "mixture_other_rates"
+      ],
+      "distinct_futures": 3
+    }
+  ],
+  "reference_crosschecks": 48,
+  "fit_times": [
+    0,
+    1
+  ],
+  "test_times": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "physical_validation": false
+}

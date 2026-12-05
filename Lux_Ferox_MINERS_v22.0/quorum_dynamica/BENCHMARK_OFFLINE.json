@@ -1,0 +1,686 @@
+{
+  "history": [
+    {
+      "active_nominal_cost": 2,
+      "evaluation": {
+        "candidates": [
+          [
+            2,
+            8,
+            "1/8"
+          ],
+          [
+            2,
+            8,
+            "1/4"
+          ],
+          [
+            3,
+            7,
+            "1/8"
+          ],
+          [
+            3,
+            7,
+            "1/4"
+          ],
+          [
+            4,
+            6,
+            "1/8"
+          ],
+          [
+            4,
+            6,
+            "1/4"
+          ],
+          [
+            5,
+            5,
+            "1/8"
+          ],
+          [
+            5,
+            5,
+            "1/4"
+          ],
+          [
+            6,
+            4,
+            "1/8"
+          ],
+          [
+            6,
+            4,
+            "1/4"
+          ],
+          [
+            7,
+            3,
+            "1/8"
+          ],
+          [
+            7,
+            3,
+            "1/4"
+          ],
+          [
+            8,
+            2,
+            "1/8"
+          ],
+          [
+            8,
+            2,
+            "1/4"
+          ]
+        ],
+        "count": 14,
+        "distinct_lineages": 1,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          }
+        ],
+        "status": "AMBIGUOUS",
+        "truth_retained": true
+      },
+      "event": {
+        "error": "0",
+        "observer": "total",
+        "operation": "add",
+        "value": "10"
+      },
+      "id": "5b0324f219ddc716c4f831c0201b44834ccf435cf3dc25e2ba26b0209a4ec86e",
+      "previous": null,
+      "step": 1
+    },
+    {
+      "active_nominal_cost": 4,
+      "evaluation": {
+        "candidates": [
+          [
+            2,
+            8,
+            "1/8"
+          ],
+          [
+            2,
+            8,
+            "1/4"
+          ],
+          [
+            3,
+            7,
+            "1/8"
+          ],
+          [
+            3,
+            7,
+            "1/4"
+          ],
+          [
+            4,
+            6,
+            "1/8"
+          ],
+          [
+            4,
+            6,
+            "1/4"
+          ],
+          [
+            5,
+            5,
+            "1/8"
+          ],
+          [
+            5,
+            5,
+            "1/4"
+          ],
+          [
+            6,
+            4,
+            "1/8"
+          ],
+          [
+            6,
+            4,
+            "1/4"
+          ],
+          [
+            7,
+            3,
+            "1/8"
+          ],
+          [
+            7,
+            3,
+            "1/4"
+          ],
+          [
+            8,
+            2,
+            "1/8"
+          ],
+          [
+            8,
+            2,
+            "1/4"
+          ]
+        ],
+        "count": 14,
+        "distinct_lineages": 1,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          }
+        ],
+        "status": "AMBIGUOUS",
+        "truth_retained": true
+      },
+      "event": {
+        "error": "0",
+        "observer": "total_copy",
+        "operation": "add",
+        "value": "10"
+      },
+      "id": "4d3373c0284944bdb3ce334c708e342fdf14baaeb8c6a7ffdd54c5524e2934f2",
+      "previous": "5b0324f219ddc716c4f831c0201b44834ccf435cf3dc25e2ba26b0209a4ec86e",
+      "step": 2
+    },
+    {
+      "active_nominal_cost": 5,
+      "evaluation": {
+        "candidates": [
+          [
+            6,
+            4,
+            "1/8"
+          ],
+          [
+            6,
+            4,
+            "1/4"
+          ]
+        ],
+        "count": 2,
+        "distinct_lineages": 2,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          }
+        ],
+        "status": "AMBIGUOUS",
+        "truth_retained": true
+      },
+      "event": {
+        "error": "0",
+        "observer": "a0",
+        "operation": "add",
+        "value": "6"
+      },
+      "id": "4a86015525daa4aaaedbf4047e94c35b7647414db9d926d8a5e1d78c232ea627",
+      "previous": "4d3373c0284944bdb3ce334c708e342fdf14baaeb8c6a7ffdd54c5524e2934f2",
+      "step": 3
+    },
+    {
+      "active_nominal_cost": 8,
+      "evaluation": {
+        "candidates": [
+          [
+            6,
+            4,
+            "1/4"
+          ]
+        ],
+        "count": 1,
+        "distinct_lineages": 2,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a1",
+            "value": "11/2"
+          }
+        ],
+        "status": "UNIQUE_IN_CATALOG",
+        "truth_retained": true
+      },
+      "event": {
+        "error": "0",
+        "observer": "a1",
+        "operation": "add",
+        "value": "11/2"
+      },
+      "id": "cabe68c00ef437ce0152178fba5241f014c736a9750f56d1e6912e630c624305",
+      "previous": "4a86015525daa4aaaedbf4047e94c35b7647414db9d926d8a5e1d78c232ea627",
+      "step": 4
+    },
+    {
+      "active_nominal_cost": 8,
+      "evaluation": {
+        "candidates": [
+          [
+            6,
+            4,
+            "1/8"
+          ]
+        ],
+        "count": 1,
+        "distinct_lineages": 2,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a1",
+            "value": "23/4"
+          }
+        ],
+        "status": "UNIQUE_IN_CATALOG",
+        "truth_retained": false
+      },
+      "event": {
+        "error": "0",
+        "observer": "a1",
+        "operation": "revise",
+        "value": "23/4"
+      },
+      "id": "48331eda3c43928fffcfa91963ba109eff0b30f2b311ec79da1d696c62019f2f",
+      "previous": "cabe68c00ef437ce0152178fba5241f014c736a9750f56d1e6912e630c624305",
+      "step": 5
+    },
+    {
+      "active_nominal_cost": 11,
+      "evaluation": {
+        "candidates": [],
+        "count": 0,
+        "distinct_lineages": 3,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a1",
+            "value": "23/4"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_b",
+            "observer": "b1",
+            "value": "9/2"
+          }
+        ],
+        "status": "INCONSISTENT",
+        "truth_retained": false
+      },
+      "event": {
+        "error": "0",
+        "observer": "b1",
+        "operation": "add",
+        "value": "9/2"
+      },
+      "id": "24e9eb0d9754a85dccdd6983d3b02d988ba7082de51c8a2f55c6f17a1b4778d1",
+      "previous": "48331eda3c43928fffcfa91963ba109eff0b30f2b311ec79da1d696c62019f2f",
+      "step": 6
+    },
+    {
+      "active_nominal_cost": 11,
+      "evaluation": {
+        "candidates": [
+          [
+            6,
+            4,
+            "1/4"
+          ]
+        ],
+        "count": 1,
+        "distinct_lineages": 3,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a1",
+            "value": "11/2"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_b",
+            "observer": "b1",
+            "value": "9/2"
+          }
+        ],
+        "status": "UNIQUE_IN_CATALOG",
+        "truth_retained": true
+      },
+      "event": {
+        "error": "0",
+        "observer": "a1",
+        "operation": "revise",
+        "value": "11/2"
+      },
+      "id": "06778fc365cc4a154049f33b908c6ab03a9d0f89cca0f6b2933150959b1b2886",
+      "previous": "24e9eb0d9754a85dccdd6983d3b02d988ba7082de51c8a2f55c6f17a1b4778d1",
+      "step": 7
+    },
+    {
+      "active_nominal_cost": 8,
+      "evaluation": {
+        "candidates": [
+          [
+            6,
+            4,
+            "1/4"
+          ]
+        ],
+        "count": 1,
+        "distinct_lineages": 2,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a1",
+            "value": "11/2"
+          }
+        ],
+        "status": "UNIQUE_IN_CATALOG",
+        "truth_retained": true
+      },
+      "event": {
+        "error": null,
+        "observer": "b1",
+        "operation": "remove",
+        "value": null
+      },
+      "id": "f6fd3cc243d1962fb869d364681bf8c83411b0dad5aab1bc72dac9d45d51f211",
+      "previous": "06778fc365cc4a154049f33b908c6ab03a9d0f89cca0f6b2933150959b1b2886",
+      "step": 8
+    },
+    {
+      "active_nominal_cost": 8,
+      "evaluation": {
+        "candidates": [
+          [
+            6,
+            4,
+            "1/8"
+          ],
+          [
+            6,
+            4,
+            "1/4"
+          ]
+        ],
+        "count": 2,
+        "distinct_lineages": 2,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          },
+          {
+            "error": "1/4",
+            "lineage": "thermometer_a",
+            "observer": "a1",
+            "value": "11/2"
+          }
+        ],
+        "status": "AMBIGUOUS",
+        "truth_retained": true
+      },
+      "event": {
+        "error": "1/4",
+        "observer": "a1",
+        "operation": "revise",
+        "value": "11/2"
+      },
+      "id": "1c1bc8414ac68c0b7fc079af82e94c8a94779890ab4fd3379895112f6fe71869",
+      "previous": "f6fd3cc243d1962fb869d364681bf8c83411b0dad5aab1bc72dac9d45d51f211",
+      "step": 9
+    },
+    {
+      "active_nominal_cost": 5,
+      "evaluation": {
+        "candidates": [
+          [
+            6,
+            4,
+            "1/8"
+          ],
+          [
+            6,
+            4,
+            "1/4"
+          ]
+        ],
+        "count": 2,
+        "distinct_lineages": 2,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          }
+        ],
+        "status": "AMBIGUOUS",
+        "truth_retained": true
+      },
+      "event": {
+        "error": null,
+        "observer": "a1",
+        "operation": "remove",
+        "value": null
+      },
+      "id": "da4755d5181fb3939e95ed65725617f2e8057befddd11286ff73fd7e0567cd3f",
+      "previous": "1c1bc8414ac68c0b7fc079af82e94c8a94779890ab4fd3379895112f6fe71869",
+      "step": 10
+    },
+    {
+      "active_nominal_cost": 8,
+      "evaluation": {
+        "candidates": [
+          [
+            6,
+            4,
+            "1/4"
+          ]
+        ],
+        "count": 1,
+        "distinct_lineages": 3,
+        "readings": [
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "calorimetry",
+            "observer": "total_copy",
+            "value": "10"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_a",
+            "observer": "a0",
+            "value": "6"
+          },
+          {
+            "error": "0",
+            "lineage": "thermometer_b",
+            "observer": "b1",
+            "value": "9/2"
+          }
+        ],
+        "status": "UNIQUE_IN_CATALOG",
+        "truth_retained": true
+      },
+      "event": {
+        "error": "0",
+        "observer": "b1",
+        "operation": "add",
+        "value": "9/2"
+      },
+      "id": "670a65a2450c19f95b3651b578a4f3fdb9b73605552c9a77fc67ee252a9ead98",
+      "previous": "da4755d5181fb3939e95ed65725617f2e8057befddd11286ff73fd7e0567cd3f",
+      "step": 11
+    }
+  ],
+  "residues": [
+    {
+      "kind": "REVISION_CAN_REOPEN_AMBIGUITY"
+    },
+    {
+      "kind": "COHERENT_UNIQUE_CAN_BE_WRONG"
+    },
+    {
+      "kind": "REMOVAL_NOT_PROOF_OF_SENSOR_FAULT"
+    }
+  ],
+  "schema": "quorum_dynamica.report.v1"
+}

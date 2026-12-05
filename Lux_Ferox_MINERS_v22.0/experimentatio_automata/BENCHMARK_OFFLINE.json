@@ -1,0 +1,2118 @@
+[
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      2,
+      3
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      2,
+      15
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      6,
+      3
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      6,
+      15
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      2,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      0,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      2,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      0,
+      12
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      2,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      4,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      2,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      4,
+      12
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      4,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      0,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      4,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      0,
+      12
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      4,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      4,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      4,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 4,
+        "duration_min": 3,
+        "energy_wh": 8,
+        "experiment": "high",
+        "observation": "80",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "67b39d3e37e569cdd4b5775b19d08367e1952135e54b2b544fce67281e61c17f",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      3,
+      7
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      8,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      0,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      8,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      0,
+      12
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      8,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "64c5e04fc8dc813c37a197c90f280aa8b1295d8200d08f0081022ad4b7568a5c",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      4,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal"
+    ],
+    "initial_resources": [
+      8,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 4,
+        "duration_min": 3,
+        "energy_wh": 8,
+        "experiment": "high",
+        "observation": "80",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "67b39d3e37e569cdd4b5775b19d08367e1952135e54b2b544fce67281e61c17f",
+        "synthetic_truth": "nominal",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      4,
+      3,
+      7
+    ],
+    "status": "identified_in_model",
+    "truth": "nominal"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      2,
+      3
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      2,
+      15
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      6,
+      3
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      6,
+      15
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      2,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      0,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      2,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      0,
+      12
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      2,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      4,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      2,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      4,
+      12
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      4,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      0,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      4,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      0,
+      12
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      4,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      4,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction"
+    ],
+    "initial_resources": [
+      4,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 4,
+        "duration_min": 3,
+        "energy_wh": 8,
+        "experiment": "high",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "44baf9c00b2b3e2222aba4de95468066f9b0f5b9ae976bda4087b250b1e1aa83",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      3,
+      7
+    ],
+    "status": "identified_in_model",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      8,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      0,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      8,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      0,
+      12
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      8,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "7c3a39ce620a04a75dc0f527c09e270af8598c709bf9e4ac140bfad9b64a46c1",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      4,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction"
+    ],
+    "initial_resources": [
+      8,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 4,
+        "duration_min": 3,
+        "energy_wh": 8,
+        "experiment": "high",
+        "observation": "40",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "44baf9c00b2b3e2222aba4de95468066f9b0f5b9ae976bda4087b250b1e1aa83",
+        "synthetic_truth": "restriction",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      4,
+      3,
+      7
+    ],
+    "status": "identified_in_model",
+    "truth": "restriction"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      2,
+      3
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      2,
+      15
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      6,
+      3
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      6,
+      15
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      2,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      0,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      2,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      0,
+      12
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      2,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      4,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      2,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      4,
+      12
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      4,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      0,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      4,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      0,
+      12
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      4,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      4,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      4,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 4,
+        "duration_min": 3,
+        "energy_wh": 8,
+        "experiment": "high",
+        "observation": "90",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "ad796c688809a23889f7fa538d5657802f4bf3252fb1c60c212eeaa657409232",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      3,
+      7
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      8,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      0,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      8,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      0,
+      12
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      8,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "50",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "b22fb6dcb9e3b90ae4c19ec280e1dc00c86071cae36987a409c140f2c4218006",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      4,
+      0
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "sensor_bias"
+    ],
+    "initial_resources": [
+      8,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 4,
+        "duration_min": 3,
+        "energy_wh": 8,
+        "experiment": "high",
+        "observation": "90",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "ad796c688809a23889f7fa538d5657802f4bf3252fb1c60c212eeaa657409232",
+        "synthetic_truth": "sensor_bias",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      4,
+      3,
+      7
+    ],
+    "status": "identified_in_model",
+    "truth": "sensor_bias"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      2,
+      3
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      2,
+      15
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      6,
+      3
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "nominal",
+      "restriction",
+      "sensor_bias",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      0,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [],
+    "remaining_resources": [
+      0,
+      6,
+      15
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      2,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      0,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      2,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      0,
+      12
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      2,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      4,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      2,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      4,
+      12
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      4,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      0,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      4,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      0,
+      12
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      4,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      2,
+      4,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "motor_loss"
+    ],
+    "initial_resources": [
+      4,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 4,
+        "duration_min": 3,
+        "energy_wh": 8,
+        "experiment": "high",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "20f408386ed12f6e1917cd9fffe6beb62bc3113643d78df73c6fec74c998a6b1",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      0,
+      3,
+      7
+    ],
+    "status": "identified_in_model",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      8,
+      2,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      0,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      8,
+      2,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      0,
+      12
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "restriction",
+      "motor_loss"
+    ],
+    "initial_resources": [
+      8,
+      6,
+      3
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 2,
+        "duration_min": 2,
+        "energy_wh": 3,
+        "experiment": "low",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "d41b52faa587d3913e4f6c752bb1b40a36ae1886717db64ec68b195c6e4cdade",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      6,
+      4,
+      0
+    ],
+    "status": "no_informative_feasible_experiment",
+    "truth": "motor_loss"
+  },
+  {
+    "chain_valid": true,
+    "hypotheses": [
+      "motor_loss"
+    ],
+    "initial_resources": [
+      8,
+      6,
+      15
+    ],
+    "physical_validation": false,
+    "records": [
+      {
+        "cost_eur": 4,
+        "duration_min": 3,
+        "energy_wh": 8,
+        "experiment": "high",
+        "observation": "20",
+        "parent": null,
+        "physical_validation": false,
+        "provenance": "synthetic",
+        "schema": "laboratorium188.v1",
+        "sequence": 1,
+        "sha256": "20f408386ed12f6e1917cd9fffe6beb62bc3113643d78df73c6fec74c998a6b1",
+        "synthetic_truth": "motor_loss",
+        "unit": "m3/h"
+      }
+    ],
+    "remaining_resources": [
+      4,
+      3,
+      7
+    ],
+    "status": "identified_in_model",
+    "truth": "motor_loss"
+  }
+]

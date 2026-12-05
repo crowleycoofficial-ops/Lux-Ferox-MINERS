@@ -1,0 +1,86 @@
+{
+  "method": "independent two-phase binomial counts, final score positive",
+  "checks": 16,
+  "rows": [
+    {
+      "regime": "stable_low",
+      "rule": "BAYES",
+      "p_accept_high": "1789/65536"
+    },
+    {
+      "regime": "stable_low",
+      "rule": "PRIOR_FORT",
+      "p_accept_high": "277/65536"
+    },
+    {
+      "regime": "stable_low",
+      "rule": "ASYMETRIE",
+      "p_accept_high": "277/65536"
+    },
+    {
+      "regime": "stable_low",
+      "rule": "RESET",
+      "p_accept_high": "13/256"
+    },
+    {
+      "regime": "stable_high",
+      "rule": "BAYES",
+      "p_accept_high": "58077/65536"
+    },
+    {
+      "regime": "stable_high",
+      "rule": "PRIOR_FORT",
+      "p_accept_high": "44469/65536"
+    },
+    {
+      "regime": "stable_high",
+      "rule": "ASYMETRIE",
+      "p_accept_high": "44469/65536"
+    },
+    {
+      "regime": "stable_high",
+      "rule": "RESET",
+      "p_accept_high": "189/256"
+    },
+    {
+      "regime": "switch_up",
+      "rule": "BAYES",
+      "p_accept_high": "22125/65536"
+    },
+    {
+      "regime": "switch_up",
+      "rule": "PRIOR_FORT",
+      "p_accept_high": "6885/65536"
+    },
+    {
+      "regime": "switch_up",
+      "rule": "ASYMETRIE",
+      "p_accept_high": "6885/65536"
+    },
+    {
+      "regime": "switch_up",
+      "rule": "RESET",
+      "p_accept_high": "189/256"
+    },
+    {
+      "regime": "switch_down",
+      "rule": "BAYES",
+      "p_accept_high": "22125/65536"
+    },
+    {
+      "regime": "switch_down",
+      "rule": "PRIOR_FORT",
+      "p_accept_high": "6885/65536"
+    },
+    {
+      "regime": "switch_down",
+      "rule": "ASYMETRIE",
+      "p_accept_high": "6885/65536"
+    },
+    {
+      "regime": "switch_down",
+      "rule": "RESET",
+      "p_accept_high": "13/256"
+    }
+  ]
+}

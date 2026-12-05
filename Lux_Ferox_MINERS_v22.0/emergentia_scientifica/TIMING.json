@@ -1,0 +1,109 @@
+{
+  "scope": "36 fixed cases; rational arithmetic; geometry and decision included; no persistence or verification; CPU and wall time in ms per batch",
+  "samples": {
+    "reference": [
+      {
+        "cpu_ms": 9.065965,
+        "wall_ms": 9.0944698
+      },
+      {
+        "cpu_ms": 8.0668126,
+        "wall_ms": 8.0837674
+      },
+      {
+        "cpu_ms": 7.6329572,
+        "wall_ms": 7.6377772
+      },
+      {
+        "cpu_ms": 7.5152746,
+        "wall_ms": 7.5159948
+      },
+      {
+        "cpu_ms": 8.1619396,
+        "wall_ms": 8.1856602
+      },
+      {
+        "cpu_ms": 8.187632,
+        "wall_ms": 8.1882882
+      },
+      {
+        "cpu_ms": 12.2146482,
+        "wall_ms": 12.215244
+      }
+    ],
+    "lot99": [
+      {
+        "cpu_ms": 8.3164322,
+        "wall_ms": 8.3167454
+      },
+      {
+        "cpu_ms": 5.960374,
+        "wall_ms": 5.9608666
+      },
+      {
+        "cpu_ms": 7.1704252,
+        "wall_ms": 7.2060322
+      },
+      {
+        "cpu_ms": 5.6693884,
+        "wall_ms": 5.6862382
+      },
+      {
+        "cpu_ms": 5.5490278,
+        "wall_ms": 5.5494136
+      },
+      {
+        "cpu_ms": 6.0531596,
+        "wall_ms": 6.0537502
+      },
+      {
+        "cpu_ms": 9.1200892,
+        "wall_ms": 9.1468594
+      }
+    ],
+    "lot102": [
+      {
+        "cpu_ms": 5.872734,
+        "wall_ms": 5.947661
+      },
+      {
+        "cpu_ms": 5.4183258,
+        "wall_ms": 5.4187962
+      },
+      {
+        "cpu_ms": 5.5908398,
+        "wall_ms": 5.6221054
+      },
+      {
+        "cpu_ms": 5.1417156,
+        "wall_ms": 5.1421004
+      },
+      {
+        "cpu_ms": 5.9032852,
+        "wall_ms": 5.903762
+      },
+      {
+        "cpu_ms": 5.7917298,
+        "wall_ms": 5.8379066
+      },
+      {
+        "cpu_ms": 8.6664524,
+        "wall_ms": 8.7076372
+      }
+    ]
+  },
+  "medians": {
+    "reference": {
+      "cpu_ms": 8.1619396,
+      "wall_ms": 8.1856602
+    },
+    "lot99": {
+      "cpu_ms": 6.0531596,
+      "wall_ms": 6.0537502
+    },
+    "lot102": {
+      "cpu_ms": 5.7917298,
+      "wall_ms": 5.8379066
+    }
+  }
+}

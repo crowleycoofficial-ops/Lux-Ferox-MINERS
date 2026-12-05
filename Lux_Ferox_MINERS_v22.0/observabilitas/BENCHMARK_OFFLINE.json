@@ -1,0 +1,122 @@
+{
+  "exact_balance_checks": 162,
+  "known_coupling_ranks": [
+    {
+      "g": "1/8",
+      "observers": [],
+      "rank": 0
+    },
+    {
+      "g": "1/8",
+      "observers": [
+        "total"
+      ],
+      "rank": 1
+    },
+    {
+      "g": "1/8",
+      "observers": [
+        "total",
+        "total_copy"
+      ],
+      "rank": 1
+    },
+    {
+      "g": "1/8",
+      "observers": [
+        "a0"
+      ],
+      "rank": 1
+    },
+    {
+      "g": "1/8",
+      "observers": [
+        "a0",
+        "a1"
+      ],
+      "rank": 2
+    },
+    {
+      "g": "1/8",
+      "observers": [
+        "total",
+        "gap"
+      ],
+      "rank": 2
+    },
+    {
+      "g": "1/8",
+      "observers": [
+        "total",
+        "a0",
+        "a0_copy"
+      ],
+      "rank": 2
+    },
+    {
+      "g": "1/4",
+      "observers": [],
+      "rank": 0
+    },
+    {
+      "g": "1/4",
+      "observers": [
+        "total"
+      ],
+      "rank": 1
+    },
+    {
+      "g": "1/4",
+      "observers": [
+        "total",
+        "total_copy"
+      ],
+      "rank": 1
+    },
+    {
+      "g": "1/4",
+      "observers": [
+        "a0"
+      ],
+      "rank": 1
+    },
+    {
+      "g": "1/4",
+      "observers": [
+        "a0",
+        "a1"
+      ],
+      "rank": 2
+    },
+    {
+      "g": "1/4",
+      "observers": [
+        "total",
+        "gap"
+      ],
+      "rank": 2
+    },
+    {
+      "g": "1/4",
+      "observers": [
+        "total",
+        "a0",
+        "a0_copy"
+      ],
+      "rank": 2
+    }
+  ],
+  "residues": [
+    {
+      "kind": "RANK_CONDITIONAL_ON_KNOWN_COUPLING"
+    }
+  ],
+  "schema": "observabilitas.report.v1",
+  "scope": "two unit-capacity cells; one discrete step; no ambient exchange; exact finite synthetic catalog",
+  "state_coordinates": [
+    "initial excess A K",
+    "initial excess B K",
+    "dimensionless step coupling"
+  ],
+  "states": 162
+}

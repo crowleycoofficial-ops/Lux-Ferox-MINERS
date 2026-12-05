@@ -1,0 +1,16 @@
+services:
+  miners:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    command: ["run","--config","/app/autonomous_mining/config.example.json","--interval","60"]
+    volumes:
+      - mine:/data
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    mem_limit: 2g
+volumes:
+  mine:

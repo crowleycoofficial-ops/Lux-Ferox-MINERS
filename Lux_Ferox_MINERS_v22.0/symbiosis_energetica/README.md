@@ -1,0 +1,3 @@
+# SYMBIOSIS ENERGETICA — lot 203 / v21.3
+
+Bilan entier en Wh; 60 % de l'électricité de transformation (hors préparation) est supposée disponible sous forme thermique. Transfert direct si la source dépasse la demande à 55 °C d'au moins 10 °C; rendement nominal 80 %, arrondi prudent. L'auxiliaire électrique consomme 1 Wh par tranche de 10 Wh utiles. Pas de stockage thermique, pompe à chaleur ni valorisation de l'énergie auxiliaire. L'offre et la demande sont supposées simultanées dans chaque période. Pas de modèle d'exergie, dimensionnement ou preuve expérimentale. Le besoin thermique externe est toujours comptabilisé séparément. Voir `BENCHMARK_OFFLINE.json`.

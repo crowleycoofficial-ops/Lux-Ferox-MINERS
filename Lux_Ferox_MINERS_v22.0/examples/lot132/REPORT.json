@@ -1,0 +1,468 @@
+{
+  "receipt": {
+    "head": "082eba4beaffc44e683ab91de9305b3be5edb1b5804a4a84155b0878b217a619",
+    "report": "ec1c80cc86a4bff11213f2e18fb0ae3a196f65d0daf3ac0e17525af6a682a0d0",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "082eba4beaffc44e683ab91de9305b3be5edb1b5804a4a84155b0878b217a619",
+    "report": "ec1c80cc86a4bff11213f2e18fb0ae3a196f65d0daf3ac0e17525af6a682a0d0",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "causalitas": {
+      "model_count": 4,
+      "observational_classes": 1,
+      "rows": {
+        "common_cause": {
+          "joint": {
+            "00": "3/8",
+            "01": "1/8",
+            "10": "1/8",
+            "11": "3/8"
+          },
+          "p_y1_given_x0": "1/4",
+          "p_y1_given_x1": "3/4"
+        },
+        "forward_monotone": {
+          "joint": {
+            "00": "3/8",
+            "01": "1/8",
+            "10": "1/8",
+            "11": "3/8"
+          },
+          "p_y1_given_x0": "1/4",
+          "p_y1_given_x1": "3/4"
+        },
+        "forward_xor": {
+          "joint": {
+            "00": "3/8",
+            "01": "1/8",
+            "10": "1/8",
+            "11": "3/8"
+          },
+          "p_y1_given_x0": "1/4",
+          "p_y1_given_x1": "3/4"
+        },
+        "reverse_xor": {
+          "joint": {
+            "00": "3/8",
+            "01": "1/8",
+            "10": "1/8",
+            "11": "3/8"
+          },
+          "p_y1_given_x0": "1/4",
+          "p_y1_given_x1": "3/4"
+        }
+      },
+      "schema": "causalitas.fixed.v1",
+      "units_per_model": 8
+    },
+    "contrafactualis": {
+      "conditional_queries": 16,
+      "residues": [
+        {
+          "detail": "Equal observational joint distributions do not identify causal direction.",
+          "kind": "observational_underdetermination"
+        },
+        {
+          "detail": "Forward XOR and monotone models share intervention distributions but differ in individual response.",
+          "kind": "interventional_underdetermination"
+        },
+        {
+          "detail": "Fixed finite synthetic structural models; no physical validation or discovery of real causal relations.",
+          "kind": "scope_limit"
+        }
+      ],
+      "rows": {
+        "common_cause": {
+          "conditional": {
+            "00": {
+              "p_y_alt_1": "0",
+              "p_y_changes": "0",
+              "units": 3
+            },
+            "01": {
+              "p_y_alt_1": "1",
+              "p_y_changes": "0",
+              "units": 1
+            },
+            "10": {
+              "p_y_alt_1": "0",
+              "p_y_changes": "0",
+              "units": 1
+            },
+            "11": {
+              "p_y_alt_1": "1",
+              "p_y_changes": "0",
+              "units": 3
+            }
+          },
+          "p_individual_effect_nonzero": "0",
+          "response_types": {
+            "00": "1/2",
+            "01": "0",
+            "10": "0",
+            "11": "1/2"
+          }
+        },
+        "forward_monotone": {
+          "conditional": {
+            "00": {
+              "p_y_alt_1": "2/3",
+              "p_y_changes": "2/3",
+              "units": 3
+            },
+            "01": {
+              "p_y_alt_1": "1",
+              "p_y_changes": "0",
+              "units": 1
+            },
+            "10": {
+              "p_y_alt_1": "0",
+              "p_y_changes": "0",
+              "units": 1
+            },
+            "11": {
+              "p_y_alt_1": "1/3",
+              "p_y_changes": "2/3",
+              "units": 3
+            }
+          },
+          "p_individual_effect_nonzero": "1/2",
+          "response_types": {
+            "00": "1/4",
+            "01": "1/2",
+            "10": "0",
+            "11": "1/4"
+          }
+        },
+        "forward_xor": {
+          "conditional": {
+            "00": {
+              "p_y_alt_1": "1",
+              "p_y_changes": "1",
+              "units": 3
+            },
+            "01": {
+              "p_y_alt_1": "0",
+              "p_y_changes": "1",
+              "units": 1
+            },
+            "10": {
+              "p_y_alt_1": "1",
+              "p_y_changes": "1",
+              "units": 1
+            },
+            "11": {
+              "p_y_alt_1": "0",
+              "p_y_changes": "1",
+              "units": 3
+            }
+          },
+          "p_individual_effect_nonzero": "1",
+          "response_types": {
+            "00": "0",
+            "01": "3/4",
+            "10": "1/4",
+            "11": "0"
+          }
+        },
+        "reverse_xor": {
+          "conditional": {
+            "00": {
+              "p_y_alt_1": "0",
+              "p_y_changes": "0",
+              "units": 3
+            },
+            "01": {
+              "p_y_alt_1": "1",
+              "p_y_changes": "0",
+              "units": 1
+            },
+            "10": {
+              "p_y_alt_1": "0",
+              "p_y_changes": "0",
+              "units": 1
+            },
+            "11": {
+              "p_y_alt_1": "1",
+              "p_y_changes": "0",
+              "units": 3
+            }
+          },
+          "p_individual_effect_nonzero": "0",
+          "response_types": {
+            "00": "1/2",
+            "01": "0",
+            "10": "0",
+            "11": "1/2"
+          }
+        }
+      },
+      "schema": "contrafactualis.fixed.v1",
+      "sharp_bounds_forward": [
+        "1/2",
+        "1"
+      ]
+    },
+    "interventio": {
+      "interventional_classes": 3,
+      "rows": {
+        "common_cause": {
+          "ace_x_to_y": "0",
+          "ace_y_to_x": "0",
+          "do_x": [
+            {
+              "00": "1/2",
+              "01": "1/2",
+              "10": "0",
+              "11": "0"
+            },
+            {
+              "00": "0",
+              "01": "0",
+              "10": "1/2",
+              "11": "1/2"
+            }
+          ],
+          "do_y": [
+            {
+              "00": "1/2",
+              "01": "0",
+              "10": "1/2",
+              "11": "0"
+            },
+            {
+              "00": "0",
+              "01": "1/2",
+              "10": "0",
+              "11": "1/2"
+            }
+          ]
+        },
+        "forward_monotone": {
+          "ace_x_to_y": "1/2",
+          "ace_y_to_x": "0",
+          "do_x": [
+            {
+              "00": "3/4",
+              "01": "1/4",
+              "10": "0",
+              "11": "0"
+            },
+            {
+              "00": "0",
+              "01": "0",
+              "10": "1/4",
+              "11": "3/4"
+            }
+          ],
+          "do_y": [
+            {
+              "00": "1/2",
+              "01": "0",
+              "10": "1/2",
+              "11": "0"
+            },
+            {
+              "00": "0",
+              "01": "1/2",
+              "10": "0",
+              "11": "1/2"
+            }
+          ]
+        },
+        "forward_xor": {
+          "ace_x_to_y": "1/2",
+          "ace_y_to_x": "0",
+          "do_x": [
+            {
+              "00": "3/4",
+              "01": "1/4",
+              "10": "0",
+              "11": "0"
+            },
+            {
+              "00": "0",
+              "01": "0",
+              "10": "1/4",
+              "11": "3/4"
+            }
+          ],
+          "do_y": [
+            {
+              "00": "1/2",
+              "01": "0",
+              "10": "1/2",
+              "11": "0"
+            },
+            {
+              "00": "0",
+              "01": "1/2",
+              "10": "0",
+              "11": "1/2"
+            }
+          ]
+        },
+        "reverse_xor": {
+          "ace_x_to_y": "0",
+          "ace_y_to_x": "1/2",
+          "do_x": [
+            {
+              "00": "1/2",
+              "01": "1/2",
+              "10": "0",
+              "11": "0"
+            },
+            {
+              "00": "0",
+              "01": "0",
+              "10": "1/2",
+              "11": "1/2"
+            }
+          ],
+          "do_y": [
+            {
+              "00": "3/4",
+              "01": "0",
+              "10": "1/4",
+              "11": "0"
+            },
+            {
+              "00": "0",
+              "01": "1/4",
+              "10": "0",
+              "11": "3/4"
+            }
+          ]
+        }
+      },
+      "schema": "interventio.fixed.v1",
+      "single_target_interventions": 16
+    },
+    "physical_validation": false,
+    "prior_report": "3dba59bfc9c7b79eb45873b0389eb534c764c3c84f5a02868dd215c802700eeb",
+    "schema": "causalitas.campaign132.v1"
+  },
+  "integrity": {
+    "objects": 110,
+    "states": 20,
+    "branches": {
+      "main": "082eba4beaffc44e683ab91de9305b3be5edb1b5804a4a84155b0878b217a619"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS",
+    "resolution_reports": 1,
+    "resolution_replay": "PASS",
+    "crucis_reports": 1,
+    "crucis_replay": "PASS",
+    "synthesis102_reports": 1,
+    "synthesis102_replay": "PASS",
+    "composita105_reports": 1,
+    "composita105_replay": "PASS",
+    "universitas108_reports": 1,
+    "universitas108_replay": "PASS",
+    "morphismus111_reports": 1,
+    "morphismus111_replay": "PASS",
+    "ignis114_reports": 1,
+    "ignis114_replay": "PASS",
+    "polyphonia117_reports": 1,
+    "polyphonia117_replay": "PASS",
+    "pressio120_reports": 1,
+    "pressio120_replay": "PASS",
+    "dynamica123_reports": 1,
+    "dynamica123_replay": "PASS",
+    "discontinuitas126_reports": 1,
+    "discontinuitas126_replay": "PASS",
+    "abductio129_reports": 1,
+    "abductio129_replay": "PASS",
+    "causal132_reports": 1,
+    "causal132_replay": "PASS"
+  }
+}

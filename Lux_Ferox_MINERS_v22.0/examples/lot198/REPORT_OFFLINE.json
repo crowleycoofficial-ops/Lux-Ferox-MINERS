@@ -1,0 +1,522 @@
+{
+  "by_profile": {
+    "equipped": {
+      "all": 4,
+      "partial": 8
+    },
+    "no_precision": {
+      "all": 1,
+      "partial": 11
+    },
+    "no_test": {
+      "none": 12
+    }
+  },
+  "evaluations": 324,
+  "examples": {
+    "equipped": {
+      "admissible": true,
+      "energy_wh": 100,
+      "needs": {
+        "controller_c24small": 2,
+        "fan_A": 2,
+        "fan_B": 2,
+        "raw_g": 2779
+      },
+      "nominal_flow_m3h": 300,
+      "physical_execution": false,
+      "process_cost_eur": 200,
+      "reasons": [],
+      "residue_g": 279,
+      "schedule": {
+        "duration_min": 129,
+        "missing": [],
+        "status": "scheduled",
+        "timeline": [
+          {
+            "deps": [],
+            "end": 36,
+            "id": "A:housing",
+            "minutes": 36,
+            "start": 0,
+            "station": "precision_station",
+            "workshop": "housing"
+          },
+          {
+            "deps": [],
+            "end": 10,
+            "id": "A:prepare",
+            "minutes": 10,
+            "start": 0,
+            "station": "prep_bench",
+            "workshop": "components"
+          },
+          {
+            "deps": [
+              "A:prepare"
+            ],
+            "end": 14,
+            "id": "A:parts_transfer",
+            "minutes": 4,
+            "start": 10,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [],
+            "end": 20,
+            "id": "B:prepare",
+            "minutes": 10,
+            "start": 10,
+            "station": "prep_bench",
+            "workshop": "components"
+          },
+          {
+            "deps": [
+              "B:prepare"
+            ],
+            "end": 24,
+            "id": "B:parts_transfer",
+            "minutes": 4,
+            "start": 20,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [
+              "A:housing"
+            ],
+            "end": 40,
+            "id": "A:housing_transfer",
+            "minutes": 4,
+            "start": 36,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [],
+            "end": 90,
+            "id": "B:housing",
+            "minutes": 54,
+            "start": 36,
+            "station": "precision_station",
+            "workshop": "housing"
+          },
+          {
+            "deps": [
+              "A:housing_transfer",
+              "A:parts_transfer"
+            ],
+            "end": 56,
+            "id": "A:assemble",
+            "minutes": 16,
+            "start": 40,
+            "station": "assembly_bench",
+            "workshop": "assembly"
+          },
+          {
+            "deps": [
+              "A:assemble"
+            ],
+            "end": 60,
+            "id": "A:assembly_transfer",
+            "minutes": 4,
+            "start": 56,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [
+              "A:assembly_transfer"
+            ],
+            "end": 65,
+            "id": "A:dimensional",
+            "minutes": 5,
+            "start": 60,
+            "station": "metrology",
+            "workshop": "quality"
+          },
+          {
+            "deps": [
+              "A:dimensional"
+            ],
+            "end": 75,
+            "id": "A:functional",
+            "minutes": 10,
+            "start": 65,
+            "station": "testbench",
+            "workshop": "quality"
+          },
+          {
+            "deps": [
+              "B:housing"
+            ],
+            "end": 94,
+            "id": "B:housing_transfer",
+            "minutes": 4,
+            "start": 90,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [
+              "B:housing_transfer",
+              "B:parts_transfer"
+            ],
+            "end": 110,
+            "id": "B:assemble",
+            "minutes": 16,
+            "start": 94,
+            "station": "assembly_bench",
+            "workshop": "assembly"
+          },
+          {
+            "deps": [
+              "B:assemble"
+            ],
+            "end": 114,
+            "id": "B:assembly_transfer",
+            "minutes": 4,
+            "start": 110,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [
+              "B:assembly_transfer"
+            ],
+            "end": 119,
+            "id": "B:dimensional",
+            "minutes": 5,
+            "start": 114,
+            "station": "metrology",
+            "workshop": "quality"
+          },
+          {
+            "deps": [
+              "B:dimensional"
+            ],
+            "end": 129,
+            "id": "B:functional",
+            "minutes": 10,
+            "start": 119,
+            "station": "testbench",
+            "workshop": "quality"
+          }
+        ]
+      },
+      "selected": {
+        "A": "efficient",
+        "B": "efficient"
+      }
+    },
+    "no_precision": {
+      "admissible": true,
+      "energy_wh": 150,
+      "needs": {
+        "controller_c24small": 2,
+        "fan_A": 2,
+        "fan_B": 2,
+        "raw_g": 3125
+      },
+      "nominal_flow_m3h": 300,
+      "physical_execution": false,
+      "process_cost_eur": 125,
+      "reasons": [],
+      "residue_g": 625,
+      "schedule": {
+        "duration_min": 99,
+        "missing": [],
+        "status": "scheduled",
+        "timeline": [
+          {
+            "deps": [],
+            "end": 24,
+            "id": "A:housing",
+            "minutes": 24,
+            "start": 0,
+            "station": "forming_station",
+            "workshop": "housing"
+          },
+          {
+            "deps": [],
+            "end": 10,
+            "id": "A:prepare",
+            "minutes": 10,
+            "start": 0,
+            "station": "prep_bench",
+            "workshop": "components"
+          },
+          {
+            "deps": [
+              "A:prepare"
+            ],
+            "end": 14,
+            "id": "A:parts_transfer",
+            "minutes": 4,
+            "start": 10,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [],
+            "end": 20,
+            "id": "B:prepare",
+            "minutes": 10,
+            "start": 10,
+            "station": "prep_bench",
+            "workshop": "components"
+          },
+          {
+            "deps": [
+              "B:prepare"
+            ],
+            "end": 24,
+            "id": "B:parts_transfer",
+            "minutes": 4,
+            "start": 20,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [
+              "A:housing"
+            ],
+            "end": 28,
+            "id": "A:housing_transfer",
+            "minutes": 4,
+            "start": 24,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [],
+            "end": 60,
+            "id": "B:housing",
+            "minutes": 36,
+            "start": 24,
+            "station": "forming_station",
+            "workshop": "housing"
+          },
+          {
+            "deps": [
+              "A:housing_transfer",
+              "A:parts_transfer"
+            ],
+            "end": 44,
+            "id": "A:assemble",
+            "minutes": 16,
+            "start": 28,
+            "station": "assembly_bench",
+            "workshop": "assembly"
+          },
+          {
+            "deps": [
+              "A:assemble"
+            ],
+            "end": 48,
+            "id": "A:assembly_transfer",
+            "minutes": 4,
+            "start": 44,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [
+              "A:assembly_transfer"
+            ],
+            "end": 53,
+            "id": "A:dimensional",
+            "minutes": 5,
+            "start": 48,
+            "station": "metrology",
+            "workshop": "quality"
+          },
+          {
+            "deps": [
+              "A:dimensional"
+            ],
+            "end": 63,
+            "id": "A:functional",
+            "minutes": 10,
+            "start": 53,
+            "station": "testbench",
+            "workshop": "quality"
+          },
+          {
+            "deps": [
+              "B:housing"
+            ],
+            "end": 64,
+            "id": "B:housing_transfer",
+            "minutes": 4,
+            "start": 60,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [
+              "B:housing_transfer",
+              "B:parts_transfer"
+            ],
+            "end": 80,
+            "id": "B:assemble",
+            "minutes": 16,
+            "start": 64,
+            "station": "assembly_bench",
+            "workshop": "assembly"
+          },
+          {
+            "deps": [
+              "B:assemble"
+            ],
+            "end": 84,
+            "id": "B:assembly_transfer",
+            "minutes": 4,
+            "start": 80,
+            "station": "transport",
+            "workshop": "logistics"
+          },
+          {
+            "deps": [
+              "B:assembly_transfer"
+            ],
+            "end": 89,
+            "id": "B:dimensional",
+            "minutes": 5,
+            "start": 84,
+            "station": "metrology",
+            "workshop": "quality"
+          },
+          {
+            "deps": [
+              "B:dimensional"
+            ],
+            "end": 99,
+            "id": "B:functional",
+            "minutes": 10,
+            "start": 89,
+            "station": "testbench",
+            "workshop": "quality"
+          }
+        ]
+      },
+      "selected": {
+        "A": "standard",
+        "B": "standard"
+      }
+    }
+  },
+  "ledger_trace": [
+    {
+      "state": "initial",
+      "stock": {
+        "controller_c24small": {
+          "available": 2,
+          "on_hand": 2,
+          "reserved": 0
+        },
+        "fan_A": {
+          "available": 2,
+          "on_hand": 2,
+          "reserved": 0
+        },
+        "fan_B": {
+          "available": 2,
+          "on_hand": 2,
+          "reserved": 0
+        },
+        "raw_g": {
+          "available": 2800,
+          "on_hand": 2800,
+          "reserved": 0
+        }
+      }
+    },
+    {
+      "state": "reserved",
+      "stock": {
+        "controller_c24small": {
+          "available": 0,
+          "on_hand": 2,
+          "reserved": 2
+        },
+        "fan_A": {
+          "available": 0,
+          "on_hand": 2,
+          "reserved": 2
+        },
+        "fan_B": {
+          "available": 0,
+          "on_hand": 2,
+          "reserved": 2
+        },
+        "raw_g": {
+          "available": 21,
+          "on_hand": 2800,
+          "reserved": 2779
+        }
+      }
+    },
+    {
+      "state": "insufficient",
+      "stock": {
+        "controller_c24small": {
+          "available": 0,
+          "on_hand": 2,
+          "reserved": 2
+        },
+        "fan_A": {
+          "available": 0,
+          "on_hand": 2,
+          "reserved": 2
+        },
+        "fan_B": {
+          "available": 0,
+          "on_hand": 2,
+          "reserved": 2
+        },
+        "raw_g": {
+          "available": 21,
+          "on_hand": 2800,
+          "reserved": 2779
+        }
+      }
+    },
+    {
+      "state": "released",
+      "stock": {
+        "controller_c24small": {
+          "available": 2,
+          "on_hand": 2,
+          "reserved": 0
+        },
+        "fan_A": {
+          "available": 2,
+          "on_hand": 2,
+          "reserved": 0
+        },
+        "fan_B": {
+          "available": 2,
+          "on_hand": 2,
+          "reserved": 0
+        },
+        "raw_g": {
+          "available": 2800,
+          "on_hand": 2800,
+          "reserved": 0
+        }
+      }
+    }
+  ],
+  "nidus": "not_integrated",
+  "physical_execution": false,
+  "scenarios": 36,
+  "statuses": {
+    "all": 5,
+    "none": 12,
+    "partial": 19
+  },
+  "targeted_tests": 114,
+  "version": "20.8"
+}

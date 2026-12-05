@@ -1,0 +1,32 @@
+test_bad_holdout_does_not_change_fit (test_physical_framework.ModelTests.test_bad_holdout_does_not_change_fit) ... ok
+test_calibration_bad_times (test_physical_framework.ModelTests.test_calibration_bad_times) ... ok
+test_closed_analytic (test_physical_framework.ModelTests.test_closed_analytic) ... ok
+test_convergence (test_physical_framework.ModelTests.test_convergence) ... ok
+test_coupled_balance (test_physical_framework.ModelTests.test_coupled_balance) ... FAIL
+test_fit_and_holdout (test_physical_framework.ModelTests.test_fit_and_holdout) ... ok
+test_invalid_inputs (test_physical_framework.ModelTests.test_invalid_inputs) ... ok
+test_scale_parallel (test_physical_framework.ModelTests.test_scale_parallel) ... ok
+test_scale_series (test_physical_framework.ModelTests.test_scale_series) ... ok
+test_stationary_equilibrium (test_physical_framework.ModelTests.test_stationary_equilibrium) ... ok
+test_unknown_model (test_physical_framework.ModelTests.test_unknown_model) ... ok
+test_branches_and_stale (test_physical_framework.WorldTests.test_branches_and_stale) ... ok
+test_budget (test_physical_framework.WorldTests.test_budget) ... ok
+test_demo (test_physical_framework.WorldTests.test_demo) ... ok
+test_execution_failure_terril (test_physical_framework.WorldTests.test_execution_failure_terril) ... ok
+test_negative_terril (test_physical_framework.WorldTests.test_negative_terril) ... ok
+test_old_models_interoperate (test_physical_framework.WorldTests.test_old_models_interoperate) ... ok
+test_persistence_replay (test_physical_framework.WorldTests.test_persistence_replay) ... ok
+
+======================================================================
+FAIL: test_coupled_balance (test_physical_framework.ModelTests.test_coupled_balance)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmpfceyd3pp/Lux_Ferox_MINERS_v13.6/tests/test_physical_framework.py", line 12, in test_coupled_balance
+    r=m.buffer(PANEL); o=r['observables']; self.assertTrue(r['check_passed']); self.assertLess(o['energy_residual'],1e-7); self.assertEqual(o['water_residual'],0)
+                                                                                                                           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 6.938893903907228e-18 != 0
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.298s
+
+FAILED (failures=1)

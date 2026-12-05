@@ -1,0 +1,245 @@
+{
+  "cases": [
+    {
+      "actual_error_K": 0.021167433941644352,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "114959963555603331995346065890308375/4533880710363698046398642278069436416",
+      "geometry": "path",
+      "profile": "gradient",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.0,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "0",
+      "geometry": "path",
+      "profile": "uniform",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.05128193459314455,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "38319987851867777331782021963436125/637576974894895037774809070353514496",
+      "geometry": "path",
+      "profile": "alternating",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.058594465255737305,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "114959963555603331995346065890308375/4533880710363698046398642278069436416",
+      "geometry": "ring",
+      "profile": "gradient",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.0,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "0",
+      "geometry": "ring",
+      "profile": "uniform",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.05128193459314455,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "38319987851867777331782021963436125/637576974894895037774809070353514496",
+      "geometry": "ring",
+      "profile": "alternating",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.02273065260050645,
+      "certified_at_0_25K": false,
+      "error_bound_squared_K2": "3978170941357555328625759375/4123540484546263584342016",
+      "geometry": "grid",
+      "profile": "gradient",
+      "spectral_upper": 8
+    },
+    {
+      "actual_error_K": 0.0,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "0",
+      "geometry": "grid",
+      "profile": "uniform",
+      "spectral_upper": 8
+    },
+    {
+      "actual_error_K": 6.027276080624527,
+      "certified_at_0_25K": false,
+      "error_bound_squared_K2": "1326056980452518442875253125/579872880639318316548096",
+      "geometry": "grid",
+      "profile": "alternating",
+      "spectral_upper": 8
+    },
+    {
+      "actual_error_K": 0.005682663150126613,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "114959963555603331995346065890308375/4533880710363698046398642278069436416",
+      "geometry": "three_rows",
+      "profile": "gradient",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.0,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "0",
+      "geometry": "three_rows",
+      "profile": "uniform",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.048730413337749974,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "38319987851867777331782021963436125/637576974894895037774809070353514496",
+      "geometry": "three_rows",
+      "profile": "alternating",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.05433672930848642,
+      "certified_at_0_25K": false,
+      "error_bound_squared_K2": "82054270464176072134982007/2577212802841414740213760",
+      "geometry": "grid_2x3",
+      "profile": "gradient",
+      "spectral_upper": 6
+    },
+    {
+      "actual_error_K": 0.0,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "0",
+      "geometry": "grid_2x3",
+      "profile": "uniform",
+      "spectral_upper": 6
+    },
+    {
+      "actual_error_K": 1.2149611058372003,
+      "certified_at_0_25K": false,
+      "error_bound_squared_K2": "35166115913218316629278003/515442560568282948042752",
+      "geometry": "grid_2x3",
+      "profile": "alternating",
+      "spectral_upper": 6
+    },
+    {
+      "actual_error_K": 0.057372873479669746,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "99631968414856221062633257104933925/3117042988375042406899066566172737536",
+      "geometry": "ring_12",
+      "profile": "gradient",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.0,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "0",
+      "geometry": "ring_12",
+      "profile": "uniform",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.040349965904179705,
+      "certified_at_0_25K": false,
+      "error_bound_squared_K2": "22991992711120666399069213178061675/283367544397731127899915142379339776",
+      "geometry": "ring_12",
+      "profile": "alternating",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.033026385191942564,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "10729596598522977652898966149762115/566735088795462255799830284758679552",
+      "geometry": "path_6",
+      "profile": "gradient",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.0,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "0",
+      "geometry": "path_6",
+      "profile": "uniform",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.06751440638968442,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "22991992711120666399069213178061675/566735088795462255799830284758679552",
+      "geometry": "path_6",
+      "profile": "alternating",
+      "spectral_upper": 4
+    },
+    {
+      "actual_error_K": 0.03056204299772003,
+      "certified_at_0_25K": false,
+      "error_bound_squared_K2": "901718746707712541155172125/579872880639318316548096",
+      "geometry": "grid_4x4",
+      "profile": "gradient",
+      "spectral_upper": 8
+    },
+    {
+      "actual_error_K": 0.0,
+      "certified_at_0_25K": true,
+      "error_bound_squared_K2": "0",
+      "geometry": "grid_4x4",
+      "profile": "uniform",
+      "spectral_upper": 8
+    },
+    {
+      "actual_error_K": 0.0654585457481981,
+      "certified_at_0_25K": false,
+      "error_bound_squared_K2": "265211396090503688575050625/64430320071035368505344",
+      "geometry": "grid_4x4",
+      "profile": "alternating",
+      "spectral_upper": 8
+    }
+  ],
+  "enclosures": [
+    {
+      "interval": [
+        0,
+        2
+      ],
+      "sample_lower": 0.02055218028713058,
+      "sample_lower_exact": "43761575158915075/2129291128606818304",
+      "subintervals": 32,
+      "upper": 0.020554658848925638,
+      "upper_exact": "175067410954227985/8517164514427273216"
+    },
+    {
+      "interval": [
+        0,
+        4
+      ],
+      "sample_lower": 0.02055218028713058,
+      "sample_lower_exact": "43761575158915075/2129291128606818304",
+      "subintervals": 32,
+      "upper": 0.020557137410720697,
+      "upper_exact": "87544260636397835/4258582257213636608"
+    },
+    {
+      "interval": [
+        0,
+        6
+      ],
+      "sample_lower": 0.8430172225874101,
+      "sample_lower_exact": "3423746286999/4061300523008",
+      "subintervals": 32,
+      "upper": 0.8430172225874101,
+      "upper_exact": "3423746286999/4061300523008"
+    },
+    {
+      "interval": [
+        0,
+        8
+      ],
+      "sample_lower": 4.009876193294677,
+      "sample_lower_exact": "16285312281025/4061300523008",
+      "subintervals": 32,
+      "upper": 4.009876193294677,
+      "upper_exact": "16285312281025/4061300523008"
+    }
+  ],
+  "physical_validation": false,
+  "proof": "Symmetric L has spectrum in [0,2*dmax] by Gershgorin. Residual polynomial vanishes at zero, so max local error <= uniform spectral enclosure times Euclidean norm of mean-centered initial state. Bernstein convex hull bounds use rational arithmetic.",
+  "schema": "extrapolatio.fixed.v1"
+}

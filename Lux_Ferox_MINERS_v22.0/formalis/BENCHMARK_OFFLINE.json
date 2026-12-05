@@ -1,0 +1,982 @@
+{
+  "schema": "formalis.benchmark.v1",
+  "receipt": {
+    "head": "e44bdad765e522e8e655aa9121ab92b71c10eadb3d2bdf27f37e00d55816ed6d",
+    "report": "1ddc41e96f86a9a56b56fca8e13e746d372525e2c1dc6b8df7d5e387e5e37a8f",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat_receipt": {
+    "head": "e44bdad765e522e8e655aa9121ab92b71c10eadb3d2bdf27f37e00d55816ed6d",
+    "report": "1ddc41e96f86a9a56b56fca8e13e746d372525e2c1dc6b8df7d5e387e5e37a8f",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "groups": {
+      "5c9912c34cafd9de7f68be67afa4636a9253ba0d8e45229c98e70f0b91f6f83c": [
+        "forced_thermal"
+      ],
+      "6e28327b09d7b47951318ae446ad1087c2dd626006ed370aca4f0cf39c8c0d0f": [
+        "quadratic"
+      ],
+      "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325": [
+        "thermal",
+        "thermal_reordered",
+        "rc",
+        "abstract_decay",
+        "abstract_expanded"
+      ]
+    },
+    "metrics": {
+      "equivalent_pairs": 10,
+      "normalized": 7,
+      "pairs": 21,
+      "rejected": 2,
+      "specimens": 9
+    },
+    "model": "formalis.fixed_equivalence.v1",
+    "pairs": [
+      {
+        "a": "thermal",
+        "b": "thermal_reordered",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "thermal",
+        "b": "rc",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "thermal",
+        "b": "abstract_decay",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "thermal",
+        "b": "abstract_expanded",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "thermal",
+        "b": "quadratic",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "thermal",
+        "b": "forced_thermal",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "thermal_reordered",
+        "b": "rc",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "thermal_reordered",
+        "b": "abstract_decay",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "thermal_reordered",
+        "b": "abstract_expanded",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "thermal_reordered",
+        "b": "quadratic",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "thermal_reordered",
+        "b": "forced_thermal",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "rc",
+        "b": "abstract_decay",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "rc",
+        "b": "abstract_expanded",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "rc",
+        "b": "quadratic",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "rc",
+        "b": "forced_thermal",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "abstract_decay",
+        "b": "abstract_expanded",
+        "status": "EXACT_NORMALIZED_RHS_EQUAL"
+      },
+      {
+        "a": "abstract_decay",
+        "b": "quadratic",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "abstract_decay",
+        "b": "forced_thermal",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "abstract_expanded",
+        "b": "quadratic",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "abstract_expanded",
+        "b": "forced_thermal",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      },
+      {
+        "a": "quadratic",
+        "b": "forced_thermal",
+        "status": "DIFFERENT_NORMALIZED_RHS"
+      }
+    ],
+    "parameters": {
+      "suite": "fixed_civil_v1"
+    },
+    "physical_validation": false,
+    "residues": [
+      {
+        "kind": "FORMAL_REJECTION",
+        "reason": "incompatible sum dimensions",
+        "specimen": "invalid_units"
+      },
+      {
+        "kind": "FORMAL_REJECTION",
+        "reason": "nonzero denominator not established",
+        "specimen": "unknown_denominator"
+      },
+      {
+        "kind": "SCOPE",
+        "note": "Exact equality of normalized autonomous scalar RHS only; physical equivalence and general symbolic proof not established."
+      }
+    ],
+    "schema": "formalis.report.v1",
+    "specimens": [
+      {
+        "assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "canonical": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ]
+          }
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ],
+        "meaning": "temperature difference",
+        "name": "thermal",
+        "normalization": {
+          "physical_rhs_ast": [
+            "*",
+            [
+              "n",
+              -1
+            ],
+            [
+              "*",
+              [
+                "*",
+                [
+                  "v",
+                  "G"
+                ],
+                [
+                  "v",
+                  "T"
+                ]
+              ],
+              [
+                "^",
+                [
+                  "v",
+                  "C"
+                ],
+                -1
+              ]
+            ]
+          ],
+          "state_scale": "S",
+          "state_symbol": "T",
+          "time_scale_ast": [
+            "*",
+            [
+              "v",
+              "C"
+            ],
+            [
+              "^",
+              [
+                "v",
+                "G"
+              ],
+              -1
+            ]
+          ]
+        },
+        "raw": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "C",
+                -1
+              ],
+              [
+                "G",
+                1
+              ],
+              [
+                "T",
+                1
+              ]
+            ]
+          }
+        ],
+        "raw_dimension": [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "NORMALIZED"
+      },
+      {
+        "assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "canonical": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ]
+          }
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ],
+        "meaning": "temperature difference",
+        "name": "thermal_reordered",
+        "normalization": {
+          "physical_rhs_ast": [
+            "*",
+            [
+              "*",
+              [
+                "v",
+                "G"
+              ],
+              [
+                "^",
+                [
+                  "v",
+                  "C"
+                ],
+                -1
+              ]
+            ],
+            [
+              "*",
+              [
+                "n",
+                -1
+              ],
+              [
+                "v",
+                "T"
+              ]
+            ]
+          ],
+          "state_scale": "S",
+          "state_symbol": "T",
+          "time_scale_ast": [
+            "*",
+            [
+              "v",
+              "C"
+            ],
+            [
+              "^",
+              [
+                "v",
+                "G"
+              ],
+              -1
+            ]
+          ]
+        },
+        "raw": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "C",
+                -1
+              ],
+              [
+                "G",
+                1
+              ],
+              [
+                "T",
+                1
+              ]
+            ]
+          }
+        ],
+        "raw_dimension": [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "NORMALIZED"
+      },
+      {
+        "assumptions": [
+          "Cap",
+          "R",
+          "S"
+        ],
+        "canonical": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ]
+          }
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ],
+        "meaning": "voltage",
+        "name": "rc",
+        "normalization": {
+          "physical_rhs_ast": [
+            "*",
+            [
+              "n",
+              -1
+            ],
+            [
+              "*",
+              [
+                "v",
+                "U"
+              ],
+              [
+                "^",
+                [
+                  "*",
+                  [
+                    "v",
+                    "R"
+                  ],
+                  [
+                    "v",
+                    "Cap"
+                  ]
+                ],
+                -1
+              ]
+            ]
+          ],
+          "state_scale": "S",
+          "state_symbol": "U",
+          "time_scale_ast": [
+            "*",
+            [
+              "v",
+              "R"
+            ],
+            [
+              "v",
+              "Cap"
+            ]
+          ]
+        },
+        "raw": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "Cap",
+                -1
+              ],
+              [
+                "R",
+                -1
+              ],
+              [
+                "U",
+                1
+              ]
+            ]
+          }
+        ],
+        "raw_dimension": [
+          1,
+          2,
+          -4,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "NORMALIZED"
+      },
+      {
+        "assumptions": [
+          "S",
+          "k"
+        ],
+        "canonical": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ]
+          }
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ],
+        "meaning": "dimensionless population fraction",
+        "name": "abstract_decay",
+        "normalization": {
+          "physical_rhs_ast": [
+            "*",
+            [
+              "n",
+              -1
+            ],
+            [
+              "*",
+              [
+                "v",
+                "k"
+              ],
+              [
+                "v",
+                "X"
+              ]
+            ]
+          ],
+          "state_scale": "S",
+          "state_symbol": "X",
+          "time_scale_ast": [
+            "^",
+            [
+              "v",
+              "k"
+            ],
+            -1
+          ]
+        },
+        "raw": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "X",
+                1
+              ],
+              [
+                "k",
+                1
+              ]
+            ]
+          }
+        ],
+        "raw_dimension": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "NORMALIZED"
+      },
+      {
+        "assumptions": [
+          "S",
+          "k"
+        ],
+        "canonical": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ]
+          }
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ],
+        "meaning": "dimensionless population fraction",
+        "name": "abstract_expanded",
+        "normalization": {
+          "physical_rhs_ast": [
+            "+",
+            [
+              "*",
+              [
+                "n",
+                -1
+              ],
+              [
+                "*",
+                [
+                  "n",
+                  2
+                ],
+                [
+                  "v",
+                  "k"
+                ],
+                [
+                  "v",
+                  "X"
+                ]
+              ]
+            ],
+            [
+              "*",
+              [
+                "v",
+                "k"
+              ],
+              [
+                "v",
+                "X"
+              ]
+            ]
+          ],
+          "state_scale": "S",
+          "state_symbol": "X",
+          "time_scale_ast": [
+            "^",
+            [
+              "v",
+              "k"
+            ],
+            -1
+          ]
+        },
+        "raw": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "X",
+                1
+              ],
+              [
+                "k",
+                1
+              ]
+            ]
+          }
+        ],
+        "raw_dimension": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signature": "726a3b0fbf0ff862d70f023537d87004315614578d0577511c0c512a6dca8325",
+        "status": "NORMALIZED"
+      },
+      {
+        "assumptions": [
+          "S",
+          "k"
+        ],
+        "canonical": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "y",
+                2
+              ]
+            ]
+          }
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ],
+        "meaning": "dimensionless state; S fixed to 1",
+        "name": "quadratic",
+        "normalization": {
+          "physical_rhs_ast": [
+            "*",
+            [
+              "n",
+              -1
+            ],
+            [
+              "*",
+              [
+                "v",
+                "k"
+              ],
+              [
+                "^",
+                [
+                  "v",
+                  "X"
+                ],
+                2
+              ]
+            ]
+          ],
+          "state_scale": 1,
+          "state_symbol": "X",
+          "time_scale_ast": [
+            "^",
+            [
+              "v",
+              "k"
+            ],
+            -1
+          ]
+        },
+        "raw": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "X",
+                2
+              ],
+              [
+                "k",
+                1
+              ]
+            ]
+          }
+        ],
+        "raw_dimension": [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "signature": "6e28327b09d7b47951318ae446ad1087c2dd626006ed370aca4f0cf39c8c0d0f",
+        "status": "NORMALIZED"
+      },
+      {
+        "assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "canonical": [
+          {
+            "coefficient": "1",
+            "monomial": [
+              [
+                "G",
+                -1
+              ],
+              [
+                "S",
+                -1
+              ],
+              [
+                "q",
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "y",
+                1
+              ]
+            ]
+          }
+        ],
+        "dimension_order": [
+          "kg",
+          "m",
+          "s",
+          "A",
+          "K",
+          "mol",
+          "cd"
+        ],
+        "meaning": "temperature difference with heat input",
+        "name": "forced_thermal",
+        "normalization": {
+          "physical_rhs_ast": [
+            "+",
+            [
+              "*",
+              [
+                "n",
+                -1
+              ],
+              [
+                "*",
+                [
+                  "*",
+                  [
+                    "v",
+                    "G"
+                  ],
+                  [
+                    "v",
+                    "T"
+                  ]
+                ],
+                [
+                  "^",
+                  [
+                    "v",
+                    "C"
+                  ],
+                  -1
+                ]
+              ]
+            ],
+            [
+              "*",
+              [
+                "v",
+                "q"
+              ],
+              [
+                "^",
+                [
+                  "v",
+                  "C"
+                ],
+                -1
+              ]
+            ]
+          ],
+          "state_scale": "S",
+          "state_symbol": "T",
+          "time_scale_ast": [
+            "*",
+            [
+              "v",
+              "C"
+            ],
+            [
+              "^",
+              [
+                "v",
+                "G"
+              ],
+              -1
+            ]
+          ]
+        },
+        "raw": [
+          {
+            "coefficient": "-1",
+            "monomial": [
+              [
+                "C",
+                -1
+              ],
+              [
+                "G",
+                1
+              ],
+              [
+                "T",
+                1
+              ]
+            ]
+          },
+          {
+            "coefficient": "1",
+            "monomial": [
+              [
+                "C",
+                -1
+              ],
+              [
+                "q",
+                1
+              ]
+            ]
+          }
+        ],
+        "raw_dimension": [
+          0,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "signature": "5c9912c34cafd9de7f68be67afa4636a9253ba0d8e45229c98e70f0b91f6f83c",
+        "status": "NORMALIZED"
+      },
+      {
+        "assumptions": [
+          "C",
+          "G",
+          "S"
+        ],
+        "meaning": "intentional invalid negative control",
+        "name": "invalid_units",
+        "reason": "incompatible sum dimensions",
+        "status": "REJECTED"
+      },
+      {
+        "assumptions": [
+          "G",
+          "S"
+        ],
+        "meaning": "intentional missing nonzero assumption",
+        "name": "unknown_denominator",
+        "reason": "nonzero denominator not established",
+        "status": "REJECTED"
+      }
+    ]
+  },
+  "integrity": {
+    "objects": 6,
+    "states": 2,
+    "branches": {
+      "main": "e44bdad765e522e8e655aa9121ab92b71c10eadb3d2bdf27f37e00d55816ed6d"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 1,
+    "formalis_replay": "PASS"
+  }
+}

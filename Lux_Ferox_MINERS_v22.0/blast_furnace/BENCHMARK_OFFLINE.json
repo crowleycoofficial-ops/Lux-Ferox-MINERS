@@ -1,0 +1,22 @@
+{
+  "corpus": "SYNTHETIC_ONLY",
+  "input_sha256": "42684b7e055be63b22c3105b34c21a6032e7ebb93ec0189eae9d1f506b663af0",
+  "output_sha256": "a5599eab58d428300c3989bc1f911936bd265dd5a05137a77acdb685d5907e87",
+  "metrics": {
+    "primitives": 2,
+    "ports": 3,
+    "equations": 2,
+    "edges": {
+      "DECLARED_DEPENDENCY": 1,
+      "INTERFACE_OVERLAP": 1,
+      "AFFINE_EQUIVALENCE": 1
+    },
+    "residues": 2,
+    "isolated": 1,
+    "pending_tasks": 0,
+    "validated_primitives": 0
+  },
+  "outbox_first_run": 2,
+  "outbox_second_run": 0,
+  "verified": true
+}

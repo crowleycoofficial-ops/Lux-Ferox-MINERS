@@ -1,0 +1,7 @@
+# COMPLEMENTARITAS — lot 63 (v7.2)
+
+Associe les signatures du lot 62. Ajouter la cardinalité à l'autocorrélation ne change rien : 28 signatures. Ajouter le plus grand intervalle circulaire ou le multiensemble des intervalles distingue les 29 classes du catalogue. Pour les deux motifs homométriques, les intervalles maximaux sont respectivement 6 pour (0,1,4,6) et 5 pour (0,1,3,7). Une mesure exacte suffit à les départager. Avec une erreur absolue bornée à une position, les lectures 5 et 6 restent compatibles avec les deux classes. Pas de modèle probabiliste du bruit ni de sélection générale de capteurs.
+
+`python -m complementaritas.campaign` exécute les trois bancs, crée un monde NIDUS temporaire, enregistre le rapport, vérifie l'idempotence et le rejeu. Suite fixe `fixed_inverse_v1`, coût logique 1 (pas une mesure d'énergie ni de CPU). Le rapport et les quatre résidus restent adressés par contenu ; le rejeu recalcule les résultats. `examples/lot63/REPORT.json` contient le démonstrateur. Tests spécifiques : `python -m unittest discover -s tests -p test_inverse_campaign.py -v`.
+
+Périmètre : géométrie décorative abstraite, 4 points sur 12 positions, équivalence diédrique, données synthétiques sans validation physique ou historique. Le résultat d'unicité ne s'étend pas à un catalogue plus vaste. Le moteur ne réalise pas de reconstruction d'images archéologiques réelles ni d'acquisition externe.

@@ -1,0 +1,211 @@
+{
+  "historical_inference": "NOT_ESTABLISHED",
+  "residues": [
+    {
+      "kind": "CONVERGENCE_NOT_TRANSMISSION",
+      "scope": "two mathematical formulations reach the same optimum; no historical or cognitive evidence"
+    }
+  ],
+  "rows": [
+    {
+      "agree": true,
+      "area": 24,
+      "candidates": [
+        [
+          1,
+          24
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "divisor_checks": 4,
+      "ordered_checks": 576,
+      "perimeter": 20,
+      "shape": [
+        4,
+        6
+      ]
+    },
+    {
+      "agree": true,
+      "area": 36,
+      "candidates": [
+        [
+          1,
+          36
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "divisor_checks": 6,
+      "ordered_checks": 1296,
+      "perimeter": 24,
+      "shape": [
+        6,
+        6
+      ]
+    },
+    {
+      "agree": true,
+      "area": 48,
+      "candidates": [
+        [
+          1,
+          48
+        ],
+        [
+          2,
+          24
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "divisor_checks": 6,
+      "ordered_checks": 2304,
+      "perimeter": 28,
+      "shape": [
+        6,
+        8
+      ]
+    },
+    {
+      "agree": true,
+      "area": 60,
+      "candidates": [
+        [
+          1,
+          60
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          10
+        ]
+      ],
+      "divisor_checks": 7,
+      "ordered_checks": 3600,
+      "perimeter": 32,
+      "shape": [
+        6,
+        10
+      ]
+    },
+    {
+      "agree": true,
+      "area": 64,
+      "candidates": [
+        [
+          1,
+          64
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "divisor_checks": 8,
+      "ordered_checks": 4096,
+      "perimeter": 32,
+      "shape": [
+        8,
+        8
+      ]
+    },
+    {
+      "agree": true,
+      "area": 72,
+      "candidates": [
+        [
+          1,
+          72
+        ],
+        [
+          2,
+          36
+        ],
+        [
+          3,
+          24
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "divisor_checks": 8,
+      "ordered_checks": 5184,
+      "perimeter": 34,
+      "shape": [
+        8,
+        9
+      ]
+    }
+  ],
+  "schema": "convergentia.report.v1",
+  "synthetic": true
+}

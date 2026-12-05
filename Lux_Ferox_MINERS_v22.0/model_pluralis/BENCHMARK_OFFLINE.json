@@ -1,0 +1,3674 @@
+{
+  "experiments": [
+    {
+      "case": "isolated",
+      "history": [
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 0
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 2
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 3
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 5
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 6
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 7
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 8
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 9
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 10
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 11
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 12
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 13
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 14
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 15
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 16
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 17
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 18
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 19
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 20
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 21
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 22
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 23
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 24
+        }
+      ],
+      "profile": "gradient",
+      "source_sha256": "2d4fe35b6a34f76965b5e7519335d59693f1e3c9ff49681bc488c5b8549a31fb"
+    },
+    {
+      "case": "isolated",
+      "history": [
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 0
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 2
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 3
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 5
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 6
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 7
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 8
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 9
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 10
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 11
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 12
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 13
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 14
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 15
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 16
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 17
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 18
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 19
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 20
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 21
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 22
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 23
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 24
+        }
+      ],
+      "profile": "uniform",
+      "source_sha256": "ab424b2c3d442794d66603fc898639b71053e36b38df4e6a121747de5ce30f6c"
+    },
+    {
+      "case": "coupled",
+      "history": [
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 0
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "35/2",
+              "5/3"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "745/48",
+              "215/72"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 2
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "16075/1152",
+              "6965/1728"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 3
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "351505/27648",
+              "201455/41472"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "7784515/663552",
+              "5486525/995328"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 5
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "174447865/15925248",
+              "144057095/23887872"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 6
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "3951519355/382205952",
+              "3692599685/573308928"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 7
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "90367105825/9172942848",
+              "93091751135/13759414272"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 8
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "2083892724595/220150628352",
+              "2319119842445/330225942528"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 9
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "48399986901385/5283615080448",
+              "57272314707575/7925422620672"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 10
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "1130944354344235/126806761930752",
+              "1405190884270805/190210142896128"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 11
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "26560213209770545/3043362286338048",
+              "34307032516990415/4565043429507072"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 12
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "626378542439162275/73040694872113152",
+              "834435355003100765/109561042308169728"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 13
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "14822820101228609305/1752976676930715648",
+              "20236713437385703655/2629465015396073472"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 14
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "351752649000572202715/42071440246337175552",
+              "489676155926171308325/63107160369505763328"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 15
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8366157940864358873665/1009714565912092213248",
+              "11828133377377485391295/1514571848868138319872"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 16
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "199345583512906507129555/24233149581890213117952",
+              "285317408124897755229485/36349724372835319676928"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 17
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "4756892070020832160179625/581595589965365114830848",
+              "6875019729286470136437335/872393384948047672246272"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 18
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "113644772929010415636646795/13958294159168762755940352",
+              "165521110254364839482160245/20937441238753144133910528"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 19
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "2717582452017948407333903185/334999059820050306142568448",
+              "3982398744383057715517465775/502498589730075459213852672"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 20
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "65034028981143031985046898435/8039977435681207347421642752",
+              "95765519732481114963385956605/12059966153521811021132464128"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 21
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "1557245648068965901612756780345/192959458456348976338119426048",
+              "2301943521058013625149631740615/289439187684523464507179139072"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 22
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "37306045651564311184167155868475/4631027002952375432114866225152",
+              "55314494407483197458130168634565/6946540504428563148172299337728"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 23
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "894055947497816929783770610507105/111144648070857010370756789403648",
+              "1328837013919323277631365177565855/166716972106285515556135184105472"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 24
+        }
+      ],
+      "profile": "gradient",
+      "source_sha256": "f5f3d85e46d7ef6bc468122ad32d39258dea1bb26e0a3e91a12486d2de57c27a"
+    },
+    {
+      "case": "coupled",
+      "history": [
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 0
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 2
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 3
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 5
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 6
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 7
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 8
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 9
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 10
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 11
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 12
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 13
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 14
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 15
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 16
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 17
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 18
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 19
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 20
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 21
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 22
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 23
+        },
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 24
+        }
+      ],
+      "profile": "uniform",
+      "source_sha256": "45d549e9936ace125e34add0b4c346b2b331b7a41404ac411c883a151d6bcc06"
+    },
+    {
+      "case": "ambient",
+      "history": [
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 0
+        },
+        {
+          "energy_J": "35",
+          "excess_K": {
+            "coupled_reference": [
+              "35/2",
+              "0"
+            ],
+            "lumped": [
+              "7",
+              "7"
+            ],
+            "uncoupled": [
+              "35/2",
+              "0"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "energy_J": "245/8",
+          "excess_K": {
+            "coupled_reference": [
+              "245/16",
+              "0"
+            ],
+            "lumped": [
+              "49/8",
+              "49/8"
+            ],
+            "uncoupled": [
+              "245/16",
+              "0"
+            ]
+          },
+          "step": 2
+        },
+        {
+          "energy_J": "1715/64",
+          "excess_K": {
+            "coupled_reference": [
+              "1715/128",
+              "0"
+            ],
+            "lumped": [
+              "343/64",
+              "343/64"
+            ],
+            "uncoupled": [
+              "1715/128",
+              "0"
+            ]
+          },
+          "step": 3
+        },
+        {
+          "energy_J": "12005/512",
+          "excess_K": {
+            "coupled_reference": [
+              "12005/1024",
+              "0"
+            ],
+            "lumped": [
+              "2401/512",
+              "2401/512"
+            ],
+            "uncoupled": [
+              "12005/1024",
+              "0"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "energy_J": "84035/4096",
+          "excess_K": {
+            "coupled_reference": [
+              "84035/8192",
+              "0"
+            ],
+            "lumped": [
+              "16807/4096",
+              "16807/4096"
+            ],
+            "uncoupled": [
+              "84035/8192",
+              "0"
+            ]
+          },
+          "step": 5
+        },
+        {
+          "energy_J": "588245/32768",
+          "excess_K": {
+            "coupled_reference": [
+              "588245/65536",
+              "0"
+            ],
+            "lumped": [
+              "117649/32768",
+              "117649/32768"
+            ],
+            "uncoupled": [
+              "588245/65536",
+              "0"
+            ]
+          },
+          "step": 6
+        },
+        {
+          "energy_J": "4117715/262144",
+          "excess_K": {
+            "coupled_reference": [
+              "4117715/524288",
+              "0"
+            ],
+            "lumped": [
+              "823543/262144",
+              "823543/262144"
+            ],
+            "uncoupled": [
+              "4117715/524288",
+              "0"
+            ]
+          },
+          "step": 7
+        },
+        {
+          "energy_J": "28824005/2097152",
+          "excess_K": {
+            "coupled_reference": [
+              "28824005/4194304",
+              "0"
+            ],
+            "lumped": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ],
+            "uncoupled": [
+              "28824005/4194304",
+              "0"
+            ]
+          },
+          "step": 8
+        },
+        {
+          "energy_J": "201768035/16777216",
+          "excess_K": {
+            "coupled_reference": [
+              "201768035/33554432",
+              "0"
+            ],
+            "lumped": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ],
+            "uncoupled": [
+              "201768035/33554432",
+              "0"
+            ]
+          },
+          "step": 9
+        },
+        {
+          "energy_J": "1412376245/134217728",
+          "excess_K": {
+            "coupled_reference": [
+              "1412376245/268435456",
+              "0"
+            ],
+            "lumped": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ],
+            "uncoupled": [
+              "1412376245/268435456",
+              "0"
+            ]
+          },
+          "step": 10
+        },
+        {
+          "energy_J": "9886633715/1073741824",
+          "excess_K": {
+            "coupled_reference": [
+              "9886633715/2147483648",
+              "0"
+            ],
+            "lumped": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ],
+            "uncoupled": [
+              "9886633715/2147483648",
+              "0"
+            ]
+          },
+          "step": 11
+        },
+        {
+          "energy_J": "69206436005/8589934592",
+          "excess_K": {
+            "coupled_reference": [
+              "69206436005/17179869184",
+              "0"
+            ],
+            "lumped": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ],
+            "uncoupled": [
+              "69206436005/17179869184",
+              "0"
+            ]
+          },
+          "step": 12
+        },
+        {
+          "energy_J": "484445052035/68719476736",
+          "excess_K": {
+            "coupled_reference": [
+              "484445052035/137438953472",
+              "0"
+            ],
+            "lumped": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ],
+            "uncoupled": [
+              "484445052035/137438953472",
+              "0"
+            ]
+          },
+          "step": 13
+        },
+        {
+          "energy_J": "3391115364245/549755813888",
+          "excess_K": {
+            "coupled_reference": [
+              "3391115364245/1099511627776",
+              "0"
+            ],
+            "lumped": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ],
+            "uncoupled": [
+              "3391115364245/1099511627776",
+              "0"
+            ]
+          },
+          "step": 14
+        },
+        {
+          "energy_J": "23737807549715/4398046511104",
+          "excess_K": {
+            "coupled_reference": [
+              "23737807549715/8796093022208",
+              "0"
+            ],
+            "lumped": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ],
+            "uncoupled": [
+              "23737807549715/8796093022208",
+              "0"
+            ]
+          },
+          "step": 15
+        },
+        {
+          "energy_J": "166164652848005/35184372088832",
+          "excess_K": {
+            "coupled_reference": [
+              "166164652848005/70368744177664",
+              "0"
+            ],
+            "lumped": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ],
+            "uncoupled": [
+              "166164652848005/70368744177664",
+              "0"
+            ]
+          },
+          "step": 16
+        },
+        {
+          "energy_J": "1163152569936035/281474976710656",
+          "excess_K": {
+            "coupled_reference": [
+              "1163152569936035/562949953421312",
+              "0"
+            ],
+            "lumped": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ],
+            "uncoupled": [
+              "1163152569936035/562949953421312",
+              "0"
+            ]
+          },
+          "step": 17
+        },
+        {
+          "energy_J": "8142067989552245/2251799813685248",
+          "excess_K": {
+            "coupled_reference": [
+              "8142067989552245/4503599627370496",
+              "0"
+            ],
+            "lumped": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ],
+            "uncoupled": [
+              "8142067989552245/4503599627370496",
+              "0"
+            ]
+          },
+          "step": 18
+        },
+        {
+          "energy_J": "56994475926865715/18014398509481984",
+          "excess_K": {
+            "coupled_reference": [
+              "56994475926865715/36028797018963968",
+              "0"
+            ],
+            "lumped": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ],
+            "uncoupled": [
+              "56994475926865715/36028797018963968",
+              "0"
+            ]
+          },
+          "step": 19
+        },
+        {
+          "energy_J": "398961331488060005/144115188075855872",
+          "excess_K": {
+            "coupled_reference": [
+              "398961331488060005/288230376151711744",
+              "0"
+            ],
+            "lumped": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ],
+            "uncoupled": [
+              "398961331488060005/288230376151711744",
+              "0"
+            ]
+          },
+          "step": 20
+        },
+        {
+          "energy_J": "2792729320416420035/1152921504606846976",
+          "excess_K": {
+            "coupled_reference": [
+              "2792729320416420035/2305843009213693952",
+              "0"
+            ],
+            "lumped": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ],
+            "uncoupled": [
+              "2792729320416420035/2305843009213693952",
+              "0"
+            ]
+          },
+          "step": 21
+        },
+        {
+          "energy_J": "19549105242914940245/9223372036854775808",
+          "excess_K": {
+            "coupled_reference": [
+              "19549105242914940245/18446744073709551616",
+              "0"
+            ],
+            "lumped": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ],
+            "uncoupled": [
+              "19549105242914940245/18446744073709551616",
+              "0"
+            ]
+          },
+          "step": 22
+        },
+        {
+          "energy_J": "136843736700404581715/73786976294838206464",
+          "excess_K": {
+            "coupled_reference": [
+              "136843736700404581715/147573952589676412928",
+              "0"
+            ],
+            "lumped": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ],
+            "uncoupled": [
+              "136843736700404581715/147573952589676412928",
+              "0"
+            ]
+          },
+          "step": 23
+        },
+        {
+          "energy_J": "957906156902832072005/590295810358705651712",
+          "excess_K": {
+            "coupled_reference": [
+              "957906156902832072005/1180591620717411303424",
+              "0"
+            ],
+            "lumped": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ],
+            "uncoupled": [
+              "957906156902832072005/1180591620717411303424",
+              "0"
+            ]
+          },
+          "step": 24
+        }
+      ],
+      "profile": "gradient",
+      "source_sha256": "7b9c4a11c812f21f1516c64a781c3e242cff5375267da7ffac7627b596592e19"
+    },
+    {
+      "case": "ambient",
+      "history": [
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 0
+        },
+        {
+          "energy_J": "35",
+          "excess_K": {
+            "coupled_reference": [
+              "7",
+              "7"
+            ],
+            "lumped": [
+              "7",
+              "7"
+            ],
+            "uncoupled": [
+              "7",
+              "7"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "energy_J": "245/8",
+          "excess_K": {
+            "coupled_reference": [
+              "49/8",
+              "49/8"
+            ],
+            "lumped": [
+              "49/8",
+              "49/8"
+            ],
+            "uncoupled": [
+              "49/8",
+              "49/8"
+            ]
+          },
+          "step": 2
+        },
+        {
+          "energy_J": "1715/64",
+          "excess_K": {
+            "coupled_reference": [
+              "343/64",
+              "343/64"
+            ],
+            "lumped": [
+              "343/64",
+              "343/64"
+            ],
+            "uncoupled": [
+              "343/64",
+              "343/64"
+            ]
+          },
+          "step": 3
+        },
+        {
+          "energy_J": "12005/512",
+          "excess_K": {
+            "coupled_reference": [
+              "2401/512",
+              "2401/512"
+            ],
+            "lumped": [
+              "2401/512",
+              "2401/512"
+            ],
+            "uncoupled": [
+              "2401/512",
+              "2401/512"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "energy_J": "84035/4096",
+          "excess_K": {
+            "coupled_reference": [
+              "16807/4096",
+              "16807/4096"
+            ],
+            "lumped": [
+              "16807/4096",
+              "16807/4096"
+            ],
+            "uncoupled": [
+              "16807/4096",
+              "16807/4096"
+            ]
+          },
+          "step": 5
+        },
+        {
+          "energy_J": "588245/32768",
+          "excess_K": {
+            "coupled_reference": [
+              "117649/32768",
+              "117649/32768"
+            ],
+            "lumped": [
+              "117649/32768",
+              "117649/32768"
+            ],
+            "uncoupled": [
+              "117649/32768",
+              "117649/32768"
+            ]
+          },
+          "step": 6
+        },
+        {
+          "energy_J": "4117715/262144",
+          "excess_K": {
+            "coupled_reference": [
+              "823543/262144",
+              "823543/262144"
+            ],
+            "lumped": [
+              "823543/262144",
+              "823543/262144"
+            ],
+            "uncoupled": [
+              "823543/262144",
+              "823543/262144"
+            ]
+          },
+          "step": 7
+        },
+        {
+          "energy_J": "28824005/2097152",
+          "excess_K": {
+            "coupled_reference": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ],
+            "lumped": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ],
+            "uncoupled": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ]
+          },
+          "step": 8
+        },
+        {
+          "energy_J": "201768035/16777216",
+          "excess_K": {
+            "coupled_reference": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ],
+            "lumped": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ],
+            "uncoupled": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ]
+          },
+          "step": 9
+        },
+        {
+          "energy_J": "1412376245/134217728",
+          "excess_K": {
+            "coupled_reference": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ],
+            "lumped": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ],
+            "uncoupled": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ]
+          },
+          "step": 10
+        },
+        {
+          "energy_J": "9886633715/1073741824",
+          "excess_K": {
+            "coupled_reference": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ],
+            "lumped": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ],
+            "uncoupled": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ]
+          },
+          "step": 11
+        },
+        {
+          "energy_J": "69206436005/8589934592",
+          "excess_K": {
+            "coupled_reference": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ],
+            "lumped": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ],
+            "uncoupled": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ]
+          },
+          "step": 12
+        },
+        {
+          "energy_J": "484445052035/68719476736",
+          "excess_K": {
+            "coupled_reference": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ],
+            "lumped": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ],
+            "uncoupled": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ]
+          },
+          "step": 13
+        },
+        {
+          "energy_J": "3391115364245/549755813888",
+          "excess_K": {
+            "coupled_reference": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ],
+            "lumped": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ],
+            "uncoupled": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ]
+          },
+          "step": 14
+        },
+        {
+          "energy_J": "23737807549715/4398046511104",
+          "excess_K": {
+            "coupled_reference": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ],
+            "lumped": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ],
+            "uncoupled": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ]
+          },
+          "step": 15
+        },
+        {
+          "energy_J": "166164652848005/35184372088832",
+          "excess_K": {
+            "coupled_reference": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ],
+            "lumped": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ],
+            "uncoupled": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ]
+          },
+          "step": 16
+        },
+        {
+          "energy_J": "1163152569936035/281474976710656",
+          "excess_K": {
+            "coupled_reference": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ],
+            "lumped": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ],
+            "uncoupled": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ]
+          },
+          "step": 17
+        },
+        {
+          "energy_J": "8142067989552245/2251799813685248",
+          "excess_K": {
+            "coupled_reference": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ],
+            "lumped": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ],
+            "uncoupled": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ]
+          },
+          "step": 18
+        },
+        {
+          "energy_J": "56994475926865715/18014398509481984",
+          "excess_K": {
+            "coupled_reference": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ],
+            "lumped": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ],
+            "uncoupled": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ]
+          },
+          "step": 19
+        },
+        {
+          "energy_J": "398961331488060005/144115188075855872",
+          "excess_K": {
+            "coupled_reference": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ],
+            "lumped": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ],
+            "uncoupled": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ]
+          },
+          "step": 20
+        },
+        {
+          "energy_J": "2792729320416420035/1152921504606846976",
+          "excess_K": {
+            "coupled_reference": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ],
+            "lumped": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ],
+            "uncoupled": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ]
+          },
+          "step": 21
+        },
+        {
+          "energy_J": "19549105242914940245/9223372036854775808",
+          "excess_K": {
+            "coupled_reference": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ],
+            "lumped": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ],
+            "uncoupled": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ]
+          },
+          "step": 22
+        },
+        {
+          "energy_J": "136843736700404581715/73786976294838206464",
+          "excess_K": {
+            "coupled_reference": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ],
+            "lumped": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ],
+            "uncoupled": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ]
+          },
+          "step": 23
+        },
+        {
+          "energy_J": "957906156902832072005/590295810358705651712",
+          "excess_K": {
+            "coupled_reference": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ],
+            "lumped": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ],
+            "uncoupled": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ]
+          },
+          "step": 24
+        }
+      ],
+      "profile": "uniform",
+      "source_sha256": "1a59297f17287f49f4ba85880acc87bb5e4b436fdd8568451b49881a3c41a9ab"
+    },
+    {
+      "case": "composite",
+      "history": [
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "20",
+              "0"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "20",
+              "0"
+            ]
+          },
+          "step": 0
+        },
+        {
+          "energy_J": "35",
+          "excess_K": {
+            "coupled_reference": [
+              "15",
+              "5/3"
+            ],
+            "lumped": [
+              "7",
+              "7"
+            ],
+            "uncoupled": [
+              "35/2",
+              "0"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "energy_J": "245/8",
+          "excess_K": {
+            "coupled_reference": [
+              "275/24",
+              "185/72"
+            ],
+            "lumped": [
+              "49/8",
+              "49/8"
+            ],
+            "uncoupled": [
+              "245/16",
+              "0"
+            ]
+          },
+          "step": 2
+        },
+        {
+          "energy_J": "1715/64",
+          "excess_K": {
+            "coupled_reference": [
+              "5135/576",
+              "5165/1728"
+            ],
+            "lumped": [
+              "343/64",
+              "343/64"
+            ],
+            "uncoupled": [
+              "1715/128",
+              "0"
+            ]
+          },
+          "step": 3
+        },
+        {
+          "energy_J": "12005/512",
+          "excess_K": {
+            "coupled_reference": [
+              "97595/13824",
+              "128945/41472"
+            ],
+            "lumped": [
+              "2401/512",
+              "2401/512"
+            ],
+            "uncoupled": [
+              "12005/1024",
+              "0"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "energy_J": "84035/4096",
+          "excess_K": {
+            "coupled_reference": [
+              "1885655/331776",
+              "3035525/995328"
+            ],
+            "lumped": [
+              "16807/4096",
+              "16807/4096"
+            ],
+            "uncoupled": [
+              "84035/8192",
+              "0"
+            ]
+          },
+          "step": 5
+        },
+        {
+          "energy_J": "588245/32768",
+          "excess_K": {
+            "coupled_reference": [
+              "36977315/7962624",
+              "68988905/23887872"
+            ],
+            "lumped": [
+              "117649/32768",
+              "117649/32768"
+            ],
+            "uncoupled": [
+              "588245/65536",
+              "0"
+            ]
+          },
+          "step": 6
+        },
+        {
+          "energy_J": "4117715/262144",
+          "excess_K": {
+            "coupled_reference": [
+              "734580575/191102976",
+              "1532653085/573308928"
+            ],
+            "lumped": [
+              "823543/262144",
+              "823543/262144"
+            ],
+            "uncoupled": [
+              "4117715/524288",
+              "0"
+            ]
+          },
+          "step": 7
+        },
+        {
+          "energy_J": "28824005/2097152",
+          "excess_K": {
+            "coupled_reference": [
+              "14755103435/4586471424",
+              "33527892065/13759414272"
+            ],
+            "lumped": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ],
+            "uncoupled": [
+              "28824005/4194304",
+              "0"
+            ]
+          },
+          "step": 8
+        },
+        {
+          "energy_J": "201768035/16777216",
+          "excess_K": {
+            "coupled_reference": [
+              "299119753895/110075314176",
+              "725560569845/330225942528"
+            ],
+            "lumped": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ],
+            "uncoupled": [
+              "201768035/33554432",
+              "0"
+            ]
+          },
+          "step": 9
+        },
+        {
+          "energy_J": "1412376245/134217728",
+          "excess_K": {
+            "coupled_reference": [
+              "6109716139955/2641807540224",
+              "15580369350425/7925422620672"
+            ],
+            "lumped": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ],
+            "uncoupled": [
+              "1412376245/268435456",
+              "0"
+            ]
+          },
+          "step": 10
+        },
+        {
+          "energy_J": "9886633715/1073741824",
+          "excess_K": {
+            "coupled_reference": [
+              "125555259869615/63403380965376",
+              "332685314497805/190210142896128"
+            ],
+            "lumped": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ],
+            "uncoupled": [
+              "9886633715/2147483648",
+              "0"
+            ]
+          },
+          "step": 11
+        },
+        {
+          "energy_J": "69206436005/8589934592",
+          "excess_K": {
+            "coupled_reference": [
+              "2592679992150875/1521681143169024",
+              "7074352534675985/4565043429507072"
+            ],
+            "lumped": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ],
+            "uncoupled": [
+              "69206436005/17179869184",
+              "0"
+            ]
+          },
+          "step": 12
+        },
+        {
+          "energy_J": "484445052035/68719476736",
+          "excess_K": {
+            "coupled_reference": [
+              "53742592393391735/36520347436056576",
+              "149968778111748965/109561042308169728"
+            ],
+            "lumped": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ],
+            "uncoupled": [
+              "484445052035/137438953472",
+              "0"
+            ]
+          },
+          "step": 13
+        },
+        {
+          "energy_J": "3391115364245/549755813888",
+          "excess_K": {
+            "coupled_reference": [
+              "1117335441192800195/876488338465357824",
+              "3171862338483580745/2629465015396073472"
+            ],
+            "lumped": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ],
+            "uncoupled": [
+              "3391115364245/1099511627776",
+              "0"
+            ]
+          },
+          "step": 14
+        },
+        {
+          "energy_J": "23737807549715/4398046511104",
+          "excess_K": {
+            "coupled_reference": [
+              "23283900279953984255/21035720123168587776",
+              "66969397078344835325/63107160369505763328"
+            ],
+            "lumped": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ],
+            "uncoupled": [
+              "23737807549715/8796093022208",
+              "0"
+            ]
+          },
+          "step": 15
+        },
+        {
+          "energy_J": "166164652848005/35184372088832",
+          "excess_K": {
+            "coupled_reference": [
+              "486079602117516551915/504857282956046106624",
+              "1412121946168275776705/1514571848868138319872"
+            ],
+            "lumped": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ],
+            "uncoupled": [
+              "166164652848005/70368744177664",
+              "0"
+            ]
+          },
+          "step": 16
+        },
+        {
+          "energy_J": "1163152569936035/281474976710656",
+          "excess_K": {
+            "coupled_reference": [
+              "10161554784283573711175/12116574790945106558976",
+              "29746794589902339068885/36349724372835319676928"
+            ],
+            "lumped": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ],
+            "uncoupled": [
+              "1163152569936035/562949953421312",
+              "0"
+            ]
+          },
+          "step": 17
+        },
+        {
+          "energy_J": "8142067989552245/2251799813685248",
+          "excess_K": {
+            "coupled_reference": [
+              "212654780707006665870035/290797794982682557415424",
+              "626158425913845884575865/872393384948047672246272"
+            ],
+            "lumped": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ],
+            "uncoupled": [
+              "8142067989552245/4503599627370496",
+              "0"
+            ]
+          },
+          "step": 18
+        },
+        {
+          "energy_J": "56994475926865715/18014398509481984",
+          "excess_K": {
+            "coupled_reference": [
+              "4453944478639965870236495/6979147079584381377970176",
+              "13172938776605111802161645/20937441238753144133910528"
+            ],
+            "lumped": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ],
+            "uncoupled": [
+              "56994475926865715/36028797018963968",
+              "0"
+            ]
+          },
+          "step": 19
+        },
+        {
+          "energy_J": "398961331488060005/144115188075855872",
+          "excess_K": {
+            "coupled_reference": [
+              "93343939392124497466418555/167499529910025153071284224",
+              "277009503627336919462490225/502498589730075459213852672"
+            ],
+            "lumped": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ],
+            "uncoupled": [
+              "398961331488060005/288230376151711744",
+              "0"
+            ]
+          },
+          "step": 20
+        },
+        {
+          "energy_J": "2792729320416420035/1152921504606846976",
+          "excess_K": {
+            "coupled_reference": [
+              "1957200412685577873858024215/4019988717840603673710821376",
+              "5823244205272148454585825605/12059966153521811021132464128"
+            ],
+            "lumped": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ],
+            "uncoupled": [
+              "2792729320416420035/2305843009213693952",
+              "0"
+            ]
+          },
+          "step": 21
+        },
+        {
+          "energy_J": "19549105242914940245/9223372036854775808",
+          "excess_K": {
+            "coupled_reference": [
+              "41052851633612550184030261475/96479729228174488169059713024",
+              "122384842376284287880278831785/289439187684523464507179139072"
+            ],
+            "lumped": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ],
+            "uncoupled": [
+              "19549105242914940245/18446744073709551616",
+              "0"
+            ]
+          },
+          "step": 22
+        },
+        {
+          "energy_J": "136843736700404581715/73786976294838206464",
+          "excess_K": {
+            "coupled_reference": [
+              "861336171781310191192823538335/2315513501476187716057433112576",
+              "2571629114951076770829479372765/6946540504428563148172299337728"
+            ],
+            "lumped": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ],
+            "uncoupled": [
+              "136843736700404581715/147573952589676412928",
+              "0"
+            ]
+          },
+          "step": 23
+        },
+        {
+          "energy_J": "957906156902832072005/590295810358705651712",
+          "excess_K": {
+            "coupled_reference": [
+              "18075680207014660212300303062795/55572324035428505185378394701824",
+              "54028970214758319792917049312545/166716972106285515556135184105472"
+            ],
+            "lumped": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ],
+            "uncoupled": [
+              "957906156902832072005/1180591620717411303424",
+              "0"
+            ]
+          },
+          "step": 24
+        }
+      ],
+      "profile": "gradient",
+      "source_sha256": "38085c7c05adf1409201938129a173540de58e72129b3d618367bf00f2504b8a"
+    },
+    {
+      "case": "composite",
+      "history": [
+        {
+          "energy_J": "40",
+          "excess_K": {
+            "coupled_reference": [
+              "8",
+              "8"
+            ],
+            "lumped": [
+              "8",
+              "8"
+            ],
+            "uncoupled": [
+              "8",
+              "8"
+            ]
+          },
+          "step": 0
+        },
+        {
+          "energy_J": "35",
+          "excess_K": {
+            "coupled_reference": [
+              "7",
+              "7"
+            ],
+            "lumped": [
+              "7",
+              "7"
+            ],
+            "uncoupled": [
+              "7",
+              "7"
+            ]
+          },
+          "step": 1
+        },
+        {
+          "energy_J": "245/8",
+          "excess_K": {
+            "coupled_reference": [
+              "49/8",
+              "49/8"
+            ],
+            "lumped": [
+              "49/8",
+              "49/8"
+            ],
+            "uncoupled": [
+              "49/8",
+              "49/8"
+            ]
+          },
+          "step": 2
+        },
+        {
+          "energy_J": "1715/64",
+          "excess_K": {
+            "coupled_reference": [
+              "343/64",
+              "343/64"
+            ],
+            "lumped": [
+              "343/64",
+              "343/64"
+            ],
+            "uncoupled": [
+              "343/64",
+              "343/64"
+            ]
+          },
+          "step": 3
+        },
+        {
+          "energy_J": "12005/512",
+          "excess_K": {
+            "coupled_reference": [
+              "2401/512",
+              "2401/512"
+            ],
+            "lumped": [
+              "2401/512",
+              "2401/512"
+            ],
+            "uncoupled": [
+              "2401/512",
+              "2401/512"
+            ]
+          },
+          "step": 4
+        },
+        {
+          "energy_J": "84035/4096",
+          "excess_K": {
+            "coupled_reference": [
+              "16807/4096",
+              "16807/4096"
+            ],
+            "lumped": [
+              "16807/4096",
+              "16807/4096"
+            ],
+            "uncoupled": [
+              "16807/4096",
+              "16807/4096"
+            ]
+          },
+          "step": 5
+        },
+        {
+          "energy_J": "588245/32768",
+          "excess_K": {
+            "coupled_reference": [
+              "117649/32768",
+              "117649/32768"
+            ],
+            "lumped": [
+              "117649/32768",
+              "117649/32768"
+            ],
+            "uncoupled": [
+              "117649/32768",
+              "117649/32768"
+            ]
+          },
+          "step": 6
+        },
+        {
+          "energy_J": "4117715/262144",
+          "excess_K": {
+            "coupled_reference": [
+              "823543/262144",
+              "823543/262144"
+            ],
+            "lumped": [
+              "823543/262144",
+              "823543/262144"
+            ],
+            "uncoupled": [
+              "823543/262144",
+              "823543/262144"
+            ]
+          },
+          "step": 7
+        },
+        {
+          "energy_J": "28824005/2097152",
+          "excess_K": {
+            "coupled_reference": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ],
+            "lumped": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ],
+            "uncoupled": [
+              "5764801/2097152",
+              "5764801/2097152"
+            ]
+          },
+          "step": 8
+        },
+        {
+          "energy_J": "201768035/16777216",
+          "excess_K": {
+            "coupled_reference": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ],
+            "lumped": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ],
+            "uncoupled": [
+              "40353607/16777216",
+              "40353607/16777216"
+            ]
+          },
+          "step": 9
+        },
+        {
+          "energy_J": "1412376245/134217728",
+          "excess_K": {
+            "coupled_reference": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ],
+            "lumped": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ],
+            "uncoupled": [
+              "282475249/134217728",
+              "282475249/134217728"
+            ]
+          },
+          "step": 10
+        },
+        {
+          "energy_J": "9886633715/1073741824",
+          "excess_K": {
+            "coupled_reference": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ],
+            "lumped": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ],
+            "uncoupled": [
+              "1977326743/1073741824",
+              "1977326743/1073741824"
+            ]
+          },
+          "step": 11
+        },
+        {
+          "energy_J": "69206436005/8589934592",
+          "excess_K": {
+            "coupled_reference": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ],
+            "lumped": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ],
+            "uncoupled": [
+              "13841287201/8589934592",
+              "13841287201/8589934592"
+            ]
+          },
+          "step": 12
+        },
+        {
+          "energy_J": "484445052035/68719476736",
+          "excess_K": {
+            "coupled_reference": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ],
+            "lumped": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ],
+            "uncoupled": [
+              "96889010407/68719476736",
+              "96889010407/68719476736"
+            ]
+          },
+          "step": 13
+        },
+        {
+          "energy_J": "3391115364245/549755813888",
+          "excess_K": {
+            "coupled_reference": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ],
+            "lumped": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ],
+            "uncoupled": [
+              "678223072849/549755813888",
+              "678223072849/549755813888"
+            ]
+          },
+          "step": 14
+        },
+        {
+          "energy_J": "23737807549715/4398046511104",
+          "excess_K": {
+            "coupled_reference": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ],
+            "lumped": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ],
+            "uncoupled": [
+              "4747561509943/4398046511104",
+              "4747561509943/4398046511104"
+            ]
+          },
+          "step": 15
+        },
+        {
+          "energy_J": "166164652848005/35184372088832",
+          "excess_K": {
+            "coupled_reference": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ],
+            "lumped": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ],
+            "uncoupled": [
+              "33232930569601/35184372088832",
+              "33232930569601/35184372088832"
+            ]
+          },
+          "step": 16
+        },
+        {
+          "energy_J": "1163152569936035/281474976710656",
+          "excess_K": {
+            "coupled_reference": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ],
+            "lumped": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ],
+            "uncoupled": [
+              "232630513987207/281474976710656",
+              "232630513987207/281474976710656"
+            ]
+          },
+          "step": 17
+        },
+        {
+          "energy_J": "8142067989552245/2251799813685248",
+          "excess_K": {
+            "coupled_reference": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ],
+            "lumped": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ],
+            "uncoupled": [
+              "1628413597910449/2251799813685248",
+              "1628413597910449/2251799813685248"
+            ]
+          },
+          "step": 18
+        },
+        {
+          "energy_J": "56994475926865715/18014398509481984",
+          "excess_K": {
+            "coupled_reference": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ],
+            "lumped": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ],
+            "uncoupled": [
+              "11398895185373143/18014398509481984",
+              "11398895185373143/18014398509481984"
+            ]
+          },
+          "step": 19
+        },
+        {
+          "energy_J": "398961331488060005/144115188075855872",
+          "excess_K": {
+            "coupled_reference": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ],
+            "lumped": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ],
+            "uncoupled": [
+              "79792266297612001/144115188075855872",
+              "79792266297612001/144115188075855872"
+            ]
+          },
+          "step": 20
+        },
+        {
+          "energy_J": "2792729320416420035/1152921504606846976",
+          "excess_K": {
+            "coupled_reference": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ],
+            "lumped": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ],
+            "uncoupled": [
+              "558545864083284007/1152921504606846976",
+              "558545864083284007/1152921504606846976"
+            ]
+          },
+          "step": 21
+        },
+        {
+          "energy_J": "19549105242914940245/9223372036854775808",
+          "excess_K": {
+            "coupled_reference": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ],
+            "lumped": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ],
+            "uncoupled": [
+              "3909821048582988049/9223372036854775808",
+              "3909821048582988049/9223372036854775808"
+            ]
+          },
+          "step": 22
+        },
+        {
+          "energy_J": "136843736700404581715/73786976294838206464",
+          "excess_K": {
+            "coupled_reference": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ],
+            "lumped": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ],
+            "uncoupled": [
+              "27368747340080916343/73786976294838206464",
+              "27368747340080916343/73786976294838206464"
+            ]
+          },
+          "step": 23
+        },
+        {
+          "energy_J": "957906156902832072005/590295810358705651712",
+          "excess_K": {
+            "coupled_reference": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ],
+            "lumped": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ],
+            "uncoupled": [
+              "191581231380566414401/590295810358705651712",
+              "191581231380566414401/590295810358705651712"
+            ]
+          },
+          "step": 24
+        }
+      ],
+      "profile": "uniform",
+      "source_sha256": "11eee3f77d019c7c462e999d6c4e5f49404705816dacb84e5e31283f51995c2b"
+    }
+  ],
+  "models": [
+    "coupled_reference",
+    "lumped",
+    "uncoupled"
+  ],
+  "physical_validation": false,
+  "residues": [
+    {
+      "kind": "MODEL_SCOPE",
+      "note": "Shared fixed discrete equations and parameters; not independent physical models or empirical evidence."
+    }
+  ],
+  "schema": "model_pluralis.report.v1",
+  "steps": 24
+}

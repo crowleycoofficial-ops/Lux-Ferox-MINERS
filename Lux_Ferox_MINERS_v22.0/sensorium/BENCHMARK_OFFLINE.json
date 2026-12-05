@@ -1,0 +1,270 @@
+{
+  "profile": [
+    6,
+    4,
+    "1/4"
+  ],
+  "residues": [
+    {
+      "kind": "BOUNDED_ERROR_NOT_CONFIDENCE_INTERVAL"
+    }
+  ],
+  "schema": "sensorium.report.v1",
+  "uniform_absolute_bounds": {
+    "0": {
+      "candidates": [
+        [
+          6,
+          4,
+          "1/4"
+        ]
+      ],
+      "count": 1,
+      "distinct_lineages": 2,
+      "readings": [
+        {
+          "error": "0",
+          "lineage": "calorimetry",
+          "observer": "total",
+          "value": "10"
+        },
+        {
+          "error": "0",
+          "lineage": "thermometer_a",
+          "observer": "a0",
+          "value": "6"
+        },
+        {
+          "error": "0",
+          "lineage": "thermometer_a",
+          "observer": "a1",
+          "value": "11/2"
+        }
+      ],
+      "status": "UNIQUE_IN_CATALOG",
+      "truth_retained": true
+    },
+    "1": {
+      "candidates": [
+        [
+          5,
+          4,
+          "1/8"
+        ],
+        [
+          5,
+          4,
+          "1/4"
+        ],
+        [
+          5,
+          5,
+          "1/8"
+        ],
+        [
+          5,
+          5,
+          "1/4"
+        ],
+        [
+          5,
+          6,
+          "1/8"
+        ],
+        [
+          5,
+          6,
+          "1/4"
+        ],
+        [
+          6,
+          3,
+          "1/8"
+        ],
+        [
+          6,
+          3,
+          "1/4"
+        ],
+        [
+          6,
+          4,
+          "1/8"
+        ],
+        [
+          6,
+          4,
+          "1/4"
+        ],
+        [
+          6,
+          5,
+          "1/8"
+        ],
+        [
+          6,
+          5,
+          "1/4"
+        ],
+        [
+          7,
+          2,
+          "1/8"
+        ],
+        [
+          7,
+          2,
+          "1/4"
+        ],
+        [
+          7,
+          3,
+          "1/8"
+        ],
+        [
+          7,
+          3,
+          "1/4"
+        ],
+        [
+          7,
+          4,
+          "1/4"
+        ]
+      ],
+      "count": 17,
+      "distinct_lineages": 2,
+      "readings": [
+        {
+          "error": "1",
+          "lineage": "calorimetry",
+          "observer": "total",
+          "value": "10"
+        },
+        {
+          "error": "1",
+          "lineage": "thermometer_a",
+          "observer": "a0",
+          "value": "6"
+        },
+        {
+          "error": "1",
+          "lineage": "thermometer_a",
+          "observer": "a1",
+          "value": "11/2"
+        }
+      ],
+      "status": "AMBIGUOUS",
+      "truth_retained": true
+    },
+    "1/2": {
+      "candidates": [
+        [
+          6,
+          4,
+          "1/8"
+        ],
+        [
+          6,
+          4,
+          "1/4"
+        ]
+      ],
+      "count": 2,
+      "distinct_lineages": 2,
+      "readings": [
+        {
+          "error": "1/2",
+          "lineage": "calorimetry",
+          "observer": "total",
+          "value": "10"
+        },
+        {
+          "error": "1/2",
+          "lineage": "thermometer_a",
+          "observer": "a0",
+          "value": "6"
+        },
+        {
+          "error": "1/2",
+          "lineage": "thermometer_a",
+          "observer": "a1",
+          "value": "11/2"
+        }
+      ],
+      "status": "AMBIGUOUS",
+      "truth_retained": true
+    },
+    "1/4": {
+      "candidates": [
+        [
+          6,
+          4,
+          "1/8"
+        ],
+        [
+          6,
+          4,
+          "1/4"
+        ]
+      ],
+      "count": 2,
+      "distinct_lineages": 2,
+      "readings": [
+        {
+          "error": "1/4",
+          "lineage": "calorimetry",
+          "observer": "total",
+          "value": "10"
+        },
+        {
+          "error": "1/4",
+          "lineage": "thermometer_a",
+          "observer": "a0",
+          "value": "6"
+        },
+        {
+          "error": "1/4",
+          "lineage": "thermometer_a",
+          "observer": "a1",
+          "value": "11/2"
+        }
+      ],
+      "status": "AMBIGUOUS",
+      "truth_retained": true
+    },
+    "1/8": {
+      "candidates": [
+        [
+          6,
+          4,
+          "1/4"
+        ]
+      ],
+      "count": 1,
+      "distinct_lineages": 2,
+      "readings": [
+        {
+          "error": "1/8",
+          "lineage": "calorimetry",
+          "observer": "total",
+          "value": "10"
+        },
+        {
+          "error": "1/8",
+          "lineage": "thermometer_a",
+          "observer": "a0",
+          "value": "6"
+        },
+        {
+          "error": "1/8",
+          "lineage": "thermometer_a",
+          "observer": "a1",
+          "value": "11/2"
+        }
+      ],
+      "status": "UNIQUE_IN_CATALOG",
+      "truth_retained": true
+    }
+  }
+}

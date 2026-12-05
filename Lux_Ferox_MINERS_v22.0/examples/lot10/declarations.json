@@ -1,0 +1,48 @@
+{
+  "schema": "alloy.declarations.v1",
+  "studies": [
+    {
+      "name": "SYNTHETIC insulating laminate",
+      "purpose": "civil_building_insulation",
+      "conditions": "synthetic steady state fixture",
+      "phases": [
+        {
+          "record_id": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+          "pointer": "synthetic property assumptions, not measured",
+          "conductivity_W_mK": [
+            "1/20",
+            "1/10"
+          ],
+          "density_kg_m3": [
+            "100",
+            "150"
+          ]
+        },
+        {
+          "record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+          "pointer": "synthetic property assumptions, not measured",
+          "conductivity_W_mK": [
+            "1/5",
+            "1/4"
+          ],
+          "density_kg_m3": [
+            "20",
+            "30"
+          ]
+        }
+      ],
+      "fractions": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "topologies": [
+        "series",
+        "parallel"
+      ],
+      "bio_transfer_record_id": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "max_conductivity": "3/20",
+      "max_density": "120"
+    }
+  ]
+}

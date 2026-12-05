@@ -1,0 +1,112 @@
+{
+  "codec_trials": [
+    {
+      "dense_bytes": 384,
+      "difference_bytes": 12,
+      "indexed_bytes": 396,
+      "profile": "mode2",
+      "sample_error": 2.8092713555505625e-17,
+      "source": {
+        "file": "adaptatio/BENCHMARK_OFFLINE.json",
+        "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+        "pointer": "/fields/0/compression",
+        "value_sha256": "91c95d2589ed9d6e911b11b5a97173be655a2398f55bfe03a59fcf570d9650ae"
+      }
+    },
+    {
+      "dense_bytes": 384,
+      "difference_bytes": 12,
+      "indexed_bytes": 396,
+      "profile": "mode3",
+      "sample_error": 1.6715069390649574e-17,
+      "source": {
+        "file": "adaptatio/BENCHMARK_OFFLINE.json",
+        "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+        "pointer": "/fields/1/compression",
+        "value_sha256": "aaa611d92485455279fd66826a6d10a98d348e8f2490fb551a35eb385a97f696"
+      }
+    },
+    {
+      "dense_bytes": 384,
+      "difference_bytes": -312,
+      "indexed_bytes": 72,
+      "profile": "mode4",
+      "sample_error": 0.0023147664324345008,
+      "source": {
+        "file": "adaptatio/BENCHMARK_OFFLINE.json",
+        "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+        "pointer": "/fields/2/compression",
+        "value_sha256": "0317025120928b23592e0a1b4ff5e4062e995b8eeb1322d540d0d403b2e2e15d"
+      }
+    }
+  ],
+  "counterexample_source": {
+    "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+    "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+    "pointer": "/report/residues/0",
+    "value_sha256": "b4afadce6543e203948d3c21121cae3b814ae2a1d3704a9cf5151f73e1aed58f"
+  },
+  "episteme_sha256": "5231349dfb13c30be8bea22a0ad582c6e8ae50ee47f26cb8f9eefdf4529bea11",
+  "physical_validation": false,
+  "residues": [
+    {
+      "kind": "CODEC_SCOPE",
+      "note": "Raw payload only, fixed grid, no headers; interpolation error rechecked after decoding; no solver speed claim."
+    },
+    {
+      "kind": "LINEAR_SCOPE",
+      "note": "New grids test linear spectral sign only, not nonlinear stability or physical validation."
+    }
+  ],
+  "schema": "revalorisatio.report.v1",
+  "spectral_trials": [
+    {
+      "continuum": 0.24813380855664136,
+      "growth": 0.24784557323806755,
+      "independent_formula_error": 8.881784197001252e-16,
+      "mode": 2,
+      "n": 72,
+      "sign_match": true
+    },
+    {
+      "continuum": 0.22274116787205234,
+      "growth": 0.22395943171049026,
+      "independent_formula_error": 8.881784197001252e-16,
+      "mode": 3,
+      "n": 72,
+      "sign_match": true
+    },
+    {
+      "continuum": -0.010644324555597606,
+      "growth": -0.004292745606591097,
+      "independent_formula_error": 3.552713678800501e-15,
+      "mode": 4,
+      "n": 72,
+      "sign_match": true
+    },
+    {
+      "continuum": 0.24813380855664136,
+      "growth": 0.24806192738804533,
+      "independent_formula_error": 0.0,
+      "mode": 2,
+      "n": 144,
+      "sign_match": true
+    },
+    {
+      "continuum": 0.22274116787205234,
+      "growth": 0.22304732077859946,
+      "independent_formula_error": 8.881784197001252e-16,
+      "mode": 3,
+      "n": 144,
+      "sign_match": true
+    },
+    {
+      "continuum": -0.010644324555597606,
+      "growth": -0.009048876539321071,
+      "independent_formula_error": 0.0,
+      "mode": 4,
+      "n": 144,
+      "sign_match": true
+    }
+  ]
+}

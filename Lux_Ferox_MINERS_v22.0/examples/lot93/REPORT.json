@@ -1,0 +1,1881 @@
+{
+  "receipt": {
+    "head": "6f6e52f3a59d2bab0a4fa60434698809820d7f0499f1a15b3549b98d8de3dfd9",
+    "report": "f50f3add5ad15a18fdc3005bb000d1719a7fa7436562b2549c5420f334b601c6",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "6f6e52f3a59d2bab0a4fa60434698809820d7f0499f1a15b3549b98d8de3dfd9",
+    "report": "f50f3add5ad15a18fdc3005bb000d1719a7fa7436562b2549c5420f334b601c6",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "extrapolatio": {
+      "cases": [
+        {
+          "actual_error_K": 0.021167433941644352,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "114959963555603331995346065890308375/4533880710363698046398642278069436416",
+          "geometry": "path",
+          "profile": "gradient",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.0,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "0",
+          "geometry": "path",
+          "profile": "uniform",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.05128193459314455,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "38319987851867777331782021963436125/637576974894895037774809070353514496",
+          "geometry": "path",
+          "profile": "alternating",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.058594465255737305,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "114959963555603331995346065890308375/4533880710363698046398642278069436416",
+          "geometry": "ring",
+          "profile": "gradient",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.0,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "0",
+          "geometry": "ring",
+          "profile": "uniform",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.05128193459314455,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "38319987851867777331782021963436125/637576974894895037774809070353514496",
+          "geometry": "ring",
+          "profile": "alternating",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.02273065260050645,
+          "certified_at_0_25K": false,
+          "error_bound_squared_K2": "3978170941357555328625759375/4123540484546263584342016",
+          "geometry": "grid",
+          "profile": "gradient",
+          "spectral_upper": 8
+        },
+        {
+          "actual_error_K": 0.0,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "0",
+          "geometry": "grid",
+          "profile": "uniform",
+          "spectral_upper": 8
+        },
+        {
+          "actual_error_K": 6.027276080624527,
+          "certified_at_0_25K": false,
+          "error_bound_squared_K2": "1326056980452518442875253125/579872880639318316548096",
+          "geometry": "grid",
+          "profile": "alternating",
+          "spectral_upper": 8
+        },
+        {
+          "actual_error_K": 0.005682663150126613,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "114959963555603331995346065890308375/4533880710363698046398642278069436416",
+          "geometry": "three_rows",
+          "profile": "gradient",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.0,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "0",
+          "geometry": "three_rows",
+          "profile": "uniform",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.048730413337749974,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "38319987851867777331782021963436125/637576974894895037774809070353514496",
+          "geometry": "three_rows",
+          "profile": "alternating",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.05433672930848642,
+          "certified_at_0_25K": false,
+          "error_bound_squared_K2": "82054270464176072134982007/2577212802841414740213760",
+          "geometry": "grid_2x3",
+          "profile": "gradient",
+          "spectral_upper": 6
+        },
+        {
+          "actual_error_K": 0.0,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "0",
+          "geometry": "grid_2x3",
+          "profile": "uniform",
+          "spectral_upper": 6
+        },
+        {
+          "actual_error_K": 1.2149611058372003,
+          "certified_at_0_25K": false,
+          "error_bound_squared_K2": "35166115913218316629278003/515442560568282948042752",
+          "geometry": "grid_2x3",
+          "profile": "alternating",
+          "spectral_upper": 6
+        },
+        {
+          "actual_error_K": 0.057372873479669746,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "99631968414856221062633257104933925/3117042988375042406899066566172737536",
+          "geometry": "ring_12",
+          "profile": "gradient",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.0,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "0",
+          "geometry": "ring_12",
+          "profile": "uniform",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.040349965904179705,
+          "certified_at_0_25K": false,
+          "error_bound_squared_K2": "22991992711120666399069213178061675/283367544397731127899915142379339776",
+          "geometry": "ring_12",
+          "profile": "alternating",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.033026385191942564,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "10729596598522977652898966149762115/566735088795462255799830284758679552",
+          "geometry": "path_6",
+          "profile": "gradient",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.0,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "0",
+          "geometry": "path_6",
+          "profile": "uniform",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.06751440638968442,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "22991992711120666399069213178061675/566735088795462255799830284758679552",
+          "geometry": "path_6",
+          "profile": "alternating",
+          "spectral_upper": 4
+        },
+        {
+          "actual_error_K": 0.03056204299772003,
+          "certified_at_0_25K": false,
+          "error_bound_squared_K2": "901718746707712541155172125/579872880639318316548096",
+          "geometry": "grid_4x4",
+          "profile": "gradient",
+          "spectral_upper": 8
+        },
+        {
+          "actual_error_K": 0.0,
+          "certified_at_0_25K": true,
+          "error_bound_squared_K2": "0",
+          "geometry": "grid_4x4",
+          "profile": "uniform",
+          "spectral_upper": 8
+        },
+        {
+          "actual_error_K": 0.0654585457481981,
+          "certified_at_0_25K": false,
+          "error_bound_squared_K2": "265211396090503688575050625/64430320071035368505344",
+          "geometry": "grid_4x4",
+          "profile": "alternating",
+          "spectral_upper": 8
+        }
+      ],
+      "enclosures": [
+        {
+          "interval": [
+            0,
+            2
+          ],
+          "sample_lower": 0.02055218028713058,
+          "sample_lower_exact": "43761575158915075/2129291128606818304",
+          "subintervals": 32,
+          "upper": 0.020554658848925638,
+          "upper_exact": "175067410954227985/8517164514427273216"
+        },
+        {
+          "interval": [
+            0,
+            4
+          ],
+          "sample_lower": 0.02055218028713058,
+          "sample_lower_exact": "43761575158915075/2129291128606818304",
+          "subintervals": 32,
+          "upper": 0.020557137410720697,
+          "upper_exact": "87544260636397835/4258582257213636608"
+        },
+        {
+          "interval": [
+            0,
+            6
+          ],
+          "sample_lower": 0.8430172225874101,
+          "sample_lower_exact": "3423746286999/4061300523008",
+          "subintervals": 32,
+          "upper": 0.8430172225874101,
+          "upper_exact": "3423746286999/4061300523008"
+        },
+        {
+          "interval": [
+            0,
+            8
+          ],
+          "sample_lower": 4.009876193294677,
+          "sample_lower_exact": "16285312281025/4061300523008",
+          "subintervals": 32,
+          "upper": 4.009876193294677,
+          "upper_exact": "16285312281025/4061300523008"
+        }
+      ],
+      "physical_validation": false,
+      "proof": "Symmetric L has spectrum in [0,2*dmax] by Gershgorin. Residual polynomial vanishes at zero, so max local error <= uniform spectral enclosure times Euclidean norm of mean-centered initial state. Bernstein convex hull bounds use rational arithmetic.",
+      "schema": "extrapolatio.fixed.v1"
+    },
+    "hybrid": {
+      "bound_proof": "A=I-L/8, B=I-L/4, A^2-B=L^2/64. A^2 and B commute and are infinity-norm contractions. Telescoping their fourth powers gives ||A^8 v-B^4 v||inf <=4||L^2v||inf/64. Shared prefix costs two Laplacians; subsequent work costs 2 or 6 more.",
+      "cases": [
+        {
+          "bound_K": 0.0625,
+          "bound_K_exact": "1/16",
+          "constrained_error_K": 0.014750301837921143,
+          "constrained_qualified": true,
+          "geometry": "path",
+          "hybrid_K": [
+            "187/256",
+            "313/256",
+            "523/256",
+            "769/256",
+            "4",
+            "1279/256",
+            "1525/256",
+            "1735/256",
+            "1861/256"
+          ],
+          "hybrid_error_K": 0.014750301837921143,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.021167433941644352,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_train",
+          "profile": "gradient",
+          "reference_K": [
+            "12007763/16777216",
+            "2566645/2097152",
+            "8602857/4194304",
+            "3154375/1048576",
+            "4",
+            "5234233/1048576",
+            "24951575/4194304",
+            "14210571/2097152",
+            "122209965/16777216"
+          ]
+        },
+        {
+          "bound_K": 0.0,
+          "bound_K_exact": "0",
+          "constrained_error_K": 0.0,
+          "constrained_qualified": true,
+          "geometry": "path",
+          "hybrid_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_train",
+          "profile": "uniform",
+          "reference_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "bound_K": 4.0,
+          "bound_K_exact": "4",
+          "constrained_error_K": 0.06494998931884766,
+          "constrained_qualified": true,
+          "geometry": "path",
+          "hybrid_K": [
+            "5960157/2097152",
+            "3574281/1048576",
+            "3972091/1048576",
+            "4167537/1048576",
+            "4166457/1048576",
+            "4167537/1048576",
+            "3972091/1048576",
+            "3574281/1048576",
+            "5960157/2097152"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.05128193459314455,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_train",
+          "profile": "alternating",
+          "reference_K": [
+            "5960157/2097152",
+            "3574281/1048576",
+            "3972091/1048576",
+            "4167537/1048576",
+            "4166457/1048576",
+            "4167537/1048576",
+            "3972091/1048576",
+            "3574281/1048576",
+            "5960157/2097152"
+          ]
+        },
+        {
+          "bound_K": 1.6875,
+          "bound_K_exact": "27/16",
+          "constrained_error_K": 0.07225388288497925,
+          "constrained_qualified": true,
+          "geometry": "ring",
+          "hybrid_K": [
+            "53641413/16777216",
+            "9350539/4194304",
+            "9754781/4194304",
+            "12828675/4194304",
+            "4",
+            "20725757/4194304",
+            "23799651/4194304",
+            "24203893/4194304",
+            "80576315/16777216"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.058594465255737305,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_train",
+          "profile": "gradient",
+          "reference_K": [
+            "53641413/16777216",
+            "9350539/4194304",
+            "9754781/4194304",
+            "12828675/4194304",
+            "4",
+            "20725757/4194304",
+            "23799651/4194304",
+            "24203893/4194304",
+            "80576315/16777216"
+          ]
+        },
+        {
+          "bound_K": 0.0,
+          "bound_K_exact": "0",
+          "constrained_error_K": 0.0,
+          "constrained_qualified": true,
+          "geometry": "ring",
+          "hybrid_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_train",
+          "profile": "uniform",
+          "reference_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "bound_K": 4.0,
+          "bound_K_exact": "4",
+          "constrained_error_K": 0.06494998931884766,
+          "constrained_qualified": true,
+          "geometry": "ring",
+          "hybrid_K": [
+            "5960157/2097152",
+            "3574281/1048576",
+            "3972091/1048576",
+            "4167537/1048576",
+            "4166457/1048576",
+            "4167537/1048576",
+            "3972091/1048576",
+            "3574281/1048576",
+            "5960157/2097152"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.05128193459314455,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_train",
+          "profile": "alternating",
+          "reference_K": [
+            "5960157/2097152",
+            "3574281/1048576",
+            "3972091/1048576",
+            "4167537/1048576",
+            "4166457/1048576",
+            "4167537/1048576",
+            "3972091/1048576",
+            "3574281/1048576",
+            "5960157/2097152"
+          ]
+        },
+        {
+          "bound_K": 0.25,
+          "bound_K_exact": "1/4",
+          "constrained_error_K": 0.1088106632232666,
+          "constrained_qualified": true,
+          "geometry": "grid",
+          "hybrid_K": [
+            "175/64",
+            "781/256",
+            "431/128",
+            "943/256",
+            "4",
+            "1105/256",
+            "593/128",
+            "1267/256",
+            "337/64"
+          ],
+          "hybrid_error_K": 0.1088106632232666,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.02273065260050645,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_holdout",
+          "profile": "gradient",
+          "reference_K": [
+            "11012415/4194304",
+            "49814461/16777216",
+            "27789631/8388608",
+            "61344063/16777216",
+            "4",
+            "72873665/16777216",
+            "39319233/8388608",
+            "84403267/16777216",
+            "22542017/4194304"
+          ]
+        },
+        {
+          "bound_K": 0.0,
+          "bound_K_exact": "0",
+          "constrained_error_K": 0.0,
+          "constrained_qualified": true,
+          "geometry": "grid",
+          "hybrid_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_holdout",
+          "profile": "uniform",
+          "reference_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "bound_K": 14.0,
+          "bound_K_exact": "14",
+          "constrained_error_K": 0.5132312774658203,
+          "constrained_qualified": false,
+          "geometry": "grid",
+          "hybrid_K": [
+            "3684839/1048576",
+            "7500057/2097152",
+            "3684839/1048576",
+            "7500057/2097152",
+            "1907481/524288",
+            "7500057/2097152",
+            "3684839/1048576",
+            "7500057/2097152",
+            "3684839/1048576"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 6.027276080624527,
+          "legacy_qualified": false,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_holdout",
+          "profile": "alternating",
+          "reference_K": [
+            "3684839/1048576",
+            "7500057/2097152",
+            "3684839/1048576",
+            "7500057/2097152",
+            "1907481/524288",
+            "7500057/2097152",
+            "3684839/1048576",
+            "7500057/2097152",
+            "3684839/1048576"
+          ]
+        },
+        {
+          "bound_K": 0.0625,
+          "bound_K_exact": "1/16",
+          "constrained_error_K": 0.02720266580581665,
+          "constrained_qualified": true,
+          "geometry": "three_rows",
+          "hybrid_K": [
+            "175/256",
+            "1",
+            "337/256",
+            "943/256",
+            "4",
+            "1105/256",
+            "1711/256",
+            "7",
+            "1873/256"
+          ],
+          "hybrid_error_K": 0.02720266580581665,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.005682663150126613,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_holdout",
+          "profile": "gradient",
+          "reference_K": [
+            "11012415/16777216",
+            "1",
+            "22542017/16777216",
+            "61344063/16777216",
+            "4",
+            "72873665/16777216",
+            "111675711/16777216",
+            "7",
+            "123205313/16777216"
+          ]
+        },
+        {
+          "bound_K": 0.0,
+          "bound_K_exact": "0",
+          "constrained_error_K": 0.0,
+          "constrained_qualified": true,
+          "geometry": "three_rows",
+          "hybrid_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_holdout",
+          "profile": "uniform",
+          "reference_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "bound_K": 3.0,
+          "bound_K_exact": "3",
+          "constrained_error_K": 0.10334300994873047,
+          "constrained_qualified": true,
+          "geometry": "three_rows",
+          "hybrid_K": [
+            "5462197/2097152",
+            "2926411/1048576",
+            "5462197/2097152",
+            "11315019/2097152",
+            "5462197/1048576",
+            "11315019/2097152",
+            "5462197/2097152",
+            "2926411/1048576",
+            "5462197/2097152"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.048730413337749974,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_holdout",
+          "profile": "alternating",
+          "reference_K": [
+            "5462197/2097152",
+            "2926411/1048576",
+            "5462197/2097152",
+            "11315019/2097152",
+            "5462197/1048576",
+            "11315019/2097152",
+            "5462197/2097152",
+            "2926411/1048576",
+            "5462197/2097152"
+          ]
+        },
+        {
+          "bound_K": 0.7,
+          "bound_K_exact": "7/10",
+          "constrained_error_K": 0.13379526138305664,
+          "constrained_qualified": true,
+          "geometry": "grid_2x3",
+          "hybrid_K": [
+            "6731763/2097152",
+            "307997/81920",
+            "45188417/10485760",
+            "38697663/10485760",
+            "347363/81920",
+            "10045453/2097152"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.05433672930848642,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_holdout",
+          "profile": "gradient",
+          "reference_K": [
+            "6731763/2097152",
+            "307997/81920",
+            "45188417/10485760",
+            "38697663/10485760",
+            "347363/81920",
+            "10045453/2097152"
+          ]
+        },
+        {
+          "bound_K": 0.0,
+          "bound_K_exact": "0",
+          "constrained_error_K": 0.0,
+          "constrained_qualified": true,
+          "geometry": "grid_2x3",
+          "hybrid_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_holdout",
+          "profile": "uniform",
+          "reference_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "bound_K": 8.0,
+          "bound_K_exact": "8",
+          "constrained_error_K": 0.06889820098876953,
+          "constrained_qualified": true,
+          "geometry": "grid_2x3",
+          "hybrid_K": [
+            "8106485/2097152",
+            "4056523/1048576",
+            "8106485/2097152",
+            "8670731/2097152",
+            "4332085/1048576",
+            "8670731/2097152"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 1.2149611058372003,
+          "legacy_qualified": false,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_holdout",
+          "profile": "alternating",
+          "reference_K": [
+            "8106485/2097152",
+            "4056523/1048576",
+            "8106485/2097152",
+            "8670731/2097152",
+            "4332085/1048576",
+            "8670731/2097152"
+          ]
+        },
+        {
+          "bound_K": 1.6363636363636365,
+          "bound_K_exact": "18/11",
+          "constrained_error_K": 0.07006437128240411,
+          "constrained_qualified": true,
+          "geometry": "ring_12",
+          "hybrid_K": [
+            "17880471/5767168",
+            "11069287/5767168",
+            "10210319/5767168",
+            "1173981/524288",
+            "2102213/720896",
+            "2621821/720896",
+            "3145347/720896",
+            "3664955/720896",
+            "3020323/524288",
+            "35927025/5767168",
+            "35068057/5767168",
+            "28256873/5767168"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.057372873479669746,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_holdout",
+          "profile": "gradient",
+          "reference_K": [
+            "17880471/5767168",
+            "11069287/5767168",
+            "10210319/5767168",
+            "1173981/524288",
+            "2102213/720896",
+            "2621821/720896",
+            "3145347/720896",
+            "3664955/720896",
+            "3020323/524288",
+            "35927025/5767168",
+            "35068057/5767168",
+            "28256873/5767168"
+          ]
+        },
+        {
+          "bound_K": 0.0,
+          "bound_K_exact": "0",
+          "constrained_error_K": 0.0,
+          "constrained_qualified": true,
+          "geometry": "ring_12",
+          "hybrid_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "prior_holdout",
+          "profile": "uniform",
+          "reference_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "bound_K": 4.0,
+          "bound_K_exact": "4",
+          "constrained_error_K": 0.015625,
+          "constrained_qualified": true,
+          "geometry": "ring_12",
+          "hybrid_K": [
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.040349965904179705,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "prior_holdout",
+          "profile": "alternating",
+          "reference_K": [
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64",
+            "255/64",
+            "257/64"
+          ]
+        },
+        {
+          "bound_K": 0.1,
+          "bound_K_exact": "1/10",
+          "constrained_error_K": 0.023716449737548828,
+          "constrained_qualified": true,
+          "geometry": "path_6",
+          "hybrid_K": [
+            "187/160",
+            "313/160",
+            "261/80",
+            "379/80",
+            "967/160",
+            "1093/160"
+          ],
+          "hybrid_error_K": 0.023716449737548828,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.033026385191942564,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "new",
+          "profile": "gradient",
+          "reference_K": [
+            "12006547/10485760",
+            "20517433/10485760",
+            "17135981/5242880",
+            "24807059/5242880",
+            "63368647/10485760",
+            "71879533/10485760"
+          ]
+        },
+        {
+          "bound_K": 0.0,
+          "bound_K_exact": "0",
+          "constrained_error_K": 0.0,
+          "constrained_qualified": true,
+          "geometry": "path_6",
+          "hybrid_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "new",
+          "profile": "uniform",
+          "reference_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "bound_K": 4.0,
+          "bound_K_exact": "4",
+          "constrained_error_K": 0.07041692733764648,
+          "constrained_qualified": true,
+          "geometry": "path_6",
+          "hybrid_K": [
+            "5961173/2097152",
+            "7160027/2097152",
+            "4014781/1048576",
+            "4373827/1048576",
+            "9617189/2097152",
+            "10816043/2097152"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.06751440638968442,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "new",
+          "profile": "alternating",
+          "reference_K": [
+            "5961173/2097152",
+            "7160027/2097152",
+            "4014781/1048576",
+            "4373827/1048576",
+            "9617189/2097152",
+            "10816043/2097152"
+          ]
+        },
+        {
+          "bound_K": 0.16666666666666666,
+          "bound_K_exact": "1/6",
+          "constrained_error_K": 0.053592681884765625,
+          "constrained_qualified": true,
+          "geometry": "grid_4x4",
+          "hybrid_K": [
+            "31/16",
+            "523/240",
+            "121/48",
+            "221/80",
+            "697/240",
+            "151/48",
+            "279/80",
+            "179/48",
+            "205/48",
+            "361/80",
+            "233/48",
+            "1223/240",
+            "419/80",
+            "263/48",
+            "1397/240",
+            "97/16"
+          ],
+          "hybrid_error_K": 0.053592681884765625,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.03056204299772003,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "new",
+          "profile": "gradient",
+          "reference_K": [
+            "493855/262144",
+            "1677127/786432",
+            "9758341/3932160",
+            "3578717/1310720",
+            "2263813/786432",
+            "2459375/786432",
+            "4556527/1310720",
+            "14647391/3932160",
+            "16809889/3932160",
+            "5929233/1310720",
+            "3832081/786432",
+            "4027643/786432",
+            "6907043/1310720",
+            "21698939/3932160",
+            "4614329/786432",
+            "1603297/262144"
+          ]
+        },
+        {
+          "bound_K": 0.0,
+          "bound_K_exact": "0",
+          "constrained_error_K": 0.0,
+          "constrained_qualified": true,
+          "geometry": "grid_4x4",
+          "hybrid_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0,
+          "legacy_qualified": true,
+          "mode": "constrained",
+          "operator_applications": 4,
+          "partition": "new",
+          "profile": "uniform",
+          "reference_K": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "bound_K": 3.5,
+          "bound_K_exact": "7/2",
+          "constrained_error_K": 0.049320220947265625,
+          "constrained_qualified": true,
+          "geometry": "grid_4x4",
+          "hybrid_K": [
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144"
+          ],
+          "hybrid_error_K": 0.0,
+          "hybrid_qualified": true,
+          "legacy_error_K": 0.0654585457481981,
+          "legacy_qualified": true,
+          "mode": "reference",
+          "operator_applications": 8,
+          "partition": "new",
+          "profile": "alternating",
+          "reference_K": [
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144",
+            "757119/262144",
+            "945137/262144",
+            "1152015/262144",
+            "1340033/262144"
+          ]
+        }
+      ],
+      "physical_validation": false,
+      "residues": [
+        {
+          "kind": "SYNTHETIC_ONLY",
+          "note": "No physical asset, live telemetry or physical validation."
+        },
+        {
+          "cases": [
+            {
+              "geometry": "path",
+              "profile": "alternating"
+            },
+            {
+              "geometry": "ring",
+              "profile": "gradient"
+            },
+            {
+              "geometry": "ring",
+              "profile": "alternating"
+            },
+            {
+              "geometry": "three_rows",
+              "profile": "alternating"
+            },
+            {
+              "geometry": "grid_2x3",
+              "profile": "gradient"
+            },
+            {
+              "geometry": "grid_2x3",
+              "profile": "alternating"
+            },
+            {
+              "geometry": "ring_12",
+              "profile": "gradient"
+            },
+            {
+              "geometry": "ring_12",
+              "profile": "alternating"
+            },
+            {
+              "geometry": "path_6",
+              "profile": "alternating"
+            },
+            {
+              "geometry": "grid_4x4",
+              "profile": "alternating"
+            }
+          ],
+          "kind": "CONSERVATIVE_BOUND"
+        },
+        {
+          "cases": [
+            {
+              "error_K": 0.5132312774658203,
+              "geometry": "grid",
+              "profile": "alternating"
+            }
+          ],
+          "kind": "CONSTRAINED_ACCURACY_FAILURE"
+        },
+        {
+          "kind": "ENERGY_UNMEASURED",
+          "note": "Operator counts and local CPU time are not energy measurements."
+        }
+      ],
+      "schema": "surrogatus.fixed.v1",
+      "summary": {
+        "all": {
+          "cases": 24,
+          "constrained": {
+            "max_error_K": 0.5132312774658203,
+            "qualified": 23
+          },
+          "hybrid": {
+            "max_error_K": 0.1088106632232666,
+            "qualified": 24
+          },
+          "hybrid_applications": 140,
+          "hybrid_constrained": 13,
+          "legacy": {
+            "max_error_K": 6.027276080624527,
+            "qualified": 22
+          },
+          "reference_applications": 192
+        },
+        "new": {
+          "cases": 6,
+          "constrained": {
+            "max_error_K": 0.07041692733764648,
+            "qualified": 6
+          },
+          "hybrid": {
+            "max_error_K": 0.053592681884765625,
+            "qualified": 6
+          },
+          "hybrid_applications": 32,
+          "hybrid_constrained": 4,
+          "legacy": {
+            "max_error_K": 0.06751440638968442,
+            "qualified": 6
+          },
+          "reference_applications": 48
+        },
+        "prior_holdout": {
+          "cases": 12,
+          "constrained": {
+            "max_error_K": 0.5132312774658203,
+            "qualified": 11
+          },
+          "hybrid": {
+            "max_error_K": 0.1088106632232666,
+            "qualified": 12
+          },
+          "hybrid_applications": 72,
+          "hybrid_constrained": 6,
+          "legacy": {
+            "max_error_K": 6.027276080624527,
+            "qualified": 10
+          },
+          "reference_applications": 96
+        },
+        "prior_train": {
+          "cases": 6,
+          "constrained": {
+            "max_error_K": 0.07225388288497925,
+            "qualified": 6
+          },
+          "hybrid": {
+            "max_error_K": 0.014750301837921143,
+            "qualified": 6
+          },
+          "hybrid_applications": 36,
+          "hybrid_constrained": 3,
+          "legacy": {
+            "max_error_K": 0.058594465255737305,
+            "qualified": 6
+          },
+          "reference_applications": 48
+        }
+      },
+      "tolerance_K": 0.25
+    },
+    "invariantia": {
+      "all_constrained_invariants": true,
+      "cases": [
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "path",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "gradient"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "path",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "uniform"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "path",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "alternating"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "ring",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "gradient"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "ring",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "uniform"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "ring",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "alternating"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 4,
+          "geometry": "grid",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "gradient"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 4,
+          "geometry": "grid",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "uniform"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 4,
+          "geometry": "grid",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": false,
+            "energy_exact": true,
+            "range_preserved": false,
+            "variance_nonincreasing": true
+          },
+          "profile": "alternating"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "three_rows",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "gradient"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "three_rows",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "uniform"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "three_rows",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "alternating"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 3,
+          "geometry": "grid_2x3",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "gradient"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 3,
+          "geometry": "grid_2x3",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "uniform"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 3,
+          "geometry": "grid_2x3",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "alternating"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "ring_12",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "gradient"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "ring_12",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "uniform"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "ring_12",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "alternating"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "path_6",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "gradient"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "path_6",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "uniform"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 2,
+          "geometry": "path_6",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "alternating"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 4,
+          "geometry": "grid_4x4",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "gradient"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 4,
+          "geometry": "grid_4x4",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "uniform"
+        },
+        {
+          "constrained": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "degree": 4,
+          "geometry": "grid_4x4",
+          "legacy": {
+            "component_energy_exact": true,
+            "component_range_preserved": true,
+            "energy_exact": true,
+            "range_preserved": true,
+            "variance_nonincreasing": true
+          },
+          "profile": "alternating"
+        }
+      ],
+      "legacy_violation_cases": 1,
+      "physical_validation": false,
+      "proof": "I-L/4 is symmetric nonnegative and doubly stochastic for maximum degree <=4; its fourth power preserves component sums, component bounds and does not increase squared norm by Jensen inequality.",
+      "schema": "invariantia.fixed.v1",
+      "scope": "fixed insulated equal-capacity graphs, maximum degree 4, synthetic only"
+    },
+    "lot90_report": "cac4483be53dcc45b6b8c6e7fa28e5a345cd83a1be7ab1b11d220a0dee049a50",
+    "physical_validation": false,
+    "schema": "hybrid.campaign.v1"
+  },
+  "integrity": {
+    "objects": 44,
+    "states": 7,
+    "branches": {
+      "main": "6f6e52f3a59d2bab0a4fa60434698809820d7f0499f1a15b3549b98d8de3dfd9"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "contexts": [
+    {
+      "information_bits": -0.0,
+      "marginals": [
+        {
+          "gain_bits": 3.8758882759260853,
+          "observer": "total"
+        },
+        {
+          "gain_bits": 3.8758882759260853,
+          "observer": "total_copy"
+        },
+        {
+          "gain_bits": 3.169925001442312,
+          "observer": "a0"
+        },
+        {
+          "gain_bits": 3.169925001442312,
+          "observer": "a0_copy"
+        },
+        {
+          "gain_bits": 5.78011300995083,
+          "observer": "a1"
+        },
+        {
+          "gain_bits": 3.169925001442312,
+          "observer": "b0"
+        },
+        {
+          "gain_bits": 3.8758882759260853,
+          "observer": "gap"
+        },
+        {
+          "gain_bits": 5.78011300995083,
+          "observer": "b1"
+        }
+      ],
+      "observers": [],
+      "remaining_bits": 7.339850002884624,
+      "signatures": 1,
+      "uniquely_identified_states": 0,
+      "worst_class_size": 162
+    },
+    {
+      "information_bits": 3.8758882759260853,
+      "marginals": [
+        {
+          "gain_bits": 0.0,
+          "observer": "total_copy"
+        },
+        {
+          "gain_bits": 2.46396172695854,
+          "observer": "a0"
+        },
+        {
+          "gain_bits": 2.46396172695854,
+          "observer": "a0_copy"
+        },
+        {
+          "gain_bits": 3.2787765417733548,
+          "observer": "a1"
+        },
+        {
+          "gain_bits": 2.46396172695854,
+          "observer": "b0"
+        },
+        {
+          "gain_bits": 2.46396172695854,
+          "observer": "gap"
+        },
+        {
+          "gain_bits": 3.2787765417733548,
+          "observer": "b1"
+        }
+      ],
+      "observers": [
+        "total"
+      ],
+      "remaining_bits": 3.4639617269585394,
+      "signatures": 17,
+      "uniquely_identified_states": 0,
+      "worst_class_size": 18
+    },
+    {
+      "information_bits": 3.169925001442312,
+      "marginals": [
+        {
+          "gain_bits": 3.169925001442313,
+          "observer": "total"
+        },
+        {
+          "gain_bits": 3.169925001442313,
+          "observer": "total_copy"
+        },
+        {
+          "gain_bits": 0.0,
+          "observer": "a0_copy"
+        },
+        {
+          "gain_bits": 3.6637521619361397,
+          "observer": "a1"
+        },
+        {
+          "gain_bits": 3.169925001442313,
+          "observer": "b0"
+        },
+        {
+          "gain_bits": 3.169925001442313,
+          "observer": "gap"
+        },
+        {
+          "gain_bits": 4.009431174281819,
+          "observer": "b1"
+        }
+      ],
+      "observers": [
+        "a0"
+      ],
+      "remaining_bits": 4.169925001442312,
+      "signatures": 9,
+      "uniquely_identified_states": 0,
+      "worst_class_size": 18
+    },
+    {
+      "information_bits": 6.339850002884625,
+      "marginals": [
+        {
+          "gain_bits": 0.0,
+          "observer": "total_copy"
+        },
+        {
+          "gain_bits": 0.0,
+          "observer": "a0_copy"
+        },
+        {
+          "gain_bits": 0.8888888888888884,
+          "observer": "a1"
+        },
+        {
+          "gain_bits": 0.0,
+          "observer": "b0"
+        },
+        {
+          "gain_bits": 0.0,
+          "observer": "gap"
+        },
+        {
+          "gain_bits": 0.8888888888888884,
+          "observer": "b1"
+        }
+      ],
+      "observers": [
+        "total",
+        "a0"
+      ],
+      "remaining_bits": 1.0,
+      "signatures": 81,
+      "uniquely_identified_states": 0,
+      "worst_class_size": 2
+    },
+    {
+      "information_bits": 7.228738891773514,
+      "marginals": [
+        {
+          "gain_bits": 0.0,
+          "observer": "total_copy"
+        },
+        {
+          "gain_bits": 0.0,
+          "observer": "a0_copy"
+        },
+        {
+          "gain_bits": 0.0,
+          "observer": "b0"
+        },
+        {
+          "gain_bits": 0.0,
+          "observer": "gap"
+        },
+        {
+          "gain_bits": 0.0,
+          "observer": "b1"
+        }
+      ],
+      "observers": [
+        "total",
+        "a0",
+        "a1"
+      ],
+      "remaining_bits": 0.1111111111111111,
+      "signatures": 153,
+      "uniquely_identified_states": 144,
+      "worst_class_size": 2
+    },
+    {
+      "information_bits": 7.228738891773514,
+      "marginals": [],
+      "observers": [
+        "total",
+        "total_copy",
+        "a0",
+        "a0_copy",
+        "a1",
+        "b0",
+        "gap",
+        "b1"
+      ],
+      "remaining_bits": 0.1111111111111111,
+      "signatures": 153,
+      "uniquely_identified_states": 144,
+      "worst_class_size": 2
+    }
+  ],
+  "initial_entropy_bits": 7.339850002884624,
+  "prior": "uniform over 162 synthetic states",
+  "residues": [
+    {
+      "kind": "GLOBAL_INFORMATION_NOT_POINTWISE_SUFFICIENCY"
+    },
+    {
+      "kind": "DETERMINISTIC_DUPLICATE_ZERO_GAIN"
+    }
+  ],
+  "schema": "pertinentia.report.v1"
+}

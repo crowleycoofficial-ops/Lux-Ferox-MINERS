@@ -1,0 +1,702 @@
+{
+  "reports": {
+    "single": {
+      "check_passed": true,
+      "heat_report": {
+        "check_passed": true,
+        "history": [
+          {
+            "balance_J": 0,
+            "charge_J": 10000,
+            "delivered_J": 40000,
+            "demand_J": 40000,
+            "direct_J": 40000,
+            "discharge_J": 0,
+            "electric_J": 0,
+            "exergy_destroyed": {
+              "approx_J": 2811.117827092268,
+              "denominator": 104229,
+              "numerator": 293000000
+            },
+            "rejected_J": 0,
+            "source_J": 50000,
+            "step": 1,
+            "storage_J": 10000,
+            "storage_before_J": 0,
+            "storage_loss_J": 0,
+            "time_s": 3600,
+            "unmet_J": 0
+          },
+          {
+            "balance_J": 0,
+            "charge_J": 0,
+            "delivered_J": 0,
+            "demand_J": 0,
+            "direct_J": 0,
+            "discharge_J": 0,
+            "electric_J": 0,
+            "exergy_destroyed": {
+              "approx_J": 12.779552715654953,
+              "denominator": 313,
+              "numerator": 4000
+            },
+            "rejected_J": 0,
+            "source_J": 0,
+            "step": 2,
+            "storage_J": 9800,
+            "storage_before_J": 10000,
+            "storage_loss_J": 200,
+            "time_s": 7200,
+            "unmet_J": 0
+          }
+        ],
+        "metrics": {
+          "balance_J": 0,
+          "charge_J": 10000,
+          "delivered_J": 40000,
+          "demand_J": 40000,
+          "direct_J": 40000,
+          "discharge_J": 0,
+          "electric_J": 0,
+          "electric_kWh": 0.0,
+          "exergy_destroyed": {
+            "approx_J": 2823.897379807923,
+            "denominator": 104229,
+            "numerator": 294332000
+          },
+          "final_storage_J": 9800,
+          "initial_storage_J": 0,
+          "rejected_J": 0,
+          "source_J": 50000,
+          "storage_loss_J": 200,
+          "unmet_J": 0
+        },
+        "parameters": {
+          "capacity_J": 20000,
+          "demand_J": [
+            40000,
+            0
+          ],
+          "demand_K": 313,
+          "electricity_limit_J": 60000,
+          "initial_J": 0,
+          "loss_permille": 20,
+          "policy": "storage",
+          "recovery_limit_J": 60000,
+          "reference_K": 293,
+          "source_J": [
+            50000,
+            0
+          ],
+          "source_K": 333,
+          "step_seconds": 3600
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "energy_J": 200,
+            "kind": "storage_loss_J"
+          }
+        ],
+        "schema": "energia.report.v1",
+        "spec": {
+          "assumptions": [
+            "synthetic interval energy availability and demand",
+            "fixed-temperature heat reservoirs and ideal resistance heating",
+            "storage at demand temperature, integer per-step loss fraction, no charging rate or heat exchanger kinetics",
+            "all rejected heat ultimately equilibrates with reference environment",
+            "no external actuation"
+          ],
+          "model": "energia.heat_recovery.v1",
+          "physical_validation": false,
+          "scope": "idealized civil building low-temperature heat recovery, not equipment design",
+          "units": {
+            "energy": "J",
+            "temperature": "K",
+            "time": "s"
+          }
+        }
+      },
+      "history": [
+        {
+          "heat_demand_J": 40000,
+          "input_g": {
+            "glass": 300,
+            "other": 100,
+            "paper": 600
+          },
+          "outputs_g": {
+            "glass_bin": {
+              "glass": 255,
+              "other": 10,
+              "paper": 12
+            },
+            "paper_bin": {
+              "glass": 9,
+              "other": 10,
+              "paper": 480
+            },
+            "residue": {
+              "glass": 36,
+              "other": 80,
+              "paper": 108
+            }
+          },
+          "sorting_J": 12000,
+          "status": "PLANNED",
+          "step": 1
+        },
+        {
+          "heat_demand_J": 0,
+          "input_g": {
+            "glass": 36,
+            "other": 80,
+            "paper": 108
+          },
+          "outputs_g": null,
+          "sorting_J": 0,
+          "status": "NOT_REQUESTED_OR_EMPTY",
+          "step": 2
+        }
+      ],
+      "metrics": {
+        "component_balance_g": {
+          "glass": 0,
+          "other": 0,
+          "paper": 0
+        },
+        "correct_g": 735,
+        "heat_demand_J": 40000,
+        "heat_electric_J": 0,
+        "heat_recovered_J": 40000,
+        "heat_unmet_J": 0,
+        "initial_g": 1000,
+        "planned_passes": 1,
+        "residue_g": 224,
+        "sorted_bins_g": 776,
+        "sorting_budget_remaining_J": 8000,
+        "sorting_electric_J": 12000,
+        "total_electric_J": 12000
+      },
+      "parameters": {
+        "feed_g": {
+          "glass": 300,
+          "other": 100,
+          "paper": 600
+        },
+        "heat": {
+          "capacity_J": 20000,
+          "demand_J": [
+            0,
+            0
+          ],
+          "demand_K": 313,
+          "electricity_limit_J": 60000,
+          "initial_J": 0,
+          "loss_permille": 20,
+          "policy": "storage",
+          "recovery_limit_J": 60000,
+          "reference_K": 293,
+          "source_J": [
+            50000,
+            0
+          ],
+          "source_K": 333,
+          "step_seconds": 3600
+        },
+        "heat_J_per_g": 40,
+        "policy": "single",
+        "routing_permille": {
+          "glass": {
+            "glass_bin": 850,
+            "paper_bin": 30
+          },
+          "other": {
+            "glass_bin": 100,
+            "paper_bin": 100
+          },
+          "paper": {
+            "glass_bin": 20,
+            "paper_bin": 800
+          }
+        },
+        "sorting_J_per_g": 12,
+        "sorting_budget_J": 20000
+      },
+      "physical_validations": 0,
+      "plan_resource_feasible": true,
+      "products_g": {
+        "glass_bin": {
+          "glass": 255,
+          "other": 10,
+          "paper": 12
+        },
+        "paper_bin": {
+          "glass": 9,
+          "other": 10,
+          "paper": 480
+        }
+      },
+      "quality": {
+        "glass": {
+          "bin_g": 277,
+          "correct_g": 255,
+          "purity": {
+            "approx": 0.9205776173285198,
+            "denominator": 277,
+            "numerator": 255
+          },
+          "recovery": {
+            "approx": 0.85,
+            "denominator": 20,
+            "numerator": 17
+          }
+        },
+        "paper": {
+          "bin_g": 499,
+          "correct_g": 480,
+          "purity": {
+            "approx": 0.9619238476953907,
+            "denominator": 499,
+            "numerator": 480
+          },
+          "recovery": {
+            "approx": 0.8,
+            "denominator": 5,
+            "numerator": 4
+          }
+        }
+      },
+      "residue_g": {
+        "glass": 36,
+        "other": 80,
+        "paper": 108
+      },
+      "residues": [
+        {
+          "composition_g": {
+            "glass": 36,
+            "other": 80,
+            "paper": 108
+          },
+          "kind": "material_residue"
+        },
+        {
+          "bin": "paper_bin",
+          "composition_g": {
+            "glass": 9,
+            "other": 10
+          },
+          "kind": "bin_contamination"
+        },
+        {
+          "bin": "glass_bin",
+          "composition_g": {
+            "other": 10,
+            "paper": 12
+          },
+          "kind": "bin_contamination"
+        }
+      ],
+      "schema": "materia.report.v1",
+      "spec": {
+        "assumptions": [
+          "declared routing fractions are not measured separation efficiencies",
+          "components are unchanged, no chemical transformation or moisture model",
+          "integer gram rounding assigns remainder to residue",
+          "one or two passes with second pass fed solely by first residue",
+          "declared sorting electricity and auxiliary low-temperature heat per gram; heat service is an accounting proxy",
+          "heat service evaluated by ENERGIA, not a physical drying model",
+          "sorting is a planned material balance, not an executed process"
+        ],
+        "model": "materia.sorting.v1",
+        "physical_validation": false,
+        "scope": "synthetic dry civil recycling stream; no chemical or equipment design",
+        "units": {
+          "energy": "J",
+          "mass": "g",
+          "routing": "permille"
+        }
+      }
+    },
+    "recirculate": {
+      "check_passed": true,
+      "heat_report": {
+        "check_passed": true,
+        "history": [
+          {
+            "balance_J": 0,
+            "charge_J": 10000,
+            "delivered_J": 40000,
+            "demand_J": 40000,
+            "direct_J": 40000,
+            "discharge_J": 0,
+            "electric_J": 0,
+            "exergy_destroyed": {
+              "approx_J": 2811.117827092268,
+              "denominator": 104229,
+              "numerator": 293000000
+            },
+            "rejected_J": 0,
+            "source_J": 50000,
+            "step": 1,
+            "storage_J": 10000,
+            "storage_before_J": 0,
+            "storage_loss_J": 0,
+            "time_s": 3600,
+            "unmet_J": 0
+          },
+          {
+            "balance_J": 0,
+            "charge_J": 0,
+            "delivered_J": 8960,
+            "demand_J": 8960,
+            "direct_J": 0,
+            "discharge_J": 8960,
+            "electric_J": 0,
+            "exergy_destroyed": {
+              "approx_J": 12.779552715654953,
+              "denominator": 313,
+              "numerator": 4000
+            },
+            "rejected_J": 0,
+            "source_J": 0,
+            "step": 2,
+            "storage_J": 840,
+            "storage_before_J": 10000,
+            "storage_loss_J": 200,
+            "time_s": 7200,
+            "unmet_J": 0
+          }
+        ],
+        "metrics": {
+          "balance_J": 0,
+          "charge_J": 10000,
+          "delivered_J": 48960,
+          "demand_J": 48960,
+          "direct_J": 40000,
+          "discharge_J": 8960,
+          "electric_J": 0,
+          "electric_kWh": 0.0,
+          "exergy_destroyed": {
+            "approx_J": 2823.897379807923,
+            "denominator": 104229,
+            "numerator": 294332000
+          },
+          "final_storage_J": 840,
+          "initial_storage_J": 0,
+          "rejected_J": 0,
+          "source_J": 50000,
+          "storage_loss_J": 200,
+          "unmet_J": 0
+        },
+        "parameters": {
+          "capacity_J": 20000,
+          "demand_J": [
+            40000,
+            8960
+          ],
+          "demand_K": 313,
+          "electricity_limit_J": 60000,
+          "initial_J": 0,
+          "loss_permille": 20,
+          "policy": "storage",
+          "recovery_limit_J": 60000,
+          "reference_K": 293,
+          "source_J": [
+            50000,
+            0
+          ],
+          "source_K": 333,
+          "step_seconds": 3600
+        },
+        "physical_validations": 0,
+        "residues": [
+          {
+            "energy_J": 200,
+            "kind": "storage_loss_J"
+          }
+        ],
+        "schema": "energia.report.v1",
+        "spec": {
+          "assumptions": [
+            "synthetic interval energy availability and demand",
+            "fixed-temperature heat reservoirs and ideal resistance heating",
+            "storage at demand temperature, integer per-step loss fraction, no charging rate or heat exchanger kinetics",
+            "all rejected heat ultimately equilibrates with reference environment",
+            "no external actuation"
+          ],
+          "model": "energia.heat_recovery.v1",
+          "physical_validation": false,
+          "scope": "idealized civil building low-temperature heat recovery, not equipment design",
+          "units": {
+            "energy": "J",
+            "temperature": "K",
+            "time": "s"
+          }
+        }
+      },
+      "history": [
+        {
+          "heat_demand_J": 40000,
+          "input_g": {
+            "glass": 300,
+            "other": 100,
+            "paper": 600
+          },
+          "outputs_g": {
+            "glass_bin": {
+              "glass": 255,
+              "other": 10,
+              "paper": 12
+            },
+            "paper_bin": {
+              "glass": 9,
+              "other": 10,
+              "paper": 480
+            },
+            "residue": {
+              "glass": 36,
+              "other": 80,
+              "paper": 108
+            }
+          },
+          "sorting_J": 12000,
+          "status": "PLANNED",
+          "step": 1
+        },
+        {
+          "heat_demand_J": 8960,
+          "input_g": {
+            "glass": 36,
+            "other": 80,
+            "paper": 108
+          },
+          "outputs_g": {
+            "glass_bin": {
+              "glass": 30,
+              "other": 8,
+              "paper": 2
+            },
+            "paper_bin": {
+              "glass": 1,
+              "other": 8,
+              "paper": 86
+            },
+            "residue": {
+              "glass": 5,
+              "other": 64,
+              "paper": 20
+            }
+          },
+          "sorting_J": 2688,
+          "status": "PLANNED",
+          "step": 2
+        }
+      ],
+      "metrics": {
+        "component_balance_g": {
+          "glass": 0,
+          "other": 0,
+          "paper": 0
+        },
+        "correct_g": 851,
+        "heat_demand_J": 48960,
+        "heat_electric_J": 0,
+        "heat_recovered_J": 48960,
+        "heat_unmet_J": 0,
+        "initial_g": 1000,
+        "planned_passes": 2,
+        "residue_g": 89,
+        "sorted_bins_g": 911,
+        "sorting_budget_remaining_J": 5312,
+        "sorting_electric_J": 14688,
+        "total_electric_J": 14688
+      },
+      "parameters": {
+        "feed_g": {
+          "glass": 300,
+          "other": 100,
+          "paper": 600
+        },
+        "heat": {
+          "capacity_J": 20000,
+          "demand_J": [
+            0,
+            0
+          ],
+          "demand_K": 313,
+          "electricity_limit_J": 60000,
+          "initial_J": 0,
+          "loss_permille": 20,
+          "policy": "storage",
+          "recovery_limit_J": 60000,
+          "reference_K": 293,
+          "source_J": [
+            50000,
+            0
+          ],
+          "source_K": 333,
+          "step_seconds": 3600
+        },
+        "heat_J_per_g": 40,
+        "policy": "recirculate",
+        "routing_permille": {
+          "glass": {
+            "glass_bin": 850,
+            "paper_bin": 30
+          },
+          "other": {
+            "glass_bin": 100,
+            "paper_bin": 100
+          },
+          "paper": {
+            "glass_bin": 20,
+            "paper_bin": 800
+          }
+        },
+        "sorting_J_per_g": 12,
+        "sorting_budget_J": 20000
+      },
+      "physical_validations": 0,
+      "plan_resource_feasible": true,
+      "products_g": {
+        "glass_bin": {
+          "glass": 285,
+          "other": 18,
+          "paper": 14
+        },
+        "paper_bin": {
+          "glass": 10,
+          "other": 18,
+          "paper": 566
+        }
+      },
+      "quality": {
+        "glass": {
+          "bin_g": 317,
+          "correct_g": 285,
+          "purity": {
+            "approx": 0.8990536277602523,
+            "denominator": 317,
+            "numerator": 285
+          },
+          "recovery": {
+            "approx": 0.95,
+            "denominator": 20,
+            "numerator": 19
+          }
+        },
+        "paper": {
+          "bin_g": 594,
+          "correct_g": 566,
+          "purity": {
+            "approx": 0.9528619528619529,
+            "denominator": 297,
+            "numerator": 283
+          },
+          "recovery": {
+            "approx": 0.9433333333333334,
+            "denominator": 300,
+            "numerator": 283
+          }
+        }
+      },
+      "residue_g": {
+        "glass": 5,
+        "other": 64,
+        "paper": 20
+      },
+      "residues": [
+        {
+          "composition_g": {
+            "glass": 5,
+            "other": 64,
+            "paper": 20
+          },
+          "kind": "material_residue"
+        },
+        {
+          "bin": "paper_bin",
+          "composition_g": {
+            "glass": 10,
+            "other": 18
+          },
+          "kind": "bin_contamination"
+        },
+        {
+          "bin": "glass_bin",
+          "composition_g": {
+            "other": 18,
+            "paper": 14
+          },
+          "kind": "bin_contamination"
+        }
+      ],
+      "schema": "materia.report.v1",
+      "spec": {
+        "assumptions": [
+          "declared routing fractions are not measured separation efficiencies",
+          "components are unchanged, no chemical transformation or moisture model",
+          "integer gram rounding assigns remainder to residue",
+          "one or two passes with second pass fed solely by first residue",
+          "declared sorting electricity and auxiliary low-temperature heat per gram; heat service is an accounting proxy",
+          "heat service evaluated by ENERGIA, not a physical drying model",
+          "sorting is a planned material balance, not an executed process"
+        ],
+        "model": "materia.sorting.v1",
+        "physical_validation": false,
+        "scope": "synthetic dry civil recycling stream; no chemical or equipment design",
+        "units": {
+          "energy": "J",
+          "mass": "g",
+          "routing": "permille"
+        }
+      }
+    }
+  },
+  "receipts": {
+    "single": {
+      "head": "b55372dc22e42c78529de9564ccb1c8f9949714a4627c16a02a9f4e4f140232a",
+      "report": "b880a07fa670d0983a652346928e41df3e21d60f0cce72354084e1c61d453778",
+      "reused": false,
+      "cost_units": 2
+    },
+    "recirculate": {
+      "head": "37375a946c6a679ef9b2d2f383a37ba4cfcf715da65b1e7f8e46d3586c129a9e",
+      "report": "77a625f9706fd81c416f28ffc89a3deebddd345037c3ae72e88aa84706f0514b",
+      "reused": false,
+      "cost_units": 2
+    }
+  },
+  "replay": {
+    "head": "37375a946c6a679ef9b2d2f383a37ba4cfcf715da65b1e7f8e46d3586c129a9e",
+    "report": "77a625f9706fd81c416f28ffc89a3deebddd345037c3ae72e88aa84706f0514b",
+    "reused": true,
+    "cost_units": 0
+  },
+  "integrity": {
+    "objects": 11,
+    "states": 3,
+    "branches": {
+      "main": "b55372dc22e42c78529de9564ccb1c8f9949714a4627c16a02a9f4e4f140232a",
+      "recirculate": "37375a946c6a679ef9b2d2f383a37ba4cfcf715da65b1e7f8e46d3586c129a9e"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 2,
+    "materia_replay": "PASS"
+  }
+}

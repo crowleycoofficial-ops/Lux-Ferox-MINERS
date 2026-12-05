@@ -1,0 +1,81 @@
+[
+  {
+    "model": "physical.indoor_buffer.v1",
+    "parameters": {
+      "area": 1.0,
+      "width": 1.0,
+      "thickness": 0.1,
+      "fraction": 0.5,
+      "k1": 0.1,
+      "k2": 0.25,
+      "topology": "series",
+      "heat_capacity": 30000.0,
+      "total_water": 0.04,
+      "vapor_initial": 0.008,
+      "T_initial": 26.0,
+      "T_ambient": 19.0,
+      "tau": 600.0,
+      "duration": 3600.0,
+      "closed": false
+    }
+  },
+  {
+    "model": "physical.indoor_buffer.v1",
+    "parameters": {
+      "area": 1.0,
+      "width": 1.0,
+      "thickness": 0.1,
+      "fraction": 0.5,
+      "k1": 0.1,
+      "k2": 0.25,
+      "topology": "series",
+      "heat_capacity": 30000.0,
+      "total_water": 0.04,
+      "vapor_initial": 0.008,
+      "T_initial": 26.0,
+      "T_ambient": 19.0,
+      "tau": 600.0,
+      "duration": 3600.0,
+      "closed": true
+    }
+  },
+  {
+    "model": "physical.cooling_calibration.v1",
+    "parameters": {
+      "heat_capacity": 30000.0,
+      "T_initial": 29.0,
+      "T_ambient": 19.0,
+      "times": [
+        0,
+        600,
+        1200,
+        1800,
+        2400,
+        3000,
+        3600,
+        4200,
+        4800,
+        5400,
+        6000,
+        6600,
+        7200
+      ],
+      "temperatures": [
+        29.0,
+        27.69358235398806,
+        26.557837414557255,
+        25.570468198150568,
+        24.71209063848815,
+        23.965853037914094,
+        23.317105234290796,
+        22.753110988513995,
+        22.262797946230393,
+        21.836540264997705,
+        21.465969639416066,
+        21.14381101426978,
+        20.8637397603941
+      ],
+      "train_count": 8
+    }
+  }
+]

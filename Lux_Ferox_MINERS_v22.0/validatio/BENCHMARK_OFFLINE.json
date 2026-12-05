@@ -1,0 +1,317 @@
+{
+  "historical_validation": false,
+  "physical_validation": false,
+  "protocols": {
+    "cross_fragment": {
+      "resolved": 4,
+      "trials": [
+        {
+          "class_status": "SAME_PATTERN",
+          "observations": [
+            0,
+            0
+          ],
+          "remaining": [
+            {
+              "A": "grid",
+              "B": "grid",
+              "class": "SAME_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "grid",
+            "B": "grid",
+            "class": "SAME_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "DIFFERENT_PATTERN",
+          "observations": [
+            0,
+            1
+          ],
+          "remaining": [
+            {
+              "A": "grid",
+              "B": "horizontal",
+              "class": "DIFFERENT_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "grid",
+            "B": "horizontal",
+            "class": "DIFFERENT_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "DIFFERENT_PATTERN",
+          "observations": [
+            1,
+            0
+          ],
+          "remaining": [
+            {
+              "A": "horizontal",
+              "B": "grid",
+              "class": "DIFFERENT_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "horizontal",
+            "B": "grid",
+            "class": "DIFFERENT_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "SAME_PATTERN",
+          "observations": [
+            1,
+            1
+          ],
+          "remaining": [
+            {
+              "A": "horizontal",
+              "B": "horizontal",
+              "class": "SAME_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "horizontal",
+            "B": "horizontal",
+            "class": "SAME_PATTERN"
+          },
+          "truth_retained": true
+        }
+      ],
+      "truth_retained": 4
+    },
+    "repeat_A": {
+      "resolved": 0,
+      "trials": [
+        {
+          "class_status": "INCONCLUSIVE",
+          "observations": [
+            0,
+            0
+          ],
+          "remaining": [
+            {
+              "A": "grid",
+              "B": "grid",
+              "class": "SAME_PATTERN"
+            },
+            {
+              "A": "grid",
+              "B": "horizontal",
+              "class": "DIFFERENT_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "grid",
+            "B": "grid",
+            "class": "SAME_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "INCONCLUSIVE",
+          "observations": [
+            0,
+            0
+          ],
+          "remaining": [
+            {
+              "A": "grid",
+              "B": "grid",
+              "class": "SAME_PATTERN"
+            },
+            {
+              "A": "grid",
+              "B": "horizontal",
+              "class": "DIFFERENT_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "grid",
+            "B": "horizontal",
+            "class": "DIFFERENT_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "INCONCLUSIVE",
+          "observations": [
+            1,
+            1
+          ],
+          "remaining": [
+            {
+              "A": "horizontal",
+              "B": "grid",
+              "class": "DIFFERENT_PATTERN"
+            },
+            {
+              "A": "horizontal",
+              "B": "horizontal",
+              "class": "SAME_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "horizontal",
+            "B": "grid",
+            "class": "DIFFERENT_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "INCONCLUSIVE",
+          "observations": [
+            1,
+            1
+          ],
+          "remaining": [
+            {
+              "A": "horizontal",
+              "B": "grid",
+              "class": "DIFFERENT_PATTERN"
+            },
+            {
+              "A": "horizontal",
+              "B": "horizontal",
+              "class": "SAME_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "horizontal",
+            "B": "horizontal",
+            "class": "SAME_PATTERN"
+          },
+          "truth_retained": true
+        }
+      ],
+      "truth_retained": 4
+    },
+    "two_A": {
+      "resolved": 0,
+      "trials": [
+        {
+          "class_status": "INCONCLUSIVE",
+          "observations": [
+            0,
+            0
+          ],
+          "remaining": [
+            {
+              "A": "grid",
+              "B": "grid",
+              "class": "SAME_PATTERN"
+            },
+            {
+              "A": "grid",
+              "B": "horizontal",
+              "class": "DIFFERENT_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "grid",
+            "B": "grid",
+            "class": "SAME_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "INCONCLUSIVE",
+          "observations": [
+            0,
+            0
+          ],
+          "remaining": [
+            {
+              "A": "grid",
+              "B": "grid",
+              "class": "SAME_PATTERN"
+            },
+            {
+              "A": "grid",
+              "B": "horizontal",
+              "class": "DIFFERENT_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "grid",
+            "B": "horizontal",
+            "class": "DIFFERENT_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "INCONCLUSIVE",
+          "observations": [
+            1,
+            1
+          ],
+          "remaining": [
+            {
+              "A": "horizontal",
+              "B": "grid",
+              "class": "DIFFERENT_PATTERN"
+            },
+            {
+              "A": "horizontal",
+              "B": "horizontal",
+              "class": "SAME_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "horizontal",
+            "B": "grid",
+            "class": "DIFFERENT_PATTERN"
+          },
+          "truth_retained": true
+        },
+        {
+          "class_status": "INCONCLUSIVE",
+          "observations": [
+            1,
+            1
+          ],
+          "remaining": [
+            {
+              "A": "horizontal",
+              "B": "grid",
+              "class": "DIFFERENT_PATTERN"
+            },
+            {
+              "A": "horizontal",
+              "B": "horizontal",
+              "class": "SAME_PATTERN"
+            }
+          ],
+          "synthetic_truth": {
+            "A": "horizontal",
+            "B": "horizontal",
+            "class": "SAME_PATTERN"
+          },
+          "truth_retained": true
+        }
+      ],
+      "truth_retained": 4
+    }
+  },
+  "residues": [
+    {
+      "kind": "PATTERN_EQUALITY_NOT_TRANSMISSION",
+      "scope": "same geometry does not identify common cultural ancestry"
+    },
+    {
+      "kind": "FINITE_SYNTHETIC_TEMPLATES_ONLY",
+      "scope": "no real image interpretation, no noise model"
+    }
+  ],
+  "schema": "validatio.report.v1",
+  "source_sha256": "841524cd1d0a4ee3884c6f1a51481ee6f408d9e43675ce2c8b62dc3bd5f635df",
+  "synthetic": true
+}

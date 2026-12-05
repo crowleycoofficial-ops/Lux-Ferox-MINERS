@@ -1,0 +1,283 @@
+{
+  "corpus": "synthetic",
+  "metrics": {
+    "dossiers": 3,
+    "experimentally_validated": 0,
+    "model_feasible": 4,
+    "pareto": 3,
+    "residues": 6,
+    "variants": 9
+  },
+  "outbox_first": 9,
+  "outbox_replay": 0,
+  "verified": true,
+  "dossiers": [
+    {
+      "assumptions": [
+        "steady scalar conduction",
+        "perfect contact",
+        "two homogeneous phases",
+        "no convection or radiation",
+        "declared properties share conditions; not verified",
+        "density volume-weighted; no voids",
+        "panel-only conduction, no surface films or thermal bridges",
+        "no support, joints, moisture or installation mass included"
+      ],
+      "bill_of_materials": [
+        {
+          "material_specification": "UNVERIFIED",
+          "phase_record": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+          "volume_m3": "3/40"
+        },
+        {
+          "material_specification": "UNVERIFIED",
+          "phase_record": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+          "volume_m3": "1/40"
+        }
+      ],
+      "biomimetic_reference": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "concept": {
+        "alloy_version": "a60f2698fbbad48eb782f9a051c98737ef42a3fd8825c66d4f7b10ee4b465e8b",
+        "area_m2": "1",
+        "concept_id": "7b0aa9cbd42388d77a0901bd36300e6d77b88bf77f515127dfd5e89e467b86fd",
+        "failed_constraints": [],
+        "maturity": "T0",
+        "prediction": {
+          "mass_kg": [
+            "8",
+            "12"
+          ],
+          "u_panel_W_m2K": [
+            "8/13",
+            "20/17"
+          ]
+        },
+        "property_versions": [
+          "267f5df7c82695891663cbfc1603cab59158b7cc906b23b89dd5399dfa08c88f",
+          "ad4c84f50e1ec436bcb56acf5401951cab600919337d8350361d116d30041f63"
+        ],
+        "state": "MODEL_FEASIBLE_UNVERIFIED",
+        "thickness_m": "1/10",
+        "topology": "series"
+      },
+      "concept_id": "7b0aa9cbd42388d77a0901bd36300e6d77b88bf77f515127dfd5e89e467b86fd",
+      "functions": [
+        "limit conductive heat transfer",
+        "limit mass",
+        "preserve declared material architecture"
+      ],
+      "request_sha256": "678754d15a43591b467a411697cd4e30d5d38b859e20554642efa7d66cf09d94",
+      "resource_plan": {
+        "cost": "UNKNOWN",
+        "ideal_material_volume_m3": "1/10",
+        "manufacturing_energy": "UNKNOWN",
+        "waste_allowance": "UNKNOWN"
+      },
+      "schema": "forge.dossier.v1",
+      "state": "CONCEPT_ONLY_NOT_READY_FOR_FABRICATION",
+      "stock_snapshot": "8f108331d447746387e206f8385d8e421a01ce5f65cb53f672bf5cde1e814922",
+      "validation": [
+        "verify source material properties and context",
+        "measure heat transfer and mass on reference coupons",
+        "evaluate moisture, durability, fire behavior and structural integration independently",
+        "quantify fabrication cost and energy"
+      ],
+      "workshop_tasks": [
+        {
+          "task": "evaluate panel geometry and structural integration",
+          "workshop": "MECHANICA"
+        },
+        {
+          "task": "verify phase properties and topology feasibility",
+          "workshop": "MATERIA"
+        },
+        {
+          "task": "compare numerical conduction model with analytical baseline",
+          "workshop": "PHYSICA"
+        },
+        {
+          "task": "assess civil manufacturing feasibility and material losses",
+          "workshop": "FABRICA"
+        }
+      ]
+    },
+    {
+      "assumptions": [
+        "steady scalar conduction",
+        "perfect contact",
+        "two homogeneous phases",
+        "no convection or radiation",
+        "declared properties share conditions; not verified",
+        "density volume-weighted; no voids",
+        "panel-only conduction, no surface films or thermal bridges",
+        "no support, joints, moisture or installation mass included"
+      ],
+      "bill_of_materials": [
+        {
+          "material_specification": "UNVERIFIED",
+          "phase_record": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+          "volume_m3": "1/20"
+        },
+        {
+          "material_specification": "UNVERIFIED",
+          "phase_record": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+          "volume_m3": "1/20"
+        }
+      ],
+      "biomimetic_reference": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "concept": {
+        "alloy_version": "d17dfd35d912e540e57cc01e1d3c5e250245194945993fb54eb88c3643e4ccc2",
+        "area_m2": "1",
+        "concept_id": "068abfc9429fe47e49ea79119baf59f65d43b6934b98fd62dbf7f704482337bf",
+        "failed_constraints": [],
+        "maturity": "T0",
+        "prediction": {
+          "mass_kg": [
+            "6",
+            "9"
+          ],
+          "u_panel_W_m2K": [
+            "4/5",
+            "10/7"
+          ]
+        },
+        "property_versions": [
+          "04c6c39ebaf78ae3ef3599d766988b924f58369eefafd5342c8e966bb0410b06",
+          "c595b29d9646aebea34857a71ff5bb930f0f9e7876b99ccf6bf88ac49e98e2b1"
+        ],
+        "state": "MODEL_FEASIBLE_UNVERIFIED",
+        "thickness_m": "1/10",
+        "topology": "series"
+      },
+      "concept_id": "068abfc9429fe47e49ea79119baf59f65d43b6934b98fd62dbf7f704482337bf",
+      "functions": [
+        "limit conductive heat transfer",
+        "limit mass",
+        "preserve declared material architecture"
+      ],
+      "request_sha256": "678754d15a43591b467a411697cd4e30d5d38b859e20554642efa7d66cf09d94",
+      "resource_plan": {
+        "cost": "UNKNOWN",
+        "ideal_material_volume_m3": "1/10",
+        "manufacturing_energy": "UNKNOWN",
+        "waste_allowance": "UNKNOWN"
+      },
+      "schema": "forge.dossier.v1",
+      "state": "CONCEPT_ONLY_NOT_READY_FOR_FABRICATION",
+      "stock_snapshot": "8f108331d447746387e206f8385d8e421a01ce5f65cb53f672bf5cde1e814922",
+      "validation": [
+        "verify source material properties and context",
+        "measure heat transfer and mass on reference coupons",
+        "evaluate moisture, durability, fire behavior and structural integration independently",
+        "quantify fabrication cost and energy"
+      ],
+      "workshop_tasks": [
+        {
+          "task": "evaluate panel geometry and structural integration",
+          "workshop": "MECHANICA"
+        },
+        {
+          "task": "verify phase properties and topology feasibility",
+          "workshop": "MATERIA"
+        },
+        {
+          "task": "compare numerical conduction model with analytical baseline",
+          "workshop": "PHYSICA"
+        },
+        {
+          "task": "assess civil manufacturing feasibility and material losses",
+          "workshop": "FABRICA"
+        }
+      ]
+    },
+    {
+      "assumptions": [
+        "steady scalar conduction",
+        "perfect contact",
+        "two homogeneous phases",
+        "no convection or radiation",
+        "declared properties share conditions; not verified",
+        "density volume-weighted; no voids",
+        "panel-only conduction, no surface films or thermal bridges",
+        "no support, joints, moisture or installation mass included"
+      ],
+      "bill_of_materials": [
+        {
+          "material_specification": "UNVERIFIED",
+          "phase_record": "1153774cfa46f2313b14a3ac393a247a307aa52ce0b2508d737cb5822b73675b",
+          "volume_m3": "3/40"
+        },
+        {
+          "material_specification": "UNVERIFIED",
+          "phase_record": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+          "volume_m3": "3/40"
+        }
+      ],
+      "biomimetic_reference": "fb77d9c826bf84f6b80f93c451f4b94804b233804b77d614a3b7d120dcfbdaee",
+      "concept": {
+        "alloy_version": "d17dfd35d912e540e57cc01e1d3c5e250245194945993fb54eb88c3643e4ccc2",
+        "area_m2": "1",
+        "concept_id": "3b6232a416e22fd3fbfed2a6696bc312fbdbe2e891b310bd4a2cd0ca21275b88",
+        "failed_constraints": [],
+        "maturity": "T0",
+        "prediction": {
+          "mass_kg": [
+            "9",
+            "27/2"
+          ],
+          "u_panel_W_m2K": [
+            "8/15",
+            "20/21"
+          ]
+        },
+        "property_versions": [
+          "04c6c39ebaf78ae3ef3599d766988b924f58369eefafd5342c8e966bb0410b06",
+          "c595b29d9646aebea34857a71ff5bb930f0f9e7876b99ccf6bf88ac49e98e2b1"
+        ],
+        "state": "MODEL_FEASIBLE_UNVERIFIED",
+        "thickness_m": "3/20",
+        "topology": "series"
+      },
+      "concept_id": "3b6232a416e22fd3fbfed2a6696bc312fbdbe2e891b310bd4a2cd0ca21275b88",
+      "functions": [
+        "limit conductive heat transfer",
+        "limit mass",
+        "preserve declared material architecture"
+      ],
+      "request_sha256": "678754d15a43591b467a411697cd4e30d5d38b859e20554642efa7d66cf09d94",
+      "resource_plan": {
+        "cost": "UNKNOWN",
+        "ideal_material_volume_m3": "3/20",
+        "manufacturing_energy": "UNKNOWN",
+        "waste_allowance": "UNKNOWN"
+      },
+      "schema": "forge.dossier.v1",
+      "state": "CONCEPT_ONLY_NOT_READY_FOR_FABRICATION",
+      "stock_snapshot": "8f108331d447746387e206f8385d8e421a01ce5f65cb53f672bf5cde1e814922",
+      "validation": [
+        "verify source material properties and context",
+        "measure heat transfer and mass on reference coupons",
+        "evaluate moisture, durability, fire behavior and structural integration independently",
+        "quantify fabrication cost and energy"
+      ],
+      "workshop_tasks": [
+        {
+          "task": "evaluate panel geometry and structural integration",
+          "workshop": "MECHANICA"
+        },
+        {
+          "task": "verify phase properties and topology feasibility",
+          "workshop": "MATERIA"
+        },
+        {
+          "task": "compare numerical conduction model with analytical baseline",
+          "workshop": "PHYSICA"
+        },
+        {
+          "task": "assess civil manufacturing feasibility and material losses",
+          "workshop": "FABRICA"
+        }
+      ]
+    }
+  ]
+}

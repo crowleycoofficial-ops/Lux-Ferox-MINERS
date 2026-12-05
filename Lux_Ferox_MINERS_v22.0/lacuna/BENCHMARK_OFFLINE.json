@@ -1,0 +1,529 @@
+{
+  "coverage": [
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/24/2",
+          "value_sha256": "29c32bb037e3d04b8920bfe8d3e8c7353abd68b85932af44d9edffc6cbb3392c"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/spectral/0/trials/0",
+          "value_sha256": "77848ee23339a3624592f8142a5f8ecd2dca87b687410350471e310fb5c909cd"
+        }
+      ],
+      "grid": 24,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 2,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/comparisons/0/runs/0",
+          "value_sha256": "19440971bac8274c3282a478bbf31cbb6d43d91642a0f46d083eb8b60b96f337"
+        },
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/comparisons/0/runs/1",
+          "value_sha256": "e8b23de9fc0017c21e443cbdacad8d6b3bf948a6cb0c0cce312ef124218878bd"
+        },
+        {
+          "file": "morphostasis/BENCHMARK_OFFLINE.json",
+          "file_sha256": "0a3f35eaebc88593f239af7412ff0360dbba285405e4917579929a33f9274587",
+          "pointer": "/report/experiments/1",
+          "value_sha256": "19440971bac8274c3282a478bbf31cbb6d43d91642a0f46d083eb8b60b96f337"
+        }
+      ],
+      "grid": 24,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 2,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/24/3",
+          "value_sha256": "dd4c999c5357e45bd3a8b6ad3d6da028af101bc76f2bb732ed87f3dd6051d8e6"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/spectral/1/trials/0",
+          "value_sha256": "67213591a94e8dc865954b38d2c15f86c1b47da7e5c1b06ff95bde41d9f7145e"
+        }
+      ],
+      "grid": 24,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 3,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "morphostasis/BENCHMARK_OFFLINE.json",
+          "file_sha256": "0a3f35eaebc88593f239af7412ff0360dbba285405e4917579929a33f9274587",
+          "pointer": "/report/experiments/2",
+          "value_sha256": "4e03a7370c7bcb432e0054dbf340a37a2189b6d0d7049e1ae8dcb9a4744afaec"
+        }
+      ],
+      "grid": 24,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 3,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/24/4",
+          "value_sha256": "925b2bf0af2930e4bde754b7eba861e3a54ca25e8a38871239b7703db55a7d84"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/spectral/2/trials/0",
+          "value_sha256": "01f31672007565abf609d3ec10cd1c59b2a7c8ad047b00f9694a55731f517ea8"
+        }
+      ],
+      "grid": 24,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 4,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/comparisons/1/runs/0",
+          "value_sha256": "fdd8aa81949e0f42eb9df58cdaa8e6052902ab12ee6e49f177101bd17820c967"
+        },
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/comparisons/1/runs/1",
+          "value_sha256": "1456b0dab16579d25b970c26e0ec9b8677461bbb5ebffda65b50a79a20fa6b3c"
+        },
+        {
+          "file": "morphostasis/BENCHMARK_OFFLINE.json",
+          "file_sha256": "0a3f35eaebc88593f239af7412ff0360dbba285405e4917579929a33f9274587",
+          "pointer": "/report/experiments/3",
+          "value_sha256": "fdd8aa81949e0f42eb9df58cdaa8e6052902ab12ee6e49f177101bd17820c967"
+        }
+      ],
+      "grid": 24,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 4,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/48/2",
+          "value_sha256": "9c86a75e20dd88b432db9dc7ed63bb6877cecfc99d5557e587683398ec3e5728"
+        }
+      ],
+      "grid": 48,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 2,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/comparisons/0/runs/2",
+          "value_sha256": "ea8b59409a6eec6447d8c2262ba32d088058fa37fc34db9bc71f2b29524b05ba"
+        },
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/comparisons/0/runs/3",
+          "value_sha256": "463a2fb7c2dde8333d670dd9fae37083a5cc784a18ee9d6510334dc7258dc985"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/fields/0/source",
+          "value_sha256": "ea8b59409a6eec6447d8c2262ba32d088058fa37fc34db9bc71f2b29524b05ba"
+        }
+      ],
+      "grid": 48,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 2,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/48/3",
+          "value_sha256": "d45633859539af412c7d2ba7a9a3b061b6d5e62a794d675de3c2faeae638ea4c"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/spectral/1/trials/1",
+          "value_sha256": "34add16a38b1c1e355e52b7fbc1c14928cefff2cd5e3223c6b73142bd06958b9"
+        }
+      ],
+      "grid": 48,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 3,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/fields/1/source",
+          "value_sha256": "9f3aa4e6994106b3156ea459fb2c4aea162fa42fc3fbc6a7a73467082ed05d63"
+        }
+      ],
+      "grid": 48,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 3,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/48/4",
+          "value_sha256": "cdf853880dc43d96cf3b9abc35c819f64eea237dd4b66d1b80f7c8cd2f2798e7"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/spectral/2/trials/1",
+          "value_sha256": "c78a1305e09f70e8b91e9411c9de8325a9b711c84afc40a043d433efb5dd222d"
+        }
+      ],
+      "grid": 48,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 4,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/comparisons/1/runs/2",
+          "value_sha256": "aa54efe570b289aebab42e4773e73df1f336781cdbdc8f8354e47980a81a6a14"
+        },
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/comparisons/1/runs/3",
+          "value_sha256": "55f7cafc21989dd07f9077724cf45354906214380c5a0489b28991f702ee142d"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/fields/2/source",
+          "value_sha256": "aa54efe570b289aebab42e4773e73df1f336781cdbdc8f8354e47980a81a6a14"
+        }
+      ],
+      "grid": 48,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 4,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [
+        {
+          "file": "revalorisatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2f051291b811cd7f7fe8767db3285e6bd73565f427061cac926a76ca910b1d78",
+          "pointer": "/spectral_trials/0",
+          "value_sha256": "a176e61e7a36d5ca3ac771da6032d7e2d7786008464a07ee2c31e92ec1bb7167"
+        }
+      ],
+      "grid": 72,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 2,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 72,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 2,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "evidence": [
+        {
+          "file": "revalorisatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2f051291b811cd7f7fe8767db3285e6bd73565f427061cac926a76ca910b1d78",
+          "pointer": "/spectral_trials/1",
+          "value_sha256": "0b52a1c9c1d0d684bee4e296a6bb6e9d6226ceb352cbfb71e8795a79ed144126"
+        }
+      ],
+      "grid": 72,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 3,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 72,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 3,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "evidence": [
+        {
+          "file": "revalorisatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2f051291b811cd7f7fe8767db3285e6bd73565f427061cac926a76ca910b1d78",
+          "pointer": "/spectral_trials/2",
+          "value_sha256": "5475f109db200cb02e50b48f4207bee19e08867b068e6934a24bb2e65e7f8ec9"
+        }
+      ],
+      "grid": 72,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 4,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 72,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 4,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/96/2",
+          "value_sha256": "4dc428029348f053b8772df3dd6e81c00406ca6d82d2b92e55335e9be5389b0a"
+        }
+      ],
+      "grid": 96,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 2,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 96,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 2,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/96/3",
+          "value_sha256": "85558c2a1fa2dd8afaa1a3a3e14db734728c27a598655e93b75e6c0ed73ffb7a"
+        }
+      ],
+      "grid": 96,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 3,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 96,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 3,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "evidence": [
+        {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/spectra/96/4",
+          "value_sha256": "f00213eef99aed79f951bf2291f611058870f0299bb596f3758fcbff61f23814"
+        },
+        {
+          "file": "adaptatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+          "pointer": "/spectral/2/trials/2",
+          "value_sha256": "3b1dd6660237b616d83911f5410bd8ce0de459fe5154bee1fcd4c5fd16d005af"
+        }
+      ],
+      "grid": 96,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 4,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 96,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 4,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "evidence": [
+        {
+          "file": "revalorisatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2f051291b811cd7f7fe8767db3285e6bd73565f427061cac926a76ca910b1d78",
+          "pointer": "/spectral_trials/3",
+          "value_sha256": "4f8ed4cfe84681bcb29a3171df51a33b9827f89562dd1deb1c80f2ef7082082e"
+        }
+      ],
+      "grid": 144,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 2,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 144,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 2,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "evidence": [
+        {
+          "file": "revalorisatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2f051291b811cd7f7fe8767db3285e6bd73565f427061cac926a76ca910b1d78",
+          "pointer": "/spectral_trials/4",
+          "value_sha256": "c8f72105138e32fd849e0c8af77d4b4810303f5c3c74a82b6bee69c8a2af1770"
+        }
+      ],
+      "grid": 144,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 3,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 144,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 3,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "evidence": [
+        {
+          "file": "revalorisatio/BENCHMARK_OFFLINE.json",
+          "file_sha256": "2f051291b811cd7f7fe8767db3285e6bd73565f427061cac926a76ca910b1d78",
+          "pointer": "/spectral_trials/5",
+          "value_sha256": "7a17323da920bdc58a0126ae6069cbb0337510a4b010d8b47532a716867fd4e5"
+        }
+      ],
+      "grid": 144,
+      "kind": "LINEAR_SPECTRUM",
+      "mode": 4,
+      "status": "ARCHIVED"
+    },
+    {
+      "evidence": [],
+      "grid": 144,
+      "kind": "NONLINEAR_TRAJECTORY",
+      "mode": 4,
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    }
+  ],
+  "lineage_sha256": "e959712a7cfb573fefcad5dc85d52bfef0e5a1f4f505d31f3deb5e790013a63c",
+  "metrics": {
+    "cells": 30,
+    "linear_archived": 15,
+    "missing_cells": 9,
+    "nonlinear_archived": 6
+  },
+  "physical_validation": false,
+  "residues": [
+    {
+      "grid": 72,
+      "kind": "COVERAGE_GAP",
+      "mode": 2,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "grid": 72,
+      "kind": "COVERAGE_GAP",
+      "mode": 3,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "grid": 72,
+      "kind": "COVERAGE_GAP",
+      "mode": 4,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "grid": 96,
+      "kind": "COVERAGE_GAP",
+      "mode": 2,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "grid": 96,
+      "kind": "COVERAGE_GAP",
+      "mode": 3,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "grid": 96,
+      "kind": "COVERAGE_GAP",
+      "mode": 4,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "grid": 144,
+      "kind": "COVERAGE_GAP",
+      "mode": 2,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "grid": 144,
+      "kind": "COVERAGE_GAP",
+      "mode": 3,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "grid": 144,
+      "kind": "COVERAGE_GAP",
+      "mode": 4,
+      "observation": "NONLINEAR_TRAJECTORY",
+      "status": "NOT_FOUND_IN_SELECTED_SOURCES"
+    },
+    {
+      "kind": "PHYSICAL_VALIDATION_NOT_ESTABLISHED",
+      "scope": "Exported abstract polylines only",
+      "source": {
+        "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+        "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+        "pointer": "/physical_validation",
+        "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+      }
+    }
+  ],
+  "schema": "lacuna.report.v1"
+}

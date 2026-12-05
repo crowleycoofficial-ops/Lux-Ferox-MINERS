@@ -1,0 +1,81 @@
+{
+  "scope": "12 held-out cases, matrices and fit precomputed, no storage or verification in timing",
+  "repetitions": 7,
+  "batches_per_rep": 100,
+  "float_kernel_max_error_K": {
+    "reference": 8.881784197001252e-16,
+    "surrogate": 5.329070518200751e-15
+  },
+  "samples": {
+    "reference": [
+      {
+        "cpu_us_per_batch": 85.59073,
+        "wall_us_per_batch": 85.56029
+      },
+      {
+        "cpu_us_per_batch": 83.20613,
+        "wall_us_per_batch": 83.23495
+      },
+      {
+        "cpu_us_per_batch": 89.62253,
+        "wall_us_per_batch": 89.62349
+      },
+      {
+        "cpu_us_per_batch": 86.52685,
+        "wall_us_per_batch": 86.55586
+      },
+      {
+        "cpu_us_per_batch": 84.41726,
+        "wall_us_per_batch": 84.43
+      },
+      {
+        "cpu_us_per_batch": 90.04325,
+        "wall_us_per_batch": 90.05196
+      },
+      {
+        "cpu_us_per_batch": 85.81513,
+        "wall_us_per_batch": 85.82097
+      }
+    ],
+    "surrogate": [
+      {
+        "cpu_us_per_batch": 84.64387,
+        "wall_us_per_batch": 84.66892
+      },
+      {
+        "cpu_us_per_batch": 85.26541,
+        "wall_us_per_batch": 85.2795
+      },
+      {
+        "cpu_us_per_batch": 82.4828,
+        "wall_us_per_batch": 82.49586
+      },
+      {
+        "cpu_us_per_batch": 81.98254,
+        "wall_us_per_batch": 82.00244
+      },
+      {
+        "cpu_us_per_batch": 82.05537,
+        "wall_us_per_batch": 82.05794
+      },
+      {
+        "cpu_us_per_batch": 77.65604,
+        "wall_us_per_batch": 77.65824
+      },
+      {
+        "cpu_us_per_batch": 95.45282,
+        "wall_us_per_batch": 95.47314
+      }
+    ]
+  },
+  "medians": {
+    "reference": {
+      "cpu_us_per_batch": 85.81513,
+      "wall_us_per_batch": 85.82097
+    },
+    "surrogate": {
+      "cpu_us_per_batch": 82.4828,
+      "wall_us_per_batch": 82.49586
+    }
+  }
+}

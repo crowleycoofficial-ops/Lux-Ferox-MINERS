@@ -1,0 +1,2360 @@
+{
+  "receipt": {
+    "head": "0b7a5db9bbec5c6257d475b2b1ff5c69819f2a638a1c7b193f4bc6537903baa2",
+    "report": "9fa337536812534fba06782777e1a1851ee5a3d02a03495b5e2f98202390ca23",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "0b7a5db9bbec5c6257d475b2b1ff5c69819f2a638a1c7b193f4bc6537903baa2",
+    "report": "9fa337536812534fba06782777e1a1851ee5a3d02a03495b5e2f98202390ca23",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "actual_approval": false,
+    "architectura_evolutiva": {
+      "fronts": [
+        {
+          "event": "no_change",
+          "front": [
+            "integral",
+            "cartridge",
+            "split"
+          ],
+          "price_eur_kwh": "3/20"
+        },
+        {
+          "event": "no_change",
+          "front": [
+            "integral",
+            "cartridge",
+            "split"
+          ],
+          "price_eur_kwh": "3/10"
+        },
+        {
+          "event": "air_failure",
+          "front": [
+            "split"
+          ],
+          "price_eur_kwh": "3/20"
+        },
+        {
+          "event": "air_failure",
+          "front": [
+            "split"
+          ],
+          "price_eur_kwh": "3/10"
+        },
+        {
+          "event": "control_failure",
+          "front": [
+            "split"
+          ],
+          "price_eur_kwh": "3/20"
+        },
+        {
+          "event": "control_failure",
+          "front": [
+            "split"
+          ],
+          "price_eur_kwh": "3/10"
+        },
+        {
+          "event": "housing_failure",
+          "front": [
+            "cartridge",
+            "split"
+          ],
+          "price_eur_kwh": "3/20"
+        },
+        {
+          "event": "housing_failure",
+          "front": [
+            "cartridge",
+            "split"
+          ],
+          "price_eur_kwh": "3/10"
+        },
+        {
+          "event": "protocol",
+          "front": [
+            "split"
+          ],
+          "price_eur_kwh": "3/20"
+        },
+        {
+          "event": "protocol",
+          "front": [
+            "split"
+          ],
+          "price_eur_kwh": "3/10"
+        },
+        {
+          "event": "efficiency",
+          "front": [
+            "split"
+          ],
+          "price_eur_kwh": "3/20"
+        },
+        {
+          "event": "efficiency",
+          "front": [
+            "split"
+          ],
+          "price_eur_kwh": "3/10"
+        },
+        {
+          "event": "both_upgrades",
+          "front": [
+            "cartridge"
+          ],
+          "price_eur_kwh": "3/20"
+        },
+        {
+          "event": "both_upgrades",
+          "front": [
+            "cartridge"
+          ],
+          "price_eur_kwh": "3/10"
+        }
+      ],
+      "physical_validation": false,
+      "schema": "architectura171.v1",
+      "scope": "Six independent event cases, not a lifecycle or probabilistic expectation; Pareto conditional on sunk acquisition and model qualification.",
+      "summaries": [
+        {
+          "architecture": "integral",
+          "collateral_functions": 11,
+          "events": 6,
+          "incremental_cost_eur": "19629/5",
+          "initial_cost_eur": 600,
+          "price_eur_kwh": "3/20",
+          "qualified_service_h": 5400,
+          "retired_kg": "60"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": 11,
+          "events": 6,
+          "incremental_cost_eur": "20358/5",
+          "initial_cost_eur": 600,
+          "price_eur_kwh": "3/10",
+          "qualified_service_h": 5400,
+          "retired_kg": "60"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": 4,
+          "events": 6,
+          "incremental_cost_eur": "7862/5",
+          "initial_cost_eur": 600,
+          "price_eur_kwh": "3/20",
+          "qualified_service_h": 5650,
+          "retired_kg": "18"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": 4,
+          "events": 6,
+          "incremental_cost_eur": "8624/5",
+          "initial_cost_eur": 600,
+          "price_eur_kwh": "3/10",
+          "qualified_service_h": 5650,
+          "retired_kg": "18"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": 0,
+          "events": 6,
+          "incremental_cost_eur": "250891/200",
+          "initial_cost_eur": 620,
+          "price_eur_kwh": "3/20",
+          "qualified_service_h": 5720,
+          "retired_kg": "14"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": 0,
+          "events": 6,
+          "incremental_cost_eur": "140891/100",
+          "initial_cost_eur": 620,
+          "price_eur_kwh": "3/10",
+          "qualified_service_h": 5720,
+          "retired_kg": "14"
+        }
+      ]
+    },
+    "decompositio_functionalis": {
+      "rows": [
+        {
+          "architecture": "integral",
+          "blocks": [
+            "whole"
+          ],
+          "coverage": {
+            "air": [
+              "whole"
+            ],
+            "control": [
+              "whole"
+            ],
+            "housing": [
+              "whole"
+            ]
+          },
+          "initial_cost_eur": 600,
+          "internal_boundaries": 0,
+          "mass_kg": 10
+        },
+        {
+          "architecture": "cartridge",
+          "blocks": [
+            "housing",
+            "cartridge"
+          ],
+          "coverage": {
+            "air": [
+              "cartridge"
+            ],
+            "control": [
+              "cartridge"
+            ],
+            "housing": [
+              "housing"
+            ]
+          },
+          "initial_cost_eur": 600,
+          "internal_boundaries": 1,
+          "mass_kg": 10
+        },
+        {
+          "architecture": "split",
+          "blocks": [
+            "housing",
+            "drive",
+            "controller"
+          ],
+          "coverage": {
+            "air": [
+              "drive"
+            ],
+            "control": [
+              "controller"
+            ],
+            "housing": [
+              "housing"
+            ]
+          },
+          "initial_cost_eur": 620,
+          "internal_boundaries": 2,
+          "mass_kg": 10.0
+        }
+      ],
+      "schema": "decompositio169.v1",
+      "scope": "Fixed abstract civil ventilation assemblies; interface boundaries are counts, not electrical designs."
+    },
+    "physical_validation": false,
+    "prior_report": "55d9aac60280ede05437b61e1163ee13f01e45daa51013d0c2bafaa7db064014",
+    "prior_sha256": "2ecb0a8abc4b64d2e27bb09661940c9415c877e7fa5d97aff950b46170f0277e",
+    "recompositio": {
+      "rows": [
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "model_qualified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "model_qualified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "control",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "627",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "control",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "654",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "control",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "627",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "control",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "654",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "627",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "654",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "627",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "654",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "control"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "627",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "control"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "654",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "control"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "627",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "control"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "654",
+          "intervention_eur": 600,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "protocol",
+          "incremental_year_cost_eur": "687",
+          "intervention_eur": 660,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "air",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "protocol",
+          "incremental_year_cost_eur": "714",
+          "intervention_eur": 660,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "protocol",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "protocol",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "control",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "126",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "6789/10",
+          "intervention_eur": 660,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "control",
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "126",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "3489/5",
+          "intervention_eur": 660,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "126",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "6789/10",
+          "intervention_eur": 660,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [
+            "housing"
+          ],
+          "downtime_h": 100,
+          "energy_kwh": "126",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "3489/5",
+          "intervention_eur": 660,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "10",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "whole"
+          ],
+          "retained_original_kg": "0",
+          "retired_functions": [
+            "housing",
+            "air",
+            "control"
+          ],
+          "retired_kg": "10",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "integral",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "model_qualified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "model_qualified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "control"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "377/2",
+          "intervention_eur": 160,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "control"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "217",
+          "intervention_eur": 160,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "control"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "377/2",
+          "intervention_eur": 160,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "2",
+          "qualification": "unverified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "control"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "217",
+          "intervention_eur": 160,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "2",
+          "qualification": "unverified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "air"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "377/2",
+          "intervention_eur": 160,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "air"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "217",
+          "intervention_eur": 160,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "air"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "377/2",
+          "intervention_eur": 160,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "2",
+          "qualification": "unverified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "air"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "217",
+          "intervention_eur": 160,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "2",
+          "qualification": "unverified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "467",
+          "intervention_eur": 440,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "8",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "housing"
+          ],
+          "retained_original_kg": "2",
+          "retired_functions": [
+            "housing"
+          ],
+          "retired_kg": "8",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "494",
+          "intervention_eur": 440,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "8",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "housing"
+          ],
+          "retained_original_kg": "2",
+          "retired_functions": [
+            "housing"
+          ],
+          "retired_kg": "8",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "467",
+          "intervention_eur": 440,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "8",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "housing"
+          ],
+          "retained_original_kg": "2",
+          "retired_functions": [
+            "housing"
+          ],
+          "retired_kg": "8",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "494",
+          "intervention_eur": 440,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "8",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "housing"
+          ],
+          "retained_original_kg": "2",
+          "retired_functions": [
+            "housing"
+          ],
+          "retired_kg": "8",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "air"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "protocol",
+          "incremental_year_cost_eur": "497/2",
+          "intervention_eur": 220,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "air"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "190",
+          "event": "protocol",
+          "incremental_year_cost_eur": "277",
+          "intervention_eur": 220,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "protocol",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "protocol",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "control"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "133",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "4799/20",
+          "intervention_eur": 220,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [
+            "control"
+          ],
+          "downtime_h": 50,
+          "energy_kwh": "133",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "2599/10",
+          "intervention_eur": 220,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 50,
+          "energy_kwh": "133",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "4799/20",
+          "intervention_eur": 220,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 50,
+          "energy_kwh": "133",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "2599/10",
+          "intervention_eur": 220,
+          "physical_service_h": 950,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 950,
+          "replaced_blocks": [
+            "cartridge"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "cartridge",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "model_qualified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "model_qualified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "no_change",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 1000,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 35,
+          "energy_kwh": "193",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "2979/20",
+          "intervention_eur": 120,
+          "physical_service_h": 965,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "3/2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 965,
+          "replaced_blocks": [
+            "drive"
+          ],
+          "retained_original_kg": "17/2",
+          "retired_functions": [
+            "air"
+          ],
+          "retired_kg": "3/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 35,
+          "energy_kwh": "193",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "1779/10",
+          "intervention_eur": 120,
+          "physical_service_h": 965,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "3/2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 965,
+          "replaced_blocks": [
+            "drive"
+          ],
+          "retained_original_kg": "17/2",
+          "retired_functions": [
+            "air"
+          ],
+          "retired_kg": "3/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 35,
+          "energy_kwh": "193",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "2979/20",
+          "intervention_eur": 120,
+          "physical_service_h": 965,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "3/2",
+          "qualification": "unverified",
+          "qualified_service_h": 965,
+          "replaced_blocks": [
+            "drive"
+          ],
+          "retained_original_kg": "17/2",
+          "retired_functions": [
+            "air"
+          ],
+          "retired_kg": "3/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 35,
+          "energy_kwh": "193",
+          "event": "air_failure",
+          "incremental_year_cost_eur": "1779/10",
+          "intervention_eur": 120,
+          "physical_service_h": 965,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "3/2",
+          "qualification": "unverified",
+          "qualified_service_h": 965,
+          "replaced_blocks": [
+            "drive"
+          ],
+          "retained_original_kg": "17/2",
+          "retired_functions": [
+            "air"
+          ],
+          "retired_kg": "3/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 25,
+          "energy_kwh": "195",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "357/4",
+          "intervention_eur": 60,
+          "physical_service_h": 975,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "1/2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 975,
+          "replaced_blocks": [
+            "controller"
+          ],
+          "retained_original_kg": "19/2",
+          "retired_functions": [
+            "control"
+          ],
+          "retired_kg": "1/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 25,
+          "energy_kwh": "195",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "237/2",
+          "intervention_eur": 60,
+          "physical_service_h": 975,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "1/2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 975,
+          "replaced_blocks": [
+            "controller"
+          ],
+          "retained_original_kg": "19/2",
+          "retired_functions": [
+            "control"
+          ],
+          "retired_kg": "1/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 25,
+          "energy_kwh": "195",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "357/4",
+          "intervention_eur": 60,
+          "physical_service_h": 975,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "1/2",
+          "qualification": "unverified",
+          "qualified_service_h": 975,
+          "replaced_blocks": [
+            "controller"
+          ],
+          "retained_original_kg": "19/2",
+          "retired_functions": [
+            "control"
+          ],
+          "retired_kg": "1/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 25,
+          "energy_kwh": "195",
+          "event": "control_failure",
+          "incremental_year_cost_eur": "237/2",
+          "intervention_eur": 60,
+          "physical_service_h": 975,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "1/2",
+          "qualification": "unverified",
+          "qualified_service_h": 975,
+          "replaced_blocks": [
+            "controller"
+          ],
+          "retained_original_kg": "19/2",
+          "retired_functions": [
+            "control"
+          ],
+          "retired_kg": "1/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "467",
+          "intervention_eur": 440,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "8",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "housing"
+          ],
+          "retained_original_kg": "2",
+          "retired_functions": [
+            "housing"
+          ],
+          "retired_kg": "8",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "494",
+          "intervention_eur": 440,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "8",
+          "qualification": "model_qualified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "housing"
+          ],
+          "retained_original_kg": "2",
+          "retired_functions": [
+            "housing"
+          ],
+          "retired_kg": "8",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "467",
+          "intervention_eur": 440,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "8",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "housing"
+          ],
+          "retained_original_kg": "2",
+          "retired_functions": [
+            "housing"
+          ],
+          "retired_kg": "8",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 100,
+          "energy_kwh": "180",
+          "event": "housing_failure",
+          "incremental_year_cost_eur": "494",
+          "intervention_eur": 440,
+          "physical_service_h": 900,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "8",
+          "qualification": "unverified",
+          "qualified_service_h": 900,
+          "replaced_blocks": [
+            "housing"
+          ],
+          "retained_original_kg": "2",
+          "retired_functions": [
+            "housing"
+          ],
+          "retired_kg": "8",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 25,
+          "energy_kwh": "195",
+          "event": "protocol",
+          "incremental_year_cost_eur": "477/4",
+          "intervention_eur": 90,
+          "physical_service_h": 975,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "1/2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 975,
+          "replaced_blocks": [
+            "controller"
+          ],
+          "retained_original_kg": "19/2",
+          "retired_functions": [
+            "control"
+          ],
+          "retired_kg": "1/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 25,
+          "energy_kwh": "195",
+          "event": "protocol",
+          "incremental_year_cost_eur": "297/2",
+          "intervention_eur": 90,
+          "physical_service_h": 975,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "1/2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 975,
+          "replaced_blocks": [
+            "controller"
+          ],
+          "retained_original_kg": "19/2",
+          "retired_functions": [
+            "control"
+          ],
+          "retired_kg": "1/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "protocol",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "protocol",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 35,
+          "energy_kwh": "1351/10",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "34053/200",
+          "intervention_eur": 150,
+          "physical_service_h": 965,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "3/2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 965,
+          "replaced_blocks": [
+            "drive"
+          ],
+          "retained_original_kg": "17/2",
+          "retired_functions": [
+            "air"
+          ],
+          "retired_kg": "3/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 35,
+          "energy_kwh": "1351/10",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "19053/100",
+          "intervention_eur": 150,
+          "physical_service_h": 965,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "3/2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 965,
+          "replaced_blocks": [
+            "drive"
+          ],
+          "retained_original_kg": "17/2",
+          "retired_functions": [
+            "air"
+          ],
+          "retired_kg": "3/2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "efficiency",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 60,
+          "energy_kwh": "658/5",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "12987/50",
+          "intervention_eur": 240,
+          "physical_service_h": 940,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 940,
+          "replaced_blocks": [
+            "drive",
+            "controller"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 60,
+          "energy_kwh": "658/5",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "6987/25",
+          "intervention_eur": 240,
+          "physical_service_h": 940,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "2",
+          "qualification": "model_qualified",
+          "qualified_service_h": 940,
+          "replaced_blocks": [
+            "drive",
+            "controller"
+          ],
+          "retained_original_kg": "8",
+          "retired_functions": [
+            "air",
+            "control"
+          ],
+          "retired_kg": "2",
+          "status": "SIMULATED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "30",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/20",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        },
+        {
+          "architecture": "split",
+          "collateral_functions": [],
+          "downtime_h": 0,
+          "energy_kwh": "200",
+          "event": "both_upgrades",
+          "incremental_year_cost_eur": "60",
+          "intervention_eur": 0,
+          "physical_service_h": 1000,
+          "price_eur_kwh": "3/10",
+          "purchased_kg": "0",
+          "qualification": "unverified",
+          "qualified_service_h": 0,
+          "replaced_blocks": [],
+          "retained_original_kg": "10",
+          "retired_functions": [],
+          "retired_kg": "0",
+          "status": "UNVERIFIED"
+        }
+      ],
+      "schema": "recompositio170.v1",
+      "scope": "One fixed event and one year; replacement costs are incremental, existing acquisition sunk. No material or software qualification."
+    },
+    "residues": [
+      "Fixed partition counts do not measure actual interface complexity or qualification.",
+      "One-year independent event comparisons are not lifecycle forecasts; acquisition cost is excluded from incremental costs.",
+      "Finer modularity is not always preferable: simultaneous upgrades have intervention overhead. Retired mass is not verified recycling."
+    ],
+    "schema": "architectura.campaign171.v1"
+  },
+  "integrity": {
+    "objects": 178,
+    "states": 33,
+    "branches": {
+      "main": "0b7a5db9bbec5c6257d475b2b1ff5c69819f2a638a1c7b193f4bc6537903baa2"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS",
+    "resolution_reports": 1,
+    "resolution_replay": "PASS",
+    "crucis_reports": 1,
+    "crucis_replay": "PASS",
+    "synthesis102_reports": 1,
+    "synthesis102_replay": "PASS",
+    "composita105_reports": 1,
+    "composita105_replay": "PASS",
+    "universitas108_reports": 1,
+    "universitas108_replay": "PASS",
+    "morphismus111_reports": 1,
+    "morphismus111_replay": "PASS",
+    "ignis114_reports": 1,
+    "ignis114_replay": "PASS",
+    "polyphonia117_reports": 1,
+    "polyphonia117_replay": "PASS",
+    "pressio120_reports": 1,
+    "pressio120_replay": "PASS",
+    "dynamica123_reports": 1,
+    "dynamica123_replay": "PASS",
+    "discontinuitas126_reports": 1,
+    "discontinuitas126_replay": "PASS",
+    "abductio129_reports": 1,
+    "abductio129_replay": "PASS",
+    "causal132_reports": 1,
+    "causal132_replay": "PASS",
+    "exploratio135_reports": 1,
+    "exploratio135_replay": "PASS",
+    "robustitas138_reports": 1,
+    "robustitas138_replay": "PASS",
+    "plasticitas141_reports": 1,
+    "plasticitas141_replay": "PASS",
+    "metacognitio144_reports": 1,
+    "metacognitio144_replay": "PASS",
+    "reflexiva147_reports": 1,
+    "reflexiva147_replay": "PASS",
+    "epistemologia150_reports": 1,
+    "epistemologia150_replay": "PASS",
+    "praxis153_reports": 1,
+    "praxis153_replay": "PASS",
+    "realisatio156_reports": 1,
+    "realisatio156_replay": "PASS",
+    "industrialisatio159_reports": 1,
+    "industrialisatio159_replay": "PASS",
+    "organum162_reports": 1,
+    "organum162_replay": "PASS",
+    "vita165_reports": 1,
+    "vita165_replay": "PASS",
+    "evolutio168_reports": 1,
+    "evolutio168_replay": "PASS",
+    "architectura171_reports": 1,
+    "architectura171_replay": "PASS"
+  }
+}

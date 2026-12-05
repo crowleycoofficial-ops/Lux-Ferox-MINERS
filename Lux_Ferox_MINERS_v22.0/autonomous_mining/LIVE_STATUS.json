@@ -1,0 +1,69 @@
+{
+  "dns": [
+    {
+      "host": "api.crossref.org",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "api.openalex.org",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "zenodo.org",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "export.arxiv.org",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "api.archives-ouvertes.fr",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "www.ebi.ac.uk",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "api.github.com",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "archive.org",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "archive.softwareheritage.org",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "ntrs.nasa.gov",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "ops.epo.org",
+      "dns": "FAILED",
+      "error": "gaierror"
+    },
+    {
+      "host": "bigquery.googleapis.com",
+      "dns": "FAILED",
+      "error": "gaierror"
+    }
+  ],
+  "sftp": "NOT_ATTEMPTED_NO_PROVIDER_HOST_OR_CREDENTIALS",
+  "bigquery": "NOT_ATTEMPTED_NO_PROJECT_OR_CREDENTIALS",
+  "paramiko_available": false,
+  "docker_available": false,
+  "note": "DNS only; no HTTP requests or cloud billing attempted."
+}

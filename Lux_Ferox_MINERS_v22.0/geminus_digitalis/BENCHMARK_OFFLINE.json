@@ -1,0 +1,34 @@
+{
+  "schema": "geminus.fixed.v1",
+  "scope": "synthetic insulated thermal graphs, 1 J/K per cell, 1 s step, 0.125 W/K per edge, fixed 8 steps",
+  "training_geometries": [
+    "path",
+    "ring"
+  ],
+  "heldout_geometries": [
+    "grid",
+    "three_rows",
+    "grid_2x3",
+    "ring_12"
+  ],
+  "profiles": [
+    "gradient",
+    "uniform",
+    "alternating"
+  ],
+  "coefficient_exact": [
+    "1",
+    "-30236852951293/32490404184064",
+    "19591484109983/64980808368128",
+    "-1069932754573/32490404184064"
+  ],
+  "coefficient_float": [
+    1.0,
+    -0.9306394829684412,
+    0.30149646644888917,
+    -0.03293073082475792
+  ],
+  "training_cases": 6,
+  "physical_validation": false,
+  "live_twin": false
+}

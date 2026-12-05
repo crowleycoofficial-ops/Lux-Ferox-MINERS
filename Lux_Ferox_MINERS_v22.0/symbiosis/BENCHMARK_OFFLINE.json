@@ -1,0 +1,2231 @@
+{
+  "schema": "symbiosis.benchmark.v1",
+  "variants": {
+    "baseline": {
+      "receipt": {
+        "head": "c9b2be4dc33399ec608cc26f456bc9135dad5a4165306e45f7636e5d9e341ce6",
+        "report": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+        "reused": false,
+        "cost_units": 126,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 4,
+          "unique": 1,
+          "solver_calls": 1,
+          "persistent_hits_unique": 0,
+          "batch_duplicates_avoided": 3,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 9558431,
+            "process_cpu_ns": 6473647
+          }
+        }
+      },
+      "report": {
+        "check_passed": true,
+        "edges": [
+          {
+            "demand_K": 283,
+            "kind": "bounded_low_temperature_heat_port",
+            "source": "thermal",
+            "source_K": 288,
+            "target": "energy",
+            "unit": "J",
+            "window_seconds": 3600
+          },
+          {
+            "kind": "embedded_auxiliary_heat_service",
+            "source": "energy",
+            "target": "material"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:raw"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:lossless"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:quantized"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:erasure"
+          }
+        ],
+        "flux": {
+          "calculation": {
+            "actual_calls": "see separate operational receipt",
+            "distinct_thermal_calculations": 1,
+            "equivalent_batch_requests": 3,
+            "requested_thermal_calculations": 4,
+            "unit": "request"
+          },
+          "energy": {
+            "auxiliary_electric": 48960,
+            "auxiliary_heat_balance": 0,
+            "auxiliary_heat_unmet": 0,
+            "budget_margin": 2908701.510737368,
+            "greenhouse_heat_balance": 0.0,
+            "greenhouse_ideal_electric": 6027650.489262632,
+            "shared_budget": 9000000,
+            "sorting_electric": 14688,
+            "total_electric": 6091298.489262632,
+            "unit": "J"
+          },
+          "information": {
+            "alternative_payloads": {
+              "erasure": {
+                "coverage": 0.8083333333333333,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.6494715072517026,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00014246857085643125,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 0.920272198882149,
+                "mutual_information_received_bins_bits": 1.122323163593606,
+                "payload_bytes": 508,
+                "payload_ratio": 1.0583333333333333,
+                "raw_bytes": 480,
+                "received": 97,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "lossless": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 159,
+                "payload_ratio": 0.33125,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "quantized": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 2.1876049651574516,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": false,
+                "logical_samples_processed": 120,
+                "mae_K": 0.03259551211005428,
+                "max_error_K": 0.1228844916024272,
+                "mutual_information_all_bins_bits": 1.1465993302237372,
+                "mutual_information_received_bins_bits": 1.1465993302237372,
+                "payload_bytes": 57,
+                "payload_ratio": 0.11875,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "raw": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 480,
+                "payload_ratio": 1.0,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              }
+            },
+            "independent_observation_sets": 1,
+            "shared_thermal_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "unit": "byte"
+          },
+          "matter": {
+            "balance_by_component": {
+              "glass": 0,
+              "other": 0,
+              "paper": 0
+            },
+            "correct": 851,
+            "initial": 1000,
+            "residual": 89,
+            "sorted": 911,
+            "unit": "g"
+          }
+        },
+        "metrics": {
+          "auxiliary_balance_J": 0,
+          "auxiliary_electric_J": 48960,
+          "correct_g": 851,
+          "final_storage_J": 0,
+          "greenhouse_delta_J": -148252.12459366227,
+          "offered_J": 92160,
+          "recovered_J": 0,
+          "remaining_signed_greenhouse_exchange_J": 6083742.613856295,
+          "sorting_electric_J": 14688,
+          "thermal_balance_J": -9.313225746154785e-10,
+          "total_electric_J": 6091298.489262632,
+          "unmet_J": 0
+        },
+        "model": "symbiosis.civil_heat_cascade.v1",
+        "nodes": {
+          "energy": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+          "organum": "d0a855bb3c6b0b7c9c647dd3565a9c8cf30762b5b5190172bd03a7424444707e",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "collection_permille": [
+            40,
+            0
+          ],
+          "organum": {
+            "codecs": [
+              "raw",
+              "lossless",
+              "quantized",
+              "erasure"
+            ],
+            "electric_budget_J": 9000000,
+            "erasure_permille": 200,
+            "material": {
+              "feed_g": {
+                "glass": 300,
+                "other": 100,
+                "paper": 600
+              },
+              "heat": {
+                "capacity_J": 20000,
+                "demand_J": [
+                  0,
+                  0
+                ],
+                "demand_K": 283,
+                "electricity_limit_J": 60000,
+                "initial_J": 0,
+                "loss_permille": 20,
+                "policy": "baseline",
+                "recovery_limit_J": 60000,
+                "reference_K": 273,
+                "source_J": [
+                  0,
+                  0
+                ],
+                "source_K": 288,
+                "step_seconds": 3600
+              },
+              "heat_J_per_g": 40,
+              "policy": "recirculate",
+              "routing_permille": {
+                "glass": {
+                  "glass_bin": 850,
+                  "paper_bin": 30
+                },
+                "other": {
+                  "glass_bin": 100,
+                  "paper_bin": 100
+                },
+                "paper": {
+                  "glass_bin": 20,
+                  "paper_bin": 800
+                }
+              },
+              "sorting_J_per_g": 12,
+              "sorting_budget_J": 20000
+            },
+            "quantum_mK": 250,
+            "seed": 26,
+            "thermal": {
+              "ambient": 12,
+              "capacity": 120000,
+              "cold_ambient": 5,
+              "conductance": 80,
+              "initial": 20,
+              "policy": "pi",
+              "power_limit": 1800,
+              "shock_end": 120,
+              "shock_start": 60,
+              "step_seconds": 60,
+              "steps": 120,
+              "target": 20
+            }
+          }
+        },
+        "physical_validations": 0,
+        "plan_resource_feasible": true,
+        "residues": [
+          {
+            "item": {
+              "composition_g": {
+                "glass": 5,
+                "other": 64,
+                "paper": 20
+              },
+              "kind": "material_residue"
+            },
+            "node": "material",
+            "source_sha256": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "paper_bin",
+              "composition_g": {
+                "glass": 10,
+                "other": 18
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "glass_bin",
+              "composition_g": {
+                "other": 18,
+                "paper": 14
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "a0f247247196fe40dd7039bf8e129437a62263db640d41aef0220f70a973e2b8",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "energy_J": 92160,
+              "kind": "rejected_J"
+            },
+            "node": "energy",
+            "source_sha256": "b673580008ae02060fc511b3fc15974c4847e1d53d66bea0957c97a595d4ebfa",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "tracking_outside_band",
+              "samples": 56
+            },
+            "node": "thermal",
+            "source_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "quantization",
+              "max_error_K": 0.1228844916024272,
+              "quantum_mK": 250
+            },
+            "node": "info:quantized",
+            "source_sha256": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "indices": [
+                8,
+                9,
+                14,
+                19,
+                33,
+                38,
+                39,
+                51,
+                52,
+                59,
+                61,
+                63,
+                78,
+                90,
+                91,
+                92,
+                93,
+                94,
+                99,
+                100,
+                107,
+                111,
+                114
+              ],
+              "kind": "missing_observations"
+            },
+            "node": "info:erasure",
+            "source_sha256": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+            "stock_accounting": "reference_only"
+          }
+        ],
+        "schema": "symbiosis.report.v1",
+        "scope": "offline idealized civil heat cascade; fixed prescribed greenhouse exchange; low-temperature auxiliary service is synthetic; intra-window availability idealized, no exchanger design, feedback or actual actuation; sorting electricity excluded from thermal balance but included in total electricity",
+        "windows": [
+          {
+            "auxiliary_electric_J": 40000,
+            "charge_J": 0,
+            "delivered_J": 40000,
+            "direct_J": 0,
+            "discharge_J": 0,
+            "eligible_outward_J": 2304000.0,
+            "end_s": 3600,
+            "offered_J": 92160,
+            "port_balance_J": 0,
+            "rejected_J": 92160,
+            "remaining_signed_exchange_J": 2211840.0,
+            "signed_greenhouse_loss_J": 2304000.0,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "unmet_J": 0
+          },
+          {
+            "auxiliary_electric_J": 8960,
+            "charge_J": 0,
+            "delivered_J": 8960,
+            "direct_J": 0,
+            "discharge_J": 0,
+            "eligible_outward_J": 3871902.6138562947,
+            "end_s": 7200,
+            "offered_J": 0,
+            "port_balance_J": 0,
+            "rejected_J": 0,
+            "remaining_signed_exchange_J": 3871902.6138562947,
+            "signed_greenhouse_loss_J": 3871902.6138562947,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "unmet_J": 0
+          }
+        ]
+      }
+    },
+    "direct": {
+      "receipt": {
+        "head": "6299088dd69a221cc7aff4848affa499dce3cffa105e18634a8808207e10ad71",
+        "report": "dfb48c3f89ac92ba4e396b3e26514cbb16534a3d425039e3669a31a22dcf6de2",
+        "reused": false,
+        "cost_units": 126,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 4,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 3,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 4253032,
+            "process_cpu_ns": 4254908
+          }
+        }
+      },
+      "report": {
+        "check_passed": true,
+        "edges": [
+          {
+            "demand_K": 283,
+            "kind": "bounded_low_temperature_heat_port",
+            "source": "thermal",
+            "source_K": 288,
+            "target": "energy",
+            "unit": "J",
+            "window_seconds": 3600
+          },
+          {
+            "kind": "embedded_auxiliary_heat_service",
+            "source": "energy",
+            "target": "material"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:raw"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:lossless"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:quantized"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:erasure"
+          }
+        ],
+        "flux": {
+          "calculation": {
+            "actual_calls": "see separate operational receipt",
+            "distinct_thermal_calculations": 1,
+            "equivalent_batch_requests": 3,
+            "requested_thermal_calculations": 4,
+            "unit": "request"
+          },
+          "energy": {
+            "auxiliary_electric": 8960,
+            "auxiliary_heat_balance": 0,
+            "auxiliary_heat_unmet": 0,
+            "budget_margin": 2948701.510737368,
+            "greenhouse_heat_balance": 0.0,
+            "greenhouse_ideal_electric": 6027650.489262632,
+            "shared_budget": 9000000,
+            "sorting_electric": 14688,
+            "total_electric": 6051298.489262632,
+            "unit": "J"
+          },
+          "information": {
+            "alternative_payloads": {
+              "erasure": {
+                "coverage": 0.8083333333333333,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.6494715072517026,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00014246857085643125,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 0.920272198882149,
+                "mutual_information_received_bins_bits": 1.122323163593606,
+                "payload_bytes": 508,
+                "payload_ratio": 1.0583333333333333,
+                "raw_bytes": 480,
+                "received": 97,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "lossless": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 159,
+                "payload_ratio": 0.33125,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "quantized": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 2.1876049651574516,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": false,
+                "logical_samples_processed": 120,
+                "mae_K": 0.03259551211005428,
+                "max_error_K": 0.1228844916024272,
+                "mutual_information_all_bins_bits": 1.1465993302237372,
+                "mutual_information_received_bins_bits": 1.1465993302237372,
+                "payload_bytes": 57,
+                "payload_ratio": 0.11875,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "raw": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 480,
+                "payload_ratio": 1.0,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              }
+            },
+            "independent_observation_sets": 1,
+            "shared_thermal_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "unit": "byte"
+          },
+          "matter": {
+            "balance_by_component": {
+              "glass": 0,
+              "other": 0,
+              "paper": 0
+            },
+            "correct": 851,
+            "initial": 1000,
+            "residual": 89,
+            "sorted": 911,
+            "unit": "g"
+          }
+        },
+        "metrics": {
+          "auxiliary_balance_J": 0,
+          "auxiliary_electric_J": 8960,
+          "correct_g": 851,
+          "final_storage_J": 0,
+          "greenhouse_delta_J": -148252.12459366227,
+          "offered_J": 92160,
+          "recovered_J": 40000,
+          "remaining_signed_greenhouse_exchange_J": 6083742.613856295,
+          "sorting_electric_J": 14688,
+          "thermal_balance_J": -9.313225746154785e-10,
+          "total_electric_J": 6051298.489262632,
+          "unmet_J": 0
+        },
+        "model": "symbiosis.civil_heat_cascade.v1",
+        "nodes": {
+          "energy": "87618b9cfb999e2923dfdb809d7178436010603dc3b69859005428953b253989",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "ba43a11557504a8b90c53586115b4b5cccdd2dc13d83b30415841fdaaf0ac603",
+          "organum": "ed52aa85e4f6eebacf8ad210985c0a32f158be718581954740dab8ff60729127",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "collection_permille": [
+            40,
+            0
+          ],
+          "organum": {
+            "codecs": [
+              "raw",
+              "lossless",
+              "quantized",
+              "erasure"
+            ],
+            "electric_budget_J": 9000000,
+            "erasure_permille": 200,
+            "material": {
+              "feed_g": {
+                "glass": 300,
+                "other": 100,
+                "paper": 600
+              },
+              "heat": {
+                "capacity_J": 20000,
+                "demand_J": [
+                  0,
+                  0
+                ],
+                "demand_K": 283,
+                "electricity_limit_J": 60000,
+                "initial_J": 0,
+                "loss_permille": 20,
+                "policy": "direct",
+                "recovery_limit_J": 60000,
+                "reference_K": 273,
+                "source_J": [
+                  0,
+                  0
+                ],
+                "source_K": 288,
+                "step_seconds": 3600
+              },
+              "heat_J_per_g": 40,
+              "policy": "recirculate",
+              "routing_permille": {
+                "glass": {
+                  "glass_bin": 850,
+                  "paper_bin": 30
+                },
+                "other": {
+                  "glass_bin": 100,
+                  "paper_bin": 100
+                },
+                "paper": {
+                  "glass_bin": 20,
+                  "paper_bin": 800
+                }
+              },
+              "sorting_J_per_g": 12,
+              "sorting_budget_J": 20000
+            },
+            "quantum_mK": 250,
+            "seed": 26,
+            "thermal": {
+              "ambient": 12,
+              "capacity": 120000,
+              "cold_ambient": 5,
+              "conductance": 80,
+              "initial": 20,
+              "policy": "pi",
+              "power_limit": 1800,
+              "shock_end": 120,
+              "shock_start": 60,
+              "step_seconds": 60,
+              "steps": 120,
+              "target": 20
+            }
+          }
+        },
+        "physical_validations": 0,
+        "plan_resource_feasible": true,
+        "residues": [
+          {
+            "item": {
+              "composition_g": {
+                "glass": 5,
+                "other": 64,
+                "paper": 20
+              },
+              "kind": "material_residue"
+            },
+            "node": "material",
+            "source_sha256": "ba43a11557504a8b90c53586115b4b5cccdd2dc13d83b30415841fdaaf0ac603",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "paper_bin",
+              "composition_g": {
+                "glass": 10,
+                "other": 18
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "ba43a11557504a8b90c53586115b4b5cccdd2dc13d83b30415841fdaaf0ac603",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "glass_bin",
+              "composition_g": {
+                "other": 18,
+                "paper": 14
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "ba43a11557504a8b90c53586115b4b5cccdd2dc13d83b30415841fdaaf0ac603",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "energy_J": 52160,
+              "kind": "rejected_J"
+            },
+            "node": "energy",
+            "source_sha256": "87618b9cfb999e2923dfdb809d7178436010603dc3b69859005428953b253989",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "tracking_outside_band",
+              "samples": 56
+            },
+            "node": "thermal",
+            "source_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "quantization",
+              "max_error_K": 0.1228844916024272,
+              "quantum_mK": 250
+            },
+            "node": "info:quantized",
+            "source_sha256": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "indices": [
+                8,
+                9,
+                14,
+                19,
+                33,
+                38,
+                39,
+                51,
+                52,
+                59,
+                61,
+                63,
+                78,
+                90,
+                91,
+                92,
+                93,
+                94,
+                99,
+                100,
+                107,
+                111,
+                114
+              ],
+              "kind": "missing_observations"
+            },
+            "node": "info:erasure",
+            "source_sha256": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+            "stock_accounting": "reference_only"
+          }
+        ],
+        "schema": "symbiosis.report.v1",
+        "scope": "offline idealized civil heat cascade; fixed prescribed greenhouse exchange; low-temperature auxiliary service is synthetic; intra-window availability idealized, no exchanger design, feedback or actual actuation; sorting electricity excluded from thermal balance but included in total electricity",
+        "windows": [
+          {
+            "auxiliary_electric_J": 0,
+            "charge_J": 0,
+            "delivered_J": 40000,
+            "direct_J": 40000,
+            "discharge_J": 0,
+            "eligible_outward_J": 2304000.0,
+            "end_s": 3600,
+            "offered_J": 92160,
+            "port_balance_J": 0,
+            "rejected_J": 52160,
+            "remaining_signed_exchange_J": 2211840.0,
+            "signed_greenhouse_loss_J": 2304000.0,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "unmet_J": 0
+          },
+          {
+            "auxiliary_electric_J": 8960,
+            "charge_J": 0,
+            "delivered_J": 8960,
+            "direct_J": 0,
+            "discharge_J": 0,
+            "eligible_outward_J": 3871902.6138562947,
+            "end_s": 7200,
+            "offered_J": 0,
+            "port_balance_J": 0,
+            "rejected_J": 0,
+            "remaining_signed_exchange_J": 3871902.6138562947,
+            "signed_greenhouse_loss_J": 3871902.6138562947,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "unmet_J": 0
+          }
+        ]
+      }
+    },
+    "storage": {
+      "receipt": {
+        "head": "aa557679c6a2172b49bafd4fa28687e955f908fce11398f7e6e2347867d8a045",
+        "report": "672a29a69a652ad703fac7c4f80f839506f53ecd2eda0960ea57af675e2a9c54",
+        "reused": false,
+        "cost_units": 126,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 4,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 3,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 3499374,
+            "process_cpu_ns": 3499663
+          }
+        }
+      },
+      "report": {
+        "check_passed": true,
+        "edges": [
+          {
+            "demand_K": 283,
+            "kind": "bounded_low_temperature_heat_port",
+            "source": "thermal",
+            "source_K": 288,
+            "target": "energy",
+            "unit": "J",
+            "window_seconds": 3600
+          },
+          {
+            "kind": "embedded_auxiliary_heat_service",
+            "source": "energy",
+            "target": "material"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:raw"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:lossless"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:quantized"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:erasure"
+          }
+        ],
+        "flux": {
+          "calculation": {
+            "actual_calls": "see separate operational receipt",
+            "distinct_thermal_calculations": 1,
+            "equivalent_batch_requests": 3,
+            "requested_thermal_calculations": 4,
+            "unit": "request"
+          },
+          "energy": {
+            "auxiliary_electric": 0,
+            "auxiliary_heat_balance": 0,
+            "auxiliary_heat_unmet": 0,
+            "budget_margin": 2957661.510737368,
+            "greenhouse_heat_balance": 0.0,
+            "greenhouse_ideal_electric": 6027650.489262632,
+            "shared_budget": 9000000,
+            "sorting_electric": 14688,
+            "total_electric": 6042338.489262632,
+            "unit": "J"
+          },
+          "information": {
+            "alternative_payloads": {
+              "erasure": {
+                "coverage": 0.8083333333333333,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.6494715072517026,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00014246857085643125,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 0.920272198882149,
+                "mutual_information_received_bins_bits": 1.122323163593606,
+                "payload_bytes": 508,
+                "payload_ratio": 1.0583333333333333,
+                "raw_bytes": 480,
+                "received": 97,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "lossless": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 159,
+                "payload_ratio": 0.33125,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "quantized": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 2.1876049651574516,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": false,
+                "logical_samples_processed": 120,
+                "mae_K": 0.03259551211005428,
+                "max_error_K": 0.1228844916024272,
+                "mutual_information_all_bins_bits": 1.1465993302237372,
+                "mutual_information_received_bins_bits": 1.1465993302237372,
+                "payload_bytes": 57,
+                "payload_ratio": 0.11875,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "raw": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 480,
+                "payload_ratio": 1.0,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              }
+            },
+            "independent_observation_sets": 1,
+            "shared_thermal_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "unit": "byte"
+          },
+          "matter": {
+            "balance_by_component": {
+              "glass": 0,
+              "other": 0,
+              "paper": 0
+            },
+            "correct": 851,
+            "initial": 1000,
+            "residual": 89,
+            "sorted": 911,
+            "unit": "g"
+          }
+        },
+        "metrics": {
+          "auxiliary_balance_J": 0,
+          "auxiliary_electric_J": 0,
+          "correct_g": 851,
+          "final_storage_J": 10640,
+          "greenhouse_delta_J": -148252.12459366227,
+          "offered_J": 92160,
+          "recovered_J": 48960,
+          "remaining_signed_greenhouse_exchange_J": 6083742.613856295,
+          "sorting_electric_J": 14688,
+          "thermal_balance_J": -9.313225746154785e-10,
+          "total_electric_J": 6042338.489262632,
+          "unmet_J": 0
+        },
+        "model": "symbiosis.civil_heat_cascade.v1",
+        "nodes": {
+          "energy": "6094406875d4ee3dfe9020983b906300ad685f46730ad5a6af2763e6e95334da",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "5424f6dc72b740b74e4a5ed61150666f70f51998bcfb98f109efab75d200b586",
+          "organum": "2a2025a227647ebeef3f820dea8586387c512a9b83821586b6adfb0a5431872a",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "collection_permille": [
+            40,
+            0
+          ],
+          "organum": {
+            "codecs": [
+              "raw",
+              "lossless",
+              "quantized",
+              "erasure"
+            ],
+            "electric_budget_J": 9000000,
+            "erasure_permille": 200,
+            "material": {
+              "feed_g": {
+                "glass": 300,
+                "other": 100,
+                "paper": 600
+              },
+              "heat": {
+                "capacity_J": 20000,
+                "demand_J": [
+                  0,
+                  0
+                ],
+                "demand_K": 283,
+                "electricity_limit_J": 60000,
+                "initial_J": 0,
+                "loss_permille": 20,
+                "policy": "storage",
+                "recovery_limit_J": 60000,
+                "reference_K": 273,
+                "source_J": [
+                  0,
+                  0
+                ],
+                "source_K": 288,
+                "step_seconds": 3600
+              },
+              "heat_J_per_g": 40,
+              "policy": "recirculate",
+              "routing_permille": {
+                "glass": {
+                  "glass_bin": 850,
+                  "paper_bin": 30
+                },
+                "other": {
+                  "glass_bin": 100,
+                  "paper_bin": 100
+                },
+                "paper": {
+                  "glass_bin": 20,
+                  "paper_bin": 800
+                }
+              },
+              "sorting_J_per_g": 12,
+              "sorting_budget_J": 20000
+            },
+            "quantum_mK": 250,
+            "seed": 26,
+            "thermal": {
+              "ambient": 12,
+              "capacity": 120000,
+              "cold_ambient": 5,
+              "conductance": 80,
+              "initial": 20,
+              "policy": "pi",
+              "power_limit": 1800,
+              "shock_end": 120,
+              "shock_start": 60,
+              "step_seconds": 60,
+              "steps": 120,
+              "target": 20
+            }
+          }
+        },
+        "physical_validations": 0,
+        "plan_resource_feasible": true,
+        "residues": [
+          {
+            "item": {
+              "composition_g": {
+                "glass": 5,
+                "other": 64,
+                "paper": 20
+              },
+              "kind": "material_residue"
+            },
+            "node": "material",
+            "source_sha256": "5424f6dc72b740b74e4a5ed61150666f70f51998bcfb98f109efab75d200b586",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "paper_bin",
+              "composition_g": {
+                "glass": 10,
+                "other": 18
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "5424f6dc72b740b74e4a5ed61150666f70f51998bcfb98f109efab75d200b586",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "glass_bin",
+              "composition_g": {
+                "other": 18,
+                "paper": 14
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "5424f6dc72b740b74e4a5ed61150666f70f51998bcfb98f109efab75d200b586",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "energy_J": 32160,
+              "kind": "rejected_J"
+            },
+            "node": "energy",
+            "source_sha256": "6094406875d4ee3dfe9020983b906300ad685f46730ad5a6af2763e6e95334da",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "energy_J": 400,
+              "kind": "storage_loss_J"
+            },
+            "node": "energy",
+            "source_sha256": "6094406875d4ee3dfe9020983b906300ad685f46730ad5a6af2763e6e95334da",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "tracking_outside_band",
+              "samples": 56
+            },
+            "node": "thermal",
+            "source_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "quantization",
+              "max_error_K": 0.1228844916024272,
+              "quantum_mK": 250
+            },
+            "node": "info:quantized",
+            "source_sha256": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "indices": [
+                8,
+                9,
+                14,
+                19,
+                33,
+                38,
+                39,
+                51,
+                52,
+                59,
+                61,
+                63,
+                78,
+                90,
+                91,
+                92,
+                93,
+                94,
+                99,
+                100,
+                107,
+                111,
+                114
+              ],
+              "kind": "missing_observations"
+            },
+            "node": "info:erasure",
+            "source_sha256": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "energy_J": 10640,
+              "kind": "stored_heat_remaining"
+            },
+            "node": "symbiosis",
+            "stock_accounting": "reference_only"
+          }
+        ],
+        "schema": "symbiosis.report.v1",
+        "scope": "offline idealized civil heat cascade; fixed prescribed greenhouse exchange; low-temperature auxiliary service is synthetic; intra-window availability idealized, no exchanger design, feedback or actual actuation; sorting electricity excluded from thermal balance but included in total electricity",
+        "windows": [
+          {
+            "auxiliary_electric_J": 0,
+            "charge_J": 20000,
+            "delivered_J": 40000,
+            "direct_J": 40000,
+            "discharge_J": 0,
+            "eligible_outward_J": 2304000.0,
+            "end_s": 3600,
+            "offered_J": 92160,
+            "port_balance_J": 0,
+            "rejected_J": 32160,
+            "remaining_signed_exchange_J": 2211840.0,
+            "signed_greenhouse_loss_J": 2304000.0,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 20000,
+            "unmet_J": 0
+          },
+          {
+            "auxiliary_electric_J": 0,
+            "charge_J": 0,
+            "delivered_J": 8960,
+            "direct_J": 0,
+            "discharge_J": 8960,
+            "eligible_outward_J": 3871902.6138562947,
+            "end_s": 7200,
+            "offered_J": 0,
+            "port_balance_J": 0,
+            "rejected_J": 0,
+            "remaining_signed_exchange_J": 3871902.6138562947,
+            "signed_greenhouse_loss_J": 3871902.6138562947,
+            "start_s": 3600,
+            "storage_loss_J": 400,
+            "store_J": 10640,
+            "unmet_J": 0
+          }
+        ]
+      }
+    },
+    "no_collection": {
+      "receipt": {
+        "head": "76b98f263fb8bdbc78ea7d15f2b8d372cdc934bb65fe766c573bbb69e4fad7f1",
+        "report": "8df64f26bed476c96c202d53be7f3fe64f75d5940ef463becf23a97ec0a605b7",
+        "reused": false,
+        "cost_units": 126,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 4,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 3,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 5949992,
+            "process_cpu_ns": 5950156
+          }
+        }
+      },
+      "report": {
+        "check_passed": true,
+        "edges": [
+          {
+            "demand_K": 283,
+            "kind": "bounded_low_temperature_heat_port",
+            "source": "thermal",
+            "source_K": 288,
+            "target": "energy",
+            "unit": "J",
+            "window_seconds": 3600
+          },
+          {
+            "kind": "embedded_auxiliary_heat_service",
+            "source": "energy",
+            "target": "material"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:raw"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:lossless"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:quantized"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:erasure"
+          }
+        ],
+        "flux": {
+          "calculation": {
+            "actual_calls": "see separate operational receipt",
+            "distinct_thermal_calculations": 1,
+            "equivalent_batch_requests": 3,
+            "requested_thermal_calculations": 4,
+            "unit": "request"
+          },
+          "energy": {
+            "auxiliary_electric": 48960,
+            "auxiliary_heat_balance": 0,
+            "auxiliary_heat_unmet": 0,
+            "budget_margin": 2908701.510737368,
+            "greenhouse_heat_balance": 0.0,
+            "greenhouse_ideal_electric": 6027650.489262632,
+            "shared_budget": 9000000,
+            "sorting_electric": 14688,
+            "total_electric": 6091298.489262632,
+            "unit": "J"
+          },
+          "information": {
+            "alternative_payloads": {
+              "erasure": {
+                "coverage": 0.8083333333333333,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.6494715072517026,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00014246857085643125,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 0.920272198882149,
+                "mutual_information_received_bins_bits": 1.122323163593606,
+                "payload_bytes": 508,
+                "payload_ratio": 1.0583333333333333,
+                "raw_bytes": 480,
+                "received": 97,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "lossless": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 159,
+                "payload_ratio": 0.33125,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "quantized": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 2.1876049651574516,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": false,
+                "logical_samples_processed": 120,
+                "mae_K": 0.03259551211005428,
+                "max_error_K": 0.1228844916024272,
+                "mutual_information_all_bins_bits": 1.1465993302237372,
+                "mutual_information_received_bins_bits": 1.1465993302237372,
+                "payload_bytes": 57,
+                "payload_ratio": 0.11875,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "raw": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 480,
+                "payload_ratio": 1.0,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              }
+            },
+            "independent_observation_sets": 1,
+            "shared_thermal_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "unit": "byte"
+          },
+          "matter": {
+            "balance_by_component": {
+              "glass": 0,
+              "other": 0,
+              "paper": 0
+            },
+            "correct": 851,
+            "initial": 1000,
+            "residual": 89,
+            "sorted": 911,
+            "unit": "g"
+          }
+        },
+        "metrics": {
+          "auxiliary_balance_J": 0,
+          "auxiliary_electric_J": 48960,
+          "correct_g": 851,
+          "final_storage_J": 0,
+          "greenhouse_delta_J": -148252.12459366227,
+          "offered_J": 0,
+          "recovered_J": 0,
+          "remaining_signed_greenhouse_exchange_J": 6175902.613856295,
+          "sorting_electric_J": 14688,
+          "thermal_balance_J": -9.313225746154785e-10,
+          "total_electric_J": 6091298.489262632,
+          "unmet_J": 0
+        },
+        "model": "symbiosis.civil_heat_cascade.v1",
+        "nodes": {
+          "energy": "0323f1d6b0081fc952ce6e8714bf1f6f4b50f2043a7cca7c4108a8ea64255ee3",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "1c8705b23ae19f113b826cbfe09b9d246b9f61f08244938fd03dbd6c9fdec5c1",
+          "organum": "3a7d3bf15b4dc7a29b83c873d57fa5da0cec451a87cf1fd29b06e675287f5ae7",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "collection_permille": [
+            0,
+            0
+          ],
+          "organum": {
+            "codecs": [
+              "raw",
+              "lossless",
+              "quantized",
+              "erasure"
+            ],
+            "electric_budget_J": 9000000,
+            "erasure_permille": 200,
+            "material": {
+              "feed_g": {
+                "glass": 300,
+                "other": 100,
+                "paper": 600
+              },
+              "heat": {
+                "capacity_J": 20000,
+                "demand_J": [
+                  0,
+                  0
+                ],
+                "demand_K": 283,
+                "electricity_limit_J": 60000,
+                "initial_J": 0,
+                "loss_permille": 20,
+                "policy": "storage",
+                "recovery_limit_J": 60000,
+                "reference_K": 273,
+                "source_J": [
+                  0,
+                  0
+                ],
+                "source_K": 288,
+                "step_seconds": 3600
+              },
+              "heat_J_per_g": 40,
+              "policy": "recirculate",
+              "routing_permille": {
+                "glass": {
+                  "glass_bin": 850,
+                  "paper_bin": 30
+                },
+                "other": {
+                  "glass_bin": 100,
+                  "paper_bin": 100
+                },
+                "paper": {
+                  "glass_bin": 20,
+                  "paper_bin": 800
+                }
+              },
+              "sorting_J_per_g": 12,
+              "sorting_budget_J": 20000
+            },
+            "quantum_mK": 250,
+            "seed": 26,
+            "thermal": {
+              "ambient": 12,
+              "capacity": 120000,
+              "cold_ambient": 5,
+              "conductance": 80,
+              "initial": 20,
+              "policy": "pi",
+              "power_limit": 1800,
+              "shock_end": 120,
+              "shock_start": 60,
+              "step_seconds": 60,
+              "steps": 120,
+              "target": 20
+            }
+          }
+        },
+        "physical_validations": 0,
+        "plan_resource_feasible": true,
+        "residues": [
+          {
+            "item": {
+              "composition_g": {
+                "glass": 5,
+                "other": 64,
+                "paper": 20
+              },
+              "kind": "material_residue"
+            },
+            "node": "material",
+            "source_sha256": "1c8705b23ae19f113b826cbfe09b9d246b9f61f08244938fd03dbd6c9fdec5c1",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "paper_bin",
+              "composition_g": {
+                "glass": 10,
+                "other": 18
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "1c8705b23ae19f113b826cbfe09b9d246b9f61f08244938fd03dbd6c9fdec5c1",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "glass_bin",
+              "composition_g": {
+                "other": 18,
+                "paper": 14
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "1c8705b23ae19f113b826cbfe09b9d246b9f61f08244938fd03dbd6c9fdec5c1",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "tracking_outside_band",
+              "samples": 56
+            },
+            "node": "thermal",
+            "source_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "quantization",
+              "max_error_K": 0.1228844916024272,
+              "quantum_mK": 250
+            },
+            "node": "info:quantized",
+            "source_sha256": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "indices": [
+                8,
+                9,
+                14,
+                19,
+                33,
+                38,
+                39,
+                51,
+                52,
+                59,
+                61,
+                63,
+                78,
+                90,
+                91,
+                92,
+                93,
+                94,
+                99,
+                100,
+                107,
+                111,
+                114
+              ],
+              "kind": "missing_observations"
+            },
+            "node": "info:erasure",
+            "source_sha256": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+            "stock_accounting": "reference_only"
+          }
+        ],
+        "schema": "symbiosis.report.v1",
+        "scope": "offline idealized civil heat cascade; fixed prescribed greenhouse exchange; low-temperature auxiliary service is synthetic; intra-window availability idealized, no exchanger design, feedback or actual actuation; sorting electricity excluded from thermal balance but included in total electricity",
+        "windows": [
+          {
+            "auxiliary_electric_J": 40000,
+            "charge_J": 0,
+            "delivered_J": 40000,
+            "direct_J": 0,
+            "discharge_J": 0,
+            "eligible_outward_J": 2304000.0,
+            "end_s": 3600,
+            "offered_J": 0,
+            "port_balance_J": 0,
+            "rejected_J": 0,
+            "remaining_signed_exchange_J": 2304000.0,
+            "signed_greenhouse_loss_J": 2304000.0,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "unmet_J": 0
+          },
+          {
+            "auxiliary_electric_J": 8960,
+            "charge_J": 0,
+            "delivered_J": 8960,
+            "direct_J": 0,
+            "discharge_J": 0,
+            "eligible_outward_J": 3871902.6138562947,
+            "end_s": 7200,
+            "offered_J": 0,
+            "port_balance_J": 0,
+            "rejected_J": 0,
+            "remaining_signed_exchange_J": 3871902.6138562947,
+            "signed_greenhouse_loss_J": 3871902.6138562947,
+            "start_s": 3600,
+            "storage_loss_J": 0,
+            "store_J": 0,
+            "unmet_J": 0
+          }
+        ]
+      }
+    },
+    "shortfall": {
+      "receipt": {
+        "head": "1e85b76a534cc21cee0a897af43fab7e0f89cd3dc9b98f32863b317d146ed370",
+        "report": "944a5501c8d6e1c3172b40580eaa5d271fb0282a9c412d97bf1112bf9311b8dc",
+        "reused": false,
+        "cost_units": 126,
+        "compute_receipt": {
+          "schema": "computatio.report.v1",
+          "mode": "cached_sequential",
+          "fingerprint": "60d4ae686659da334f85c18e7a9e8ceb2314e39355748da31261c47f9bf9121b",
+          "requested": 4,
+          "unique": 1,
+          "solver_calls": 0,
+          "persistent_hits_unique": 1,
+          "batch_duplicates_avoided": 3,
+          "result_sha256": [
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+          ],
+          "physical_validations": 0,
+          "measurements": {
+            "wall_ns": 3118561,
+            "process_cpu_ns": 3118571
+          }
+        }
+      },
+      "report": {
+        "check_passed": true,
+        "edges": [
+          {
+            "demand_K": 283,
+            "kind": "bounded_low_temperature_heat_port",
+            "source": "thermal",
+            "source_K": 288,
+            "target": "energy",
+            "unit": "J",
+            "window_seconds": 3600
+          },
+          {
+            "kind": "embedded_auxiliary_heat_service",
+            "source": "energy",
+            "target": "material"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:raw"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:lossless"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:quantized"
+          },
+          {
+            "kind": "same_observations",
+            "source": "thermal",
+            "target": "info:erasure"
+          }
+        ],
+        "flux": {
+          "calculation": {
+            "actual_calls": "see separate operational receipt",
+            "distinct_thermal_calculations": 1,
+            "equivalent_batch_requests": 3,
+            "requested_thermal_calculations": 4,
+            "unit": "request"
+          },
+          "energy": {
+            "auxiliary_electric": 0,
+            "auxiliary_heat_balance": 0,
+            "auxiliary_heat_unmet": 0,
+            "budget_margin": -42338.489262632094,
+            "greenhouse_heat_balance": 0.0,
+            "greenhouse_ideal_electric": 6027650.489262632,
+            "shared_budget": 6000000,
+            "sorting_electric": 14688,
+            "total_electric": 6042338.489262632,
+            "unit": "J"
+          },
+          "information": {
+            "alternative_payloads": {
+              "erasure": {
+                "coverage": 0.8083333333333333,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.6494715072517026,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00014246857085643125,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 0.920272198882149,
+                "mutual_information_received_bins_bits": 1.122323163593606,
+                "payload_bytes": 508,
+                "payload_ratio": 1.0583333333333333,
+                "raw_bytes": 480,
+                "received": 97,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "lossless": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 159,
+                "payload_ratio": 0.33125,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "quantized": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 2.1876049651574516,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": false,
+                "logical_samples_processed": 120,
+                "mae_K": 0.03259551211005428,
+                "max_error_K": 0.1228844916024272,
+                "mutual_information_all_bins_bits": 1.1465993302237372,
+                "mutual_information_received_bins_bits": 1.1465993302237372,
+                "payload_bytes": 57,
+                "payload_ratio": 0.11875,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              },
+              "raw": {
+                "coverage": 1.0,
+                "duplicate_sensor_joint_entropy_bits": 3.903445297804259,
+                "duplicate_sensor_mutual_information_bits": 3.903445297804259,
+                "entropy_received_bits": 3.903445297804259,
+                "entropy_reference_bits": 3.903445297804259,
+                "exact_received_mK": true,
+                "logical_samples_processed": 120,
+                "mae_K": 0.00013728366105221214,
+                "max_error_K": 0.0004982067764238707,
+                "mutual_information_all_bins_bits": 1.1766796675107105,
+                "mutual_information_received_bins_bits": 1.1766796675107105,
+                "payload_bytes": 480,
+                "payload_ratio": 1.0,
+                "raw_bytes": 480,
+                "received": 120,
+                "reference_bin_entropy_bits": 1.1766796675107105,
+                "samples": 120
+              }
+            },
+            "independent_observation_sets": 1,
+            "shared_thermal_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "unit": "byte"
+          },
+          "matter": {
+            "balance_by_component": {
+              "glass": 0,
+              "other": 0,
+              "paper": 0
+            },
+            "correct": 851,
+            "initial": 1000,
+            "residual": 89,
+            "sorted": 911,
+            "unit": "g"
+          }
+        },
+        "metrics": {
+          "auxiliary_balance_J": 0,
+          "auxiliary_electric_J": 0,
+          "correct_g": 851,
+          "final_storage_J": 10640,
+          "greenhouse_delta_J": -148252.12459366227,
+          "offered_J": 92160,
+          "recovered_J": 48960,
+          "remaining_signed_greenhouse_exchange_J": 6083742.613856295,
+          "sorting_electric_J": 14688,
+          "thermal_balance_J": -9.313225746154785e-10,
+          "total_electric_J": 6042338.489262632,
+          "unmet_J": 0
+        },
+        "model": "symbiosis.civil_heat_cascade.v1",
+        "nodes": {
+          "energy": "6094406875d4ee3dfe9020983b906300ad685f46730ad5a6af2763e6e95334da",
+          "info:erasure": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+          "info:lossless": "98067177b07aa12b822352a5a09522d3487e6f568f70055979d57f5c15c5bf14",
+          "info:quantized": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+          "info:raw": "e3a49b09cccd0a0914e87d6dcfbb1fe9a0c1bcd187268b856930e081e533527b",
+          "material": "5424f6dc72b740b74e4a5ed61150666f70f51998bcfb98f109efab75d200b586",
+          "organum": "2bb0b47e225899e7f1da5eccb161c693b32733bdedfd07ca77cce533b94c5d32",
+          "thermal": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62"
+        },
+        "parameters": {
+          "collection_permille": [
+            40,
+            0
+          ],
+          "organum": {
+            "codecs": [
+              "raw",
+              "lossless",
+              "quantized",
+              "erasure"
+            ],
+            "electric_budget_J": 6000000,
+            "erasure_permille": 200,
+            "material": {
+              "feed_g": {
+                "glass": 300,
+                "other": 100,
+                "paper": 600
+              },
+              "heat": {
+                "capacity_J": 20000,
+                "demand_J": [
+                  0,
+                  0
+                ],
+                "demand_K": 283,
+                "electricity_limit_J": 60000,
+                "initial_J": 0,
+                "loss_permille": 20,
+                "policy": "storage",
+                "recovery_limit_J": 60000,
+                "reference_K": 273,
+                "source_J": [
+                  0,
+                  0
+                ],
+                "source_K": 288,
+                "step_seconds": 3600
+              },
+              "heat_J_per_g": 40,
+              "policy": "recirculate",
+              "routing_permille": {
+                "glass": {
+                  "glass_bin": 850,
+                  "paper_bin": 30
+                },
+                "other": {
+                  "glass_bin": 100,
+                  "paper_bin": 100
+                },
+                "paper": {
+                  "glass_bin": 20,
+                  "paper_bin": 800
+                }
+              },
+              "sorting_J_per_g": 12,
+              "sorting_budget_J": 20000
+            },
+            "quantum_mK": 250,
+            "seed": 26,
+            "thermal": {
+              "ambient": 12,
+              "capacity": 120000,
+              "cold_ambient": 5,
+              "conductance": 80,
+              "initial": 20,
+              "policy": "pi",
+              "power_limit": 1800,
+              "shock_end": 120,
+              "shock_start": 60,
+              "step_seconds": 60,
+              "steps": 120,
+              "target": 20
+            }
+          }
+        },
+        "physical_validations": 0,
+        "plan_resource_feasible": false,
+        "residues": [
+          {
+            "item": {
+              "composition_g": {
+                "glass": 5,
+                "other": 64,
+                "paper": 20
+              },
+              "kind": "material_residue"
+            },
+            "node": "material",
+            "source_sha256": "5424f6dc72b740b74e4a5ed61150666f70f51998bcfb98f109efab75d200b586",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "paper_bin",
+              "composition_g": {
+                "glass": 10,
+                "other": 18
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "5424f6dc72b740b74e4a5ed61150666f70f51998bcfb98f109efab75d200b586",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "bin": "glass_bin",
+              "composition_g": {
+                "other": 18,
+                "paper": 14
+              },
+              "kind": "bin_contamination"
+            },
+            "node": "material",
+            "source_sha256": "5424f6dc72b740b74e4a5ed61150666f70f51998bcfb98f109efab75d200b586",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "energy_J": 32160,
+              "kind": "rejected_J"
+            },
+            "node": "energy",
+            "source_sha256": "6094406875d4ee3dfe9020983b906300ad685f46730ad5a6af2763e6e95334da",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "energy_J": 400,
+              "kind": "storage_loss_J"
+            },
+            "node": "energy",
+            "source_sha256": "6094406875d4ee3dfe9020983b906300ad685f46730ad5a6af2763e6e95334da",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "tracking_outside_band",
+              "samples": 56
+            },
+            "node": "thermal",
+            "source_sha256": "0f023f9144f211d89595cdae67967f9a19fdef68f6340b415e818f82d3318d62",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "kind": "quantization",
+              "max_error_K": 0.1228844916024272,
+              "quantum_mK": 250
+            },
+            "node": "info:quantized",
+            "source_sha256": "df1741b4a3f12f2b7e2dfd3eaf4d90bc532a6f7108af6d1cc37ba37750d3f1b7",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "indices": [
+                8,
+                9,
+                14,
+                19,
+                33,
+                38,
+                39,
+                51,
+                52,
+                59,
+                61,
+                63,
+                78,
+                90,
+                91,
+                92,
+                93,
+                94,
+                99,
+                100,
+                107,
+                111,
+                114
+              ],
+              "kind": "missing_observations"
+            },
+            "node": "info:erasure",
+            "source_sha256": "33c72f2a9576bec4ee1e9c6f5f067949e352778aa87ab0becd54afccedb8559f",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "J": 42338.489262632094,
+              "kind": "shared_electric_budget_shortfall"
+            },
+            "node": "organum",
+            "stock_accounting": "reference_only"
+          },
+          {
+            "item": {
+              "energy_J": 10640,
+              "kind": "stored_heat_remaining"
+            },
+            "node": "symbiosis",
+            "stock_accounting": "reference_only"
+          }
+        ],
+        "schema": "symbiosis.report.v1",
+        "scope": "offline idealized civil heat cascade; fixed prescribed greenhouse exchange; low-temperature auxiliary service is synthetic; intra-window availability idealized, no exchanger design, feedback or actual actuation; sorting electricity excluded from thermal balance but included in total electricity",
+        "windows": [
+          {
+            "auxiliary_electric_J": 0,
+            "charge_J": 20000,
+            "delivered_J": 40000,
+            "direct_J": 40000,
+            "discharge_J": 0,
+            "eligible_outward_J": 2304000.0,
+            "end_s": 3600,
+            "offered_J": 92160,
+            "port_balance_J": 0,
+            "rejected_J": 32160,
+            "remaining_signed_exchange_J": 2211840.0,
+            "signed_greenhouse_loss_J": 2304000.0,
+            "start_s": 0,
+            "storage_loss_J": 0,
+            "store_J": 20000,
+            "unmet_J": 0
+          },
+          {
+            "auxiliary_electric_J": 0,
+            "charge_J": 0,
+            "delivered_J": 8960,
+            "direct_J": 0,
+            "discharge_J": 8960,
+            "eligible_outward_J": 3871902.6138562947,
+            "end_s": 7200,
+            "offered_J": 0,
+            "port_balance_J": 0,
+            "rejected_J": 0,
+            "remaining_signed_exchange_J": 3871902.6138562947,
+            "signed_greenhouse_loss_J": 3871902.6138562947,
+            "start_s": 3600,
+            "storage_loss_J": 400,
+            "store_J": 10640,
+            "unmet_J": 0
+          }
+        ]
+      }
+    }
+  },
+  "replay": {
+    "head": "c9b2be4dc33399ec608cc26f456bc9135dad5a4165306e45f7636e5d9e341ce6",
+    "report": "44622c92d3d403c4ca6312a35981df230635156252d519197e9e8ff8913ab0cd",
+    "reused": true,
+    "cost_units": 0,
+    "compute_receipt": null
+  },
+  "integrity": {
+    "objects": 68,
+    "states": 6,
+    "branches": {
+      "main": "c9b2be4dc33399ec608cc26f456bc9135dad5a4165306e45f7636e5d9e341ce6",
+      "direct": "6299088dd69a221cc7aff4848affa499dce3cffa105e18634a8808207e10ad71",
+      "storage": "aa557679c6a2172b49bafd4fa28687e955f908fce11398f7e6e2347867d8a045",
+      "no_collection": "76b98f263fb8bdbc78ea7d15f2b8d372cdc934bb65fe766c573bbb69e4fad7f1",
+      "shortfall": "1e85b76a534cc21cee0a897af43fab7e0f89cd3dc9b98f32863b317d146ed370"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 5,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 1
+  },
+  "cache_entries": 1
+}

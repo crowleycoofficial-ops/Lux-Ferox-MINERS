@@ -1,0 +1,48 @@
+{
+  "schema": "causalitas.fixed.v1",
+  "units_per_model": 8,
+  "model_count": 4,
+  "rows": {
+    "forward_xor": {
+      "joint": {
+        "00": "3/8",
+        "01": "1/8",
+        "10": "1/8",
+        "11": "3/8"
+      },
+      "p_y1_given_x0": "1/4",
+      "p_y1_given_x1": "3/4"
+    },
+    "common_cause": {
+      "joint": {
+        "00": "3/8",
+        "01": "1/8",
+        "10": "1/8",
+        "11": "3/8"
+      },
+      "p_y1_given_x0": "1/4",
+      "p_y1_given_x1": "3/4"
+    },
+    "reverse_xor": {
+      "joint": {
+        "00": "3/8",
+        "01": "1/8",
+        "10": "1/8",
+        "11": "3/8"
+      },
+      "p_y1_given_x0": "1/4",
+      "p_y1_given_x1": "3/4"
+    },
+    "forward_monotone": {
+      "joint": {
+        "00": "3/8",
+        "01": "1/8",
+        "10": "1/8",
+        "11": "3/8"
+      },
+      "p_y1_given_x0": "1/4",
+      "p_y1_given_x1": "3/4"
+    }
+  },
+  "observational_classes": 1
+}

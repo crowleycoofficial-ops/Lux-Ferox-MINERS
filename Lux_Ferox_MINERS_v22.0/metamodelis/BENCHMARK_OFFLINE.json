@@ -1,0 +1,176 @@
+{
+  "checks": 400,
+  "relations": [
+    {
+      "all_future_from_0_1K": null,
+      "case": "isolated",
+      "finite_horizon_from_0_1K": null,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "lumped",
+      "profile": "gradient"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "isolated",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "uncoupled",
+      "profile": "gradient"
+    },
+    {
+      "all_future_from_0_1K": 0,
+      "case": "isolated",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "MONOTONE_BOUND",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "lumped",
+      "profile": "uniform"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "isolated",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "uncoupled",
+      "profile": "uniform"
+    },
+    {
+      "all_future_from_0_1K": 21,
+      "case": "coupled",
+      "finite_horizon_from_0_1K": 21,
+      "future_claim": "MONOTONE_BOUND",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "lumped",
+      "profile": "gradient"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "coupled",
+      "finite_horizon_from_0_1K": null,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "uncoupled",
+      "profile": "gradient"
+    },
+    {
+      "all_future_from_0_1K": 0,
+      "case": "coupled",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "MONOTONE_BOUND",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "lumped",
+      "profile": "uniform"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "coupled",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "uncoupled",
+      "profile": "uniform"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "ambient",
+      "finite_horizon_from_0_1K": null,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "lumped",
+      "profile": "gradient"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "ambient",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "uncoupled",
+      "profile": "gradient"
+    },
+    {
+      "all_future_from_0_1K": 0,
+      "case": "ambient",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "MONOTONE_BOUND",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "lumped",
+      "profile": "uniform"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "ambient",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "uncoupled",
+      "profile": "uniform"
+    },
+    {
+      "all_future_from_0_1K": 12,
+      "case": "composite",
+      "finite_horizon_from_0_1K": 12,
+      "future_claim": "MONOTONE_BOUND",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "lumped",
+      "profile": "gradient"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "composite",
+      "finite_horizon_from_0_1K": null,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "uncoupled",
+      "profile": "gradient"
+    },
+    {
+      "all_future_from_0_1K": 0,
+      "case": "composite",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "MONOTONE_BOUND",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "lumped",
+      "profile": "uniform"
+    },
+    {
+      "all_future_from_0_1K": null,
+      "case": "composite",
+      "finite_horizon_from_0_1K": 0,
+      "future_claim": "NOT_ESTABLISHED_BY_WINDOW",
+      "identity_verified": true,
+      "mean_exact": true,
+      "model": "uncoupled",
+      "profile": "uniform"
+    }
+  ],
+  "residues": [
+    {
+      "kind": "OBSERVABLE_DEPENDENT_EQUIVALENCE",
+      "note": "Energy equality does not imply local temperature equality; finite-horizon uncoupled agreement is not a general validity certificate."
+    },
+    {
+      "kind": "DISCRETIZATION_SCOPE",
+      "note": "All identities refer to the same fixed discrete model, not to continuous PDE or measured material behavior."
+    }
+  ],
+  "schema": "metamodelis.report.v1"
+}

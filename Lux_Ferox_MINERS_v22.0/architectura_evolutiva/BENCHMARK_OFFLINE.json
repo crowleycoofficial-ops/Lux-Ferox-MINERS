@@ -1,0 +1,173 @@
+{
+  "fronts": [
+    {
+      "event": "no_change",
+      "front": [
+        "integral",
+        "cartridge",
+        "split"
+      ],
+      "price_eur_kwh": "3/20"
+    },
+    {
+      "event": "no_change",
+      "front": [
+        "integral",
+        "cartridge",
+        "split"
+      ],
+      "price_eur_kwh": "3/10"
+    },
+    {
+      "event": "air_failure",
+      "front": [
+        "split"
+      ],
+      "price_eur_kwh": "3/20"
+    },
+    {
+      "event": "air_failure",
+      "front": [
+        "split"
+      ],
+      "price_eur_kwh": "3/10"
+    },
+    {
+      "event": "control_failure",
+      "front": [
+        "split"
+      ],
+      "price_eur_kwh": "3/20"
+    },
+    {
+      "event": "control_failure",
+      "front": [
+        "split"
+      ],
+      "price_eur_kwh": "3/10"
+    },
+    {
+      "event": "housing_failure",
+      "front": [
+        "cartridge",
+        "split"
+      ],
+      "price_eur_kwh": "3/20"
+    },
+    {
+      "event": "housing_failure",
+      "front": [
+        "cartridge",
+        "split"
+      ],
+      "price_eur_kwh": "3/10"
+    },
+    {
+      "event": "protocol",
+      "front": [
+        "split"
+      ],
+      "price_eur_kwh": "3/20"
+    },
+    {
+      "event": "protocol",
+      "front": [
+        "split"
+      ],
+      "price_eur_kwh": "3/10"
+    },
+    {
+      "event": "efficiency",
+      "front": [
+        "split"
+      ],
+      "price_eur_kwh": "3/20"
+    },
+    {
+      "event": "efficiency",
+      "front": [
+        "split"
+      ],
+      "price_eur_kwh": "3/10"
+    },
+    {
+      "event": "both_upgrades",
+      "front": [
+        "cartridge"
+      ],
+      "price_eur_kwh": "3/20"
+    },
+    {
+      "event": "both_upgrades",
+      "front": [
+        "cartridge"
+      ],
+      "price_eur_kwh": "3/10"
+    }
+  ],
+  "physical_validation": false,
+  "schema": "architectura171.v1",
+  "scope": "Six independent event cases, not a lifecycle or probabilistic expectation; Pareto conditional on sunk acquisition and model qualification.",
+  "summaries": [
+    {
+      "architecture": "integral",
+      "collateral_functions": 11,
+      "events": 6,
+      "incremental_cost_eur": "19629/5",
+      "initial_cost_eur": 600,
+      "price_eur_kwh": "3/20",
+      "qualified_service_h": 5400,
+      "retired_kg": "60"
+    },
+    {
+      "architecture": "integral",
+      "collateral_functions": 11,
+      "events": 6,
+      "incremental_cost_eur": "20358/5",
+      "initial_cost_eur": 600,
+      "price_eur_kwh": "3/10",
+      "qualified_service_h": 5400,
+      "retired_kg": "60"
+    },
+    {
+      "architecture": "cartridge",
+      "collateral_functions": 4,
+      "events": 6,
+      "incremental_cost_eur": "7862/5",
+      "initial_cost_eur": 600,
+      "price_eur_kwh": "3/20",
+      "qualified_service_h": 5650,
+      "retired_kg": "18"
+    },
+    {
+      "architecture": "cartridge",
+      "collateral_functions": 4,
+      "events": 6,
+      "incremental_cost_eur": "8624/5",
+      "initial_cost_eur": 600,
+      "price_eur_kwh": "3/10",
+      "qualified_service_h": 5650,
+      "retired_kg": "18"
+    },
+    {
+      "architecture": "split",
+      "collateral_functions": 0,
+      "events": 6,
+      "incremental_cost_eur": "250891/200",
+      "initial_cost_eur": 620,
+      "price_eur_kwh": "3/20",
+      "qualified_service_h": 5720,
+      "retired_kg": "14"
+    },
+    {
+      "architecture": "split",
+      "collateral_functions": 0,
+      "events": 6,
+      "incremental_cost_eur": "140891/100",
+      "initial_cost_eur": 620,
+      "price_eur_kwh": "3/10",
+      "qualified_service_h": 5720,
+      "retired_kg": "14"
+    }
+  ]
+}

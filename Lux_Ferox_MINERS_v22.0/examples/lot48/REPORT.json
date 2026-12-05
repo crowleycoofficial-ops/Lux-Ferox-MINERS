@@ -1,0 +1,2690 @@
+{
+  "receipt": {
+    "head": "4648a8c7f4973b2239e2baae0dfea598e5d506b6760892cd697ac538c311f8dd",
+    "report": "d4c2526932ec45c5072a4531a31e040f79b6f5284a8fe6562780eca729a292b8",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "4648a8c7f4973b2239e2baae0dfea598e5d506b6760892cd697ac538c311f8dd",
+    "report": "d4c2526932ec45c5072a4531a31e040f79b6f5284a8fe6562780eca729a292b8",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "parameters": {
+      "suite": "fixed_archive_v54_review_v1"
+    },
+    "physical_validation": false,
+    "reports": [
+      {
+        "documents": [
+          {
+            "declared_schema": "adaptatio.report.v1",
+            "module": "adaptatio",
+            "source": {
+              "file": "adaptatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+              "pointer": "",
+              "value_sha256": "dd08c56857eb40100bcc820cc51dc0c8000f7a21920241f7ba4f6fea1cda8e28"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "alloy_lab",
+            "source": {
+              "file": "alloy_lab/BENCHMARK_OFFLINE.json",
+              "file_sha256": "5ac33235cd54bb15c2c79ad95dc5fd4e0d5efe591e62981431a53a9b5dc56126",
+              "pointer": "",
+              "value_sha256": "a7cce7bae905de6068b3169699fd93eecd615f1c591e9298435fd56f7e8b57fb"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "analogia.benchmark.v1",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "",
+              "value_sha256": "172ddcd7f14a98126d4ef73675b595af510db1255a3369107b87ad21f6370767"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "autonomia_collectiva",
+            "source": {
+              "file": "autonomia_collectiva/BENCHMARK_OFFLINE.json",
+              "file_sha256": "ced769c2a312f16202849d07d89bd311e84499aa612b643f53c7eb1ee3f6e016",
+              "pointer": "",
+              "value_sha256": "ce6c41bc16faf47f59c52669b9ccf5b3a9136bc136741d8400baab90f8159af7"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "autonomous_mining",
+            "source": {
+              "file": "autonomous_mining/BENCHMARK_OFFLINE.json",
+              "file_sha256": "fa01f8309baa8eb269b7c7c40f68cd98b0b896a4b53385823d1b7be2285b2ae3",
+              "pointer": "",
+              "value_sha256": "bc6499a86bd811d456ce3c3602974b486f8913e3c9ffdddbae8d4b37054b2400"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "biosphera",
+            "source": {
+              "file": "biosphera/BENCHMARK_OFFLINE.json",
+              "file_sha256": "73e2f0b08ec44a0fb5bf301a5a31f7526ba211b8c37f1bc9780bf7d1ef964de4",
+              "pointer": "",
+              "value_sha256": "dec1cc38e72715d70da6ae8791c6409a702d37526a14ae241e9d229033566d29"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "blast_furnace",
+            "source": {
+              "file": "blast_furnace/BENCHMARK_OFFLINE.json",
+              "file_sha256": "8cb4c31fdef28678b2adc38ed5cd6b0646f5d269284a3af4f9960cb73967eebb",
+              "pointer": "",
+              "value_sha256": "033bc9c289ef72a497b0f933e0dbf5a693eafa6fedeeef69b7bd57cdf2384aa9"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "computatio.benchmark.v1",
+            "module": "computatio",
+            "source": {
+              "file": "computatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "1924811b092d75a93d40b63b4c5b4cebeb0f88647658c0f426dd2c4e99e7c3c9",
+              "pointer": "",
+              "value_sha256": "f583a34b9da18d76282b42f1d067a4d00e78c476db6b88c9263fa4973d528956"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "concentrator",
+            "source": {
+              "file": "concentrator/BENCHMARK_OFFLINE.json",
+              "file_sha256": "2e3d80553768c34ff8b1194dba2549e81badd299407aea8bdd84cfb7bc86be6a",
+              "pointer": "",
+              "value_sha256": "b97b0dc7e73b4c68fb95d07a6a157c9f26d9559c67073e8e6fd2fe106f552aab"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "cybernetica",
+            "source": {
+              "file": "cybernetica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "786ea09ef10dcebec9db8b5070136da94c3de4622e480496bc85e8d580eefbd6",
+              "pointer": "",
+              "value_sha256": "077b25bdbc98c0f88e7c3e0d4077e1bc33e4b3c1a8c3a517ec03b5c1e59225e2"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "digital_workshops",
+            "source": {
+              "file": "digital_workshops/BENCHMARK_OFFLINE.json",
+              "file_sha256": "19e23aa2cfc88fa04cc52b2c0e23c154d9aa4a349c6d6ee0713401d12757ad05",
+              "pointer": "",
+              "value_sha256": "a3fc8492e47f295b7fbd3730907b0f2f5f118e8f89ea4eb1e32943de190e93ea"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "ecogenesis",
+            "source": {
+              "file": "ecogenesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "97abdc86bdef80e1da5c8c41bf4c41a4e6657ad1fca4290792a16e32411613a3",
+              "pointer": "",
+              "value_sha256": "e976fff259f090ddc0623b049880f5cc9dd3e1097b1ee84dcabadb54e23a2521"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "emergentia.benchmark.v1",
+            "module": "emergentia",
+            "source": {
+              "file": "emergentia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "2732a2ac15bc37d1af72859729ba2396cf9418b58a38f32e647f0188c01ad2de",
+              "pointer": "",
+              "value_sha256": "7b935b7abaa92d9c2200984e47d5e89eb66c128851ffbf65d841eee477d65841"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "energia",
+            "source": {
+              "file": "energia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "9f4571daba7dba214c3501f0d479a0ccf8a70db4863a06ad8d38e79cf3f13cac",
+              "pointer": "",
+              "value_sha256": "0ed1e372d218e28e20ee291112a1af13ee94d50c615f40c67ad28b48333a4a31"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "formalis.benchmark.v1",
+            "module": "formalis",
+            "source": {
+              "file": "formalis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "ab589925b5becaa87ba2a53b768433621e479819edb31b5c80c015414f6fc9e1",
+              "pointer": "",
+              "value_sha256": "10abb1bb65bacf361109645dfbeb4b95d3ecf7a3131d478b5bbac6cefe1cf476"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "heuristica.benchmark.v1",
+            "module": "heuristica",
+            "source": {
+              "file": "heuristica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "d842fbf9eb41384d091305a15d3a23e7ca76c674874f74cf2fc44a49aba9c348",
+              "pointer": "",
+              "value_sha256": "b7f2cfaaaffa2a0e66c422ff25083fb35e923357ffb45ff77a302125bdef3fd4"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "incertitudo.benchmark.v1",
+            "module": "incertitudo",
+            "source": {
+              "file": "incertitudo/BENCHMARK_OFFLINE.json",
+              "file_sha256": "1bde88356fd5f6d42ff5bce3d619538f78a3d51392950b56e9788ef73a46ce7c",
+              "pointer": "",
+              "value_sha256": "731413c978e851920c45f0fc3a37981a7c97cedce8bf88c0a5746f27b45441ac"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "informatio",
+            "source": {
+              "file": "informatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "668bdb301894353f0381f8f4d297dd4c00307ea93d75222026f9e1917b20d5bb",
+              "pointer": "",
+              "value_sha256": "743f53ecff2d03b1f1029a10f499e14d7b90b637396f60fca5c834ea7d45c910"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "inventio.benchmark.v1",
+            "module": "inventio",
+            "source": {
+              "file": "inventio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "b4838eeddb386f376360c22b6b69cfdbb23354b22c54fddd45a728fdeee0d24f",
+              "pointer": "",
+              "value_sha256": "be9dcd988a456548757744b0b3906717af61ef3cbab63b6df0680802004ab6eb"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "",
+              "value_sha256": "c4d605abe6ba9961ef8e28d5d7ca88644d4f6bc4a93dc2e1fe063f06afe78e1a"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "morphodynamica.benchmark.v1",
+            "module": "morphodynamica",
+            "source": {
+              "file": "morphodynamica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "207c9aa8c481445b64eb734e01bbf9e7a19d58923bc56bdf4328d20c31b49d57",
+              "pointer": "",
+              "value_sha256": "8d2804666545c26b3e597a4eec1a80cc3ba6a79b2329cc704d87bcad94617f38"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "morphogenesis",
+            "source": {
+              "file": "morphogenesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "adea1c74f06668f5f2ca9113a55c18e0418b03801e81c6b34391926d4658e463",
+              "pointer": "",
+              "value_sha256": "7a45aaefe5ed4f7f699dea6fdb15dc97c01af39c9270e606ac7db553adc0b299"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "morphogenesis_ii.report.v1",
+            "module": "morphogenesis_ii",
+            "source": {
+              "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+              "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+              "pointer": "",
+              "value_sha256": "7e1f12828c80431219e56206a083d7ca9079e02cb104b7e142ba2316f10bb175"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "morphometria.report.v1",
+            "module": "morphometria",
+            "source": {
+              "file": "morphometria/BENCHMARK_OFFLINE.json",
+              "file_sha256": "27f1d23c5a3074f5fcee2fbdce35cb6190c918ed81064001e784e785dce5f062",
+              "pointer": "",
+              "value_sha256": "42635ffd958b1df740013d3ede33c9b89c7cdd4d2520a0e2fe5aac1fccc0ee2e"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "morphospatia.benchmark.v1",
+            "module": "morphospatia",
+            "source": {
+              "file": "morphospatia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "b0d559d38e63f6aaf666e73b3d1f932dfbf41927c8c4799bd6c7fb2e241b2cf8",
+              "pointer": "",
+              "value_sha256": "87eb1342d7a10f28744167ade9c523cd5119b2515c38051de1092852ded37599"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "morphostasis.benchmark.v1",
+            "module": "morphostasis",
+            "source": {
+              "file": "morphostasis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0a3f35eaebc88593f239af7412ff0360dbba285405e4917579929a33f9274587",
+              "pointer": "",
+              "value_sha256": "8b0dc750fa403c587a5b534dc29978b3a0ac0646170f9d016995dce906be5dcf"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "multiscala.benchmark.v1",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "",
+              "value_sha256": "7a38304acc97db39f23dd404952639b27f6f74e6d9eca56eac7375354581633a"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "nidus.benchmark.v1",
+            "module": "nidus_ferox",
+            "source": {
+              "file": "nidus_ferox/BENCHMARK_OFFLINE.json",
+              "file_sha256": "7287f007af1cce6cbc1ff7fd4b860378c0fa2068f3a8598376d7b286ae6fba92",
+              "pointer": "",
+              "value_sha256": "64bdd0ff3da98bd56d7476f706447382aa19b7958b7ae4ff8ef59b4f5eec44ee"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "noosphera",
+            "source": {
+              "file": "noosphera/BENCHMARK_OFFLINE.json",
+              "file_sha256": "9892e92a28e4bff282d7cb4dde6195dc1dcaa0c8bf4ffd0e8f47a05f32ce82d5",
+              "pointer": "",
+              "value_sha256": "731db8de729e3cc4a1742b94d9942704f6a38b4c13827dd4d118d9a7a1b7e756"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "organum.benchmark.v1",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "",
+              "value_sha256": "7bc3c12c0a9dd8f8132d477830a73b45112d36f351c9380cc62cd6c4307e1457"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "physical.benchmark.v1",
+            "module": "physical_framework",
+            "source": {
+              "file": "physical_framework/BENCHMARK_OFFLINE.json",
+              "file_sha256": "9a634f56d79045548a57b7f378f8a09b2d126ffa409d0adc7806d91bfceef583",
+              "pointer": "",
+              "value_sha256": "4dfdbf75fdfcc40543ebc519538313a44185fa6622dcf54fc639f92737fb7573"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "refinery",
+            "source": {
+              "file": "refinery/BENCHMARK_OFFLINE.json",
+              "file_sha256": "dcc0c2c9217817c1bd34fe38ccad556a89224b875b00210bd1c5a74c57ceb633",
+              "pointer": "",
+              "value_sha256": "1b650f00ec77c235f8cbfcbf46b4867668599e1782e0e10217b903d05254fbd2"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "reticulum.benchmark.v1",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "",
+              "value_sha256": "622d9ae1e3f63a71cc651fbd902b83cafad0fe74500de45765d1ea0dd497395f"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "spatial_veritas.benchmark.v1",
+            "module": "spatial_veritas",
+            "source": {
+              "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+              "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+              "pointer": "",
+              "value_sha256": "e88885f07dd9632c902e6b6d5725a3f46c6f92360d811215607f7c68d7db4ccd"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "stockpile",
+            "source": {
+              "file": "stockpile/BENCHMARK_OFFLINE.json",
+              "file_sha256": "d4fd8a0a72f0b7406e4beac28f017b8d905d08d88763c12dd23d1ed65d4bb9e7",
+              "pointer": "",
+              "value_sha256": "ec45d27151f7428cbae824b226573e4c977a36cf0af9fd0ae88231e0df6354f6"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "symbiosis.benchmark.v1",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "",
+              "value_sha256": "839e81205d744e911017dba7967c41c1d2b4f8878fdbb4e40f926f71ebf9d758"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "synapse.benchmark.v1",
+            "module": "synapse",
+            "source": {
+              "file": "synapse/BENCHMARK_OFFLINE.json",
+              "file_sha256": "d7c754dc1bbc7f786a319697cffac74002835e52d1a88fa62017d26571e040f7",
+              "pointer": "",
+              "value_sha256": "04f83965237e1232d5c72738f8d25112f8ae20c8e8fd19682cf2798f043ed811"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": "synthesis.benchmark.v1",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "",
+              "value_sha256": "7c3a9fb5e80b0a66b0c2f2707030bd1f429a976e495b70b800f02ca4e4e8bfe8"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "tech_forge",
+            "source": {
+              "file": "tech_forge/BENCHMARK_OFFLINE.json",
+              "file_sha256": "90a3005b9af930a85c6a45e7e63a147d8c160d784e41cacfe45d389a6af500bd",
+              "pointer": "",
+              "value_sha256": "6a655d4efe38d57a06a721efb7482ef401802a6940b442be06042f94d8458392"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          },
+          {
+            "declared_schema": null,
+            "module": "virtual_labs",
+            "source": {
+              "file": "virtual_labs/BENCHMARK_OFFLINE.json",
+              "file_sha256": "a69a4f18c2619c11f4a5d125bbbe91083f57a6e6c705d6f2a9f2f5f4629926cd",
+              "pointer": "",
+              "value_sha256": "d7666907693e18f7e3d12ba59001c995f573e11ada9b350098a5f0553cd22493"
+            },
+            "status": "ARCHIVED_BENCHMARK_NOT_PHYSICAL_EVIDENCE"
+          }
+        ],
+        "metrics": {
+          "distinct_residue_contents": 115,
+          "documents": 40,
+          "residue_occurrences": 175
+        },
+        "physical_validation": false,
+        "residue_occurrences": [
+          {
+            "content_sha256": "85908de92d5f3c29bd2c3ac1de4f105c5ddc018dc03a33527c32c5f5ae3d91c0",
+            "kind": "SAMPLE_ONLY",
+            "module": "adaptatio",
+            "source": {
+              "file": "adaptatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+              "pointer": "/residues/0",
+              "value_sha256": "85908de92d5f3c29bd2c3ac1de4f105c5ddc018dc03a33527c32c5f5ae3d91c0"
+            }
+          },
+          {
+            "content_sha256": "7bbc7abf301e88894f1757d451819709e675d732291f70d6c6bd4aa33c2a0847",
+            "kind": "GRID_SCOPE",
+            "module": "adaptatio",
+            "source": {
+              "file": "adaptatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+              "pointer": "/residues/1",
+              "value_sha256": "7bbc7abf301e88894f1757d451819709e675d732291f70d6c6bd4aa33c2a0847"
+            }
+          },
+          {
+            "content_sha256": "49b926646b792a51e40df6fded6fe8531dcc01436544c04c80913ed4cc46149e",
+            "kind": "DIFFERENT_RHS",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/0",
+              "value_sha256": "49b926646b792a51e40df6fded6fe8531dcc01436544c04c80913ed4cc46149e"
+            }
+          },
+          {
+            "content_sha256": "7137aa276a2604b5c79bfff524f0c204d8f3f867280b640f87c98d8fff8e4ac7",
+            "kind": "DIFFERENT_RHS",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/1",
+              "value_sha256": "7137aa276a2604b5c79bfff524f0c204d8f3f867280b640f87c98d8fff8e4ac7"
+            }
+          },
+          {
+            "content_sha256": "a016677ec25c3cda45496e76e1120d221bff66268a6c986f105dec7efef35dc9",
+            "kind": "DIFFERENT_RHS",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/2",
+              "value_sha256": "a016677ec25c3cda45496e76e1120d221bff66268a6c986f105dec7efef35dc9"
+            }
+          },
+          {
+            "content_sha256": "e721d6bbc3561e422729fbcba49cf80108918d30d3927b34801fc0fd02f30c34",
+            "kind": "DIFFERENT_RHS",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/3",
+              "value_sha256": "e721d6bbc3561e422729fbcba49cf80108918d30d3927b34801fc0fd02f30c34"
+            }
+          },
+          {
+            "content_sha256": "143a83a47a4e4769e26d0b1193ebbe61db3249844f73c232215c4d9bd456b150",
+            "kind": "DIFFERENT_RHS",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/4",
+              "value_sha256": "143a83a47a4e4769e26d0b1193ebbe61db3249844f73c232215c4d9bd456b150"
+            }
+          },
+          {
+            "content_sha256": "4bed3efdefe81f81d4b15ada4b589f5a3f21b3d1c7756b264b6b59460fda2e2f",
+            "kind": "DIFFERENT_RHS",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/5",
+              "value_sha256": "4bed3efdefe81f81d4b15ada4b589f5a3f21b3d1c7756b264b6b59460fda2e2f"
+            }
+          },
+          {
+            "content_sha256": "f760d50584a6f1629bd132a28a0060ee9fa053ba5ebe2f4f5cc13c343c58c0fa",
+            "kind": "TOLERANCE_NOT_MET",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/6",
+              "value_sha256": "f760d50584a6f1629bd132a28a0060ee9fa053ba5ebe2f4f5cc13c343c58c0fa"
+            }
+          },
+          {
+            "content_sha256": "841afe02e557baaca350cc735d68f61f0088b00087e3a84e8f3d8c2e0180600e",
+            "kind": "TOLERANCE_NOT_MET",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/7",
+              "value_sha256": "841afe02e557baaca350cc735d68f61f0088b00087e3a84e8f3d8c2e0180600e"
+            }
+          },
+          {
+            "content_sha256": "8028824ee87aa33588f58e43b9317061b281d559264c7c591fd8be7a451f01d2",
+            "kind": "TOLERANCE_NOT_MET",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/8",
+              "value_sha256": "8028824ee87aa33588f58e43b9317061b281d559264c7c591fd8be7a451f01d2"
+            }
+          },
+          {
+            "content_sha256": "ce1141df1fffa2bdbef9e204ff8aa9cb8c851762b4d3e1994d200fac369794c9",
+            "kind": "TOLERANCE_NOT_MET",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/9",
+              "value_sha256": "ce1141df1fffa2bdbef9e204ff8aa9cb8c851762b4d3e1994d200fac369794c9"
+            }
+          },
+          {
+            "content_sha256": "6f571f2315704fe83eeaad9d45a69c94833a3b525d2c7ff1f2b00fe31dff8819",
+            "kind": "TOLERANCE_NOT_MET",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/10",
+              "value_sha256": "6f571f2315704fe83eeaad9d45a69c94833a3b525d2c7ff1f2b00fe31dff8819"
+            }
+          },
+          {
+            "content_sha256": "f5cffd21cd693063a478ddb4e88a722497abbb69fb256f0e902f115e48dbd603",
+            "kind": "TOLERANCE_NOT_MET",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/11",
+              "value_sha256": "f5cffd21cd693063a478ddb4e88a722497abbb69fb256f0e902f115e48dbd603"
+            }
+          },
+          {
+            "content_sha256": "7b0f7a71a220f41e526e35a29028dfc2cd47bdf5ebf920ea877c71c9caed9860",
+            "kind": "SCOPE",
+            "module": "analogia",
+            "source": {
+              "file": "analogia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "feeaa255a59d7e0cd3a9699b2672b778a85eefc7023cc399193f509ba863cbe7",
+              "pointer": "/report/residues/12",
+              "value_sha256": "7b0f7a71a220f41e526e35a29028dfc2cd47bdf5ebf920ea877c71c9caed9860"
+            }
+          },
+          {
+            "content_sha256": "50669c79f1b0e664d516929f509ae2cf1e1889c3586dc0589b7401561fc68edc",
+            "kind": "detritus_stock",
+            "module": "biosphera",
+            "source": {
+              "file": "biosphera/BENCHMARK_OFFLINE.json",
+              "file_sha256": "73e2f0b08ec44a0fb5bf301a5a31f7526ba211b8c37f1bc9780bf7d1ef964de4",
+              "pointer": "/ample_comparison/circular/residues/0",
+              "value_sha256": "50669c79f1b0e664d516929f509ae2cf1e1889c3586dc0589b7401561fc68edc"
+            }
+          },
+          {
+            "content_sha256": "bf4f1bfe4a60f8a45c99bf8ae136b63fc6af18cf31f6b8a94a38a0de5d804659",
+            "kind": "detritus_stock",
+            "module": "biosphera",
+            "source": {
+              "file": "biosphera/BENCHMARK_OFFLINE.json",
+              "file_sha256": "73e2f0b08ec44a0fb5bf301a5a31f7526ba211b8c37f1bc9780bf7d1ef964de4",
+              "pointer": "/ample_comparison/control/residues/0",
+              "value_sha256": "bf4f1bfe4a60f8a45c99bf8ae136b63fc6af18cf31f6b8a94a38a0de5d804659"
+            }
+          },
+          {
+            "content_sha256": "00e00b029bc95e952fd1c1c764ca5faebc575923251f9f08cf37e2ee92ba6bd5",
+            "kind": "detritus_stock",
+            "module": "biosphera",
+            "source": {
+              "file": "biosphera/BENCHMARK_OFFLINE.json",
+              "file_sha256": "73e2f0b08ec44a0fb5bf301a5a31f7526ba211b8c37f1bc9780bf7d1ef964de4",
+              "pointer": "/comparison/circular/residues/0",
+              "value_sha256": "00e00b029bc95e952fd1c1c764ca5faebc575923251f9f08cf37e2ee92ba6bd5"
+            }
+          },
+          {
+            "content_sha256": "bf4f1bfe4a60f8a45c99bf8ae136b63fc6af18cf31f6b8a94a38a0de5d804659",
+            "kind": "detritus_stock",
+            "module": "biosphera",
+            "source": {
+              "file": "biosphera/BENCHMARK_OFFLINE.json",
+              "file_sha256": "73e2f0b08ec44a0fb5bf301a5a31f7526ba211b8c37f1bc9780bf7d1ef964de4",
+              "pointer": "/comparison/control/residues/0",
+              "value_sha256": "bf4f1bfe4a60f8a45c99bf8ae136b63fc6af18cf31f6b8a94a38a0de5d804659"
+            }
+          },
+          {
+            "content_sha256": "6b89fff9eed2a2dddb25dc2ff1546915f662dad8d3e5dea0a14987dd4f633c44",
+            "kind": "detritus_stock",
+            "module": "biosphera",
+            "source": {
+              "file": "biosphera/BENCHMARK_OFFLINE.json",
+              "file_sha256": "73e2f0b08ec44a0fb5bf301a5a31f7526ba211b8c37f1bc9780bf7d1ef964de4",
+              "pointer": "/unshocked/residues/0",
+              "value_sha256": "6b89fff9eed2a2dddb25dc2ff1546915f662dad8d3e5dea0a14987dd4f633c44"
+            }
+          },
+          {
+            "content_sha256": "b834bf06b6e4ac5c46cd3ec564875700ca85a0c34e48030824b08f89c74f51d4",
+            "kind": "tracking_outside_band",
+            "module": "cybernetica",
+            "source": {
+              "file": "cybernetica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "786ea09ef10dcebec9db8b5070136da94c3de4622e480496bc85e8d580eefbd6",
+              "pointer": "/reports/constant/residues/0",
+              "value_sha256": "b834bf06b6e4ac5c46cd3ec564875700ca85a0c34e48030824b08f89c74f51d4"
+            }
+          },
+          {
+            "content_sha256": "845211d5ad987764c3b91cb2f88f21b9939a32d334d8557face68fd2a825fd9f",
+            "kind": "tracking_outside_band",
+            "module": "cybernetica",
+            "source": {
+              "file": "cybernetica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "786ea09ef10dcebec9db8b5070136da94c3de4622e480496bc85e8d580eefbd6",
+              "pointer": "/reports/pi/residues/0",
+              "value_sha256": "845211d5ad987764c3b91cb2f88f21b9939a32d334d8557face68fd2a825fd9f"
+            }
+          },
+          {
+            "content_sha256": "1945a5ee39e73ea6468318d08b1d22d267109fb20aa32b4317a9c393e0d85d3d",
+            "kind": "tracking_outside_band",
+            "module": "cybernetica",
+            "source": {
+              "file": "cybernetica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "786ea09ef10dcebec9db8b5070136da94c3de4622e480496bc85e8d580eefbd6",
+              "pointer": "/reports/proportional/residues/0",
+              "value_sha256": "1945a5ee39e73ea6468318d08b1d22d267109fb20aa32b4317a9c393e0d85d3d"
+            }
+          },
+          {
+            "content_sha256": "f86ee759cd5324006d9a3092c9ec17635f164c9ff62ed7693df87137e1c2dd4b",
+            "kind": "tracking_outside_band",
+            "module": "cybernetica",
+            "source": {
+              "file": "cybernetica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "786ea09ef10dcebec9db8b5070136da94c3de4622e480496bc85e8d580eefbd6",
+              "pointer": "/reports/thermostat/residues/0",
+              "value_sha256": "f86ee759cd5324006d9a3092c9ec17635f164c9ff62ed7693df87137e1c2dd4b"
+            }
+          },
+          {
+            "content_sha256": "9b13e211dfd5d30e7a4a1ae1c95b0621abf4aaa9afe7ff95d059fc8553a42aed",
+            "kind": "residue",
+            "module": "ecogenesis",
+            "source": {
+              "file": "ecogenesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "97abdc86bdef80e1da5c8c41bf4c41a4e6657ad1fca4290792a16e32411613a3",
+              "pointer": "/comparison/circular/residues/0",
+              "value_sha256": "9b13e211dfd5d30e7a4a1ae1c95b0621abf4aaa9afe7ff95d059fc8553a42aed"
+            }
+          },
+          {
+            "content_sha256": "97e875476dc25c1bcd95355ff43f22964677b22f089947b2ec61f9b1cd44cdc0",
+            "kind": "recovered_stock",
+            "module": "ecogenesis",
+            "source": {
+              "file": "ecogenesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "97abdc86bdef80e1da5c8c41bf4c41a4e6657ad1fca4290792a16e32411613a3",
+              "pointer": "/comparison/circular/residues/1",
+              "value_sha256": "97e875476dc25c1bcd95355ff43f22964677b22f089947b2ec61f9b1cd44cdc0"
+            }
+          },
+          {
+            "content_sha256": "b4f4fd3b5f9ebd295bf4d238f4bd6f7bba8fe5a844540296f1879ce070927843",
+            "kind": "scrap",
+            "module": "ecogenesis",
+            "source": {
+              "file": "ecogenesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "97abdc86bdef80e1da5c8c41bf4c41a4e6657ad1fca4290792a16e32411613a3",
+              "pointer": "/comparison/linear/residues/0",
+              "value_sha256": "b4f4fd3b5f9ebd295bf4d238f4bd6f7bba8fe5a844540296f1879ce070927843"
+            }
+          },
+          {
+            "content_sha256": "e263d92fcb654742ddcf5cdba27abc6ee346ea71f7fe266968e0f9077b9660dc",
+            "kind": "INVARIANT_ORIGIN",
+            "module": "emergentia",
+            "source": {
+              "file": "emergentia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "2732a2ac15bc37d1af72859729ba2396cf9418b58a38f32e647f0188c01ad2de",
+              "pointer": "/report/residues/0",
+              "value_sha256": "e263d92fcb654742ddcf5cdba27abc6ee346ea71f7fe266968e0f9077b9660dc"
+            }
+          },
+          {
+            "content_sha256": "7a5ce9c9ce4ed513861bb04874b6dc2cf1c74ce69752fbeb32fa2145ef0b03e6",
+            "kind": "INVARIANT_ORIGIN",
+            "module": "emergentia",
+            "source": {
+              "file": "emergentia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "2732a2ac15bc37d1af72859729ba2396cf9418b58a38f32e647f0188c01ad2de",
+              "pointer": "/report/residues/1",
+              "value_sha256": "7a5ce9c9ce4ed513861bb04874b6dc2cf1c74ce69752fbeb32fa2145ef0b03e6"
+            }
+          },
+          {
+            "content_sha256": "cd06c1e785fe8d441a1f744114eb3fb723cce312e93214654eeaee668fe6a40b",
+            "kind": "SCOPE",
+            "module": "emergentia",
+            "source": {
+              "file": "emergentia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "2732a2ac15bc37d1af72859729ba2396cf9418b58a38f32e647f0188c01ad2de",
+              "pointer": "/report/residues/2",
+              "value_sha256": "cd06c1e785fe8d441a1f744114eb3fb723cce312e93214654eeaee668fe6a40b"
+            }
+          },
+          {
+            "content_sha256": "a7754e2bc371943f272c80e830eece2b3ec7b544a838888e9952483e09052641",
+            "kind": "rejected_J",
+            "module": "energia",
+            "source": {
+              "file": "energia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "9f4571daba7dba214c3501f0d479a0ccf8a70db4863a06ad8d38e79cf3f13cac",
+              "pointer": "/reports/baseline/residues/0",
+              "value_sha256": "a7754e2bc371943f272c80e830eece2b3ec7b544a838888e9952483e09052641"
+            }
+          },
+          {
+            "content_sha256": "1e9625fccd542cdd803be24a923641210f23e70a7881aa6a7620a04fc6bca38e",
+            "kind": "rejected_J",
+            "module": "energia",
+            "source": {
+              "file": "energia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "9f4571daba7dba214c3501f0d479a0ccf8a70db4863a06ad8d38e79cf3f13cac",
+              "pointer": "/reports/direct/residues/0",
+              "value_sha256": "1e9625fccd542cdd803be24a923641210f23e70a7881aa6a7620a04fc6bca38e"
+            }
+          },
+          {
+            "content_sha256": "478706da462edeb000a24ba5297a2d7f8d1cf635532142c90e84fc527b980663",
+            "kind": "rejected_J",
+            "module": "energia",
+            "source": {
+              "file": "energia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "9f4571daba7dba214c3501f0d479a0ccf8a70db4863a06ad8d38e79cf3f13cac",
+              "pointer": "/reports/storage/residues/0",
+              "value_sha256": "478706da462edeb000a24ba5297a2d7f8d1cf635532142c90e84fc527b980663"
+            }
+          },
+          {
+            "content_sha256": "a7e120521be18ef2f2fdb8ed8aec39a970f9187d36d3cb025aad02baf2971c43",
+            "kind": "storage_loss_J",
+            "module": "energia",
+            "source": {
+              "file": "energia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "9f4571daba7dba214c3501f0d479a0ccf8a70db4863a06ad8d38e79cf3f13cac",
+              "pointer": "/reports/storage/residues/1",
+              "value_sha256": "a7e120521be18ef2f2fdb8ed8aec39a970f9187d36d3cb025aad02baf2971c43"
+            }
+          },
+          {
+            "content_sha256": "575ed82268dcb124816bc59dc302e8ab402b006758e3a395ea3a1141c9e9db3d",
+            "kind": "FORMAL_REJECTION",
+            "module": "formalis",
+            "source": {
+              "file": "formalis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "ab589925b5becaa87ba2a53b768433621e479819edb31b5c80c015414f6fc9e1",
+              "pointer": "/report/residues/0",
+              "value_sha256": "575ed82268dcb124816bc59dc302e8ab402b006758e3a395ea3a1141c9e9db3d"
+            }
+          },
+          {
+            "content_sha256": "dc3897dc3ee069c22aaeaf754293f2c302686e64093b8a7e2701ae76457d7224",
+            "kind": "FORMAL_REJECTION",
+            "module": "formalis",
+            "source": {
+              "file": "formalis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "ab589925b5becaa87ba2a53b768433621e479819edb31b5c80c015414f6fc9e1",
+              "pointer": "/report/residues/1",
+              "value_sha256": "dc3897dc3ee069c22aaeaf754293f2c302686e64093b8a7e2701ae76457d7224"
+            }
+          },
+          {
+            "content_sha256": "e338a82f5b9b8db04285a82826dada05949392d009b7c3858a17099325a56a8d",
+            "kind": "SCOPE",
+            "module": "formalis",
+            "source": {
+              "file": "formalis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "ab589925b5becaa87ba2a53b768433621e479819edb31b5c80c015414f6fc9e1",
+              "pointer": "/report/residues/2",
+              "value_sha256": "e338a82f5b9b8db04285a82826dada05949392d009b7c3858a17099325a56a8d"
+            }
+          },
+          {
+            "content_sha256": "fe907beadc368db5c2ec6faad7554e4c1ca776f94a3e78b12143c63d07b7414c",
+            "kind": "missing_observations",
+            "module": "informatio",
+            "source": {
+              "file": "informatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "668bdb301894353f0381f8f4d297dd4c00307ea93d75222026f9e1917b20d5bb",
+              "pointer": "/reports/erasure/residues/0",
+              "value_sha256": "fe907beadc368db5c2ec6faad7554e4c1ca776f94a3e78b12143c63d07b7414c"
+            }
+          },
+          {
+            "content_sha256": "41f273ddcd30e2ca2a77204d67b57e895d684b29bf29a67730273fad95adf6ed",
+            "kind": "quantization",
+            "module": "informatio",
+            "source": {
+              "file": "informatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "668bdb301894353f0381f8f4d297dd4c00307ea93d75222026f9e1917b20d5bb",
+              "pointer": "/reports/quantized/residues/0",
+              "value_sha256": "41f273ddcd30e2ca2a77204d67b57e895d684b29bf29a67730273fad95adf6ed"
+            }
+          },
+          {
+            "content_sha256": "7f1ed286425c0d117695319a7034231dad70eb6dbde97fcbc23af10260552bda",
+            "kind": "storage_loss_J",
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "/reports/recirculate/heat_report/residues/0",
+              "value_sha256": "7f1ed286425c0d117695319a7034231dad70eb6dbde97fcbc23af10260552bda"
+            }
+          },
+          {
+            "content_sha256": "3c170039df5a319d51f2734fef1ac49c840f2268110267322173d215b518330b",
+            "kind": "material_residue",
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "/reports/recirculate/residues/0",
+              "value_sha256": "3c170039df5a319d51f2734fef1ac49c840f2268110267322173d215b518330b"
+            }
+          },
+          {
+            "content_sha256": "d2e56cf430431ee66ce47fbc66ea58b6b231fc5637fdee10767cec1987359a72",
+            "kind": "bin_contamination",
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "/reports/recirculate/residues/1",
+              "value_sha256": "d2e56cf430431ee66ce47fbc66ea58b6b231fc5637fdee10767cec1987359a72"
+            }
+          },
+          {
+            "content_sha256": "305c2876f39abf1209469fe7d99b36149cf5716514f220ad25c47528791cc185",
+            "kind": "bin_contamination",
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "/reports/recirculate/residues/2",
+              "value_sha256": "305c2876f39abf1209469fe7d99b36149cf5716514f220ad25c47528791cc185"
+            }
+          },
+          {
+            "content_sha256": "7f1ed286425c0d117695319a7034231dad70eb6dbde97fcbc23af10260552bda",
+            "kind": "storage_loss_J",
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "/reports/single/heat_report/residues/0",
+              "value_sha256": "7f1ed286425c0d117695319a7034231dad70eb6dbde97fcbc23af10260552bda"
+            }
+          },
+          {
+            "content_sha256": "1aecd3dd5c1044b298c88420e0e9afe00547d28c8085b4aba6e73e5bdccb58bd",
+            "kind": "material_residue",
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "/reports/single/residues/0",
+              "value_sha256": "1aecd3dd5c1044b298c88420e0e9afe00547d28c8085b4aba6e73e5bdccb58bd"
+            }
+          },
+          {
+            "content_sha256": "beb9977be8d8e2fd51575b96111ee9eb7375ca6b9156eadaa25c93e6ed3757b8",
+            "kind": "bin_contamination",
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "/reports/single/residues/1",
+              "value_sha256": "beb9977be8d8e2fd51575b96111ee9eb7375ca6b9156eadaa25c93e6ed3757b8"
+            }
+          },
+          {
+            "content_sha256": "061e9cf94edd6ba19150f7a4cb5fa8f6448f614f2c3cb275b5a9c2b385f288e2",
+            "kind": "bin_contamination",
+            "module": "materia_prima",
+            "source": {
+              "file": "materia_prima/BENCHMARK_OFFLINE.json",
+              "file_sha256": "6ee94cb693816e32c928be8b8ca1742478474f419d4ffc86655830448fd46395",
+              "pointer": "/reports/single/residues/2",
+              "value_sha256": "061e9cf94edd6ba19150f7a4cb5fa8f6448f614f2c3cb275b5a9c2b385f288e2"
+            }
+          },
+          {
+            "content_sha256": "1784981da2e0420edec5bfb15f537d895af96ed1ac783ede877516d876b45f8b",
+            "kind": "DISCONNECTED_REFERENCE",
+            "module": "morphodynamica",
+            "source": {
+              "file": "morphodynamica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "207c9aa8c481445b64eb734e01bbf9e7a19d58923bc56bdf4328d20c31b49d57",
+              "pointer": "/variants/three_rows_gradient/report/residues/0",
+              "value_sha256": "1784981da2e0420edec5bfb15f537d895af96ed1ac783ede877516d876b45f8b"
+            }
+          },
+          {
+            "content_sha256": "1784981da2e0420edec5bfb15f537d895af96ed1ac783ede877516d876b45f8b",
+            "kind": "DISCONNECTED_REFERENCE",
+            "module": "morphodynamica",
+            "source": {
+              "file": "morphodynamica/BENCHMARK_OFFLINE.json",
+              "file_sha256": "207c9aa8c481445b64eb734e01bbf9e7a19d58923bc56bdf4328d20c31b49d57",
+              "pointer": "/variants/three_rows_uniform/report/residues/0",
+              "value_sha256": "1784981da2e0420edec5bfb15f537d895af96ed1ac783ede877516d876b45f8b"
+            }
+          },
+          {
+            "content_sha256": "1091834f11f53a8f698d31107bf6e65912aec4cd5b215d5262a05441cc814a68",
+            "kind": "NO_PHYSICAL_GEOMETRY",
+            "module": "morphogenesis_ii",
+            "source": {
+              "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+              "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+              "pointer": "/residues/0",
+              "value_sha256": "1091834f11f53a8f698d31107bf6e65912aec4cd5b215d5262a05441cc814a68"
+            }
+          },
+          {
+            "content_sha256": "0debc516abf0e56dfcda8f93bee327a4658651ffc64d590581180cf945a58961",
+            "kind": "GRID_INDUCED_MODE4",
+            "module": "morphogenesis_ii",
+            "source": {
+              "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+              "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+              "pointer": "/residues/1",
+              "value_sha256": "0debc516abf0e56dfcda8f93bee327a4658651ffc64d590581180cf945a58961"
+            }
+          },
+          {
+            "content_sha256": "4f7c6ba5b849990ba95e57ce241fd95179d81de0145b7c95f0070b167409d84a",
+            "kind": "DESCRIPTOR_LIMIT",
+            "module": "morphometria",
+            "source": {
+              "file": "morphometria/BENCHMARK_OFFLINE.json",
+              "file_sha256": "27f1d23c5a3074f5fcee2fbdce35cb6190c918ed81064001e784e785dce5f062",
+              "pointer": "/residues/0",
+              "value_sha256": "4f7c6ba5b849990ba95e57ce241fd95179d81de0145b7c95f0070b167409d84a"
+            }
+          },
+          {
+            "content_sha256": "28d97aa69eedb3002c8b4b7a1afcd20fea1d7df8120e60a6197b9cd054083e74",
+            "kind": "LINEAR_NO_SATURATION",
+            "module": "morphospatia",
+            "source": {
+              "file": "morphospatia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "b0d559d38e63f6aaf666e73b3d1f932dfbf41927c8c4799bd6c7fb2e241b2cf8",
+              "pointer": "/report/residues/0",
+              "value_sha256": "28d97aa69eedb3002c8b4b7a1afcd20fea1d7df8120e60a6197b9cd054083e74"
+            }
+          },
+          {
+            "content_sha256": "dd219223c1e7edc93818e50d5c7961e7a3065ea4ea0f81f83a95e78172936522",
+            "kind": "SCOPE",
+            "module": "morphospatia",
+            "source": {
+              "file": "morphospatia/BENCHMARK_OFFLINE.json",
+              "file_sha256": "b0d559d38e63f6aaf666e73b3d1f932dfbf41927c8c4799bd6c7fb2e241b2cf8",
+              "pointer": "/report/residues/1",
+              "value_sha256": "dd219223c1e7edc93818e50d5c7961e7a3065ea4ea0f81f83a95e78172936522"
+            }
+          },
+          {
+            "content_sha256": "42c980b5c7bbb6c966564a64bfc82cfdddb6d6283b834cdc916ef1f6601a148c",
+            "kind": "FINITE_TIME",
+            "module": "morphostasis",
+            "source": {
+              "file": "morphostasis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0a3f35eaebc88593f239af7412ff0360dbba285405e4917579929a33f9274587",
+              "pointer": "/report/residues/0",
+              "value_sha256": "42c980b5c7bbb6c966564a64bfc82cfdddb6d6283b834cdc916ef1f6601a148c"
+            }
+          },
+          {
+            "content_sha256": "de1975a2ac906bd33a8aa6f9ddd5cfdbb841ce76e476a7d40dadfaf602d81595",
+            "kind": "SCOPE",
+            "module": "morphostasis",
+            "source": {
+              "file": "morphostasis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0a3f35eaebc88593f239af7412ff0360dbba285405e4917579929a33f9274587",
+              "pointer": "/report/residues/1",
+              "value_sha256": "de1975a2ac906bd33a8aa6f9ddd5cfdbb841ce76e476a7d40dadfaf602d81595"
+            }
+          },
+          {
+            "content_sha256": "25f89197a7beb36f740c0b89d8e82f012234530e88a0b12ca1f0147618240fdd",
+            "kind": "LOCAL_DETAIL_LOSS",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/grid_gradient_triplets/residues/0",
+              "value_sha256": "25f89197a7beb36f740c0b89d8e82f012234530e88a0b12ca1f0147618240fdd"
+            }
+          },
+          {
+            "content_sha256": "ffbd4b943639e157b6ffe6b5343f49fd270ad39a142bb49fb6b3067d55e5b56d",
+            "kind": "LOCAL_DETAIL_LOSS",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/grid_gradient_whole/residues/0",
+              "value_sha256": "ffbd4b943639e157b6ffe6b5343f49fd270ad39a142bb49fb6b3067d55e5b56d"
+            }
+          },
+          {
+            "content_sha256": "b0a91bcc2d091c602ca71fc6d850670c0529877ddb1f5231f6596e6334529ea1",
+            "kind": "NONEXACT_CLOSURE",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/path_gradient_triplets/residues/0",
+              "value_sha256": "b0a91bcc2d091c602ca71fc6d850670c0529877ddb1f5231f6596e6334529ea1"
+            }
+          },
+          {
+            "content_sha256": "fb277c15fa8b347eaef0f893e9701441d6cb3dc3f2210a31e121229d83ed2a9f",
+            "kind": "LOCAL_DETAIL_LOSS",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/path_gradient_triplets/residues/1",
+              "value_sha256": "fb277c15fa8b347eaef0f893e9701441d6cb3dc3f2210a31e121229d83ed2a9f"
+            }
+          },
+          {
+            "content_sha256": "ffbd4b943639e157b6ffe6b5343f49fd270ad39a142bb49fb6b3067d55e5b56d",
+            "kind": "LOCAL_DETAIL_LOSS",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/path_gradient_whole/residues/0",
+              "value_sha256": "ffbd4b943639e157b6ffe6b5343f49fd270ad39a142bb49fb6b3067d55e5b56d"
+            }
+          },
+          {
+            "content_sha256": "b0a91bcc2d091c602ca71fc6d850670c0529877ddb1f5231f6596e6334529ea1",
+            "kind": "NONEXACT_CLOSURE",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/path_uniform_triplets/residues/0",
+              "value_sha256": "b0a91bcc2d091c602ca71fc6d850670c0529877ddb1f5231f6596e6334529ea1"
+            }
+          },
+          {
+            "content_sha256": "b0a91bcc2d091c602ca71fc6d850670c0529877ddb1f5231f6596e6334529ea1",
+            "kind": "NONEXACT_CLOSURE",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/ring_gradient_triplets/residues/0",
+              "value_sha256": "b0a91bcc2d091c602ca71fc6d850670c0529877ddb1f5231f6596e6334529ea1"
+            }
+          },
+          {
+            "content_sha256": "25f89197a7beb36f740c0b89d8e82f012234530e88a0b12ca1f0147618240fdd",
+            "kind": "LOCAL_DETAIL_LOSS",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/ring_gradient_triplets/residues/1",
+              "value_sha256": "25f89197a7beb36f740c0b89d8e82f012234530e88a0b12ca1f0147618240fdd"
+            }
+          },
+          {
+            "content_sha256": "ffbd4b943639e157b6ffe6b5343f49fd270ad39a142bb49fb6b3067d55e5b56d",
+            "kind": "LOCAL_DETAIL_LOSS",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/ring_gradient_whole/residues/0",
+              "value_sha256": "ffbd4b943639e157b6ffe6b5343f49fd270ad39a142bb49fb6b3067d55e5b56d"
+            }
+          },
+          {
+            "content_sha256": "b0a91bcc2d091c602ca71fc6d850670c0529877ddb1f5231f6596e6334529ea1",
+            "kind": "NONEXACT_CLOSURE",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/ring_uniform_triplets/residues/0",
+              "value_sha256": "b0a91bcc2d091c602ca71fc6d850670c0529877ddb1f5231f6596e6334529ea1"
+            }
+          },
+          {
+            "content_sha256": "25f89197a7beb36f740c0b89d8e82f012234530e88a0b12ca1f0147618240fdd",
+            "kind": "LOCAL_DETAIL_LOSS",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/three_rows_gradient_triplets/residues/0",
+              "value_sha256": "25f89197a7beb36f740c0b89d8e82f012234530e88a0b12ca1f0147618240fdd"
+            }
+          },
+          {
+            "content_sha256": "ffbd4b943639e157b6ffe6b5343f49fd270ad39a142bb49fb6b3067d55e5b56d",
+            "kind": "LOCAL_DETAIL_LOSS",
+            "module": "multiscala",
+            "source": {
+              "file": "multiscala/BENCHMARK_OFFLINE.json",
+              "file_sha256": "f660b010e3620e7deb326f94d038120083e4ebd3787edb489b4c0cd2134dfea3",
+              "pointer": "/variants/three_rows_gradient_whole/residues/0",
+              "value_sha256": "ffbd4b943639e157b6ffe6b5343f49fd270ad39a142bb49fb6b3067d55e5b56d"
+            }
+          },
+          {
+            "content_sha256": "9f047c93f3525594ddb71b5542f4f2abdf3e6b0e2cc4a798a530415de920684d",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/cold/report/residues/0",
+              "value_sha256": "9f047c93f3525594ddb71b5542f4f2abdf3e6b0e2cc4a798a530415de920684d"
+            }
+          },
+          {
+            "content_sha256": "b08b6a26ca0ac06638136dcbf7b6bfd5d5445b3f33855b820f0baec2bb40e651",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/cold/report/residues/1",
+              "value_sha256": "b08b6a26ca0ac06638136dcbf7b6bfd5d5445b3f33855b820f0baec2bb40e651"
+            }
+          },
+          {
+            "content_sha256": "f67b8e96b2a774a136ea4f57d8771e635fae340efac0021d76500b54d16f9e15",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/cold/report/residues/2",
+              "value_sha256": "f67b8e96b2a774a136ea4f57d8771e635fae340efac0021d76500b54d16f9e15"
+            }
+          },
+          {
+            "content_sha256": "6a343a7cf839cb82d0680c56d5a16385a002748cbb81f883a2f6b361ae1221bd",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/cold/report/residues/3",
+              "value_sha256": "6a343a7cf839cb82d0680c56d5a16385a002748cbb81f883a2f6b361ae1221bd"
+            }
+          },
+          {
+            "content_sha256": "a34cbf6339308b4948c20404aea440bfbdecafec31db6353e063c0d77bb68c39",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/cold/report/residues/4",
+              "value_sha256": "a34cbf6339308b4948c20404aea440bfbdecafec31db6353e063c0d77bb68c39"
+            }
+          },
+          {
+            "content_sha256": "d6afb8aefa56b0a82b237dfb36f77ab0af566cf32ad1a72efe8ffca4fa1e08a7",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/cold/report/residues/5",
+              "value_sha256": "d6afb8aefa56b0a82b237dfb36f77ab0af566cf32ad1a72efe8ffca4fa1e08a7"
+            }
+          },
+          {
+            "content_sha256": "1ecddc75c9f58623595d621a57155d11bb6afef52fa8934624e4ed7e3a55b4cd",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/cold/report/residues/6",
+              "value_sha256": "1ecddc75c9f58623595d621a57155d11bb6afef52fa8934624e4ed7e3a55b4cd"
+            }
+          },
+          {
+            "content_sha256": "c6b04127bfbda5b364320ae3bf867295d8034ce6554b7fe46b3298f66b31a398",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/main/report/residues/0",
+              "value_sha256": "c6b04127bfbda5b364320ae3bf867295d8034ce6554b7fe46b3298f66b31a398"
+            }
+          },
+          {
+            "content_sha256": "517d476badea21c33a2ecbc308f18085d26c9aa478ccf116f3fcb01631add0f7",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/main/report/residues/1",
+              "value_sha256": "517d476badea21c33a2ecbc308f18085d26c9aa478ccf116f3fcb01631add0f7"
+            }
+          },
+          {
+            "content_sha256": "cb59dd660d723ead7744d052e06543dca8a11819599d668c8ece39f142e78391",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/main/report/residues/2",
+              "value_sha256": "cb59dd660d723ead7744d052e06543dca8a11819599d668c8ece39f142e78391"
+            }
+          },
+          {
+            "content_sha256": "eef97df4010dd9a576e1006fca665a9ad8fbfda0619f9c8378e7a0686fecd0bc",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/main/report/residues/3",
+              "value_sha256": "eef97df4010dd9a576e1006fca665a9ad8fbfda0619f9c8378e7a0686fecd0bc"
+            }
+          },
+          {
+            "content_sha256": "a34cbf6339308b4948c20404aea440bfbdecafec31db6353e063c0d77bb68c39",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/main/report/residues/4",
+              "value_sha256": "a34cbf6339308b4948c20404aea440bfbdecafec31db6353e063c0d77bb68c39"
+            }
+          },
+          {
+            "content_sha256": "d6afb8aefa56b0a82b237dfb36f77ab0af566cf32ad1a72efe8ffca4fa1e08a7",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/main/report/residues/5",
+              "value_sha256": "d6afb8aefa56b0a82b237dfb36f77ab0af566cf32ad1a72efe8ffca4fa1e08a7"
+            }
+          },
+          {
+            "content_sha256": "1ecddc75c9f58623595d621a57155d11bb6afef52fa8934624e4ed7e3a55b4cd",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/main/report/residues/6",
+              "value_sha256": "1ecddc75c9f58623595d621a57155d11bb6afef52fa8934624e4ed7e3a55b4cd"
+            }
+          },
+          {
+            "content_sha256": "c6b04127bfbda5b364320ae3bf867295d8034ce6554b7fe46b3298f66b31a398",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/shortfall/report/residues/0",
+              "value_sha256": "c6b04127bfbda5b364320ae3bf867295d8034ce6554b7fe46b3298f66b31a398"
+            }
+          },
+          {
+            "content_sha256": "517d476badea21c33a2ecbc308f18085d26c9aa478ccf116f3fcb01631add0f7",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/shortfall/report/residues/1",
+              "value_sha256": "517d476badea21c33a2ecbc308f18085d26c9aa478ccf116f3fcb01631add0f7"
+            }
+          },
+          {
+            "content_sha256": "cb59dd660d723ead7744d052e06543dca8a11819599d668c8ece39f142e78391",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/shortfall/report/residues/2",
+              "value_sha256": "cb59dd660d723ead7744d052e06543dca8a11819599d668c8ece39f142e78391"
+            }
+          },
+          {
+            "content_sha256": "eef97df4010dd9a576e1006fca665a9ad8fbfda0619f9c8378e7a0686fecd0bc",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/shortfall/report/residues/3",
+              "value_sha256": "eef97df4010dd9a576e1006fca665a9ad8fbfda0619f9c8378e7a0686fecd0bc"
+            }
+          },
+          {
+            "content_sha256": "a34cbf6339308b4948c20404aea440bfbdecafec31db6353e063c0d77bb68c39",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/shortfall/report/residues/4",
+              "value_sha256": "a34cbf6339308b4948c20404aea440bfbdecafec31db6353e063c0d77bb68c39"
+            }
+          },
+          {
+            "content_sha256": "d6afb8aefa56b0a82b237dfb36f77ab0af566cf32ad1a72efe8ffca4fa1e08a7",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/shortfall/report/residues/5",
+              "value_sha256": "d6afb8aefa56b0a82b237dfb36f77ab0af566cf32ad1a72efe8ffca4fa1e08a7"
+            }
+          },
+          {
+            "content_sha256": "1ecddc75c9f58623595d621a57155d11bb6afef52fa8934624e4ed7e3a55b4cd",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/shortfall/report/residues/6",
+              "value_sha256": "1ecddc75c9f58623595d621a57155d11bb6afef52fa8934624e4ed7e3a55b4cd"
+            }
+          },
+          {
+            "content_sha256": "92c190a4d44f202547acbd9fb88e4d681f43028849d982aa62c72795f7b1f633",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/shortfall/report/residues/7",
+              "value_sha256": "92c190a4d44f202547acbd9fb88e4d681f43028849d982aa62c72795f7b1f633"
+            }
+          },
+          {
+            "content_sha256": "d4a0963e1ea62b08e8961c9a343870b51f3ed847e740e69817d866b7e8bd5168",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/single/report/residues/0",
+              "value_sha256": "d4a0963e1ea62b08e8961c9a343870b51f3ed847e740e69817d866b7e8bd5168"
+            }
+          },
+          {
+            "content_sha256": "af3ee8caf41aad1d546fb723f6a3a20e54b3d78cc8608877cca4192aa9087fdb",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/single/report/residues/1",
+              "value_sha256": "af3ee8caf41aad1d546fb723f6a3a20e54b3d78cc8608877cca4192aa9087fdb"
+            }
+          },
+          {
+            "content_sha256": "a477882e362e3e1837c80a19d9d19abf2a2b54e040966aaf07d5d744618b9535",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/single/report/residues/2",
+              "value_sha256": "a477882e362e3e1837c80a19d9d19abf2a2b54e040966aaf07d5d744618b9535"
+            }
+          },
+          {
+            "content_sha256": "5cdd330d73d3891b9bd0f317debd0f3237e7970c441a61696c5460e9518c4dc3",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/single/report/residues/3",
+              "value_sha256": "5cdd330d73d3891b9bd0f317debd0f3237e7970c441a61696c5460e9518c4dc3"
+            }
+          },
+          {
+            "content_sha256": "a34cbf6339308b4948c20404aea440bfbdecafec31db6353e063c0d77bb68c39",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/single/report/residues/4",
+              "value_sha256": "a34cbf6339308b4948c20404aea440bfbdecafec31db6353e063c0d77bb68c39"
+            }
+          },
+          {
+            "content_sha256": "d6afb8aefa56b0a82b237dfb36f77ab0af566cf32ad1a72efe8ffca4fa1e08a7",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/single/report/residues/5",
+              "value_sha256": "d6afb8aefa56b0a82b237dfb36f77ab0af566cf32ad1a72efe8ffca4fa1e08a7"
+            }
+          },
+          {
+            "content_sha256": "1ecddc75c9f58623595d621a57155d11bb6afef52fa8934624e4ed7e3a55b4cd",
+            "kind": "UNCLASSIFIED",
+            "module": "organum",
+            "source": {
+              "file": "organum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "0417e300a698ea6754c01df97cceceed49c45973448f583631288a09a94f8e4f",
+              "pointer": "/variants/single/report/residues/6",
+              "value_sha256": "1ecddc75c9f58623595d621a57155d11bb6afef52fa8934624e4ed7e3a55b4cd"
+            }
+          },
+          {
+            "content_sha256": "9a9dfc7693b1dad3f28354da17507bc62c81b49423961f89bb8872b7e33ec81e",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_buffer_outage/report/residues/0",
+              "value_sha256": "9a9dfc7693b1dad3f28354da17507bc62c81b49423961f89bb8872b7e33ec81e"
+            }
+          },
+          {
+            "content_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_buffer_outage/report/residues/1",
+              "value_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4"
+            }
+          },
+          {
+            "content_sha256": "bcc43c0f2aafa92a13e87f1cbd24713a483f2f87cce2fb46a9d1472bd47b24fa",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_buffer_outage/report/residues/2",
+              "value_sha256": "bcc43c0f2aafa92a13e87f1cbd24713a483f2f87cce2fb46a9d1472bd47b24fa"
+            }
+          },
+          {
+            "content_sha256": "6b6a29d1e83692e91f2c64bcbe5dba22fe85d1046dd76c19101e0f7c3f0c7134",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_limited_backup/report/residues/0",
+              "value_sha256": "6b6a29d1e83692e91f2c64bcbe5dba22fe85d1046dd76c19101e0f7c3f0c7134"
+            }
+          },
+          {
+            "content_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_limited_backup/report/residues/1",
+              "value_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4"
+            }
+          },
+          {
+            "content_sha256": "bcc43c0f2aafa92a13e87f1cbd24713a483f2f87cce2fb46a9d1472bd47b24fa",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_limited_backup/report/residues/2",
+              "value_sha256": "bcc43c0f2aafa92a13e87f1cbd24713a483f2f87cce2fb46a9d1472bd47b24fa"
+            }
+          },
+          {
+            "content_sha256": "6b6a29d1e83692e91f2c64bcbe5dba22fe85d1046dd76c19101e0f7c3f0c7134",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_normal/report/residues/0",
+              "value_sha256": "6b6a29d1e83692e91f2c64bcbe5dba22fe85d1046dd76c19101e0f7c3f0c7134"
+            }
+          },
+          {
+            "content_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_normal/report/residues/1",
+              "value_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4"
+            }
+          },
+          {
+            "content_sha256": "bcc43c0f2aafa92a13e87f1cbd24713a483f2f87cce2fb46a9d1472bd47b24fa",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/buffered_normal/report/residues/2",
+              "value_sha256": "bcc43c0f2aafa92a13e87f1cbd24713a483f2f87cce2fb46a9d1472bd47b24fa"
+            }
+          },
+          {
+            "content_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_buffer_outage/report/residues/0",
+              "value_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e"
+            }
+          },
+          {
+            "content_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_buffer_outage/report/residues/1",
+              "value_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4"
+            }
+          },
+          {
+            "content_sha256": "812b5e2b500272a42fe8a37551521df0b736de53e3d778ea99d0a6f432c8093e",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_buffer_outage/report/residues/2",
+              "value_sha256": "812b5e2b500272a42fe8a37551521df0b736de53e3d778ea99d0a6f432c8093e"
+            }
+          },
+          {
+            "content_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_limited_backup/report/residues/0",
+              "value_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e"
+            }
+          },
+          {
+            "content_sha256": "af7b8152cf08bd61baf6f851c51afcb0bb3e12b29cec5223b6406d7482e45b5b",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_limited_backup/report/residues/1",
+              "value_sha256": "af7b8152cf08bd61baf6f851c51afcb0bb3e12b29cec5223b6406d7482e45b5b"
+            }
+          },
+          {
+            "content_sha256": "812b5e2b500272a42fe8a37551521df0b736de53e3d778ea99d0a6f432c8093e",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_limited_backup/report/residues/2",
+              "value_sha256": "812b5e2b500272a42fe8a37551521df0b736de53e3d778ea99d0a6f432c8093e"
+            }
+          },
+          {
+            "content_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_normal/report/residues/0",
+              "value_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e"
+            }
+          },
+          {
+            "content_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_normal/report/residues/1",
+              "value_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4"
+            }
+          },
+          {
+            "content_sha256": "812b5e2b500272a42fe8a37551521df0b736de53e3d778ea99d0a6f432c8093e",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/direct_normal/report/residues/2",
+              "value_sha256": "812b5e2b500272a42fe8a37551521df0b736de53e3d778ea99d0a6f432c8093e"
+            }
+          },
+          {
+            "content_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_buffer_outage/report/residues/0",
+              "value_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e"
+            }
+          },
+          {
+            "content_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_buffer_outage/report/residues/1",
+              "value_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4"
+            }
+          },
+          {
+            "content_sha256": "9a322ed90030691940cceaf84b15c779bb22887d0e05cc45c9ff086a796751e2",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_buffer_outage/report/residues/2",
+              "value_sha256": "9a322ed90030691940cceaf84b15c779bb22887d0e05cc45c9ff086a796751e2"
+            }
+          },
+          {
+            "content_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_limited_backup/report/residues/0",
+              "value_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e"
+            }
+          },
+          {
+            "content_sha256": "5f982993fbf9197d619597c8b828da6ba0fc645d095f5e598483a59ed56b1e4f",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_limited_backup/report/residues/1",
+              "value_sha256": "5f982993fbf9197d619597c8b828da6ba0fc645d095f5e598483a59ed56b1e4f"
+            }
+          },
+          {
+            "content_sha256": "9a322ed90030691940cceaf84b15c779bb22887d0e05cc45c9ff086a796751e2",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_limited_backup/report/residues/2",
+              "value_sha256": "9a322ed90030691940cceaf84b15c779bb22887d0e05cc45c9ff086a796751e2"
+            }
+          },
+          {
+            "content_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e",
+            "kind": "remaining_buffer_heat",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_normal/report/residues/0",
+              "value_sha256": "0a5875158e01fce77c03c725b9127b9ca393f1a243a9c2df4aa8984a58d7881e"
+            }
+          },
+          {
+            "content_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4",
+            "kind": "unserved_demand",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_normal/report/residues/1",
+              "value_sha256": "3e907d99ee69b250d98c8ac5e10740e7436aea4869ab6cfac000b3691502b8e4"
+            }
+          },
+          {
+            "content_sha256": "9a322ed90030691940cceaf84b15c779bb22887d0e05cc45c9ff086a796751e2",
+            "kind": "ambient_exchange_not_available_as_stock",
+            "module": "reticulum",
+            "source": {
+              "file": "reticulum/BENCHMARK_OFFLINE.json",
+              "file_sha256": "30e9904cea8ab9c65016a80b39df21cee6b4a7a3954847425b15592a18d29f2e",
+              "pointer": "/variants/isolated_normal/report/residues/2",
+              "value_sha256": "9a322ed90030691940cceaf84b15c779bb22887d0e05cc45c9ff086a796751e2"
+            }
+          },
+          {
+            "content_sha256": "b4afadce6543e203948d3c21121cae3b814ae2a1d3704a9cf5151f73e1aed58f",
+            "kind": "GRID_INDUCED_LINEAR_INSTABILITY",
+            "module": "spatial_veritas",
+            "source": {
+              "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+              "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+              "pointer": "/report/residues/0",
+              "value_sha256": "b4afadce6543e203948d3c21121cae3b814ae2a1d3704a9cf5151f73e1aed58f"
+            }
+          },
+          {
+            "content_sha256": "7525b1a804b149aa444b84ea6f206cc1c931bbd092cb18061893b041b1f0102f",
+            "kind": "SCOPE",
+            "module": "spatial_veritas",
+            "source": {
+              "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+              "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+              "pointer": "/report/residues/1",
+              "value_sha256": "7525b1a804b149aa444b84ea6f206cc1c931bbd092cb18061893b041b1f0102f"
+            }
+          },
+          {
+            "content_sha256": "195671f68e7441809b2b1bdeef42f6b481489c61391b2a0dbec7d8efc1ef5c30",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/baseline/report/residues/0",
+              "value_sha256": "195671f68e7441809b2b1bdeef42f6b481489c61391b2a0dbec7d8efc1ef5c30"
+            }
+          },
+          {
+            "content_sha256": "a0ba04eac2c88b8c4ba52f471910571aac2fd39a05b16c098a7c4cf3aec218cd",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/baseline/report/residues/1",
+              "value_sha256": "a0ba04eac2c88b8c4ba52f471910571aac2fd39a05b16c098a7c4cf3aec218cd"
+            }
+          },
+          {
+            "content_sha256": "875490dccee2cf2b2cddff9ffb2c514203dee5d61a7bcae469bc6cc0611a0f19",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/baseline/report/residues/2",
+              "value_sha256": "875490dccee2cf2b2cddff9ffb2c514203dee5d61a7bcae469bc6cc0611a0f19"
+            }
+          },
+          {
+            "content_sha256": "b4a22f533bd7ce743b6355a7b8c0a09375cc2697150de126e477af475b6fea98",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/baseline/report/residues/3",
+              "value_sha256": "b4a22f533bd7ce743b6355a7b8c0a09375cc2697150de126e477af475b6fea98"
+            }
+          },
+          {
+            "content_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/baseline/report/residues/4",
+              "value_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78"
+            }
+          },
+          {
+            "content_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/baseline/report/residues/5",
+              "value_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a"
+            }
+          },
+          {
+            "content_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/baseline/report/residues/6",
+              "value_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca"
+            }
+          },
+          {
+            "content_sha256": "d3c3928e920934d6ec71f51b839b1b8ba342fb9c3f8e5a57fee5ca95f37177c6",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/direct/report/residues/0",
+              "value_sha256": "d3c3928e920934d6ec71f51b839b1b8ba342fb9c3f8e5a57fee5ca95f37177c6"
+            }
+          },
+          {
+            "content_sha256": "4f9604051941a911e23046336d0c62daf7f02f87f136d5b6ab78dc80176eb01a",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/direct/report/residues/1",
+              "value_sha256": "4f9604051941a911e23046336d0c62daf7f02f87f136d5b6ab78dc80176eb01a"
+            }
+          },
+          {
+            "content_sha256": "d68c1d4676644f6c0a6a0e50f12eab62fc56dda1bba7a8a2cb2d2e26bf6740d0",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/direct/report/residues/2",
+              "value_sha256": "d68c1d4676644f6c0a6a0e50f12eab62fc56dda1bba7a8a2cb2d2e26bf6740d0"
+            }
+          },
+          {
+            "content_sha256": "d3634ca66f0d58853984e63db1d431b1703ca89e0d007c8ea6183e9dcebaba15",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/direct/report/residues/3",
+              "value_sha256": "d3634ca66f0d58853984e63db1d431b1703ca89e0d007c8ea6183e9dcebaba15"
+            }
+          },
+          {
+            "content_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/direct/report/residues/4",
+              "value_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78"
+            }
+          },
+          {
+            "content_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/direct/report/residues/5",
+              "value_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a"
+            }
+          },
+          {
+            "content_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/direct/report/residues/6",
+              "value_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca"
+            }
+          },
+          {
+            "content_sha256": "c18dd1098f30d9bbd31f559d373a25cb9d03a02be47e32487aaa1b4f4b5f9c35",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/no_collection/report/residues/0",
+              "value_sha256": "c18dd1098f30d9bbd31f559d373a25cb9d03a02be47e32487aaa1b4f4b5f9c35"
+            }
+          },
+          {
+            "content_sha256": "4e302e4a13de3bee7715350756970ef8f3d36bfded6752bb9ea9ecd76a43cd7b",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/no_collection/report/residues/1",
+              "value_sha256": "4e302e4a13de3bee7715350756970ef8f3d36bfded6752bb9ea9ecd76a43cd7b"
+            }
+          },
+          {
+            "content_sha256": "f65e0ac4836c6181f3d7bcb1554a004a89fcee356a11bf3eb598db3440b4fbff",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/no_collection/report/residues/2",
+              "value_sha256": "f65e0ac4836c6181f3d7bcb1554a004a89fcee356a11bf3eb598db3440b4fbff"
+            }
+          },
+          {
+            "content_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/no_collection/report/residues/3",
+              "value_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78"
+            }
+          },
+          {
+            "content_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/no_collection/report/residues/4",
+              "value_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a"
+            }
+          },
+          {
+            "content_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/no_collection/report/residues/5",
+              "value_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca"
+            }
+          },
+          {
+            "content_sha256": "ca96079368431619c11f558b0398add13be7d6273cf9b73d383851c6c099f2d1",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/0",
+              "value_sha256": "ca96079368431619c11f558b0398add13be7d6273cf9b73d383851c6c099f2d1"
+            }
+          },
+          {
+            "content_sha256": "357a9a53a047c8f0472ce5f20c73dcc37db9889fc00e00c9819b018763b6146d",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/1",
+              "value_sha256": "357a9a53a047c8f0472ce5f20c73dcc37db9889fc00e00c9819b018763b6146d"
+            }
+          },
+          {
+            "content_sha256": "16ea5bdffda4b8eede08cd74b21f0c50b13a9326fd2050effb8155b177618cba",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/2",
+              "value_sha256": "16ea5bdffda4b8eede08cd74b21f0c50b13a9326fd2050effb8155b177618cba"
+            }
+          },
+          {
+            "content_sha256": "12e3199f920bf473b9399574387e3d834ef291f0459575387a085aa32ec3e638",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/3",
+              "value_sha256": "12e3199f920bf473b9399574387e3d834ef291f0459575387a085aa32ec3e638"
+            }
+          },
+          {
+            "content_sha256": "d1c898484976c0f35ca82ce9b9f25c6098e8f34e0d6234f8ad12b2697f51db2a",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/4",
+              "value_sha256": "d1c898484976c0f35ca82ce9b9f25c6098e8f34e0d6234f8ad12b2697f51db2a"
+            }
+          },
+          {
+            "content_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/5",
+              "value_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78"
+            }
+          },
+          {
+            "content_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/6",
+              "value_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a"
+            }
+          },
+          {
+            "content_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/7",
+              "value_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca"
+            }
+          },
+          {
+            "content_sha256": "293ed96ba437cbea89cf71cbf1e2570cfba66b33ffdaf0138aee28d2f15481ca",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/8",
+              "value_sha256": "293ed96ba437cbea89cf71cbf1e2570cfba66b33ffdaf0138aee28d2f15481ca"
+            }
+          },
+          {
+            "content_sha256": "bda123485516277f4077437bb4b5909cc690db5d5b19bd9285bcbf47ca8f80ca",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/shortfall/report/residues/9",
+              "value_sha256": "bda123485516277f4077437bb4b5909cc690db5d5b19bd9285bcbf47ca8f80ca"
+            }
+          },
+          {
+            "content_sha256": "ca96079368431619c11f558b0398add13be7d6273cf9b73d383851c6c099f2d1",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/0",
+              "value_sha256": "ca96079368431619c11f558b0398add13be7d6273cf9b73d383851c6c099f2d1"
+            }
+          },
+          {
+            "content_sha256": "357a9a53a047c8f0472ce5f20c73dcc37db9889fc00e00c9819b018763b6146d",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/1",
+              "value_sha256": "357a9a53a047c8f0472ce5f20c73dcc37db9889fc00e00c9819b018763b6146d"
+            }
+          },
+          {
+            "content_sha256": "16ea5bdffda4b8eede08cd74b21f0c50b13a9326fd2050effb8155b177618cba",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/2",
+              "value_sha256": "16ea5bdffda4b8eede08cd74b21f0c50b13a9326fd2050effb8155b177618cba"
+            }
+          },
+          {
+            "content_sha256": "12e3199f920bf473b9399574387e3d834ef291f0459575387a085aa32ec3e638",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/3",
+              "value_sha256": "12e3199f920bf473b9399574387e3d834ef291f0459575387a085aa32ec3e638"
+            }
+          },
+          {
+            "content_sha256": "d1c898484976c0f35ca82ce9b9f25c6098e8f34e0d6234f8ad12b2697f51db2a",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/4",
+              "value_sha256": "d1c898484976c0f35ca82ce9b9f25c6098e8f34e0d6234f8ad12b2697f51db2a"
+            }
+          },
+          {
+            "content_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/5",
+              "value_sha256": "af1e7719c7972e1671034a56a15df1319087172af0e40950052adc0382185d78"
+            }
+          },
+          {
+            "content_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/6",
+              "value_sha256": "ea825efdf8d2da6288307c2498b5f1c857e5f62510a41ef99bc6143a6268091a"
+            }
+          },
+          {
+            "content_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/7",
+              "value_sha256": "f5b7d40ecc8e9963627b90bdb479bf8fc3f022f0d872e7e83e90e07f56c8e1ca"
+            }
+          },
+          {
+            "content_sha256": "bda123485516277f4077437bb4b5909cc690db5d5b19bd9285bcbf47ca8f80ca",
+            "kind": "UNCLASSIFIED",
+            "module": "symbiosis",
+            "source": {
+              "file": "symbiosis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "cc3a38cf5c30beabbec230f5f1f5e092e7eacc4cab6afcc68435bb5cd5fa9d42",
+              "pointer": "/variants/storage/report/residues/8",
+              "value_sha256": "bda123485516277f4077437bb4b5909cc690db5d5b19bd9285bcbf47ca8f80ca"
+            }
+          },
+          {
+            "content_sha256": "e7e2f8ec851d44a6f3207e4825968fb29099f1a8305f59e3ebe001e6ae5e94d8",
+            "kind": "INTERFACE_MISMATCH",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/0",
+              "value_sha256": "e7e2f8ec851d44a6f3207e4825968fb29099f1a8305f59e3ebe001e6ae5e94d8"
+            }
+          },
+          {
+            "content_sha256": "09d38b8ce854232a3cd4f3125ca0e87cb64b3a58a4f14093f9e718678cbce547",
+            "kind": "INTERFACE_MISMATCH",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/1",
+              "value_sha256": "09d38b8ce854232a3cd4f3125ca0e87cb64b3a58a4f14093f9e718678cbce547"
+            }
+          },
+          {
+            "content_sha256": "1900fa0319662a71cf10c8e219686c5fbd85945866229926f14e3b400d62e85a",
+            "kind": "INTERFACE_MISMATCH",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/2",
+              "value_sha256": "1900fa0319662a71cf10c8e219686c5fbd85945866229926f14e3b400d62e85a"
+            }
+          },
+          {
+            "content_sha256": "4d0b823337dbc545190980e67e1af1f4bd92804301c1588f81fdddf7f1028123",
+            "kind": "INTERFACE_MISMATCH",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/3",
+              "value_sha256": "4d0b823337dbc545190980e67e1af1f4bd92804301c1588f81fdddf7f1028123"
+            }
+          },
+          {
+            "content_sha256": "b719307c08afcc0c3dc67c1c4d129fce8445cbbb248637297986591c9cce8e80",
+            "kind": "DISCRETIZATION_ERROR",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/4",
+              "value_sha256": "b719307c08afcc0c3dc67c1c4d129fce8445cbbb248637297986591c9cce8e80"
+            }
+          },
+          {
+            "content_sha256": "a63661775d5c96c66995020c4c3010088bd35d85e40e91d8aae0913841aecc3c",
+            "kind": "DISCRETIZATION_ERROR",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/5",
+              "value_sha256": "a63661775d5c96c66995020c4c3010088bd35d85e40e91d8aae0913841aecc3c"
+            }
+          },
+          {
+            "content_sha256": "23120c0f974edb4052f173620a4833b279fae754cee2e4ddd04221bac292b11f",
+            "kind": "DISCRETIZATION_ERROR",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/6",
+              "value_sha256": "23120c0f974edb4052f173620a4833b279fae754cee2e4ddd04221bac292b11f"
+            }
+          },
+          {
+            "content_sha256": "d6059e5e12551de20edfdb76d625d9c7122f3374001a5bf71025aa143b436b2f",
+            "kind": "DISCRETIZATION_ERROR",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/7",
+              "value_sha256": "d6059e5e12551de20edfdb76d625d9c7122f3374001a5bf71025aa143b436b2f"
+            }
+          },
+          {
+            "content_sha256": "2d6006ac2c88e9b1626adcecd3c0318defe47e0a9d5b05b3504a90cf253dd967",
+            "kind": "DISCRETIZATION_ERROR",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/8",
+              "value_sha256": "2d6006ac2c88e9b1626adcecd3c0318defe47e0a9d5b05b3504a90cf253dd967"
+            }
+          },
+          {
+            "content_sha256": "b621d0b30e65aeca6363e619ceb9cd387880e85b4acf682e8fb745a7cf60ccdf",
+            "kind": "SCOPE",
+            "module": "synthesis",
+            "source": {
+              "file": "synthesis/BENCHMARK_OFFLINE.json",
+              "file_sha256": "65712327006b35d89d40b0e133a86cf0ec86cd12d5ab0038645a432806c9b9df",
+              "pointer": "/report/residues/9",
+              "value_sha256": "b621d0b30e65aeca6363e619ceb9cd387880e85b4acf682e8fb745a7cf60ccdf"
+            }
+          }
+        ],
+        "schema": "memoria_scientifica.index.v1"
+      },
+      {
+        "claims": [
+          {
+            "claim": "Mode 4: positive growth on grid 24, negative in continuum",
+            "evidence": [
+              {
+                "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+                "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+                "pointer": "/report/metrics/mode4_growth",
+                "value_sha256": "5ef117380f6d2511eff76112600b5f6d59d72cbc51ab8d54cb67ad924d5e6578"
+              }
+            ],
+            "id": "E46-01",
+            "physical_validation": false,
+            "scope": "Linear model only; not global nonlinear stability.",
+            "status": "SUPPORTED"
+          },
+          {
+            "claim": "Dominant spectral power fraction above 0.99 implies positive continuum linear growth in this bank",
+            "evidence": [
+              {
+                "file": "morphometria/BENCHMARK_OFFLINE.json",
+                "file_sha256": "27f1d23c5a3074f5fcee2fbdce35cb6190c918ed81064001e784e785dce5f062",
+                "pointer": "/fields/2/source",
+                "value_sha256": "7affdf77b4d363f06a5da751122dfce6e17ec5918ab522e948ef7e9aad7a59b0"
+              },
+              {
+                "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+                "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+                "pointer": "/report/metrics/mode4_growth",
+                "value_sha256": "5ef117380f6d2511eff76112600b5f6d59d72cbc51ab8d54cb67ad924d5e6578"
+              }
+            ],
+            "id": "E46-02",
+            "physical_validation": false,
+            "scope": "Counterexample within the fixed model, not a universal proof.",
+            "status": "CONTRADICTED"
+          },
+          {
+            "claim": "Interpolation reduces unique stored sample count for mode 2",
+            "evidence": [
+              {
+                "file": "adaptatio/BENCHMARK_OFFLINE.json",
+                "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+                "pointer": "/fields/0/compression/unique_points",
+                "value_sha256": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+              },
+              {
+                "file": "adaptatio/BENCHMARK_OFFLINE.json",
+                "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+                "pointer": "/fields/0/compression/uniform_points",
+                "value_sha256": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71"
+              }
+            ],
+            "id": "E46-03",
+            "physical_validation": false,
+            "scope": "Count only; not encoded bytes or solver cost.",
+            "status": "SUPPORTED"
+          },
+          {
+            "claim": "The visual polylines have established physical material performance",
+            "evidence": [
+              {
+                "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+                "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+                "pointer": "/physical_validation",
+                "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+              },
+              {
+                "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+                "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+                "pointer": "/residues/0",
+                "value_sha256": "1091834f11f53a8f698d31107bf6e65912aec4cd5b215d5262a05441cc814a68"
+              }
+            ],
+            "id": "E46-04",
+            "physical_validation": false,
+            "scope": "No physical measurements; absence of evidence is not contradiction.",
+            "status": "NOT_ESTABLISHED"
+          },
+          {
+            "claim": "All three exported dominant modes have positive continuum linear growth",
+            "evidence": [
+              {
+                "file": "morphogenesis_ii/BENCHMARK_OFFLINE.json",
+                "file_sha256": "2be2bbd4e239f65049ce433180883e9fb3785364f0b48133af40807f6dc90696",
+                "pointer": "/visuals/2/continuum_linear_instability",
+                "value_sha256": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa"
+              },
+              {
+                "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+                "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+                "pointer": "/report/metrics/mode4_growth",
+                "value_sha256": "5ef117380f6d2511eff76112600b5f6d59d72cbc51ab8d54cb67ad924d5e6578"
+              }
+            ],
+            "id": "E46-05",
+            "physical_validation": false,
+            "scope": "Only these three modes and this linearization.",
+            "status": "CONTRADICTED"
+          }
+        ],
+        "index_sha256": "be65f016733fbc032c6945b56b608bab1f3152c08f54fdac9fa1d08f9ee8a322",
+        "physical_validation": false,
+        "schema": "episteme.report.v1"
+      },
+      {
+        "codec_trials": [
+          {
+            "dense_bytes": 384,
+            "difference_bytes": 12,
+            "indexed_bytes": 396,
+            "profile": "mode2",
+            "sample_error": 2.8092713555505625e-17,
+            "source": {
+              "file": "adaptatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+              "pointer": "/fields/0/compression",
+              "value_sha256": "91c95d2589ed9d6e911b11b5a97173be655a2398f55bfe03a59fcf570d9650ae"
+            }
+          },
+          {
+            "dense_bytes": 384,
+            "difference_bytes": 12,
+            "indexed_bytes": 396,
+            "profile": "mode3",
+            "sample_error": 1.6715069390649574e-17,
+            "source": {
+              "file": "adaptatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+              "pointer": "/fields/1/compression",
+              "value_sha256": "aaa611d92485455279fd66826a6d10a98d348e8f2490fb551a35eb385a97f696"
+            }
+          },
+          {
+            "dense_bytes": 384,
+            "difference_bytes": -312,
+            "indexed_bytes": 72,
+            "profile": "mode4",
+            "sample_error": 0.0023147664324345008,
+            "source": {
+              "file": "adaptatio/BENCHMARK_OFFLINE.json",
+              "file_sha256": "a5aea9eac5921d7c489a145aca0277af045ebd73880d44b85eaa2643eb36981d",
+              "pointer": "/fields/2/compression",
+              "value_sha256": "0317025120928b23592e0a1b4ff5e4062e995b8eeb1322d540d0d403b2e2e15d"
+            }
+          }
+        ],
+        "counterexample_source": {
+          "file": "spatial_veritas/BENCHMARK_OFFLINE.json",
+          "file_sha256": "765d40718f8786888fdcd37e2abc46d5dd9e9ad27e1cb9b647824f51bfd25fd3",
+          "pointer": "/report/residues/0",
+          "value_sha256": "b4afadce6543e203948d3c21121cae3b814ae2a1d3704a9cf5151f73e1aed58f"
+        },
+        "episteme_sha256": "5231349dfb13c30be8bea22a0ad582c6e8ae50ee47f26cb8f9eefdf4529bea11",
+        "physical_validation": false,
+        "residues": [
+          {
+            "kind": "CODEC_SCOPE",
+            "note": "Raw payload only, fixed grid, no headers; interpolation error rechecked after decoding; no solver speed claim."
+          },
+          {
+            "kind": "LINEAR_SCOPE",
+            "note": "New grids test linear spectral sign only, not nonlinear stability or physical validation."
+          }
+        ],
+        "schema": "revalorisatio.report.v1",
+        "spectral_trials": [
+          {
+            "continuum": 0.24813380855664136,
+            "growth": 0.24784557323806755,
+            "independent_formula_error": 8.881784197001252e-16,
+            "mode": 2,
+            "n": 72,
+            "sign_match": true
+          },
+          {
+            "continuum": 0.22274116787205234,
+            "growth": 0.22395943171049026,
+            "independent_formula_error": 8.881784197001252e-16,
+            "mode": 3,
+            "n": 72,
+            "sign_match": true
+          },
+          {
+            "continuum": -0.010644324555597606,
+            "growth": -0.004292745606591097,
+            "independent_formula_error": 3.552713678800501e-15,
+            "mode": 4,
+            "n": 72,
+            "sign_match": true
+          },
+          {
+            "continuum": 0.24813380855664136,
+            "growth": 0.24806192738804533,
+            "independent_formula_error": 0.0,
+            "mode": 2,
+            "n": 144,
+            "sign_match": true
+          },
+          {
+            "continuum": 0.22274116787205234,
+            "growth": 0.22304732077859946,
+            "independent_formula_error": 8.881784197001252e-16,
+            "mode": 3,
+            "n": 144,
+            "sign_match": true
+          },
+          {
+            "continuum": -0.010644324555597606,
+            "growth": -0.009048876539321071,
+            "independent_formula_error": 0.0,
+            "mode": 4,
+            "n": 144,
+            "sign_match": true
+          }
+        ]
+      }
+    ],
+    "residues": [
+      {
+        "kind": "CODEC_SCOPE",
+        "note": "Raw payload only, fixed grid, no headers; interpolation error rechecked after decoding; no solver speed claim."
+      },
+      {
+        "kind": "LINEAR_SCOPE",
+        "note": "New grids test linear spectral sign only, not nonlinear stability or physical validation."
+      }
+    ],
+    "schema": "revalorisatio.campaign.v1"
+  },
+  "integrity": {
+    "objects": 5,
+    "states": 2,
+    "branches": {
+      "main": "4648a8c7f4973b2239e2baae0dfea598e5d506b6760892cd697ac538c311f8dd"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 1,
+    "campaign48_replay": "PASS"
+  }
+}

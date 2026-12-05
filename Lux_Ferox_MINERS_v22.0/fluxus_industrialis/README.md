@@ -1,0 +1,7 @@
+# FLUXUS INDUSTRIALIS — lot 160 / v17.0
+
+Banc hors ligne fixe de panneaux isolants, sur huit semaines. 3 scénarios de livraison du lot 157 × 4 calendriers du lot 161 × 3 modes TERRIL du lot 162 = 36 configurations. Les quatre premières semaines reprennent le scénario logistique, les quatre suivantes sont nominales. Production par blocs de 20, inspection synthétique SÉRIE héritée du lot 158. 250 kg de stock vierge initial, demande de 80 unités/semaine, 5 kg par ébauche, 4 kg par panneau. Aucune commande réelle.
+
+L'état conserve stock vierge, stock secondaire, candidats, quarantaine, résidus, produits finis et demande restante. Les ventes sortent de la frontière physique ; chaque bilan massique hebdomadaire est exact. L'électricité est un registre d'entrées (2 kWh/démarrage + 10 kWh/semaine + recyclage), pas un bilan thermodynamique. Tous les coûts sont nominaux : 24 €/vente, matières 8 et 9 €/ébauche, conversion hors électricité 3 €/démarrage, charges fixes 250 €/semaine, intervention 100 €, électricité 0,20 €/kWh. Les recettes et dépenses sont des flux de trésorerie simplifiés ; stock initial déjà acquis, sans valorisation des stocks, amortissements, impôts, financement ou coûts non documentés. Les achats sont fixés par le scénario, sans optimisation ni acquisition autonome.
+
+Exécution : `python -m unittest discover -s tests -p test_organum162_campaign.py -v`. Le rapport JSON contient les 288 bilans. Les contrôles agrégés sont dans `examples/lot162/CROSSCHECK.json`. Validation matérielle absente.

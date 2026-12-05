@@ -1,0 +1,29 @@
+{
+  "assumed_power_watts": [
+    5,
+    20,
+    50
+  ],
+  "energy_measured": false,
+  "energy_status": "NOT_MEASURED",
+  "example_1ms": [
+    {
+      "assumed_watts": 5,
+      "illustrative_batch_mJ": 5.0,
+      "illustrative_mJ_per_qualified_output": 0.2777777777777778
+    },
+    {
+      "assumed_watts": 20,
+      "illustrative_batch_mJ": 20.0,
+      "illustrative_mJ_per_qualified_output": 1.1111111111111112
+    },
+    {
+      "assumed_watts": 50,
+      "illustrative_batch_mJ": 50.0,
+      "illustrative_mJ_per_qualified_output": 2.7777777777777777
+    }
+  ],
+  "formula": "E=P*t; conditional constant power only",
+  "schema": "frugalitas.fixed.v1",
+  "scope": "No power, cooling, storage, network or lifecycle measurement; not a device efficiency ranking."
+}

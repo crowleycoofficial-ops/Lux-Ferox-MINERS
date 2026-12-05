@@ -1,0 +1,305 @@
+{
+  "schema": "validatio186.v1",
+  "rows": [
+    {
+      "predicted": 80,
+      "observed": 74,
+      "bound": 0,
+      "independent": false,
+      "residual": "-6",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 74,
+      "bound": 0,
+      "independent": true,
+      "residual": "-6",
+      "status": "inconsistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 74,
+      "bound": 3,
+      "independent": false,
+      "residual": "-6",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 74,
+      "bound": 3,
+      "independent": true,
+      "residual": "-6",
+      "status": "inconsistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 74,
+      "bound": 6,
+      "independent": false,
+      "residual": "-6",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 74,
+      "bound": 6,
+      "independent": true,
+      "residual": "-6",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 77,
+      "bound": 0,
+      "independent": false,
+      "residual": "-3",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 77,
+      "bound": 0,
+      "independent": true,
+      "residual": "-3",
+      "status": "inconsistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 77,
+      "bound": 3,
+      "independent": false,
+      "residual": "-3",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 77,
+      "bound": 3,
+      "independent": true,
+      "residual": "-3",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 77,
+      "bound": 6,
+      "independent": false,
+      "residual": "-3",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 77,
+      "bound": 6,
+      "independent": true,
+      "residual": "-3",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 80,
+      "bound": 0,
+      "independent": false,
+      "residual": "0",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 80,
+      "bound": 0,
+      "independent": true,
+      "residual": "0",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 80,
+      "bound": 3,
+      "independent": false,
+      "residual": "0",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 80,
+      "bound": 3,
+      "independent": true,
+      "residual": "0",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 80,
+      "bound": 6,
+      "independent": false,
+      "residual": "0",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 80,
+      "bound": 6,
+      "independent": true,
+      "residual": "0",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 83,
+      "bound": 0,
+      "independent": false,
+      "residual": "3",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 83,
+      "bound": 0,
+      "independent": true,
+      "residual": "3",
+      "status": "inconsistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 83,
+      "bound": 3,
+      "independent": false,
+      "residual": "3",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 83,
+      "bound": 3,
+      "independent": true,
+      "residual": "3",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 83,
+      "bound": 6,
+      "independent": false,
+      "residual": "3",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 83,
+      "bound": 6,
+      "independent": true,
+      "residual": "3",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 86,
+      "bound": 0,
+      "independent": false,
+      "residual": "6",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 86,
+      "bound": 0,
+      "independent": true,
+      "residual": "6",
+      "status": "inconsistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 86,
+      "bound": 3,
+      "independent": false,
+      "residual": "6",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 86,
+      "bound": 3,
+      "independent": true,
+      "residual": "6",
+      "status": "inconsistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 86,
+      "bound": 6,
+      "independent": false,
+      "residual": "6",
+      "status": "not_independent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    },
+    {
+      "predicted": 80,
+      "observed": 86,
+      "bound": 6,
+      "independent": true,
+      "residual": "6",
+      "status": "consistent",
+      "provenance": "synthetic",
+      "physical_validation": false
+    }
+  ]
+}

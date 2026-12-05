@@ -1,0 +1,1674 @@
+{
+  "schema": "heuristica.benchmark.v1",
+  "variants": {
+    "closed_form_1": {
+      "receipt": {
+        "head": "20832b03ecc1c2ad8d777696bd4b82a0e6aa8e4d2989fb99c8e2429613fe550c",
+        "report": "677ddccec065078596b678386ed81244cab34bc99744ac6a4e0763a46063ea1f",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 1.4382298161050213e-15,
+        "tolerances_met": {
+          "0.001": true,
+          "0.1": true,
+          "1e-06": true
+        },
+        "work": {
+          "exp_calls": 6,
+          "rhs_calls": 0,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 1.4241266425579063e-15,
+          "excess_K": 13.406400920712787,
+          "heat_J": 791231.8895144655,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 1,
+            "rhs_calls": 0,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.0216913433916645e-15,
+          "excess_K": 6.023884238244043,
+          "heat_J": 1677133.8914107147,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 1,
+            "rhs_calls": 0,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.4241266425579063e-15,
+          "excess_K": 13.406400920712787,
+          "heat_J": 712108.7005630189,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 1,
+            "rhs_calls": 0,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.0216913433916645e-15,
+          "excess_K": 6.023884238244043,
+          "heat_J": 1509420.5022696434,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 1,
+            "rhs_calls": 0,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.4382298161050213e-15,
+          "excess_K": 12.880728421662829,
+          "heat_J": 854312.5894004606,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 1,
+            "rhs_calls": 0,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.1272276859807308e-15,
+          "excess_K": 5.342706039317006,
+          "heat_J": 1758875.2752819592,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 1,
+            "rhs_calls": 0,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "euler_8": {
+      "receipt": {
+        "head": "a4a42c623dc828100f3440bca85163fe4f73e502962bee8283f7390a62ac937a",
+        "report": "84bb8384210dce3571601bae36d4b71a3822c4f2f3602671f1ee500bbf4fe726",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 0.6164004380581398,
+        "tolerances_met": {
+          "0.001": false,
+          "0.1": false,
+          "1e-06": false
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 48,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 0.1379922949315379,
+          "excess_K": 13.268408625781248,
+          "heat_J": 807790.9649062502,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 8,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.5740737374627923,
+          "excess_K": 5.44981050078125,
+          "heat_J": 1746022.73990625,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 8,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.1379922949315379,
+          "excess_K": 13.268408625781248,
+          "heat_J": 727011.8684156252,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 8,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.5740737374627923,
+          "excess_K": 5.44981050078125,
+          "heat_J": 1571420.465915625,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 8,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.16080596591903917,
+          "excess_K": 12.719922455743788,
+          "heat_J": 873609.3053107455,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 8,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.6164004380581398,
+          "excess_K": 4.726305601258868,
+          "heat_J": 1832843.3278489357,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 8,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "euler_32": {
+      "receipt": {
+        "head": "3f55950b086121948d9bed8fa083eddcd14d71f8aefdfcc99079d3c8f0712915",
+        "report": "d1b107bb4b332e8b451e02890ce38583ea5401c2bcbe31b33cd379857b902f95",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 0.1475085872187283,
+        "tolerances_met": {
+          "0.001": false,
+          "0.1": false,
+          "1e-06": false
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 192,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 0.03375538016727866,
+          "excess_K": 13.372645540545507,
+          "heat_J": 795282.5351345391,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.13743209663927378,
+          "excess_K": 5.886452141604768,
+          "heat_J": 1693625.743007428,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.03375538016727866,
+          "excess_K": 13.372645540545507,
+          "heat_J": 715754.2816210852,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.13743209663927378,
+          "excess_K": 5.886452141604768,
+          "heat_J": 1524263.168706685,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.0392651305819104,
+          "excess_K": 12.841463291080917,
+          "heat_J": 859024.40507029,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.1475085872187283,
+          "excess_K": 5.195197452098279,
+          "heat_J": 1776576.3057482066,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "euler_128": {
+      "receipt": {
+        "head": "3c8cb61638e3dfa0cab31380f3de835542336bb37fb231a9a659355c424281d5",
+        "report": "e416d92c724f07b94c32a43a48894562135aa96253490cc2f759c48b23787a27",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 0.036490558580737145,
+        "tolerances_met": {
+          "0.001": false,
+          "0.1": true,
+          "1e-06": false
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 768,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 0.008393869006234308,
+          "excess_K": 13.398007051706552,
+          "heat_J": 792239.1537952138,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.03400130496699192,
+          "excess_K": 5.98988293327705,
+          "heat_J": 1681214.048006754,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.008393869006234308,
+          "excess_K": 13.398007051706552,
+          "heat_J": 713015.2384156925,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.03400130496699192,
+          "excess_K": 5.98988293327705,
+          "heat_J": 1513092.6432060786,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.009759732476127053,
+          "excess_K": 12.8709686891867,
+          "heat_J": 855483.757297596,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.036490558580737145,
+          "excess_K": 5.30621548073627,
+          "heat_J": 1763254.1423116475,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "euler_512": {
+      "receipt": {
+        "head": "67cb054173f10d9d9162e5eaa0b18bdac41cde9edb4ef4599368720dba90fc99",
+        "report": "129abb90ec02768d16f95cb4eba352a44111faed1cef20196339c1fcb38deeac",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 0.009098846925190491,
+        "tolerances_met": {
+          "0.001": false,
+          "0.1": true,
+          "1e-06": false
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 3072,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 0.002095677984778629,
+          "excess_K": 13.404305242728007,
+          "heat_J": 791483.3708726391,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.008478374504373365,
+          "excess_K": 6.015405863739669,
+          "heat_J": 1678151.2963512396,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.002095677984778629,
+          "excess_K": 13.404305242728007,
+          "heat_J": 712335.0337853752,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.008478374504373365,
+          "excess_K": 6.015405863739669,
+          "heat_J": 1510336.1667161158,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.00243642836177072,
+          "excess_K": 12.878291993301056,
+          "heat_J": 854604.9608038733,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.009098846925190491,
+          "excess_K": 5.333607192391817,
+          "heat_J": 1759967.136912982,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "rk4_8": {
+      "receipt": {
+        "head": "0af26a59a703fcbac999d8a0b2eb127cea42355d9cf95c831bf8ec20ee40ab32",
+        "report": "2ca5825102201b28739a703ea3f45bd72dd57732bc4eab4c05f317112964cea8",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 4.9994616367437723e-05,
+        "tolerances_met": {
+          "0.001": true,
+          "0.1": true,
+          "1e-06": false
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 192,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 2.911905752997371e-07,
+          "excess_K": 13.406401211903361,
+          "heat_J": 791231.8545715966,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 3.456413488414107e-05,
+          "excess_K": 6.023918802378926,
+          "heat_J": 1677129.7437145289,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 2.911905752997371e-07,
+          "excess_K": 13.406401211903361,
+          "heat_J": 712108.669114437,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 3.456413488414107e-05,
+          "excess_K": 6.023918802378926,
+          "heat_J": 1509416.769343076,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 4.524606090854835e-07,
+          "excess_K": 12.880728874123436,
+          "heat_J": 854312.5351051877,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 4.9994616367437723e-05,
+          "excess_K": 5.342756033933375,
+          "heat_J": 1758869.275927995,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 32,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "rk4_32": {
+      "receipt": {
+        "head": "993b612cf1bf1cf13fba6c76a01e323fe73e4a09d29707a64c183d9bd9929185",
+        "report": "c3ba3e8ab3d1fdc45e124d071e84fa0d1598b0d54d14e8947fcbc520504a0840",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 1.7611079237665313e-07,
+        "tolerances_met": {
+          "0.001": true,
+          "0.1": true,
+          "1e-06": true
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 768,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 1.102444005795226e-09,
+          "excess_K": 13.40640092181523,
+          "heat_J": 791231.8893821724,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.229077996270453e-07,
+          "excess_K": 6.023884361151842,
+          "heat_J": 1677133.8766617791,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.102444005795226e-09,
+          "excess_K": 13.40640092181523,
+          "heat_J": 712108.7004439551,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.229077996270453e-07,
+          "excess_K": 6.023884361151842,
+          "heat_J": 1509420.4889956012,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.7076559005094225e-09,
+          "excess_K": 12.880728423370483,
+          "heat_J": 854312.589195542,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.7611079237665313e-07,
+          "excess_K": 5.3427062154278,
+          "heat_J": 1758875.254148664,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 128,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "rk4_128": {
+      "receipt": {
+        "head": "822c0ed610b463b1a74b6b519d5787122e60c10ea50b25094847059c895bec4d",
+        "report": "e48d57f20ea4fadf7933a6641ddf156488c750ae1eb6377c62ff089324c73177",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 6.704092666382641e-10,
+        "tolerances_met": {
+          "0.001": true,
+          "0.1": true,
+          "1e-06": true
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 3072,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 4.27178596856076e-12,
+          "excess_K": 13.406400920717058,
+          "heat_J": 791231.889513953,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 4.689805435750824e-10,
+          "excess_K": 6.0238842387130225,
+          "heat_J": 1677133.8913544372,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 4.27178596856076e-12,
+          "excess_K": 13.406400920717058,
+          "heat_J": 712108.7005625578,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 4.689805435750824e-10,
+          "excess_K": 6.0238842387130225,
+          "heat_J": 1509420.5022189934,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 6.614814742903237e-12,
+          "excess_K": 12.880728421669442,
+          "heat_J": 854312.589399667,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 6.704092666382641e-10,
+          "excess_K": 5.342706039987417,
+          "heat_J": 1758875.2752015102,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 512,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "rk4_512": {
+      "receipt": {
+        "head": "a077c7ff96890e91249194b09b03de4716e8a8303a4e339676397338ae2c0ef4",
+        "report": "8bd7fc85aa87d2a6985e7b4d31131cefe1caa0edcc9ea5a79a61d8d9f4d23fdb",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 2.6118936830717877e-12,
+        "tolerances_met": {
+          "0.001": true,
+          "0.1": true,
+          "1e-06": true
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 12288,
+          "series_terms": 0
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 3.5223019684234414e-16,
+          "excess_K": 13.406400920712786,
+          "heat_J": 791231.8895144657,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 2048,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.824451986987749e-12,
+          "excess_K": 6.023884238245866,
+          "heat_J": 1677133.891410496,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 2048,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 3.5223019684234414e-16,
+          "excess_K": 13.406400920712786,
+          "heat_J": 712108.7005630191,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 2048,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.824451986987749e-12,
+          "excess_K": 6.023884238245866,
+          "heat_J": 1509420.5022694464,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 2048,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 2.0978155049507778e-14,
+          "excess_K": 12.880728421662848,
+          "heat_J": 854312.5894004583,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 2048,
+            "series_terms": 0
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 2.6118936830717877e-12,
+          "excess_K": 5.342706039319619,
+          "heat_J": 1758875.2752816456,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": null,
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 2048,
+            "series_terms": 0
+          }
+        }
+      ]
+    },
+    "taylor_4": {
+      "receipt": {
+        "head": "55690901733cae66e3a7ed64cc9ceda03e28d884189043664e8bc581a13ec425",
+        "report": "5dd54f1f58a7b04a0d5a5ca50b912b1153d5509662e002e04689fced9c4010db",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 0.5446987606829923,
+        "tolerances_met": {
+          "0.001": false,
+          "0.1": false,
+          "1e-06": false
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 0,
+          "series_terms": 30
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 0.0015990792872134594,
+          "excess_K": 13.408,
+          "heat_J": 791040.0000000001,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "16/9375",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 5
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.34411576175595837,
+          "excess_K": 6.368,
+          "heat_J": 1635840.0,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "1296/3125",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 5
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.0015990792872134594,
+          "excess_K": 13.408,
+          "heat_J": 711936.0,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "16/9375",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 5
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.34411576175595837,
+          "excess_K": 6.368,
+          "heat_J": 1472256.0,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "1296/3125",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 5
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.0025590450038400717,
+          "excess_K": 12.883287466666667,
+          "heat_J": 854005.504,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "161051/58593750",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 5
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.5446987606829923,
+          "excess_K": 5.8874048,
+          "heat_J": 1693511.424,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "13045131/19531250",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 5
+          }
+        }
+      ]
+    },
+    "taylor_8": {
+      "receipt": {
+        "head": "eeefdeb05b4ec2a3083fd5ed783b1579036b78b2ea5a0a8c093bbf9229a31395",
+        "report": "bb261db5f73f8898e5a81981762a54e8f18678d211de71c79b2f7b3b037aa494",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 0.0005916005063235471,
+        "tolerances_met": {
+          "0.001": true,
+          "0.1": true,
+          "1e-06": false
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 0,
+          "series_terms": 54
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 1.3890388931002965e-08,
+          "excess_K": 13.406400934603175,
+          "heat_J": 791231.887847619,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "16/1107421875",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 9
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.00025363604167263383,
+          "excess_K": 6.024137874285715,
+          "heat_J": 1677103.4550857143,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "3888/13671875",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 9
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.3890388931002965e-08,
+          "excess_K": 13.406400934603175,
+          "heat_J": 712108.6990628571,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "16/1107421875",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 9
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.00025363604167263383,
+          "excess_K": 6.024137874285715,
+          "heat_J": 1509393.1095771429,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "3888/13671875",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 9
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 3.262642211448147e-08,
+          "excess_K": 12.88072845428925,
+          "heat_J": 854312.58548529,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "2357947691/69213867187500000",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 9
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 0.0005916005063235471,
+          "excess_K": 5.343297639823331,
+          "heat_J": 1758804.2832212003,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "572981288913/854492187500000",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 9
+          }
+        }
+      ]
+    },
+    "taylor_12": {
+      "receipt": {
+        "head": "24c24fd508597903d9d301209c446ac2490a4177d2e01546a1efb20f740deddf",
+        "report": "99f401508915179c686f920b5f9667575eea403d86128a7c808f4f255542e0d9",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 1.0835790019112897e-07,
+        "tolerances_met": {
+          "0.001": true,
+          "0.1": true,
+          "1e-06": true
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 0,
+          "series_terms": 78
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 2.0964051875960662e-14,
+          "excess_K": 13.406400920712807,
+          "heat_J": 791231.8895144631,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "32/1484637451171875",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 13
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 3.1637807174364766e-08,
+          "excess_K": 6.023884269881849,
+          "heat_J": 1677133.887614178,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "209952/6109619140625",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 13
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 2.0964051875960662e-14,
+          "excess_K": 13.406400920712807,
+          "heat_J": 712108.7005630168,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "32/1484637451171875",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 13
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 3.1637807174364766e-08,
+          "excess_K": 6.023884269881849,
+          "heat_J": 1509420.4988527603,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "209952/6109619140625",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 13
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 7.249250339211504e-14,
+          "excess_K": 12.8807284216629,
+          "heat_J": 854312.5894004521,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "3138428376721/42177200317382812500000000",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 13
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.0835790019112897e-07,
+          "excess_K": 5.342706147674908,
+          "heat_J": 1758875.2622790113,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "20591228579666481/173568725585937500000000",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 13
+          }
+        }
+      ]
+    },
+    "taylor_16": {
+      "receipt": {
+        "head": "57a376fa3c5aa34243ff510281a1f7e84926550536729f8ff40e7b416d9b456e",
+        "report": "3dd3a451296d29b55df09bb5709bf3a1eb98948c991f32a4b3dc7c2117f3d474",
+        "reused": false,
+        "cost_units": 1
+      },
+      "metrics": {
+        "max_abs_balance_J": 0.0,
+        "max_error_K": 5.873284840210647e-12,
+        "tolerances_met": {
+          "0.001": true,
+          "0.1": true,
+          "1e-06": true
+        },
+        "work": {
+          "exp_calls": 0,
+          "rhs_calls": 0,
+          "series_terms": 102
+        }
+      },
+      "observations": [
+        {
+          "balance_J": 0.0,
+          "error_K": 3.5223019684234414e-16,
+          "excess_K": 13.406400920712786,
+          "heat_J": 791231.8895144657,
+          "hypothesis": "A",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "16/1656298656463623046875",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 17
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.1689763132490563e-12,
+          "excess_K": 6.023884238245211,
+          "heat_J": 1677133.8914105748,
+          "hypothesis": "A",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "2834352/2272014617919921875",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 17
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 3.5223019684234414e-16,
+          "excess_K": 13.406400920712786,
+          "heat_J": 712108.7005630191,
+          "hypothesis": "B",
+          "reference_excess_K": "13.40640092071278601488865850295652143873961850421624399777820663251788",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "16/1656298656463623046875",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 17
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 1.1689763132490563e-12,
+          "excess_K": 6.023884238245211,
+          "heat_J": 1509420.5022695172,
+          "hypothesis": "B",
+          "reference_excess_K": "6.023884238244041932899552141664449199424485818145145699725607129942412",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "2834352/2272014617919921875",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 17
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 3.3812702329522916e-16,
+          "excess_K": 12.880728421662827,
+          "heat_J": 854312.5894004608,
+          "hypothesis": "C",
+          "reference_excess_K": "12.88072842166282717064368060017920121758999362179785380802020794949685",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "45949729863572161/941078782081604003906250000000000000",
+          "time_s": 600,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 17
+          }
+        },
+        {
+          "balance_J": 0.0,
+          "error_K": 5.873284840210647e-12,
+          "excess_K": 5.342706039322881,
+          "heat_J": 1758875.2752812542,
+          "hypothesis": "C",
+          "reference_excess_K": "5.342706039317007399654310472076042002559660871854584791225280157313806",
+          "reference_source": "inventio.predictions",
+          "taylor_truncation_bound_K": "8139856796142217604667/1290917396545410156250000000000000",
+          "time_s": 1800,
+          "work": {
+            "exp_calls": 0,
+            "rhs_calls": 0,
+            "series_terms": 17
+          }
+        }
+      ]
+    }
+  },
+  "integrity": {
+    "objects": 53,
+    "states": 14,
+    "branches": {
+      "main": "20832b03ecc1c2ad8d777696bd4b82a0e6aa8e4d2989fb99c8e2429613fe550c",
+      "euler_8": "a4a42c623dc828100f3440bca85163fe4f73e502962bee8283f7390a62ac937a",
+      "euler_32": "3f55950b086121948d9bed8fa083eddcd14d71f8aefdfcc99079d3c8f0712915",
+      "euler_128": "3c8cb61638e3dfa0cab31380f3de835542336bb37fb231a9a659355c424281d5",
+      "euler_512": "67cb054173f10d9d9162e5eaa0b18bdac41cde9edb4ef4599368720dba90fc99",
+      "rk4_8": "0af26a59a703fcbac999d8a0b2eb127cea42355d9cf95c831bf8ec20ee40ab32",
+      "rk4_32": "993b612cf1bf1cf13fba6c76a01e323fe73e4a09d29707a64c183d9bd9929185",
+      "rk4_128": "822c0ed610b463b1a74b6b519d5787122e60c10ea50b25094847059c895bec4d",
+      "rk4_512": "a077c7ff96890e91249194b09b03de4716e8a8303a4e339676397338ae2c0ef4",
+      "taylor_4": "55690901733cae66e3a7ed64cc9ceda03e28d884189043664e8bc581a13ec425",
+      "taylor_8": "eeefdeb05b4ec2a3083fd5ed783b1579036b78b2ea5a0a8c093bbf9229a31395",
+      "taylor_12": "24c24fd508597903d9d301209c446ac2490a4177d2e01546a1efb20f740deddf",
+      "taylor_16": "57a376fa3c5aa34243ff510281a1f7e84926550536729f8ff40e7b416d9b456e"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 13,
+    "heuristica_replay": "PASS"
+  },
+  "timings": {
+    "closed_form_1": {
+      "median_cpu_ns_per_six_solves": 4757,
+      "repetitions": 25
+    },
+    "euler_8": {
+      "median_cpu_ns_per_six_solves": 6029,
+      "repetitions": 25
+    },
+    "euler_32": {
+      "median_cpu_ns_per_six_solves": 9103,
+      "repetitions": 25
+    },
+    "euler_128": {
+      "median_cpu_ns_per_six_solves": 21422,
+      "repetitions": 25
+    },
+    "euler_512": {
+      "median_cpu_ns_per_six_solves": 75752,
+      "repetitions": 25
+    },
+    "rk4_8": {
+      "median_cpu_ns_per_six_solves": 13019,
+      "repetitions": 25
+    },
+    "rk4_32": {
+      "median_cpu_ns_per_six_solves": 36044,
+      "repetitions": 25
+    },
+    "rk4_128": {
+      "median_cpu_ns_per_six_solves": 126027,
+      "repetitions": 25
+    },
+    "rk4_512": {
+      "median_cpu_ns_per_six_solves": 498218,
+      "repetitions": 25
+    },
+    "taylor_4": {
+      "median_cpu_ns_per_six_solves": 71957,
+      "repetitions": 25
+    },
+    "taylor_8": {
+      "median_cpu_ns_per_six_solves": 120418,
+      "repetitions": 25
+    },
+    "taylor_12": {
+      "median_cpu_ns_per_six_solves": 178004,
+      "repetitions": 25
+    },
+    "taylor_16": {
+      "median_cpu_ns_per_six_solves": 238073,
+      "repetitions": 25
+    }
+  }
+}

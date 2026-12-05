@@ -1,0 +1,2066 @@
+[
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 125,
+    "electricity_cap_wh": 250,
+    "physical_execution": false,
+    "qualified_recovery": false,
+    "raw_cap_g": 4500,
+    "source_c": 40,
+    "transitions": 775,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 77707,
+          "electricity_wh": 135,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 72
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 334,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 2
+        },
+        {
+          "cost_cents": 77707,
+          "electricity_wh": 135,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 72
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 668,
+            "pending_start_g": 334,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 2
+        },
+        {
+          "cost_cents": 77707,
+          "electricity_wh": 135,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 72
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 1002,
+            "pending_start_g": 668,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 2
+        }
+      ],
+      "totals": {
+        "cost_cents": 233121,
+        "delivered_heat_wh": 0,
+        "electricity_wh": 405,
+        "external_heat_wh": 360,
+        "net_g": 9000,
+        "pending_end_g": 1002,
+        "recovered_g": 0,
+        "reject_g": 0,
+        "units": 6,
+        "virgin_g": 10002
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 729,
+    "electricity_cap_wh": 250,
+    "physical_execution": false,
+    "qualified_recovery": false,
+    "raw_cap_g": 4500,
+    "source_c": 80,
+    "transitions": 2275,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 77704,
+          "electricity_wh": 141,
+          "heat": {
+            "aux_electricity_wh": 6,
+            "delivered_wh": 57,
+            "eligible": true,
+            "external_heat_wh": 63,
+            "extracted_wh": 72,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 15,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 334,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 2
+        },
+        {
+          "cost_cents": 77704,
+          "electricity_wh": 141,
+          "heat": {
+            "aux_electricity_wh": 6,
+            "delivered_wh": 57,
+            "eligible": true,
+            "external_heat_wh": 63,
+            "extracted_wh": 72,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 15,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 668,
+            "pending_start_g": 334,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 2
+        },
+        {
+          "cost_cents": 77704,
+          "electricity_wh": 141,
+          "heat": {
+            "aux_electricity_wh": 6,
+            "delivered_wh": 57,
+            "eligible": true,
+            "external_heat_wh": 63,
+            "extracted_wh": 72,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 15,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 1002,
+            "pending_start_g": 668,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 2
+        }
+      ],
+      "totals": {
+        "cost_cents": 233112,
+        "delivered_heat_wh": 171,
+        "electricity_wh": 423,
+        "external_heat_wh": 189,
+        "net_g": 9000,
+        "pending_end_g": 1002,
+        "recovered_g": 0,
+        "reject_g": 0,
+        "units": 6,
+        "virgin_g": 10002
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 391,
+    "electricity_cap_wh": 250,
+    "physical_execution": false,
+    "qualified_recovery": true,
+    "raw_cap_g": 4500,
+    "source_c": 40,
+    "transitions": 1200,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 67550,
+          "electricity_wh": 190,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 750,
+            "net_g": 3000,
+            "pending_end_g": 750,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3750
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "standard",
+          "units": 2
+        },
+        {
+          "cost_cents": 113242,
+          "electricity_wh": 233,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 750,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 750,
+            "recovered_g": 600,
+            "recovery_cost_cents": 375,
+            "recovery_reject_g": 150,
+            "recovery_wh": 38,
+            "virgin_g": 4401
+          },
+          "recover": true,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 77163,
+          "electricity_wh": 161,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 72
+          },
+          "material": {
+            "feed_g": 501,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 334,
+            "pending_start_g": 501,
+            "recovered_g": 400,
+            "recovery_cost_cents": 250,
+            "recovery_reject_g": 101,
+            "recovery_wh": 26,
+            "virgin_g": 2934
+          },
+          "recover": true,
+          "reuse": false,
+          "route": "efficient",
+          "units": 2
+        }
+      ],
+      "totals": {
+        "cost_cents": 257955,
+        "delivered_heat_wh": 0,
+        "electricity_wh": 584,
+        "external_heat_wh": 420,
+        "net_g": 10500,
+        "pending_end_g": 334,
+        "recovered_g": 1000,
+        "reject_g": 251,
+        "units": 7,
+        "virgin_g": 11085
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 2633,
+    "electricity_cap_wh": 250,
+    "physical_execution": false,
+    "qualified_recovery": true,
+    "raw_cap_g": 4500,
+    "source_c": 80,
+    "transitions": 3975,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 67544,
+          "electricity_wh": 199,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 34,
+            "extracted_wh": 108,
+            "heat_demand_wh": 120,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 750,
+            "net_g": 3000,
+            "pending_end_g": 750,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3750
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "standard",
+          "units": 2
+        },
+        {
+          "cost_cents": 113236,
+          "electricity_wh": 242,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 750,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 750,
+            "recovered_g": 600,
+            "recovery_cost_cents": 375,
+            "recovery_reject_g": 150,
+            "recovery_wh": 38,
+            "virgin_g": 4401
+          },
+          "recover": true,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 77159,
+          "electricity_wh": 167,
+          "heat": {
+            "aux_electricity_wh": 6,
+            "delivered_wh": 57,
+            "eligible": true,
+            "external_heat_wh": 63,
+            "extracted_wh": 72,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 15,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 501,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 334,
+            "pending_start_g": 501,
+            "recovered_g": 400,
+            "recovery_cost_cents": 250,
+            "recovery_reject_g": 101,
+            "recovery_wh": 26,
+            "virgin_g": 2934
+          },
+          "recover": true,
+          "reuse": true,
+          "route": "efficient",
+          "units": 2
+        }
+      ],
+      "totals": {
+        "cost_cents": 257939,
+        "delivered_heat_wh": 229,
+        "electricity_wh": 608,
+        "external_heat_wh": 191,
+        "net_g": 10500,
+        "pending_end_g": 334,
+        "recovered_g": 1000,
+        "reject_g": 251,
+        "units": 7,
+        "virgin_g": 11085
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 125,
+    "electricity_cap_wh": 450,
+    "physical_execution": false,
+    "qualified_recovery": false,
+    "raw_cap_g": 4500,
+    "source_c": 40,
+    "transitions": 775,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 77707,
+          "electricity_wh": 135,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 72
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 334,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 2
+        },
+        {
+          "cost_cents": 77707,
+          "electricity_wh": 135,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 72
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 668,
+            "pending_start_g": 334,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 2
+        },
+        {
+          "cost_cents": 77707,
+          "electricity_wh": 135,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 72
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 1002,
+            "pending_start_g": 668,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 2
+        }
+      ],
+      "totals": {
+        "cost_cents": 233121,
+        "delivered_heat_wh": 0,
+        "electricity_wh": 405,
+        "external_heat_wh": 360,
+        "net_g": 9000,
+        "pending_end_g": 1002,
+        "recovered_g": 0,
+        "reject_g": 0,
+        "units": 6,
+        "virgin_g": 10002
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 729,
+    "electricity_cap_wh": 450,
+    "physical_execution": false,
+    "qualified_recovery": false,
+    "raw_cap_g": 4500,
+    "source_c": 80,
+    "transitions": 2275,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 77704,
+          "electricity_wh": 141,
+          "heat": {
+            "aux_electricity_wh": 6,
+            "delivered_wh": 57,
+            "eligible": true,
+            "external_heat_wh": 63,
+            "extracted_wh": 72,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 15,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 334,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 2
+        },
+        {
+          "cost_cents": 77704,
+          "electricity_wh": 141,
+          "heat": {
+            "aux_electricity_wh": 6,
+            "delivered_wh": 57,
+            "eligible": true,
+            "external_heat_wh": 63,
+            "extracted_wh": 72,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 15,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 668,
+            "pending_start_g": 334,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 2
+        },
+        {
+          "cost_cents": 77704,
+          "electricity_wh": 141,
+          "heat": {
+            "aux_electricity_wh": 6,
+            "delivered_wh": 57,
+            "eligible": true,
+            "external_heat_wh": 63,
+            "extracted_wh": 72,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 15,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 1002,
+            "pending_start_g": 668,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3334
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 2
+        }
+      ],
+      "totals": {
+        "cost_cents": 233112,
+        "delivered_heat_wh": 171,
+        "electricity_wh": 423,
+        "external_heat_wh": 189,
+        "net_g": 9000,
+        "pending_end_g": 1002,
+        "recovered_g": 0,
+        "reject_g": 0,
+        "units": 6,
+        "virgin_g": 10002
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 391,
+    "electricity_cap_wh": 450,
+    "physical_execution": false,
+    "qualified_recovery": true,
+    "raw_cap_g": 4500,
+    "source_c": 40,
+    "transitions": 1200,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 67550,
+          "electricity_wh": 190,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 750,
+            "net_g": 3000,
+            "pending_end_g": 750,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3750
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "standard",
+          "units": 2
+        },
+        {
+          "cost_cents": 113242,
+          "electricity_wh": 233,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 750,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 750,
+            "recovered_g": 600,
+            "recovery_cost_cents": 375,
+            "recovery_reject_g": 150,
+            "recovery_wh": 38,
+            "virgin_g": 4401
+          },
+          "recover": true,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 77163,
+          "electricity_wh": 161,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 120,
+            "extracted_wh": 0,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 72
+          },
+          "material": {
+            "feed_g": 501,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 334,
+            "pending_start_g": 501,
+            "recovered_g": 400,
+            "recovery_cost_cents": 250,
+            "recovery_reject_g": 101,
+            "recovery_wh": 26,
+            "virgin_g": 2934
+          },
+          "recover": true,
+          "reuse": false,
+          "route": "efficient",
+          "units": 2
+        }
+      ],
+      "totals": {
+        "cost_cents": 257955,
+        "delivered_heat_wh": 0,
+        "electricity_wh": 584,
+        "external_heat_wh": 420,
+        "net_g": 10500,
+        "pending_end_g": 334,
+        "recovered_g": 1000,
+        "reject_g": 251,
+        "units": 7,
+        "virgin_g": 11085
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 2653,
+    "electricity_cap_wh": 450,
+    "physical_execution": false,
+    "qualified_recovery": true,
+    "raw_cap_g": 4500,
+    "source_c": 80,
+    "transitions": 3975,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 67544,
+          "electricity_wh": 199,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 34,
+            "extracted_wh": 108,
+            "heat_demand_wh": 120,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 750,
+            "net_g": 3000,
+            "pending_end_g": 750,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 3750
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "standard",
+          "units": 2
+        },
+        {
+          "cost_cents": 113236,
+          "electricity_wh": 242,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 750,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 750,
+            "recovered_g": 600,
+            "recovery_cost_cents": 375,
+            "recovery_reject_g": 150,
+            "recovery_wh": 38,
+            "virgin_g": 4401
+          },
+          "recover": true,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 77159,
+          "electricity_wh": 167,
+          "heat": {
+            "aux_electricity_wh": 6,
+            "delivered_wh": 57,
+            "eligible": true,
+            "external_heat_wh": 63,
+            "extracted_wh": 72,
+            "heat_demand_wh": 120,
+            "process_wh": 120,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 72,
+            "transfer_loss_wh": 15,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 501,
+            "fresh_residue_g": 334,
+            "net_g": 3000,
+            "pending_end_g": 334,
+            "pending_start_g": 501,
+            "recovered_g": 400,
+            "recovery_cost_cents": 250,
+            "recovery_reject_g": 101,
+            "recovery_wh": 26,
+            "virgin_g": 2934
+          },
+          "recover": true,
+          "reuse": true,
+          "route": "efficient",
+          "units": 2
+        }
+      ],
+      "totals": {
+        "cost_cents": 257939,
+        "delivered_heat_wh": 229,
+        "electricity_wh": 608,
+        "external_heat_wh": 191,
+        "net_g": 10500,
+        "pending_end_g": 334,
+        "recovered_g": 1000,
+        "reject_g": 251,
+        "units": 7,
+        "virgin_g": 11085
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 216,
+    "electricity_cap_wh": 250,
+    "physical_execution": false,
+    "qualified_recovery": false,
+    "raw_cap_g": 6500,
+    "source_c": 40,
+    "transitions": 1075,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1002,
+            "pending_start_g": 501,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1503,
+            "pending_start_g": 1002,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        }
+      ],
+      "totals": {
+        "cost_cents": 342177,
+        "delivered_heat_wh": 0,
+        "electricity_wh": 585,
+        "external_heat_wh": 540,
+        "net_g": 13500,
+        "pending_end_g": 1503,
+        "recovered_g": 0,
+        "reject_g": 0,
+        "units": 9,
+        "virgin_g": 15003
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 1331,
+    "electricity_cap_wh": 250,
+    "physical_execution": false,
+    "qualified_recovery": false,
+    "raw_cap_g": 6500,
+    "source_c": 80,
+    "transitions": 3325,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1002,
+            "pending_start_g": 501,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1503,
+            "pending_start_g": 1002,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        }
+      ],
+      "totals": {
+        "cost_cents": 342159,
+        "delivered_heat_wh": 258,
+        "electricity_wh": 612,
+        "external_heat_wh": 282,
+        "net_g": 13500,
+        "pending_end_g": 1503,
+        "recovered_g": 0,
+        "reject_g": 0,
+        "units": 9,
+        "virgin_g": 15003
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 666,
+    "electricity_cap_wh": 250,
+    "physical_execution": false,
+    "qualified_recovery": true,
+    "raw_cap_g": 6500,
+    "source_c": 40,
+    "transitions": 1700,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1002,
+            "pending_start_g": 501,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 112969,
+          "electricity_wh": 245,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 1000,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 503,
+            "pending_start_g": 1002,
+            "recovered_g": 800,
+            "recovery_cost_cents": 500,
+            "recovery_reject_g": 200,
+            "recovery_wh": 50,
+            "virgin_g": 4201
+          },
+          "recover": true,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        }
+      ],
+      "totals": {
+        "cost_cents": 341087,
+        "delivered_heat_wh": 0,
+        "electricity_wh": 635,
+        "external_heat_wh": 540,
+        "net_g": 13500,
+        "pending_end_g": 503,
+        "recovered_g": 800,
+        "reject_g": 200,
+        "units": 9,
+        "virgin_g": 14203
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 4599,
+    "electricity_cap_wh": 250,
+    "physical_execution": false,
+    "qualified_recovery": true,
+    "raw_cap_g": 6500,
+    "source_c": 80,
+    "transitions": 5825,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 113508,
+          "electricity_wh": 230,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 501,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 501,
+            "recovered_g": 400,
+            "recovery_cost_cents": 250,
+            "recovery_reject_g": 101,
+            "recovery_wh": 26,
+            "virgin_g": 4601
+          },
+          "recover": true,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 113508,
+          "electricity_wh": 230,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 501,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 501,
+            "recovered_g": 400,
+            "recovery_cost_cents": 250,
+            "recovery_reject_g": 101,
+            "recovery_wh": 26,
+            "virgin_g": 4601
+          },
+          "recover": true,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        }
+      ],
+      "totals": {
+        "cost_cents": 341069,
+        "delivered_heat_wh": 258,
+        "electricity_wh": 664,
+        "external_heat_wh": 282,
+        "net_g": 13500,
+        "pending_end_g": 501,
+        "recovered_g": 800,
+        "reject_g": 202,
+        "units": 9,
+        "virgin_g": 14203
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 343,
+    "electricity_cap_wh": 450,
+    "physical_execution": false,
+    "qualified_recovery": false,
+    "raw_cap_g": 6500,
+    "source_c": 40,
+    "transitions": 1425,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1002,
+            "pending_start_g": 501,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1503,
+            "pending_start_g": 1002,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        }
+      ],
+      "totals": {
+        "cost_cents": 342177,
+        "delivered_heat_wh": 0,
+        "electricity_wh": 585,
+        "external_heat_wh": 540,
+        "net_g": 13500,
+        "pending_end_g": 1503,
+        "recovered_g": 0,
+        "reject_g": 0,
+        "units": 9,
+        "virgin_g": 15003
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 2197,
+    "electricity_cap_wh": 450,
+    "physical_execution": false,
+    "qualified_recovery": false,
+    "raw_cap_g": 6500,
+    "source_c": 80,
+    "transitions": 4575,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1002,
+            "pending_start_g": 501,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1503,
+            "pending_start_g": 1002,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        }
+      ],
+      "totals": {
+        "cost_cents": 342159,
+        "delivered_heat_wh": 258,
+        "electricity_wh": 612,
+        "external_heat_wh": 282,
+        "net_g": 13500,
+        "pending_end_g": 1503,
+        "recovered_g": 0,
+        "reject_g": 0,
+        "units": 9,
+        "virgin_g": 15003
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 1099,
+    "electricity_cap_wh": 450,
+    "physical_execution": false,
+    "qualified_recovery": true,
+    "raw_cap_g": 6500,
+    "source_c": 40,
+    "transitions": 2325,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114059,
+          "electricity_wh": 195,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1002,
+            "pending_start_g": 501,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 112969,
+          "electricity_wh": 245,
+          "heat": {
+            "aux_electricity_wh": 0,
+            "delivered_wh": 0,
+            "eligible": false,
+            "external_heat_wh": 180,
+            "extracted_wh": 0,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 40,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 0,
+            "unrecovered_source_wh": 108
+          },
+          "material": {
+            "feed_g": 1000,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 503,
+            "pending_start_g": 1002,
+            "recovered_g": 800,
+            "recovery_cost_cents": 500,
+            "recovery_reject_g": 200,
+            "recovery_wh": 50,
+            "virgin_g": 4201
+          },
+          "recover": true,
+          "reuse": false,
+          "route": "efficient",
+          "units": 3
+        }
+      ],
+      "totals": {
+        "cost_cents": 341087,
+        "delivered_heat_wh": 0,
+        "electricity_wh": 635,
+        "external_heat_wh": 540,
+        "net_g": 13500,
+        "pending_end_g": 503,
+        "recovered_g": 800,
+        "reject_g": 200,
+        "units": 9,
+        "virgin_g": 14203
+      }
+    }
+  },
+  {
+    "allow_heat": true,
+    "allow_recovery": true,
+    "complete_plans": 7813,
+    "electricity_cap_wh": 450,
+    "physical_execution": false,
+    "qualified_recovery": true,
+    "raw_cap_g": 6500,
+    "source_c": 80,
+    "transitions": 8175,
+    "winner": {
+      "periods": [
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 501,
+            "pending_start_g": 0,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 114053,
+          "electricity_wh": 204,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 0,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 1002,
+            "pending_start_g": 501,
+            "recovered_g": 0,
+            "recovery_cost_cents": 0,
+            "recovery_reject_g": 0,
+            "recovery_wh": 0,
+            "virgin_g": 5001
+          },
+          "recover": false,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        },
+        {
+          "cost_cents": 112963,
+          "electricity_wh": 254,
+          "heat": {
+            "aux_electricity_wh": 9,
+            "delivered_wh": 86,
+            "eligible": true,
+            "external_heat_wh": 94,
+            "extracted_wh": 108,
+            "heat_demand_wh": 180,
+            "process_wh": 180,
+            "sink_c": 55,
+            "source_c": 80,
+            "source_heat_wh": 108,
+            "transfer_loss_wh": 22,
+            "unrecovered_source_wh": 0
+          },
+          "material": {
+            "feed_g": 1000,
+            "fresh_residue_g": 501,
+            "net_g": 4500,
+            "pending_end_g": 503,
+            "pending_start_g": 1002,
+            "recovered_g": 800,
+            "recovery_cost_cents": 500,
+            "recovery_reject_g": 200,
+            "recovery_wh": 50,
+            "virgin_g": 4201
+          },
+          "recover": true,
+          "reuse": true,
+          "route": "efficient",
+          "units": 3
+        }
+      ],
+      "totals": {
+        "cost_cents": 341069,
+        "delivered_heat_wh": 258,
+        "electricity_wh": 662,
+        "external_heat_wh": 282,
+        "net_g": 13500,
+        "pending_end_g": 503,
+        "recovered_g": 800,
+        "reject_g": 200,
+        "units": 9,
+        "virgin_g": 14203
+      }
+    }
+  }
+]

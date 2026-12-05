@@ -1,0 +1,4 @@
+# CAPITALIS — lot 155
+72 fixed cases: three variants, three scenarios, two performance bases, four funding plans. Exact Fraction arithmetic. Level-payment hypothetical loans at 5%, end-of-year cash flows, 15-year horizon. Equity covers unfunded capital expenditure. Minimum additional reserve is minus the minimum cumulative post-equity cash flow, including zero. The reserve is not an expense: equity NPV excludes reserve immobilization/remuneration and uses a common hypothetical 4% discount rate, not an actual cost of equity. DSCR is annual net saving divided by debt service; undefined without debt. Exact checks of repaid principal, final balance and cash flows. No tax, fees, inflation, subsidies, replacement, external income or intra-year liquidity. No real financing offer, application or investment advice.
+
+Run: `python -c 'from capitalis.engine import run; import json; print(json.dumps(run(),indent=2))'`.

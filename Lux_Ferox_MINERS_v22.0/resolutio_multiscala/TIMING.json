@@ -1,0 +1,109 @@
+{
+  "scope": "30 fixed cases; rational arithmetic; geometry and selection included; warm reuses Bernstein constants, cold clears cache on each batch; no replay, verification, persistence or energy",
+  "samples": {
+    "reference": [
+      {
+        "cpu_ms": 6.850378666666667,
+        "wall_ms": 6.849763333333334
+      },
+      {
+        "cpu_ms": 6.334397,
+        "wall_ms": 6.3343766666666665
+      },
+      {
+        "cpu_ms": 6.465775333333333,
+        "wall_ms": 6.46608
+      },
+      {
+        "cpu_ms": 11.133277333333334,
+        "wall_ms": 11.133792666666666
+      },
+      {
+        "cpu_ms": 6.692727,
+        "wall_ms": 6.692783333333334
+      },
+      {
+        "cpu_ms": 6.093256333333334,
+        "wall_ms": 6.093328
+      },
+      {
+        "cpu_ms": 6.035773,
+        "wall_ms": 6.035927333333333
+      }
+    ],
+    "selected_warm": [
+      {
+        "cpu_ms": 9.100537,
+        "wall_ms": 9.100612333333334
+      },
+      {
+        "cpu_ms": 9.577489,
+        "wall_ms": 9.577679333333334
+      },
+      {
+        "cpu_ms": 9.195371,
+        "wall_ms": 9.195630666666666
+      },
+      {
+        "cpu_ms": 8.773284333333333,
+        "wall_ms": 8.786655666666666
+      },
+      {
+        "cpu_ms": 9.422761,
+        "wall_ms": 9.422829333333333
+      },
+      {
+        "cpu_ms": 9.405711666666667,
+        "wall_ms": 9.405506
+      },
+      {
+        "cpu_ms": 9.522039,
+        "wall_ms": 9.521908
+      }
+    ],
+    "selected_cold": [
+      {
+        "cpu_ms": 106.040417,
+        "wall_ms": 106.077362
+      },
+      {
+        "cpu_ms": 104.60673233333333,
+        "wall_ms": 104.622237
+      },
+      {
+        "cpu_ms": 105.81932533333334,
+        "wall_ms": 105.83705233333333
+      },
+      {
+        "cpu_ms": 114.71116533333333,
+        "wall_ms": 114.724776
+      },
+      {
+        "cpu_ms": 103.50650966666667,
+        "wall_ms": 103.512844
+      },
+      {
+        "cpu_ms": 107.04544933333334,
+        "wall_ms": 107.20328766666667
+      },
+      {
+        "cpu_ms": 104.47006133333333,
+        "wall_ms": 104.47693166666667
+      }
+    ]
+  },
+  "medians": {
+    "reference": {
+      "cpu_ms": 6.465775333333333,
+      "wall_ms": 6.46608
+    },
+    "selected_warm": {
+      "cpu_ms": 9.405711666666667,
+      "wall_ms": 9.405506
+    },
+    "selected_cold": {
+      "cpu_ms": 105.81932533333334,
+      "wall_ms": 105.83705233333333
+    }
+  }
+}

@@ -1,0 +1,862 @@
+{
+  "schema": "incertitudo.benchmark.v1",
+  "variants": {
+    "independent_256": {
+      "receipt": {
+        "head": "cc55ad68dfe3138103a87bf6f760f48c623f83f80bc9cd7e8b82b23bfbba48f9",
+        "report": "47eb12fed99cc88672217002a47c2c6d952f2d30646b9b73b2c29f62f2e5995c",
+        "reused": false,
+        "cost_units": 2984
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 1.8973287942105799,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 7.450580596923828e-09,
+        "max_crosscheck_K": 3.019806626980426e-14,
+        "mean_K": 6.034520991288317,
+        "mean_sampling_se_independent_draws_K": 0.03550268474094369,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 5.105450085309997,
+        "q50_K": 6.0307845538268054,
+        "q95_K": 7.0027788795205765,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.568042955855099,
+        "samples": 256
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    },
+    "independent_1024": {
+      "receipt": {
+        "head": "1a3e5bfcbc64926eeab3f9c1c5fd67d1c2d1adfd7f9b19d4cd0acda24b1cb32a",
+        "report": "5e1e5a4cce6c5aca626a455c8e7463cd3ed2649060068cab4e6475422e953263",
+        "reused": false,
+        "cost_units": 3752
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 1.938706952844984,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 7.450580596923828e-09,
+        "max_crosscheck_K": 3.019806626980426e-14,
+        "mean_K": 6.020390760019786,
+        "mean_sampling_se_independent_draws_K": 0.01790915646962493,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 5.057797417047257,
+        "q50_K": 6.024936323919121,
+        "q95_K": 6.996504369892241,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.5730930070279978,
+        "samples": 1024
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    },
+    "independent_4096": {
+      "receipt": {
+        "head": "b9d301600e1c8c78912c49ba918d98ccb9816c22f849ba9295b2cc6efcc32c4e",
+        "report": "397882c98e62bc43366f24b479ebcb66bd96892f96fcf913775e675fcc176968",
+        "reused": false,
+        "cost_units": 6824
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 1.9676615223389717,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 7.683411240577698e-09,
+        "max_crosscheck_K": 3.019806626980426e-14,
+        "mean_K": 6.024315702476247,
+        "mean_sampling_se_independent_draws_K": 0.009209468368359255,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 5.059447666906095,
+        "q50_K": 6.01787989605711,
+        "q95_K": 7.027109189245067,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.5894059755749923,
+        "samples": 4096
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    },
+    "same_rank_256": {
+      "receipt": {
+        "head": "e64951f28c18e77edee174db4ab0b1a4fe1ad1242d9d02dcebc1515b1300de3d",
+        "report": "952db3eb98e02e254bea688a15a90cd32cfc637237e6141221cd38b04aaf08c2",
+        "reused": false,
+        "cost_units": 2984
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 0.0,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 3.259629011154175e-09,
+        "max_crosscheck_K": 2.1316282072803006e-14,
+        "mean_K": 6.0238842382440225,
+        "mean_sampling_se_independent_draws_K": 0.0,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 6.0238842382440225,
+        "q50_K": 6.0238842382440225,
+        "q95_K": 6.0238842382440225,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.0,
+        "samples": 256
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    },
+    "same_rank_1024": {
+      "receipt": {
+        "head": "3fd4b8f794b6b00c3eaf63cc9c095036af8225e5c9016a6d4a1281951b01bd48",
+        "report": "26b0d482da02a7b26d5d5d11611042d31d9795fde7a7dfaf4b7823cf4d3682ac",
+        "reused": false,
+        "cost_units": 3752
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 0.0,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 3.259629011154175e-09,
+        "max_crosscheck_K": 2.1316282072803006e-14,
+        "mean_K": 6.0238842382440225,
+        "mean_sampling_se_independent_draws_K": 0.0,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 6.0238842382440225,
+        "q50_K": 6.0238842382440225,
+        "q95_K": 6.0238842382440225,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.0,
+        "samples": 1024
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    },
+    "same_rank_4096": {
+      "receipt": {
+        "head": "fa4789d49e3765c6e3d0270a61fda0c1cb042e79bbc8036abc46c7f0b879fc91",
+        "report": "1c467aed21af167cb21346d0f3254849d1bb9d4a981425a3ed30bd7ec5723ed8",
+        "reused": false,
+        "cost_units": 6824
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 0.0,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 3.259629011154175e-09,
+        "max_crosscheck_K": 2.1316282072803006e-14,
+        "mean_K": 6.0238842382440225,
+        "mean_sampling_se_independent_draws_K": 0.0,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 6.0238842382440225,
+        "q50_K": 6.0238842382440225,
+        "q95_K": 6.0238842382440225,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.0,
+        "samples": 4096
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    },
+    "opposite_rank_256": {
+      "receipt": {
+        "head": "3badc63a064ece82ec42b8a13afa8e694e626fc2f333a694fc8820a7b16eb4ee",
+        "report": "9c756f62e76512b95ede2d6fd0db41218ad9feb3d3b14422d58856fe3ec260a7",
+        "reused": false,
+        "cost_units": 2984
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 2.560947832896062,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 7.2177499532699585e-09,
+        "max_crosscheck_K": 2.930988785010413e-14,
+        "mean_K": 6.043530497113553,
+        "mean_sampling_se_independent_draws_K": 0.05232663180801349,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 4.7292096957502,
+        "q50_K": 6.023154829537987,
+        "q95_K": 7.290157528646262,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.8372261089282158,
+        "samples": 256
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    },
+    "opposite_rank_1024": {
+      "receipt": {
+        "head": "7e92f79a72a46ffdcf0b665e9d5aca6c103bc0ce5879670efd20d975f055c980",
+        "report": "43f48067bdd4effa1efbc11bb5fe1ce6630a3ef55cba7bcd8675d0c0120617b0",
+        "reused": false,
+        "cost_units": 3752
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 2.553055965566327,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 7.450580596923828e-09,
+        "max_crosscheck_K": 3.019806626980426e-14,
+        "mean_K": 6.033534047239131,
+        "mean_sampling_se_independent_draws_K": 0.025485368754121166,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 4.7498275917533785,
+        "q50_K": 6.010657882028767,
+        "q95_K": 7.3028835573197055,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.8155318001318773,
+        "samples": 1024
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    },
+    "opposite_rank_4096": {
+      "receipt": {
+        "head": "e3dc0476e060e4590be7a864d005e6fa5a578ba94ae4c83221cfbf1126916dc8",
+        "report": "1f7f707810f185c468ef091d5eac9a7f762215797ab47585d460b2ef503c455d",
+        "reused": false,
+        "cost_units": 6824
+      },
+      "metrics": {
+        "central_90pct_sample_width_K": 2.609867284155996,
+        "dimensionless_elasticity_C": 1.2000000000000002,
+        "dimensionless_elasticity_G": -1.2000000000000002,
+        "euler_steps_total": 2728,
+        "local_dT_dC_K_per_J_K": 6.0238842382440436e-05,
+        "local_dT_dG_K_per_W_K": -0.09035826357366065,
+        "max_balance_J": 7.916241884231567e-09,
+        "max_crosscheck_K": 3.019806626980426e-14,
+        "mean_K": 6.029298274230081,
+        "mean_sampling_se_independent_draws_K": 0.013050627458511899,
+        "nominal_excess_K": 6.023884238244043,
+        "q05_K": 4.729788452979463,
+        "q50_K": 6.011504323044676,
+        "q95_K": 7.339655737135459,
+        "rectangular_support_width_K": 2.8787230550693748,
+        "sample_sd_K": 0.8352401573447615,
+        "samples": 4096
+      },
+      "bounds": {
+        "final_excess_K": [
+          4.613863645099257,
+          7.492586700168632
+        ],
+        "initial_heat_flow_W_exact": [
+          1440,
+          1760
+        ],
+        "note": "Monotone rectangular support; exponential evaluated in floating point, not outward-rounded interval arithmetic.",
+        "rate_per_s_exact": [
+          [
+            3,
+            5500
+          ],
+          [
+            11,
+            13500
+          ]
+        ],
+        "tau_s_exact": [
+          [
+            13500,
+            11
+          ],
+          [
+            5500,
+            3
+          ]
+        ]
+      },
+      "refinement": [
+        {
+          "absolute_error_K": 0.5740737374627933,
+          "final_excess_K": 5.44981050078125,
+          "step_s": 225.0,
+          "steps": 8
+        },
+        {
+          "absolute_error_K": 0.1374320966392748,
+          "final_excess_K": 5.886452141604768,
+          "step_s": 56.25,
+          "steps": 32
+        },
+        {
+          "absolute_error_K": 0.03400130496699294,
+          "final_excess_K": 5.98988293327705,
+          "step_s": 14.0625,
+          "steps": 128
+        },
+        {
+          "absolute_error_K": 0.008478374504374386,
+          "final_excess_K": 6.015405863739669,
+          "step_s": 3.515625,
+          "steps": 512
+        },
+        {
+          "absolute_error_K": 0.002118226908918608,
+          "final_excess_K": 6.021766011335124,
+          "step_s": 0.87890625,
+          "steps": 2048
+        }
+      ]
+    }
+  },
+  "integrity": {
+    "objects": 37,
+    "states": 10,
+    "branches": {
+      "main": "cc55ad68dfe3138103a87bf6f760f48c623f83f80bc9cd7e8b82b23bfbba48f9",
+      "independent_1024": "1a3e5bfcbc64926eeab3f9c1c5fd67d1c2d1adfd7f9b19d4cd0acda24b1cb32a",
+      "independent_4096": "b9d301600e1c8c78912c49ba918d98ccb9816c22f849ba9295b2cc6efcc32c4e",
+      "same_rank_256": "e64951f28c18e77edee174db4ab0b1a4fe1ad1242d9d02dcebc1515b1300de3d",
+      "same_rank_1024": "3fd4b8f794b6b00c3eaf63cc9c095036af8225e5c9016a6d4a1281951b01bd48",
+      "same_rank_4096": "fa4789d49e3765c6e3d0270a61fda0c1cb042e79bbc8036abc46c7f0b879fc91",
+      "opposite_rank_256": "3badc63a064ece82ec42b8a13afa8e694e626fc2f333a694fc8820a7b16eb4ee",
+      "opposite_rank_1024": "7e92f79a72a46ffdcf0b665e9d5aca6c103bc0ce5879670efd20d975f055c980",
+      "opposite_rank_4096": "e3dc0476e060e4590be7a864d005e6fa5a578ba94ae4c83221cfbf1126916dc8"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 9,
+    "incertitudo_replay": "PASS"
+  }
+}

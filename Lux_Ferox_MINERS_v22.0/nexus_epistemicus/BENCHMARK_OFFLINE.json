@@ -1,0 +1,175 @@
+{
+  "derivation": {
+    "argument": "On each connected component let w=v-mean(v). L1=0. If Lw=lambda*w exactly, then A^8 v=mean(v)1+(1-lambda/8)^8 w by linearity and induction. A constant component is the zero mode. The premise is tested in rational arithmetic.",
+    "premises": [
+      "TH-02",
+      "EIG"
+    ],
+    "status": "DERIVATION_TEXT"
+  },
+  "edges": [
+    {
+      "from": "H1-W1",
+      "relation": "REFUTES",
+      "to": "H1"
+    },
+    {
+      "from": "H1-W2",
+      "relation": "REFUTES",
+      "to": "H1"
+    },
+    {
+      "from": "H2-W1",
+      "relation": "REFUTES",
+      "to": "H2"
+    },
+    {
+      "from": "TH-01",
+      "relation": "PREMISE_FOR",
+      "to": "TH-02"
+    },
+    {
+      "from": "TH-01",
+      "relation": "PREMISE_FOR",
+      "to": "TH-03"
+    },
+    {
+      "from": "ID-2",
+      "relation": "PREMISE_FOR",
+      "to": "TH-03"
+    },
+    {
+      "from": "ID-4",
+      "relation": "PREMISE_FOR",
+      "to": "TH-03"
+    },
+    {
+      "from": "TH-02",
+      "relation": "PREMISE_FOR",
+      "to": "D-102"
+    },
+    {
+      "from": "EIG",
+      "relation": "PREMISE_FOR",
+      "to": "D-102"
+    },
+    {
+      "from": "REC",
+      "relation": "CONTEXT_FOR",
+      "to": "H1"
+    },
+    {
+      "from": "REC",
+      "relation": "CONTEXT_FOR",
+      "to": "H2"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "TH-01",
+      "kind": "lemma",
+      "source_sha256": "72a12d21ec05fd977ce4f540848b89bb97eef857d55478a249ce784f25429c3d",
+      "statement": "I-L/m is nonnegative and doubly stochastic for an undirected unit-weight graph with max degree <=m.",
+      "status": "DERIVATION_TEXT"
+    },
+    {
+      "id": "TH-02",
+      "kind": "lemma",
+      "source_sha256": "cb5290b20af77b3994200c08801dc84b77c68dd19efdc891f916371e52efe85b",
+      "statement": "Component sums and ranges are preserved, squared norm cannot increase.",
+      "status": "DERIVATION_TEXT"
+    },
+    {
+      "id": "TH-03",
+      "kind": "lemma",
+      "source_sha256": "fef8cdaae5e7e18345a98fbfdeef3362d5e30fd0a588ba3b25f3786043e61165",
+      "statement": "Infinity error <= (8-m)/(16m) times ||L^2 v||inf for m=2,4,8 with max degree <=m.",
+      "status": "DERIVATION_TEXT"
+    },
+    {
+      "id": "ID-2",
+      "kind": "identity",
+      "source_sha256": "6f9c90dcf5a52845ea78911bf0661f86994dbf46619212547e8ad9d572095354",
+      "statement": "Composition identity at m=2",
+      "status": "COEFFICIENT_VERIFIED"
+    },
+    {
+      "id": "ID-4",
+      "kind": "identity",
+      "source_sha256": "53aec2dc852567db7fd458996da727a460203317319af04b87c07824e74e318a",
+      "statement": "Composition identity at m=4",
+      "status": "COEFFICIENT_VERIFIED"
+    },
+    {
+      "id": "H1",
+      "kind": "hypothesis",
+      "source_sha256": "6c8738224aab180aa104cad4fdc1f9dc012fde102800803c1a6226095db55389",
+      "statement": "Global energy conservation suffices for accuracy <= 0.25 K",
+      "status": "REFUTED"
+    },
+    {
+      "id": "H1-W1",
+      "kind": "counterexample",
+      "source_sha256": "6009b0870ea813b44eec9ae195e07371d55275bcf459ac42a30b5e5dc168ba95",
+      "statement": "grid/alternating",
+      "status": "REPLAYED"
+    },
+    {
+      "id": "H1-W2",
+      "kind": "counterexample",
+      "source_sha256": "4889c42ae441b814cf7e760fd4b1cd3cb0caa72c6d1e60e819950cd875686e91",
+      "statement": "grid_2x3/alternating",
+      "status": "REPLAYED"
+    },
+    {
+      "id": "H2",
+      "kind": "hypothesis",
+      "source_sha256": "99b377943d26b2b09ea5ede669173d31bbb0fd1a8c996b8213e4ed6a9fb238a7",
+      "statement": "Five invariants suffice for accuracy <= 0.25 K",
+      "status": "REFUTED"
+    },
+    {
+      "id": "H2-W1",
+      "kind": "counterexample",
+      "source_sha256": "6009b0870ea813b44eec9ae195e07371d55275bcf459ac42a30b5e5dc168ba95",
+      "statement": "grid/alternating",
+      "status": "REPLAYED"
+    },
+    {
+      "id": "H3",
+      "kind": "hypothesis",
+      "source_sha256": "97c2a3811d02edd7e0e8dfa7fbc9f5ce90d54aa0b6dee6ea81062fb566dad3d3",
+      "statement": "Telescopic-only selection equals multi-bound selection on historical corpus",
+      "status": "MATCHED_ON_CORPUS"
+    },
+    {
+      "id": "REC",
+      "kind": "recovery",
+      "source_sha256": "dea0493936b427c61aca717c3697ba2c2437b838348eb81cd1fd01bc934ca60f",
+      "statement": "Historical thermal residue recovery",
+      "status": "REPLAYED"
+    },
+    {
+      "id": "EIG",
+      "kind": "identity",
+      "source_sha256": "822611cf29ad5d08d6b542be8483d0826e0850d208e5b9ffcb79806c83d87535",
+      "statement": "If Lw=lambda*w then (I-L/8)^8 w=(1-lambda/8)^8 w; induction on powers, independent of spectrum fitting",
+      "status": "DERIVATION_TEXT"
+    },
+    {
+      "id": "D-102",
+      "kind": "deduction",
+      "source_sha256": "822611cf29ad5d08d6b542be8483d0826e0850d208e5b9ffcb79806c83d87535",
+      "statement": "Component mean plus a single exact centered eigenmode admits an exact scalar formula",
+      "status": "CONDITIONAL"
+    }
+  ],
+  "physical_validation": false,
+  "prior_sections_sha256": {
+    "experimentum": "c9526de47c483f0f1eaccf697e954b99ae076dd146830360428b9c228928df1d",
+    "recuperatio": "dea0493936b427c61aca717c3697ba2c2437b838348eb81cd1fd01bc934ca60f",
+    "theoremata": "9dfd8e0250b5f2d283202539ac21d26534227877540812e9fa828a0315041177"
+  },
+  "schema": "nexus.fixed.v1",
+  "scope": "curated links, not automatic entailment; independence not established"
+}

@@ -1,0 +1,2 @@
+# DURABILITAS — lot 163
+Banc hors ligne d'un service de ventilation civil fictif. Vieillissement calendaire discret; trois régimes, seuils d'expiration fixés manuellement. La consommation par heure de service est 1/5 + r × âge du module, en kWh. L'enveloppe et le module ont des âges distincts. Les seuils ne sont ni des prévisions de fiabilité ni des données mesurées. Aucun dispositif réel n'est commandé.

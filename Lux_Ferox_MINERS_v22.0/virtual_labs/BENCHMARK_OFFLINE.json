@@ -1,0 +1,285 @@
+{
+  "corpus": "synthetic",
+  "metrics": {
+    "experiments": 7,
+    "model_checks_passed": 7,
+    "panels": 3,
+    "physical_validations": 0,
+    "residues": 13
+  },
+  "receipts_first": 20,
+  "receipts_replay": 0,
+  "same_snapshot": true,
+  "results": [
+    {
+      "concept_id": "068abfc9429fe47e49ea79119baf59f65d43b6934b98fd62dbf7f704482337bf",
+      "kind": "panel_thermal_2d",
+      "maturity": "T0",
+      "physical_validation": false,
+      "runs": [
+        {
+          "absolute_error_W_m2K": 1.3988810110276972e-14,
+          "bound": 0,
+          "check_passed": true,
+          "coarse": {
+            "balance_W_per_m": 9.325873406851315e-15,
+            "conductance_W_m2K": 0.7999999999999947,
+            "linear_residual": 1.3322676295501878e-15,
+            "mesh": [
+              16,
+              8
+            ],
+            "temperature_max_K_relative": 0.9500000000000007,
+            "temperature_min_K_relative": 0.012500000000000018
+          },
+          "fine": {
+            "balance_W_per_m": 2.886579864025407e-14,
+            "conductance_W_m2K": 0.7999999999999861,
+            "linear_residual": 1.7763568394002505e-15,
+            "mesh": [
+              32,
+              16
+            ],
+            "temperature_max_K_relative": 0.9750000000000009,
+            "temperature_min_K_relative": 0.006250000000000025
+          },
+          "mesh_change_W_m2K": 8.659739592076221e-15,
+          "reference_W_m2K": 0.8
+        },
+        {
+          "absolute_error_W_m2K": 3.397282455352979e-14,
+          "bound": 1,
+          "check_passed": true,
+          "coarse": {
+            "balance_W_per_m": 1.6431300764452317e-14,
+            "conductance_W_m2K": 1.4285714285714186,
+            "linear_residual": 2.6645352591003757e-15,
+            "mesh": [
+              16,
+              8
+            ],
+            "temperature_max_K_relative": 0.9553571428571436,
+            "temperature_min_K_relative": 0.01785714285714287
+          },
+          "fine": {
+            "balance_W_per_m": 7.638334409421077e-14,
+            "conductance_W_m2K": 1.4285714285713946,
+            "linear_residual": 2.6645352591003757e-15,
+            "mesh": [
+              32,
+              16
+            ],
+            "temperature_max_K_relative": 0.9776785714285724,
+            "temperature_min_K_relative": 0.008928571428571553
+          },
+          "mesh_change_W_m2K": 2.398081733190338e-14,
+          "reference_W_m2K": 1.4285714285714286
+        }
+      ],
+      "source_dossier_sha256": "8fceec6ff0f1fab3d688a752d930785d716ef5a74329e816ebc4b11fb85e8a09",
+      "source_workshop_sha256": "51edc510b3c355fcf089b9535c0ace906c07b8d21ff804476f9b34e5fafdb7d2",
+      "state": "MODEL_CHECK_PASSED"
+    },
+    {
+      "concept_id": "3b6232a416e22fd3fbfed2a6696bc312fbdbe2e891b310bd4a2cd0ca21275b88",
+      "kind": "panel_thermal_2d",
+      "maturity": "T0",
+      "physical_validation": false,
+      "runs": [
+        {
+          "absolute_error_W_m2K": 1.432187701766452e-14,
+          "bound": 0,
+          "check_passed": true,
+          "coarse": {
+            "balance_W_per_m": 6.8833827526759706e-15,
+            "conductance_W_m2K": 0.5333333333333302,
+            "linear_residual": 4.440892098500626e-16,
+            "mesh": [
+              16,
+              8
+            ],
+            "temperature_max_K_relative": 0.9500000000000005,
+            "temperature_min_K_relative": 0.012500000000000054
+          },
+          "fine": {
+            "balance_W_per_m": 3.3084646133829665e-14,
+            "conductance_W_m2K": 0.533333333333319,
+            "linear_residual": 4.440892098500626e-16,
+            "mesh": [
+              32,
+              16
+            ],
+            "temperature_max_K_relative": 0.9750000000000013,
+            "temperature_min_K_relative": 0.00625000000000011
+          },
+          "mesh_change_W_m2K": 1.1213252548714081e-14,
+          "reference_W_m2K": 0.5333333333333333
+        },
+        {
+          "absolute_error_W_m2K": 3.341771304121721e-14,
+          "bound": 1,
+          "check_passed": true,
+          "coarse": {
+            "balance_W_per_m": 1.2212453270876722e-14,
+            "conductance_W_m2K": 0.952380952380945,
+            "linear_residual": 1.7763568394002505e-15,
+            "mesh": [
+              16,
+              8
+            ],
+            "temperature_max_K_relative": 0.9553571428571436,
+            "temperature_min_K_relative": 0.01785714285714288
+          },
+          "fine": {
+            "balance_W_per_m": 5.5844218138645374e-14,
+            "conductance_W_m2K": 0.9523809523809189,
+            "linear_residual": 8.881784197001252e-16,
+            "mesh": [
+              32,
+              16
+            ],
+            "temperature_max_K_relative": 0.9776785714285727,
+            "temperature_min_K_relative": 0.008928571428571537
+          },
+          "mesh_change_W_m2K": 2.609024107869118e-14,
+          "reference_W_m2K": 0.9523809523809523
+        }
+      ],
+      "source_dossier_sha256": "ed7fb28eaa78eb89d7081e532c7583c42a51378c22d08813c29a710c05768557",
+      "source_workshop_sha256": "51edc510b3c355fcf089b9535c0ace906c07b8d21ff804476f9b34e5fafdb7d2",
+      "state": "MODEL_CHECK_PASSED"
+    },
+    {
+      "concept_id": "7b0aa9cbd42388d77a0901bd36300e6d77b88bf77f515127dfd5e89e467b86fd",
+      "kind": "panel_thermal_2d",
+      "maturity": "T0",
+      "physical_validation": false,
+      "runs": [
+        {
+          "absolute_error_W_m2K": 1.4432899320127035e-14,
+          "bound": 0,
+          "check_passed": true,
+          "coarse": {
+            "balance_W_per_m": 6.661338147750939e-15,
+            "conductance_W_m2K": 0.6153846153846128,
+            "linear_residual": 3.3306690738754696e-16,
+            "mesh": [
+              16,
+              8
+            ],
+            "temperature_max_K_relative": 0.9423076923076927,
+            "temperature_min_K_relative": 0.004807692307692329
+          },
+          "fine": {
+            "balance_W_per_m": 3.5638159090467525e-14,
+            "conductance_W_m2K": 0.615384615384601,
+            "linear_residual": 4.440892098500626e-16,
+            "mesh": [
+              32,
+              16
+            ],
+            "temperature_max_K_relative": 0.9711538461538471,
+            "temperature_min_K_relative": 0.002403846153846176
+          },
+          "mesh_change_W_m2K": 1.176836406102666e-14,
+          "reference_W_m2K": 0.6153846153846154
+        },
+        {
+          "absolute_error_W_m2K": 2.2870594307278225e-14,
+          "bound": 1,
+          "check_passed": true,
+          "coarse": {
+            "balance_W_per_m": 1.5543122344752192e-15,
+            "conductance_W_m2K": 1.176470588235289,
+            "linear_residual": 1.3322676295501878e-15,
+            "mesh": [
+              16,
+              8
+            ],
+            "temperature_max_K_relative": 0.944852941176471,
+            "temperature_min_K_relative": 0.007352941176470559
+          },
+          "fine": {
+            "balance_W_per_m": 2.6645352591003757e-15,
+            "conductance_W_m2K": 1.1764705882352713,
+            "linear_residual": 8.881784197001252e-16,
+            "mesh": [
+              32,
+              16
+            ],
+            "temperature_max_K_relative": 0.972426470588236,
+            "temperature_min_K_relative": 0.0036764705882351982
+          },
+          "mesh_change_W_m2K": 1.7763568394002505e-14,
+          "reference_W_m2K": 1.1764705882352942
+        }
+      ],
+      "source_dossier_sha256": "07a7862cdb16d2b01d54807711080d897e19c4293f0cd0a9bb446d7f0f3e5a07",
+      "source_workshop_sha256": "51edc510b3c355fcf089b9535c0ace906c07b8d21ff804476f9b34e5fafdb7d2",
+      "state": "MODEL_CHECK_PASSED"
+    },
+    {
+      "corpus": "synthetic_independent",
+      "kind": "mechanical_truss",
+      "physical_validation": false,
+      "result": {
+        "analytical_vertical_m": -0.001414213562373095,
+        "displacement_m": [
+          0.0,
+          -0.0014142135623730955
+        ],
+        "error_m": 4.336808689942018e-19,
+        "force_balance_N": 0.0,
+        "scope": "synthetic two-bar linear truss; no structural approval"
+      },
+      "state": "MODEL_CHECK_PASSED"
+    },
+    {
+      "corpus": "synthetic_independent",
+      "kind": "electronic_rc",
+      "physical_validation": false,
+      "result": {
+        "final_V": 0.9932620529817632,
+        "maximum_error_V": 1.915134717478395e-11,
+        "samples": 101,
+        "scope": "ideal linear RC, scipy ODE; no SPICE",
+        "time_constant_s": 0.001
+      },
+      "state": "MODEL_CHECK_PASSED"
+    },
+    {
+      "corpus": "synthetic_independent",
+      "kind": "robot_kinematics",
+      "physical_validation": false,
+      "result": {
+        "jacobian_max_error_m_per_rad": 1.4258261238353498e-11,
+        "position_m": [
+          0.367037522485981,
+          0.29506697470488225
+        ],
+        "scope": "kinematics only; no dynamics, collision, hardware or controller"
+      },
+      "state": "MODEL_CHECK_PASSED"
+    },
+    {
+      "corpus": "synthetic_independent",
+      "kind": "gyroid_geometry",
+      "physical_validation": false,
+      "result": {
+        "faces": 9316,
+        "mesh_sha256": "fe9cc2c2be7aed8f0a6c0c1553a38b0b845f8a8d0d2ecaff8dced1783369b5a8",
+        "scope": "unit-cell open isosurface, dimensionless; no wall thickness, no material property or manufacturing prediction",
+        "vertices": 4932
+      },
+      "state": "MODEL_CHECK_PASSED"
+    }
+  ],
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.13.5",
+    "scikit_image": "0.26.0",
+    "scipy": "1.17.0"
+  },
+  "scene_sha256": "a95b56e525b163a6feb26fb687bc87358dfb9fcfa1bbe89cceaf61cbcba10a48",
+  "mesh_sha256": "fe9cc2c2be7aed8f0a6c0c1553a38b0b845f8a8d0d2ecaff8dced1783369b5a8"
+}

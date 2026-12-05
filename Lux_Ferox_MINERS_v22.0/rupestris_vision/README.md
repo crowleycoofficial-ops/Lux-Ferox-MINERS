@@ -1,0 +1,9 @@
+# RUPESTRIS VISION — lot 55 (v6.4)
+
+Moteur hors ligne de vision classique : lecture PNG/JPEG, segmentation heuristique RGB (excès rouge >=45), masque de visibilité, composantes connexes 4-voisins et contours intérieurs. Sur les matrices 48×48 du banc, comparaison IoU à trois formes et quatre rotations de 90°, sans classification forcée (IoU >=0,65, marge >=0,10). Les pixels inconnus ne sont pas assimilés à du fond. Les composantes peuvent néanmoins être fragmentées par les masques.
+
+Exécution depuis la racine avec Python, NumPy, SciPy et Pillow (dépendances déjà employées dans les ateliers). `python -m rupestris_vision` exécute le banc ; `python -m rupestris_vision chemin/photo.jpg` analyse un fichier local (16 Mio, 2048 pixels max par axe), avec SHA-256 du fichier et descripteurs uniquement. Le CLI local suppose tous les pixels observables ; le masque explicite est disponible via `describe(rgb, visible)` dans Python. Aucune classification de motif historique par le CLI. Pas de modification de la photo originale.
+
+Banc : 12 images synthétiques, 3 formes, 4 rotations/bruits, 6 masques occultant 25 % des pixels. 12 classifications correctes, 83 faux positifs, 0 faux négatif sur les pixels visibles, IoU minimale 0,971279. Aucun masque exact. Contrôle négatif neutre non classé. Les seuils sont illustratifs, pas une calibration externe. Les fichiers d'exemple sont synthétiques, leurs masques PNG 0/255 doivent être convertis en booléens pour l'API.
+
+`SOURCES.json` indexe des références publiques et leurs limites ; téléchargement binaire Wikimedia tenté par deux voies, sans succès. RAAP est un corpus de données structurées, pas une collection de photos brutes vérifiée. Aucune image rupestre réelle n'a été calculée. Les candidats RGB ne prouvent pas la présence d'un pigment, ni son âge. Pas de CNN, segmentation archéologique validée ou reconstruction générative. Voir TERRIL pour les erreurs.

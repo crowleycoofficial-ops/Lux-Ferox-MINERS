@@ -1,0 +1,54 @@
+{
+  "schema": "modularitas166.v1",
+  "scope": "Abstract interface identifiers, not actual electrical or mechanical qualification.",
+  "rows": [
+    {
+      "housing": "existing",
+      "module": "legacy",
+      "protocol": "P1",
+      "status": "COMPATIBLE_IN_MODEL"
+    },
+    {
+      "housing": "existing",
+      "module": "efficient",
+      "protocol": "P2",
+      "status": "COMPATIBLE_IN_MODEL"
+    },
+    {
+      "housing": "existing",
+      "module": "next",
+      "protocol": "P2",
+      "status": "INCOMPATIBLE"
+    },
+    {
+      "housing": "existing",
+      "module": "unverified",
+      "protocol": "P2",
+      "status": "UNVERIFIED"
+    },
+    {
+      "housing": "next",
+      "module": "legacy",
+      "protocol": "P1",
+      "status": "INCOMPATIBLE"
+    },
+    {
+      "housing": "next",
+      "module": "efficient",
+      "protocol": "P2",
+      "status": "INCOMPATIBLE"
+    },
+    {
+      "housing": "next",
+      "module": "next",
+      "protocol": "P2",
+      "status": "COMPATIBLE_IN_MODEL"
+    },
+    {
+      "housing": "next",
+      "module": "unverified",
+      "protocol": "P2",
+      "status": "INCOMPATIBLE"
+    }
+  ]
+}

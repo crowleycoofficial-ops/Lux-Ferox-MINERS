@@ -1,0 +1,71 @@
+{
+  "scope": "DNS resolution only; no API campaign",
+  "results": [
+    {
+      "host": "api.archives-ouvertes.fr",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "api.crossref.org",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "api.github.com",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "api.openalex.org",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "archive.org",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "archive.softwareheritage.org",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "export.arxiv.org",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "ntrs.nasa.gov",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "ops.epo.org",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "www.ebi.ac.uk",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    },
+    {
+      "host": "zenodo.org",
+      "dns": "FAILED",
+      "detail": "gaierror",
+      "http": "NOT_TESTED"
+    }
+  ]
+}

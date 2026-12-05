@@ -1,0 +1,1340 @@
+{
+  "receipt": {
+    "head": "db2cdd6397009a3225273e1181b882db1e47131f6dbeb9dec8a2ff319fea8cca",
+    "report": "41f6bb237ebb8fe547dfaf80be88fafd40966f9eaa9c4c62ab9ad1fece09c95b",
+    "reused": false,
+    "cost_units": 1
+  },
+  "repeat": {
+    "head": "db2cdd6397009a3225273e1181b882db1e47131f6dbeb9dec8a2ff319fea8cca",
+    "report": "41f6bb237ebb8fe547dfaf80be88fafd40966f9eaa9c4c62ab9ad1fece09c95b",
+    "reused": true,
+    "cost_units": 0
+  },
+  "report": {
+    "critica_externa": {
+      "collisions": [
+        {
+          "cases": [
+            "mono_five_eighths",
+            "mixture_equal",
+            "mixture_other_rates"
+          ],
+          "distinct_futures": 3,
+          "observations": [
+            "1",
+            "5/8"
+          ]
+        }
+      ],
+      "fit_times": [
+        0,
+        1
+      ],
+      "physical_validation": false,
+      "reference_crosschecks": 48,
+      "rows": {
+        "constant": {
+          "models": {
+            "GEOMETRIC": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            },
+            "HOLD": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            },
+            "LINEAR": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            },
+            "TWO_MODES": {
+              "status": "OUTSIDE_DOMAIN"
+            }
+          },
+          "modes": [
+            [
+              "1",
+              "1"
+            ]
+          ],
+          "reference": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        "mixture_equal": {
+          "models": {
+            "GEOMETRIC": {
+              "fit_exact": true,
+              "mae": "3955/131072",
+              "max_error": "1275/32768",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "5/8",
+                "25/64",
+                "125/512",
+                "625/4096",
+                "3125/32768"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "HOLD": {
+              "fit_exact": false,
+              "mae": "6137/8192",
+              "max_error": "1773/2048",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "LINEAR": {
+              "fit_exact": true,
+              "mae": "4615/8192",
+              "max_error": "2067/2048",
+              "passive_bounds": false,
+              "prediction": [
+                "1",
+                "5/8",
+                "1/4",
+                "-1/8",
+                "-1/2",
+                "-7/8"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "TWO_MODES": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "5/8",
+                "13/32",
+                "35/128",
+                "97/512",
+                "275/2048"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            }
+          },
+          "modes": [
+            [
+              "1/2",
+              "1/2"
+            ],
+            [
+              "1/2",
+              "3/4"
+            ]
+          ],
+          "reference": [
+            "1",
+            "5/8",
+            "13/32",
+            "35/128",
+            "97/512",
+            "275/2048"
+          ]
+        },
+        "mixture_other_rates": {
+          "models": {
+            "GEOMETRIC": {
+              "fit_exact": true,
+              "mae": "5499/32768",
+              "max_error": "1743/8192",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "5/8",
+                "25/64",
+                "125/512",
+                "625/4096",
+                "3125/32768"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "HOLD": {
+              "fit_exact": false,
+              "mae": "80151/131072",
+              "max_error": "22671/32768",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "LINEAR": {
+              "fit_exact": true,
+              "mae": "91881/131072",
+              "max_error": "38769/32768",
+              "passive_bounds": false,
+              "prediction": [
+                "1",
+                "5/8",
+                "1/4",
+                "-1/8",
+                "-1/2",
+                "-7/8"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "TWO_MODES": {
+              "fit_exact": true,
+              "mae": "18041/131072",
+              "max_error": "5697/32768",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "5/8",
+                "13/32",
+                "35/128",
+                "97/512",
+                "275/2048"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            }
+          },
+          "modes": [
+            [
+              "2/5",
+              "1/4"
+            ],
+            [
+              "3/5",
+              "7/8"
+            ]
+          ],
+          "reference": [
+            "1",
+            "5/8",
+            "31/64",
+            "209/512",
+            "1447/4096",
+            "10097/32768"
+          ]
+        },
+        "mixture_quarter": {
+          "models": {
+            "GEOMETRIC": {
+              "fit_exact": true,
+              "mae": "100821/4194304",
+              "max_error": "33765/1048576",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "11/16",
+                "121/256",
+                "1331/4096",
+                "14641/65536",
+                "161051/1048576"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "HOLD": {
+              "fit_exact": false,
+              "mae": "11179/16384",
+              "max_error": "3335/4096",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "LINEAR": {
+              "fit_exact": true,
+              "mae": "6741/16384",
+              "max_error": "3065/4096",
+              "passive_bounds": false,
+              "prediction": [
+                "1",
+                "11/16",
+                "3/8",
+                "1/16",
+                "-1/4",
+                "-9/16"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "TWO_MODES": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "11/16",
+                "31/64",
+                "89/256",
+                "259/1024",
+                "761/4096"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            }
+          },
+          "modes": [
+            [
+              "1/4",
+              "1/2"
+            ],
+            [
+              "3/4",
+              "3/4"
+            ]
+          ],
+          "reference": [
+            "1",
+            "11/16",
+            "31/64",
+            "89/256",
+            "259/1024",
+            "761/4096"
+          ]
+        },
+        "mono_five_eighths": {
+          "models": {
+            "GEOMETRIC": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "5/8",
+                "25/64",
+                "125/512",
+                "625/4096",
+                "3125/32768"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            },
+            "HOLD": {
+              "fit_exact": false,
+              "mae": "102147/131072",
+              "max_error": "29643/32768",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "LINEAR": {
+              "fit_exact": true,
+              "mae": "69885/131072",
+              "max_error": "31797/32768",
+              "passive_bounds": false,
+              "prediction": [
+                "1",
+                "5/8",
+                "1/4",
+                "-1/8",
+                "-1/2",
+                "-7/8"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "TWO_MODES": {
+              "fit_exact": true,
+              "mae": "3955/131072",
+              "max_error": "1275/32768",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "5/8",
+                "13/32",
+                "35/128",
+                "97/512",
+                "275/2048"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            }
+          },
+          "modes": [
+            [
+              "1",
+              "5/8"
+            ]
+          ],
+          "reference": [
+            "1",
+            "5/8",
+            "25/64",
+            "125/512",
+            "625/4096",
+            "3125/32768"
+          ]
+        },
+        "mono_half": {
+          "models": {
+            "GEOMETRIC": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1/2",
+                "1/4",
+                "1/8",
+                "1/16",
+                "1/32"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            },
+            "HOLD": {
+              "fit_exact": false,
+              "mae": "113/128",
+              "max_error": "31/32",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "LINEAR": {
+              "fit_exact": true,
+              "mae": "111/128",
+              "max_error": "49/32",
+              "passive_bounds": false,
+              "prediction": [
+                "1",
+                "1/2",
+                "0",
+                "-1/2",
+                "-1",
+                "-3/2"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "TWO_MODES": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1/2",
+                "1/4",
+                "1/8",
+                "1/16",
+                "1/32"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            }
+          },
+          "modes": [
+            [
+              "1",
+              "1/2"
+            ]
+          ],
+          "reference": [
+            "1",
+            "1/2",
+            "1/4",
+            "1/8",
+            "1/16",
+            "1/32"
+          ]
+        },
+        "mono_seven_eighths": {
+          "models": {
+            "GEOMETRIC": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "7/8",
+                "49/64",
+                "343/512",
+                "2401/4096",
+                "16807/32768"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            },
+            "HOLD": {
+              "fit_exact": false,
+              "mae": "48017/131072",
+              "max_error": "15961/32768",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "LINEAR": {
+              "fit_exact": true,
+              "mae": "9327/131072",
+              "max_error": "4519/32768",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "7/8",
+                "3/4",
+                "5/8",
+                "1/2",
+                "3/8"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "TWO_MODES": {
+              "status": "OUTSIDE_DOMAIN"
+            }
+          },
+          "modes": [
+            [
+              "1",
+              "7/8"
+            ]
+          ],
+          "reference": [
+            "1",
+            "7/8",
+            "49/64",
+            "343/512",
+            "2401/4096",
+            "16807/32768"
+          ]
+        },
+        "mono_three_quarters": {
+          "models": {
+            "GEOMETRIC": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "3/4",
+                "9/16",
+                "27/64",
+                "81/256",
+                "243/1024"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            },
+            "HOLD": {
+              "fit_exact": false,
+              "mae": "2521/4096",
+              "max_error": "781/1024",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "1",
+                "1",
+                "1",
+                "1",
+                "1"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "LINEAR": {
+              "fit_exact": true,
+              "mae": "1063/4096",
+              "max_error": "499/1024",
+              "passive_bounds": false,
+              "prediction": [
+                "1",
+                "3/4",
+                "1/2",
+                "1/4",
+                "0",
+                "-1/4"
+              ],
+              "status": "EVALUATED",
+              "test_exact": false
+            },
+            "TWO_MODES": {
+              "fit_exact": true,
+              "mae": "0",
+              "max_error": "0",
+              "passive_bounds": true,
+              "prediction": [
+                "1",
+                "3/4",
+                "9/16",
+                "27/64",
+                "81/256",
+                "243/1024"
+              ],
+              "status": "EVALUATED",
+              "test_exact": true
+            }
+          },
+          "modes": [
+            [
+              "1",
+              "3/4"
+            ]
+          ],
+          "reference": [
+            "1",
+            "3/4",
+            "9/16",
+            "27/64",
+            "81/256",
+            "243/1024"
+          ]
+        }
+      },
+      "schema": "critica.externa149.v1",
+      "summary": {
+        "GEOMETRIC": {
+          "abstentions": 0,
+          "bounds_violations": 0,
+          "evaluated": 8,
+          "fit_exact": 8,
+          "mean_mae_applicable": "931253/33554432",
+          "test_exact": 5
+        },
+        "HOLD": {
+          "abstentions": 0,
+          "bounds_violations": 0,
+          "evaluated": 8,
+          "fit_exact": 1,
+          "mean_mae_applicable": "614323/1048576",
+          "test_exact": 1
+        },
+        "LINEAR": {
+          "abstentions": 0,
+          "bounds_violations": 6,
+          "evaluated": 8,
+          "fit_exact": 8,
+          "mean_mae_applicable": "446541/1048576",
+          "test_exact": 1
+        },
+        "TWO_MODES": {
+          "abstentions": 2,
+          "bounds_violations": 0,
+          "evaluated": 6,
+          "fit_exact": 6,
+          "mean_mae_applicable": "1833/65536",
+          "test_exact": 4
+        }
+      },
+      "test_times": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "critica_interna": {
+      "prior_audit": {
+        "records": [
+          {
+            "id": "C147-01",
+            "valid": true,
+            "witness_count": 6
+          },
+          {
+            "id": "C147-02",
+            "valid": true,
+            "witness_count": 2
+          },
+          {
+            "id": "C147-03",
+            "valid": true,
+            "witness_count": 0
+          }
+        ],
+        "score_domain_valid": true,
+        "source_sha256": "1f5152dbc3b4f5a556ae23d760cab92a73d02ca025f06aa24d73054e0290b789",
+        "valid": true
+      },
+      "proper_score": {
+        "analytic_identity": "E[(q-Y)^2]=p(1-p)+(q-p)^2 for Bernoulli(p).",
+        "checks": 35,
+        "exact": 35,
+        "minimum": "q=p",
+        "rows": [
+          {
+            "excess": "0",
+            "expected_brier": "0",
+            "identity": true,
+            "irreducible": "0",
+            "p": "0",
+            "q": "0"
+          },
+          {
+            "excess": "1/25",
+            "expected_brier": "1/25",
+            "identity": true,
+            "irreducible": "0",
+            "p": "0",
+            "q": "1/5"
+          },
+          {
+            "excess": "4/25",
+            "expected_brier": "4/25",
+            "identity": true,
+            "irreducible": "0",
+            "p": "0",
+            "q": "2/5"
+          },
+          {
+            "excess": "9/25",
+            "expected_brier": "9/25",
+            "identity": true,
+            "irreducible": "0",
+            "p": "0",
+            "q": "3/5"
+          },
+          {
+            "excess": "16/25",
+            "expected_brier": "16/25",
+            "identity": true,
+            "irreducible": "0",
+            "p": "0",
+            "q": "4/5"
+          },
+          {
+            "excess": "1",
+            "expected_brier": "1",
+            "identity": true,
+            "irreducible": "0",
+            "p": "0",
+            "q": "1"
+          },
+          {
+            "excess": "0",
+            "expected_brier": "0",
+            "identity": true,
+            "irreducible": "0",
+            "p": "0",
+            "q": "0"
+          },
+          {
+            "excess": "1/16",
+            "expected_brier": "1/4",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "1/4",
+            "q": "0"
+          },
+          {
+            "excess": "1/400",
+            "expected_brier": "19/100",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "1/4",
+            "q": "1/5"
+          },
+          {
+            "excess": "9/400",
+            "expected_brier": "21/100",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "1/4",
+            "q": "2/5"
+          },
+          {
+            "excess": "49/400",
+            "expected_brier": "31/100",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "1/4",
+            "q": "3/5"
+          },
+          {
+            "excess": "121/400",
+            "expected_brier": "49/100",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "1/4",
+            "q": "4/5"
+          },
+          {
+            "excess": "9/16",
+            "expected_brier": "3/4",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "1/4",
+            "q": "1"
+          },
+          {
+            "excess": "0",
+            "expected_brier": "3/16",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "1/4",
+            "q": "1/4"
+          },
+          {
+            "excess": "1/4",
+            "expected_brier": "1/2",
+            "identity": true,
+            "irreducible": "1/4",
+            "p": "1/2",
+            "q": "0"
+          },
+          {
+            "excess": "9/100",
+            "expected_brier": "17/50",
+            "identity": true,
+            "irreducible": "1/4",
+            "p": "1/2",
+            "q": "1/5"
+          },
+          {
+            "excess": "1/100",
+            "expected_brier": "13/50",
+            "identity": true,
+            "irreducible": "1/4",
+            "p": "1/2",
+            "q": "2/5"
+          },
+          {
+            "excess": "1/100",
+            "expected_brier": "13/50",
+            "identity": true,
+            "irreducible": "1/4",
+            "p": "1/2",
+            "q": "3/5"
+          },
+          {
+            "excess": "9/100",
+            "expected_brier": "17/50",
+            "identity": true,
+            "irreducible": "1/4",
+            "p": "1/2",
+            "q": "4/5"
+          },
+          {
+            "excess": "1/4",
+            "expected_brier": "1/2",
+            "identity": true,
+            "irreducible": "1/4",
+            "p": "1/2",
+            "q": "1"
+          },
+          {
+            "excess": "0",
+            "expected_brier": "1/4",
+            "identity": true,
+            "irreducible": "1/4",
+            "p": "1/2",
+            "q": "1/2"
+          },
+          {
+            "excess": "9/16",
+            "expected_brier": "3/4",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "3/4",
+            "q": "0"
+          },
+          {
+            "excess": "121/400",
+            "expected_brier": "49/100",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "3/4",
+            "q": "1/5"
+          },
+          {
+            "excess": "49/400",
+            "expected_brier": "31/100",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "3/4",
+            "q": "2/5"
+          },
+          {
+            "excess": "9/400",
+            "expected_brier": "21/100",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "3/4",
+            "q": "3/5"
+          },
+          {
+            "excess": "1/400",
+            "expected_brier": "19/100",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "3/4",
+            "q": "4/5"
+          },
+          {
+            "excess": "1/16",
+            "expected_brier": "1/4",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "3/4",
+            "q": "1"
+          },
+          {
+            "excess": "0",
+            "expected_brier": "3/16",
+            "identity": true,
+            "irreducible": "3/16",
+            "p": "3/4",
+            "q": "3/4"
+          },
+          {
+            "excess": "1",
+            "expected_brier": "1",
+            "identity": true,
+            "irreducible": "0",
+            "p": "1",
+            "q": "0"
+          },
+          {
+            "excess": "16/25",
+            "expected_brier": "16/25",
+            "identity": true,
+            "irreducible": "0",
+            "p": "1",
+            "q": "1/5"
+          },
+          {
+            "excess": "9/25",
+            "expected_brier": "9/25",
+            "identity": true,
+            "irreducible": "0",
+            "p": "1",
+            "q": "2/5"
+          },
+          {
+            "excess": "4/25",
+            "expected_brier": "4/25",
+            "identity": true,
+            "irreducible": "0",
+            "p": "1",
+            "q": "3/5"
+          },
+          {
+            "excess": "1/25",
+            "expected_brier": "1/25",
+            "identity": true,
+            "irreducible": "0",
+            "p": "1",
+            "q": "4/5"
+          },
+          {
+            "excess": "0",
+            "expected_brier": "0",
+            "identity": true,
+            "irreducible": "0",
+            "p": "1",
+            "q": "1"
+          },
+          {
+            "excess": "0",
+            "expected_brier": "0",
+            "identity": true,
+            "irreducible": "0",
+            "p": "1",
+            "q": "1"
+          }
+        ],
+        "scope": "Bernoulli predictive scoring, not hidden-state identification"
+      },
+      "schema": "critica.interna148.v1"
+    },
+    "epistemologia_computationalis": {
+      "claims": [
+        {
+          "initial": {
+            "id": "C150-01",
+            "predicate": "LINEAR fits imply exact future",
+            "revision": 0,
+            "status": "HYPOTHESIS"
+          },
+          "revision": {
+            "corpus_sha256": "ca9edf33e8bcbdeab6972f533d443758b4b9f2da775dc93ad9c729b4deee0f44",
+            "id": "C150-01",
+            "previous_sha256": "cf1e02869a743f0e1e345b9ef7e1164061a56bb4823fc73cd7a2b1a601f00270",
+            "revision": 1,
+            "scope": [
+              "constant",
+              "mixture_equal",
+              "mixture_other_rates",
+              "mixture_quarter",
+              "mono_five_eighths",
+              "mono_half",
+              "mono_seven_eighths",
+              "mono_three_quarters"
+            ],
+            "status": "REFUTED",
+            "witnesses": [
+              {
+                "case": "mixture_equal",
+                "row_sha256": "c3ecba6914341244f38dfb7e91c1d7bca1e97d00ae0ae562de7dcaabd375befa"
+              },
+              {
+                "case": "mixture_other_rates",
+                "row_sha256": "6be8b01ef496c18829c16b85679716b9bd99a3dfd1ece9d5eac95181bfec9ec8"
+              },
+              {
+                "case": "mixture_quarter",
+                "row_sha256": "e2d895cc36d4f33d297d31f07b0dd1d6e758b52280c496a131bb059308424878"
+              },
+              {
+                "case": "mono_five_eighths",
+                "row_sha256": "ed79c1e90fe794fa5cd17fa2e0125fdc1a390c7239eca9b79ccfe9af6084824e"
+              },
+              {
+                "case": "mono_half",
+                "row_sha256": "985af725953d1bf551d66c4809c7fa01635a17b0fcd68e024c626013fc478abb"
+              },
+              {
+                "case": "mono_seven_eighths",
+                "row_sha256": "c4c4f12fa95e3e1d36488b7006461848ee51ef9d2b6b04c9adc0b3d2d8496f0d"
+              },
+              {
+                "case": "mono_three_quarters",
+                "row_sha256": "3302dce7c832ca9ea564fc81ecfe58fff84705d6f36688adb3adb8b9705da245"
+              }
+            ]
+          },
+          "revision_sha256": "43ea18df915c68905bc118bcea174f313ed84313a1d18dfb3f3c2ba0ec7e74f1"
+        },
+        {
+          "initial": {
+            "id": "C150-02",
+            "predicate": "GEOMETRIC fits imply exact future",
+            "revision": 0,
+            "status": "HYPOTHESIS"
+          },
+          "revision": {
+            "corpus_sha256": "ca9edf33e8bcbdeab6972f533d443758b4b9f2da775dc93ad9c729b4deee0f44",
+            "id": "C150-02",
+            "previous_sha256": "9f6cde27c0c47bf923ce3bc1e990ff0b4e367426ef2d9fedfbd20607daca1dd6",
+            "revision": 1,
+            "scope": [
+              "constant",
+              "mixture_equal",
+              "mixture_other_rates",
+              "mixture_quarter",
+              "mono_five_eighths",
+              "mono_half",
+              "mono_seven_eighths",
+              "mono_three_quarters"
+            ],
+            "status": "REFUTED",
+            "witnesses": [
+              {
+                "case": "mixture_equal",
+                "row_sha256": "c3ecba6914341244f38dfb7e91c1d7bca1e97d00ae0ae562de7dcaabd375befa"
+              },
+              {
+                "case": "mixture_other_rates",
+                "row_sha256": "6be8b01ef496c18829c16b85679716b9bd99a3dfd1ece9d5eac95181bfec9ec8"
+              },
+              {
+                "case": "mixture_quarter",
+                "row_sha256": "e2d895cc36d4f33d297d31f07b0dd1d6e758b52280c496a131bb059308424878"
+              }
+            ]
+          },
+          "revision_sha256": "84b0404f5f874d2323508fdd9c4a3cdb6dd8f74a43760f1cc1a576bc6e02cb3b"
+        },
+        {
+          "initial": {
+            "id": "C150-03",
+            "predicate": "GEOMETRIC predictions satisfy passive bounds",
+            "revision": 0,
+            "status": "HYPOTHESIS"
+          },
+          "revision": {
+            "corpus_sha256": "ca9edf33e8bcbdeab6972f533d443758b4b9f2da775dc93ad9c729b4deee0f44",
+            "id": "C150-03",
+            "previous_sha256": "9f86c6bf2ec4b1b38c94f6920caf847928e524278f1f123b1d3bacc1d879f99e",
+            "revision": 1,
+            "scope": [
+              "constant",
+              "mixture_equal",
+              "mixture_other_rates",
+              "mixture_quarter",
+              "mono_five_eighths",
+              "mono_half",
+              "mono_seven_eighths",
+              "mono_three_quarters"
+            ],
+            "status": "NOT_REFUTED_ON_CORPUS",
+            "witnesses": []
+          },
+          "revision_sha256": "86a2f131a4583fddf73a3eb9e64391b9acb3e6065d739f8d15ad338e9265d2db"
+        },
+        {
+          "initial": {
+            "id": "C150-04",
+            "predicate": "TWO_MODES exact whenever applicable",
+            "revision": 0,
+            "status": "HYPOTHESIS"
+          },
+          "revision": {
+            "corpus_sha256": "ca9edf33e8bcbdeab6972f533d443758b4b9f2da775dc93ad9c729b4deee0f44",
+            "id": "C150-04",
+            "previous_sha256": "b262b61c4776fce355618192c2d28eab84105104b05fd3c6d3cea048e7a673e2",
+            "revision": 1,
+            "scope": [
+              "mixture_equal",
+              "mixture_other_rates",
+              "mixture_quarter",
+              "mono_five_eighths",
+              "mono_half",
+              "mono_three_quarters"
+            ],
+            "status": "REFUTED",
+            "witnesses": [
+              {
+                "case": "mixture_other_rates",
+                "row_sha256": "6be8b01ef496c18829c16b85679716b9bd99a3dfd1ece9d5eac95181bfec9ec8"
+              },
+              {
+                "case": "mono_five_eighths",
+                "row_sha256": "ed79c1e90fe794fa5cd17fa2e0125fdc1a390c7239eca9b79ccfe9af6084824e"
+              }
+            ]
+          },
+          "revision_sha256": "536a02e7c2685df512306487566c5bb02c442d4ad33f77d264f0f9a58acf75ec"
+        }
+      ],
+      "external_benchmark_sha256": "2b881c08acee530b28037678e30e615ac4b9fb08b8e140a1edf1b8cc2c27ecb1",
+      "internal_audit_sha256": "184d214b3eb5e3244e7028b281f6aa98d7f68b250e1fac28ac3fd22178360a33",
+      "physical_validation": false,
+      "refuted": 3,
+      "residues": [
+        "Exact fit on two times does not identify a future thermal curve.",
+        "Passive bounds alone do not ensure correct extrapolation.",
+        "A restricted model must abstain outside its declared domain; scores on unequal coverage are not directly comparable."
+      ],
+      "schema": "epistemologia150.v1"
+    },
+    "prior_report": "fdf0697076e7b599ff5013b6eb7fd455958268e45a41356114acfb1ce709612f",
+    "schema": "epistemologia.campaign150.v1"
+  },
+  "integrity": {
+    "objects": 142,
+    "states": 26,
+    "branches": {
+      "main": "db2cdd6397009a3225273e1181b882db1e47131f6dbeb9dec8a2ff319fea8cca"
+    },
+    "integrity": "PASS",
+    "assessment_state_links_verified": 0,
+    "eco_reports": 0,
+    "eco_replay": "PASS",
+    "bio_reports": 0,
+    "bio_replay": "PASS",
+    "noo_reports": 0,
+    "noo_replay": "PASS",
+    "collectiva_reports": 0,
+    "collectiva_replay": "PASS",
+    "cyber_reports": 0,
+    "cyber_replay": "PASS",
+    "energia_reports": 0,
+    "energia_replay": "PASS",
+    "materia_reports": 0,
+    "materia_replay": "PASS",
+    "information_reports": 0,
+    "information_replay": "PASS",
+    "organum_reports": 0,
+    "organum_replay": "PASS",
+    "distinct_thermal_replays": 0,
+    "symbiosis_reports": 0,
+    "symbiosis_replay": "PASS",
+    "symbiosis_distinct_thermal_replays": 0,
+    "reticulum_reports": 0,
+    "reticulum_replay": "PASS",
+    "morphodynamica_reports": 0,
+    "morphodynamica_replay": "PASS",
+    "multiscala_reports": 0,
+    "multiscala_replay": "PASS",
+    "incertitudo_reports": 0,
+    "incertitudo_replay": "PASS",
+    "inventio_reports": 0,
+    "inventio_replay": "PASS",
+    "heuristica_reports": 0,
+    "heuristica_replay": "PASS",
+    "formalis_reports": 0,
+    "formalis_replay": "PASS",
+    "analogia_reports": 0,
+    "analogia_replay": "PASS",
+    "synthesis_reports": 0,
+    "synthesis_replay": "PASS",
+    "emergentia_reports": 0,
+    "emergentia_replay": "PASS",
+    "morphospatia_reports": 0,
+    "morphospatia_replay": "PASS",
+    "morphostasis_reports": 0,
+    "morphostasis_replay": "PASS",
+    "spatial_veritas_reports": 0,
+    "spatial_veritas_replay": "PASS",
+    "campaign45_reports": 0,
+    "campaign45_replay": "PASS",
+    "campaign48_reports": 0,
+    "campaign48_replay": "PASS",
+    "campaign51_reports": 0,
+    "campaign51_replay": "PASS",
+    "campaign54_reports": 0,
+    "campaign54_replay": "PASS",
+    "campaign57_reports": 0,
+    "campaign57_replay": "PASS",
+    "campaign60_reports": 0,
+    "campaign60_replay": "PASS",
+    "campaign63_reports": 0,
+    "campaign63_replay": "PASS",
+    "campaign69_reports": 0,
+    "campaign69_replay": "PASS",
+    "campaign72_reports": 0,
+    "campaign72_replay": "PASS",
+    "campaign75_reports": 0,
+    "campaign75_replay": "PASS",
+    "campaign78_reports": 0,
+    "campaign78_replay": "PASS",
+    "campaign81_reports": 0,
+    "campaign81_replay": "PASS",
+    "actum_assets": 12,
+    "actum_reports": 1,
+    "actum_replay": "PASS",
+    "graph_reports": 1,
+    "graph_replay": "PASS",
+    "substrate_reports": 1,
+    "substrate_replay": "PASS",
+    "twin_reports": 1,
+    "twin_replay": "PASS",
+    "hybrid_reports": 1,
+    "hybrid_replay": "PASS",
+    "resolution_reports": 1,
+    "resolution_replay": "PASS",
+    "crucis_reports": 1,
+    "crucis_replay": "PASS",
+    "synthesis102_reports": 1,
+    "synthesis102_replay": "PASS",
+    "composita105_reports": 1,
+    "composita105_replay": "PASS",
+    "universitas108_reports": 1,
+    "universitas108_replay": "PASS",
+    "morphismus111_reports": 1,
+    "morphismus111_replay": "PASS",
+    "ignis114_reports": 1,
+    "ignis114_replay": "PASS",
+    "polyphonia117_reports": 1,
+    "polyphonia117_replay": "PASS",
+    "pressio120_reports": 1,
+    "pressio120_replay": "PASS",
+    "dynamica123_reports": 1,
+    "dynamica123_replay": "PASS",
+    "discontinuitas126_reports": 1,
+    "discontinuitas126_replay": "PASS",
+    "abductio129_reports": 1,
+    "abductio129_replay": "PASS",
+    "causal132_reports": 1,
+    "causal132_replay": "PASS",
+    "exploratio135_reports": 1,
+    "exploratio135_replay": "PASS",
+    "robustitas138_reports": 1,
+    "robustitas138_replay": "PASS",
+    "plasticitas141_reports": 1,
+    "plasticitas141_replay": "PASS",
+    "metacognitio144_reports": 1,
+    "metacognitio144_replay": "PASS",
+    "reflexiva147_reports": 1,
+    "reflexiva147_replay": "PASS",
+    "epistemologia150_reports": 1,
+    "epistemologia150_replay": "PASS"
+  }
+}

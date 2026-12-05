@@ -1,0 +1,13 @@
+{
+  "campaigns": [
+    {"source":"crossref","query":"industrial waste heat recovery","limit":5,"pages":1,"period_seconds":86400},
+    {"source":"zenodo","query":"recycling materials","limit":5,"pages":1,"period_seconds":86400},
+    {"source":"arxiv","query":"all:robotic manipulation","limit":5,"pages":1,"period_seconds":86400}
+  ],
+  "inboxes": [
+    {"source":"wipo","path":"/data/inbox/wipo","license":"UNKNOWN","max_files":4},
+    {"source":"hackster","path":"/data/inbox/hackster","license":"UNKNOWN","max_files":4},
+    {"source":"instructables","path":"/data/inbox/instructables","license":"UNKNOWN","max_files":4}
+  ],
+  "sftp": [], "google_wo": [], "workers":4,"max_requests":4,"daily":40,"assay_limit":4
+}

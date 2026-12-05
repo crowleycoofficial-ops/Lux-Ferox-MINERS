@@ -1,0 +1,4 @@
+# OBSOLESCENTIA — lot 168 (17.8)
+Scénarios fictifs : nominal; retrait de P1 en année 7; intensité maximale contractuelle 0,18 kWh/h dès l'année 7; qualification du module économe indisponible; combinaison de retrait de P1, seuil et qualification indisponible. Ce ne sont pas des obligations réglementaires réelles. Un service peut subsister physiquement sans satisfaire ces conditions. 45 comparaisons par rapport à LEGACY. Le seuil de prix non actualisé est le surcoût d'achat divisé par l'énergie économisée; il n'est pas un critère suffisant lorsque le service diffère. Pas de prédiction de prix, de mesure de durée de vie ou d'ACV.
+
+`campaign.py` raccorde le rapport au lot 165 et conserve trois résidus TERRIL; `python -m obsolescentia.campaign` lance le rejeu de la chaîne récente NIDUS dans une base temporaire. Voir `TEST_REPORT.txt` pour le statut effectivement observé de la validation.

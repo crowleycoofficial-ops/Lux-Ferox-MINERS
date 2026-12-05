@@ -1,0 +1,2423 @@
+{
+  "canonical_laplacian_applications": 133,
+  "cases": [
+    {
+      "canonical_id": "1c877d05c79ad45d6e47b38d2f6c46a4c273cc3f158a620f30aa236aebfd56d7",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "12007763/16777216",
+        "2566645/2097152",
+        "8602857/4194304",
+        "3154375/1048576",
+        "4",
+        "5234233/1048576",
+        "24951575/4194304",
+        "14210571/2097152",
+        "122209965/16777216"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "1c877d05c79ad45d6e47b38d2f6c46a4c273cc3f158a620f30aa236aebfd56d7",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "366629895/33554432",
+        "42631713/4194304",
+        "74854725/8388608",
+        "15702699/2097152",
+        "6",
+        "9463125/2097152",
+        "25808571/8388608",
+        "7699935/4194304",
+        "36023289/33554432"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "1c877d05c79ad45d6e47b38d2f6c46a4c273cc3f158a620f30aa236aebfd56d7",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "122209965/67108864",
+        "12007763/67108864",
+        "2566645/8388608",
+        "8602857/16777216",
+        "3154375/4194304",
+        "1",
+        "5234233/4194304",
+        "24951575/16777216",
+        "14210571/8388608"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "6486992002369c3ff2b1cbbadf2016c91f1e2a290c122859b530e3e3608af690",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "6486992002369c3ff2b1cbbadf2016c91f1e2a290c122859b530e3e3608af690",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "6486992002369c3ff2b1cbbadf2016c91f1e2a290c122859b530e3e3608af690",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "d3b6820f82ce1c60e971dd0e1dfcbd85414fb61254ccc869b7f04e1c0071d9dc",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "5960157/2097152",
+        "3574281/1048576",
+        "3972091/1048576",
+        "4167537/1048576",
+        "4166457/1048576",
+        "4167537/1048576",
+        "3972091/1048576",
+        "3574281/1048576",
+        "5960157/2097152"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "d3b6820f82ce1c60e971dd0e1dfcbd85414fb61254ccc869b7f04e1c0071d9dc",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "17880471/4194304",
+        "10722843/2097152",
+        "11916273/2097152",
+        "12502611/2097152",
+        "12499371/2097152",
+        "12502611/2097152",
+        "11916273/2097152",
+        "10722843/2097152",
+        "17880471/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "d3b6820f82ce1c60e971dd0e1dfcbd85414fb61254ccc869b7f04e1c0071d9dc",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path",
+      "output": [
+        "5960157/8388608",
+        "5960157/8388608",
+        "3574281/4194304",
+        "3972091/4194304",
+        "4167537/4194304",
+        "4166457/4194304",
+        "4167537/4194304",
+        "3972091/4194304",
+        "3574281/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "63d3f34d1e0152d6138ba61617ce9cad0046dad9727f090de7b484e95f0d56be",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "53641413/16777216",
+        "9350539/4194304",
+        "9754781/4194304",
+        "12828675/4194304",
+        "4",
+        "20725757/4194304",
+        "23799651/4194304",
+        "24203893/4194304",
+        "80576315/16777216"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "63d3f34d1e0152d6138ba61617ce9cad0046dad9727f090de7b484e95f0d56be",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "241728945/33554432",
+        "72611679/8388608",
+        "71398953/8388608",
+        "62177271/8388608",
+        "6",
+        "38486025/8388608",
+        "29264343/8388608",
+        "28051617/8388608",
+        "160924239/33554432"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "63d3f34d1e0152d6138ba61617ce9cad0046dad9727f090de7b484e95f0d56be",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "80576315/67108864",
+        "53641413/67108864",
+        "9350539/16777216",
+        "9754781/16777216",
+        "12828675/16777216",
+        "1",
+        "20725757/16777216",
+        "23799651/16777216",
+        "24203893/16777216"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "6b1c959b33e88da348259d1eda8fa1cb38d3a574860f3402d74459cd5ce6497e",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "6b1c959b33e88da348259d1eda8fa1cb38d3a574860f3402d74459cd5ce6497e",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "6b1c959b33e88da348259d1eda8fa1cb38d3a574860f3402d74459cd5ce6497e",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "7a72d2cd853a885585047c31ff1ac9028d8c594824d9f5d8afa24f16ff779b3a",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "5960157/2097152",
+        "3574281/1048576",
+        "3972091/1048576",
+        "4167537/1048576",
+        "4166457/1048576",
+        "4167537/1048576",
+        "3972091/1048576",
+        "3574281/1048576",
+        "5960157/2097152"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "7a72d2cd853a885585047c31ff1ac9028d8c594824d9f5d8afa24f16ff779b3a",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "17880471/4194304",
+        "10722843/2097152",
+        "11916273/2097152",
+        "12502611/2097152",
+        "12499371/2097152",
+        "12502611/2097152",
+        "11916273/2097152",
+        "10722843/2097152",
+        "17880471/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "7a72d2cd853a885585047c31ff1ac9028d8c594824d9f5d8afa24f16ff779b3a",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring",
+      "output": [
+        "5960157/8388608",
+        "5960157/8388608",
+        "3574281/4194304",
+        "3972091/4194304",
+        "4167537/4194304",
+        "4166457/4194304",
+        "4167537/4194304",
+        "3972091/4194304",
+        "3574281/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "15fc519a80928a4ffdfa53c6d6d0e5764914d4acd19e731dcabf1602f127bcbf",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "11012415/4194304",
+        "49814461/16777216",
+        "27789631/8388608",
+        "61344063/16777216",
+        "4",
+        "72873665/16777216",
+        "39319233/8388608",
+        "84403267/16777216",
+        "22542017/4194304"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "15fc519a80928a4ffdfa53c6d6d0e5764914d4acd19e731dcabf1602f127bcbf",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "67626051/8388608",
+        "253209801/33554432",
+        "117957699/16777216",
+        "218620995/33554432",
+        "6",
+        "184032189/33554432",
+        "83368893/16777216",
+        "149443383/33554432",
+        "33037245/8388608"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "15fc519a80928a4ffdfa53c6d6d0e5764914d4acd19e731dcabf1602f127bcbf",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "22542017/16777216",
+        "11012415/16777216",
+        "49814461/67108864",
+        "27789631/33554432",
+        "61344063/67108864",
+        "1",
+        "72873665/67108864",
+        "39319233/33554432",
+        "84403267/67108864"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "c4783422c391fdfe8c14ed2728c93760311217b41fefff273e16b666975e7617",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "c4783422c391fdfe8c14ed2728c93760311217b41fefff273e16b666975e7617",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "c4783422c391fdfe8c14ed2728c93760311217b41fefff273e16b666975e7617",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "f8ee4bc5c4f0fcacf9bc89f4d9142eb023044cf9b46c7a48ce6de506fd58746a",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "3684839/1048576",
+        "7500057/2097152",
+        "3684839/1048576",
+        "7500057/2097152",
+        "1907481/524288",
+        "7500057/2097152",
+        "3684839/1048576",
+        "7500057/2097152",
+        "3684839/1048576"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "f8ee4bc5c4f0fcacf9bc89f4d9142eb023044cf9b46c7a48ce6de506fd58746a",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "11054517/2097152",
+        "22500171/4194304",
+        "11054517/2097152",
+        "22500171/4194304",
+        "5722443/1048576",
+        "22500171/4194304",
+        "11054517/2097152",
+        "22500171/4194304",
+        "11054517/2097152"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "f8ee4bc5c4f0fcacf9bc89f4d9142eb023044cf9b46c7a48ce6de506fd58746a",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid",
+      "output": [
+        "3684839/4194304",
+        "3684839/4194304",
+        "7500057/8388608",
+        "3684839/4194304",
+        "7500057/8388608",
+        "1907481/2097152",
+        "7500057/8388608",
+        "3684839/4194304",
+        "7500057/8388608"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "0f01c80cedd47972401867a1226c7d633c45b50d10a0a2f8ff4b738bb10d3974",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "11012415/16777216",
+        "1",
+        "22542017/16777216",
+        "61344063/16777216",
+        "4",
+        "72873665/16777216",
+        "111675711/16777216",
+        "7",
+        "123205313/16777216"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "0f01c80cedd47972401867a1226c7d633c45b50d10a0a2f8ff4b738bb10d3974",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "369615939/33554432",
+        "21/2",
+        "335027133/33554432",
+        "218620995/33554432",
+        "6",
+        "184032189/33554432",
+        "67626051/33554432",
+        "3/2",
+        "33037245/33554432"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "0f01c80cedd47972401867a1226c7d633c45b50d10a0a2f8ff4b738bb10d3974",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "123205313/67108864",
+        "11012415/67108864",
+        "1/4",
+        "22542017/67108864",
+        "61344063/67108864",
+        "1",
+        "72873665/67108864",
+        "111675711/67108864",
+        "7/4"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "b625e33669ff574fe3e2fba0ac9571d26907d784c3bb7da5ebd693361731c555",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "b625e33669ff574fe3e2fba0ac9571d26907d784c3bb7da5ebd693361731c555",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "b625e33669ff574fe3e2fba0ac9571d26907d784c3bb7da5ebd693361731c555",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "07e9d45adbafbd1d32cdd28243ff08a6e7f6aba020cf4cdbfcb4448754b62d14",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "5462197/2097152",
+        "2926411/1048576",
+        "5462197/2097152",
+        "11315019/2097152",
+        "5462197/1048576",
+        "11315019/2097152",
+        "5462197/2097152",
+        "2926411/1048576",
+        "5462197/2097152"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "07e9d45adbafbd1d32cdd28243ff08a6e7f6aba020cf4cdbfcb4448754b62d14",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "16386591/4194304",
+        "8779233/2097152",
+        "16386591/4194304",
+        "33945057/4194304",
+        "16386591/2097152",
+        "33945057/4194304",
+        "16386591/4194304",
+        "8779233/2097152",
+        "16386591/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "07e9d45adbafbd1d32cdd28243ff08a6e7f6aba020cf4cdbfcb4448754b62d14",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "three_rows",
+      "output": [
+        "5462197/8388608",
+        "5462197/8388608",
+        "2926411/4194304",
+        "5462197/8388608",
+        "11315019/8388608",
+        "5462197/4194304",
+        "11315019/8388608",
+        "5462197/8388608",
+        "2926411/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "2cd8051fa6b9b29302cce61a58ec3152d70e47b65939d1ce2756e2ae6f4c7be9",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "6731763/2097152",
+        "307997/81920",
+        "45188417/10485760",
+        "38697663/10485760",
+        "347363/81920",
+        "10045453/2097152"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "2cd8051fa6b9b29302cce61a58ec3152d70e47b65939d1ce2756e2ae6f4c7be9",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "30136359/4194304",
+        "1042089/163840",
+        "116092989/20971520",
+        "135565251/20971520",
+        "923991/163840",
+        "20195289/4194304"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "2cd8051fa6b9b29302cce61a58ec3152d70e47b65939d1ce2756e2ae6f4c7be9",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "10045453/8388608",
+        "6731763/8388608",
+        "307997/327680",
+        "45188417/41943040",
+        "38697663/41943040",
+        "347363/327680"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "89e56c417f630810fe60c209d759b4ada862a9507cf723f7cc068434075a5bba",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "89e56c417f630810fe60c209d759b4ada862a9507cf723f7cc068434075a5bba",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "89e56c417f630810fe60c209d759b4ada862a9507cf723f7cc068434075a5bba",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "716a7174ca12e66b5f5f0b5131ddb9612a394584ef50184071a090e9789d409f",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "8106485/2097152",
+        "4056523/1048576",
+        "8106485/2097152",
+        "8670731/2097152",
+        "4332085/1048576",
+        "8670731/2097152"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "716a7174ca12e66b5f5f0b5131ddb9612a394584ef50184071a090e9789d409f",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "26012193/4194304",
+        "12996255/2097152",
+        "26012193/4194304",
+        "24319455/4194304",
+        "12169569/2097152",
+        "24319455/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "716a7174ca12e66b5f5f0b5131ddb9612a394584ef50184071a090e9789d409f",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_2x3",
+      "output": [
+        "8670731/8388608",
+        "8106485/8388608",
+        "4056523/4194304",
+        "8106485/8388608",
+        "8670731/8388608",
+        "4332085/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "e4f3e542f62003f746fc26c45f08bd5821f96bc38664b38c17b2b8d42cb13bd6",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "17880471/5767168",
+        "11069287/5767168",
+        "10210319/5767168",
+        "1173981/524288",
+        "2102213/720896",
+        "2621821/720896",
+        "3145347/720896",
+        "3664955/720896",
+        "3020323/524288",
+        "35927025/5767168",
+        "35068057/5767168",
+        "28256873/5767168"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "e4f3e542f62003f746fc26c45f08bd5821f96bc38664b38c17b2b8d42cb13bd6",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "84770619/11534336",
+        "105204171/11534336",
+        "107781075/11534336",
+        "9060969/1048576",
+        "10994865/1441792",
+        "9436041/1441792",
+        "7865463/1441792",
+        "6306639/1441792",
+        "3521943/1048576",
+        "30630957/11534336",
+        "33207861/11534336",
+        "53641413/11534336"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "e4f3e542f62003f746fc26c45f08bd5821f96bc38664b38c17b2b8d42cb13bd6",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "28256873/23068672",
+        "17880471/23068672",
+        "11069287/23068672",
+        "10210319/23068672",
+        "1173981/2097152",
+        "2102213/2883584",
+        "2621821/2883584",
+        "3145347/2883584",
+        "3664955/2883584",
+        "3020323/2097152",
+        "35927025/23068672",
+        "35068057/23068672"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "85fbc637392547f61760c314b4bbb8c275b6e17ee738a4840aba645a5975fc52",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "85fbc637392547f61760c314b4bbb8c275b6e17ee738a4840aba645a5975fc52",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "85fbc637392547f61760c314b4bbb8c275b6e17ee738a4840aba645a5975fc52",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "02a8b845d00746ae0977cf40f72d4afc805e29e539234017b54caf8489fbbba4",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "02a8b845d00746ae0977cf40f72d4afc805e29e539234017b54caf8489fbbba4",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "771/128",
+        "765/128",
+        "771/128",
+        "765/128",
+        "771/128",
+        "765/128",
+        "771/128",
+        "765/128",
+        "771/128",
+        "765/128",
+        "771/128",
+        "765/128"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "02a8b845d00746ae0977cf40f72d4afc805e29e539234017b54caf8489fbbba4",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_12",
+      "output": [
+        "257/256",
+        "255/256",
+        "257/256",
+        "255/256",
+        "257/256",
+        "255/256",
+        "257/256",
+        "255/256",
+        "257/256",
+        "255/256",
+        "257/256",
+        "255/256"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "abf262ceb089593fb1301a52d2a90ef0570a6071f61e088dfc172f1f002d95bc",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "12006547/10485760",
+        "20517433/10485760",
+        "17135981/5242880",
+        "24807059/5242880",
+        "63368647/10485760",
+        "71879533/10485760"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "abf262ceb089593fb1301a52d2a90ef0570a6071f61e088dfc172f1f002d95bc",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "215638599/20971520",
+        "190105941/20971520",
+        "74421177/10485760",
+        "51407943/10485760",
+        "61552299/20971520",
+        "36019641/20971520"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "abf262ceb089593fb1301a52d2a90ef0570a6071f61e088dfc172f1f002d95bc",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "71879533/41943040",
+        "12006547/41943040",
+        "20517433/41943040",
+        "17135981/20971520",
+        "24807059/20971520",
+        "63368647/41943040"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "9947693389426595e0a2bcc56a5af75c7794e597b0dc010d6cf8b4a26148251e",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "9947693389426595e0a2bcc56a5af75c7794e597b0dc010d6cf8b4a26148251e",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "9947693389426595e0a2bcc56a5af75c7794e597b0dc010d6cf8b4a26148251e",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "e402f6d1522712f693e093103a712c28ba12103064fc1e4fad7c14ed4131a907",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "5961173/2097152",
+        "7160027/2097152",
+        "4014781/1048576",
+        "4373827/1048576",
+        "9617189/2097152",
+        "10816043/2097152"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "e402f6d1522712f693e093103a712c28ba12103064fc1e4fad7c14ed4131a907",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "32448129/4194304",
+        "28851567/4194304",
+        "13121481/2097152",
+        "12044343/2097152",
+        "21480081/4194304",
+        "17883519/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "e402f6d1522712f693e093103a712c28ba12103064fc1e4fad7c14ed4131a907",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_6",
+      "output": [
+        "10816043/8388608",
+        "5961173/8388608",
+        "7160027/8388608",
+        "4014781/4194304",
+        "4373827/4194304",
+        "9617189/8388608"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "bbbdf7c0ed014491d18a261cc89bb235ac3df5b7747bf61f8537afcdc2088a02",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "493855/262144",
+        "1677127/786432",
+        "9758341/3932160",
+        "3578717/1310720",
+        "2263813/786432",
+        "2459375/786432",
+        "4556527/1310720",
+        "14647391/3932160",
+        "16809889/3932160",
+        "5929233/1310720",
+        "3832081/786432",
+        "4027643/786432",
+        "6907043/1310720",
+        "21698939/3932160",
+        "4614329/786432",
+        "1603297/262144"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "bbbdf7c0ed014491d18a261cc89bb235ac3df5b7747bf61f8537afcdc2088a02",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "4809891/524288",
+        "4614329/524288",
+        "21698939/2621440",
+        "20721129/2621440",
+        "4027643/524288",
+        "3832081/524288",
+        "17787699/2621440",
+        "16809889/2621440",
+        "14647391/2621440",
+        "13669581/2621440",
+        "2459375/524288",
+        "2263813/524288",
+        "10736151/2621440",
+        "9758341/2621440",
+        "1677127/524288",
+        "1481565/524288"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "bbbdf7c0ed014491d18a261cc89bb235ac3df5b7747bf61f8537afcdc2088a02",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "1603297/1048576",
+        "493855/1048576",
+        "1677127/3145728",
+        "9758341/15728640",
+        "3578717/5242880",
+        "2263813/3145728",
+        "2459375/3145728",
+        "4556527/5242880",
+        "14647391/15728640",
+        "16809889/15728640",
+        "5929233/5242880",
+        "3832081/3145728",
+        "4027643/3145728",
+        "6907043/5242880",
+        "21698939/15728640",
+        "4614329/3145728"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "e6b313e7873bb0592b7fab5ff176ae6e3de15a884af5a6217001def873b6817d",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "e6b313e7873bb0592b7fab5ff176ae6e3de15a884af5a6217001def873b6817d",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "e6b313e7873bb0592b7fab5ff176ae6e3de15a884af5a6217001def873b6817d",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "e172a4a0b074aea502db403db56c1d78d568ab840288a55e1c1f3026c1f78a49",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "e172a4a0b074aea502db403db56c1d78d568ab840288a55e1c1f3026c1f78a49",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "4020099/524288",
+        "3456045/524288",
+        "2835411/524288",
+        "2271357/524288",
+        "4020099/524288",
+        "3456045/524288",
+        "2835411/524288",
+        "2271357/524288",
+        "4020099/524288",
+        "3456045/524288",
+        "2835411/524288",
+        "2271357/524288",
+        "4020099/524288",
+        "3456045/524288",
+        "2835411/524288",
+        "2271357/524288"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "e172a4a0b074aea502db403db56c1d78d568ab840288a55e1c1f3026c1f78a49",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "1340033/1048576",
+        "757119/1048576",
+        "945137/1048576",
+        "1152015/1048576",
+        "1340033/1048576",
+        "757119/1048576",
+        "945137/1048576",
+        "1152015/1048576",
+        "1340033/1048576",
+        "757119/1048576",
+        "945137/1048576",
+        "1152015/1048576",
+        "1340033/1048576",
+        "757119/1048576",
+        "945137/1048576",
+        "1152015/1048576"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "2cfd3a2ad1cec4298e57e2a85664744d09576be312eceeb8bcf6db3f71fc22e0",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "11990871/8388608",
+        "20393593/8388608",
+        "4",
+        "46715271/8388608",
+        "55117993/8388608"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "2cfd3a2ad1cec4298e57e2a85664744d09576be312eceeb8bcf6db3f71fc22e0",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "165353979/16777216",
+        "140145813/16777216",
+        "6",
+        "61180779/16777216",
+        "35972613/16777216"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "2cfd3a2ad1cec4298e57e2a85664744d09576be312eceeb8bcf6db3f71fc22e0",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "55117993/33554432",
+        "11990871/33554432",
+        "20393593/33554432",
+        "1",
+        "46715271/33554432"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "5884dbe1f7ad2f9a2e39c71319360acf28f8d72182931b5b7c11fa775e84bdb6",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "5884dbe1f7ad2f9a2e39c71319360acf28f8d72182931b5b7c11fa775e84bdb6",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "5884dbe1f7ad2f9a2e39c71319360acf28f8d72182931b5b7c11fa775e84bdb6",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "0217593ae663f49eebe84cff72f0456df76dccdf2312bbd0038eb5678fa4a7aa",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "5947725/2097152",
+        "7063183/2097152",
+        "941577/262144",
+        "7063183/2097152",
+        "5947725/2097152"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "0217593ae663f49eebe84cff72f0456df76dccdf2312bbd0038eb5678fa4a7aa",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "17843175/4194304",
+        "21189549/4194304",
+        "2824731/524288",
+        "21189549/4194304",
+        "17843175/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "0217593ae663f49eebe84cff72f0456df76dccdf2312bbd0038eb5678fa4a7aa",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_5",
+      "output": [
+        "5947725/8388608",
+        "5947725/8388608",
+        "7063183/8388608",
+        "941577/1048576",
+        "7063183/8388608"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "527c735c19fdbe1729a279c0b821f1e035d7327571b9e4f03efb00b83055b8ce",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "5255965/1835008",
+        "6233775/1835008",
+        "7606481/1835008",
+        "8584291/1835008",
+        "6095773/1835008",
+        "7073583/1835008",
+        "8446289/1835008",
+        "9424099/1835008"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "527c735c19fdbe1729a279c0b821f1e035d7327571b9e4f03efb00b83055b8ce",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "28272297/3670016",
+        "25338867/3670016",
+        "21220749/3670016",
+        "18287319/3670016",
+        "25752873/3670016",
+        "22819443/3670016",
+        "18701325/3670016",
+        "15767895/3670016"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "527c735c19fdbe1729a279c0b821f1e035d7327571b9e4f03efb00b83055b8ce",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "9424099/7340032",
+        "5255965/7340032",
+        "6233775/7340032",
+        "7606481/7340032",
+        "8584291/7340032",
+        "6095773/7340032",
+        "7073583/7340032",
+        "8446289/7340032"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "1af4000c02c776bf616d05812405a800e6e418d9fd2f04b93752b34ff67afaa9",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "1af4000c02c776bf616d05812405a800e6e418d9fd2f04b93752b34ff67afaa9",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "1af4000c02c776bf616d05812405a800e6e418d9fd2f04b93752b34ff67afaa9",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "de116e6d69f1acd31a5f62d4008124448e3e3da8bc0b1ca35b115b1fac84d7ce",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144",
+        "757119/262144",
+        "945137/262144",
+        "1152015/262144",
+        "1340033/262144"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "de116e6d69f1acd31a5f62d4008124448e3e3da8bc0b1ca35b115b1fac84d7ce",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "4020099/524288",
+        "3456045/524288",
+        "2835411/524288",
+        "2271357/524288",
+        "4020099/524288",
+        "3456045/524288",
+        "2835411/524288",
+        "2271357/524288"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "de116e6d69f1acd31a5f62d4008124448e3e3da8bc0b1ca35b115b1fac84d7ce",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_2x4",
+      "output": [
+        "1340033/1048576",
+        "757119/1048576",
+        "945137/1048576",
+        "1152015/1048576",
+        "1340033/1048576",
+        "757119/1048576",
+        "945137/1048576",
+        "1152015/1048576"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "b956335ceeacf97d78c9d246f7f8d338d1f42d1e0621cf916c253c7ab835bf9f",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "12007711/12582912",
+        "5132999/3145728",
+        "4299469/1572864",
+        "4",
+        "8283443/1572864",
+        "20032825/3145728",
+        "88655585/12582912"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "b956335ceeacf97d78c9d246f7f8d338d1f42d1e0621cf916c253c7ab835bf9f",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "88655585/8388608",
+        "20032825/2097152",
+        "8283443/1048576",
+        "6",
+        "4299469/1048576",
+        "5132999/2097152",
+        "12007711/8388608"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "b956335ceeacf97d78c9d246f7f8d338d1f42d1e0621cf916c253c7ab835bf9f",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "88655585/50331648",
+        "12007711/50331648",
+        "5132999/12582912",
+        "4299469/6291456",
+        "1",
+        "8283443/6291456",
+        "20032825/12582912"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "b266087beb418236fc1c99b8f92f24a79186f0906e7c71051e0fcef7dbbc4265",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "b266087beb418236fc1c99b8f92f24a79186f0906e7c71051e0fcef7dbbc4265",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "b266087beb418236fc1c99b8f92f24a79186f0906e7c71051e0fcef7dbbc4265",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "cac9f8bf686a7b1f7b2c288939bdf3dd6d3bbf299a3dc2d6a882f9bf637cc04f",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "5960109/2097152",
+        "3573797/1048576",
+        "3966383/1048576",
+        "4125355/1048576",
+        "3966383/1048576",
+        "3573797/1048576",
+        "5960109/2097152"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "cac9f8bf686a7b1f7b2c288939bdf3dd6d3bbf299a3dc2d6a882f9bf637cc04f",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "17880327/4194304",
+        "10721391/2097152",
+        "11899149/2097152",
+        "12376065/2097152",
+        "11899149/2097152",
+        "10721391/2097152",
+        "17880327/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "cac9f8bf686a7b1f7b2c288939bdf3dd6d3bbf299a3dc2d6a882f9bf637cc04f",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "path_7",
+      "output": [
+        "5960109/8388608",
+        "5960109/8388608",
+        "3573797/4194304",
+        "3966383/4194304",
+        "4125355/4194304",
+        "3966383/4194304",
+        "3573797/4194304"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "c9fda0f2c34b6880e40d492a07c5bbf1a60a7a0fd7a220e8d79afd77f5ad5c96",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "1490039/458752",
+        "1097191/458752",
+        "1200119/458752",
+        "1597063/458752",
+        "2072953/458752",
+        "2469897/458752",
+        "2572825/458752",
+        "2179977/458752"
+      ],
+      "profile": "gradient",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "c9fda0f2c34b6880e40d492a07c5bbf1a60a7a0fd7a220e8d79afd77f5ad5c96",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "6539931/917504",
+        "7718475/917504",
+        "7409691/917504",
+        "6218859/917504",
+        "4791189/917504",
+        "3600357/917504",
+        "3291573/917504",
+        "4470117/917504"
+      ],
+      "profile": "gradient",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "c9fda0f2c34b6880e40d492a07c5bbf1a60a7a0fd7a220e8d79afd77f5ad5c96",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "2179977/1835008",
+        "1490039/1835008",
+        "1097191/1835008",
+        "1200119/1835008",
+        "1597063/1835008",
+        "2072953/1835008",
+        "2469897/1835008",
+        "2572825/1835008"
+      ],
+      "profile": "gradient",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "97a79712ba0773e39711ec250453fb83217d837707a813091bbb4e54cfbaf543",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "profile": "uniform",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "97a79712ba0773e39711ec250453fb83217d837707a813091bbb4e54cfbaf543",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ],
+      "profile": "uniform",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "97a79712ba0773e39711ec250453fb83217d837707a813091bbb4e54cfbaf543",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "profile": "uniform",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "275a9312b30589f1c999f39452949d0b5be0b66ff66a8e284e9dbf5c2ab1fa38",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64",
+        "255/64",
+        "257/64"
+      ],
+      "profile": "alternating",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "275a9312b30589f1c999f39452949d0b5be0b66ff66a8e284e9dbf5c2ab1fa38",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "771/128",
+        "765/128",
+        "771/128",
+        "765/128",
+        "771/128",
+        "765/128",
+        "771/128",
+        "765/128"
+      ],
+      "profile": "alternating",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "275a9312b30589f1c999f39452949d0b5be0b66ff66a8e284e9dbf5c2ab1fa38",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "257/256",
+        "255/256",
+        "257/256",
+        "255/256",
+        "257/256",
+        "255/256",
+        "257/256",
+        "255/256"
+      ],
+      "profile": "alternating",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "9e9de8ec00f36231e0972a12b04ad484fb6ad275551a45dd7e6338394ce6d0a1",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "607113/262144",
+        "57321/32768",
+        "26335/32768",
+        "7959/32768",
+        "24199/262144",
+        "7959/32768",
+        "26335/32768",
+        "57321/32768"
+      ],
+      "profile": "impulse",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "9e9de8ec00f36231e0972a12b04ad484fb6ad275551a45dd7e6338394ce6d0a1",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "171963/65536",
+        "79005/65536",
+        "23877/65536",
+        "72597/524288",
+        "23877/65536",
+        "79005/65536",
+        "171963/65536",
+        "1821339/524288"
+      ],
+      "profile": "impulse",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "9e9de8ec00f36231e0972a12b04ad484fb6ad275551a45dd7e6338394ce6d0a1",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "57321/131072",
+        "607113/1048576",
+        "57321/131072",
+        "26335/131072",
+        "7959/131072",
+        "24199/1048576",
+        "7959/131072",
+        "26335/131072"
+      ],
+      "profile": "impulse",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "4dd809348440bc71b5bc25fc412d7e856f1862c31e1c6dcfb0a15d4e1711cb99",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "269217/65536",
+        "511/128",
+        "256095/65536",
+        "511/128",
+        "269217/65536",
+        "511/128",
+        "256095/65536",
+        "511/128"
+      ],
+      "profile": "mixed",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "4dd809348440bc71b5bc25fc412d7e856f1862c31e1c6dcfb0a15d4e1711cb99",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "1533/256",
+        "768285/131072",
+        "1533/256",
+        "807651/131072",
+        "1533/256",
+        "768285/131072",
+        "1533/256",
+        "807651/131072"
+      ],
+      "profile": "mixed",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "4dd809348440bc71b5bc25fc412d7e856f1862c31e1c6dcfb0a15d4e1711cb99",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "511/512",
+        "269217/262144",
+        "511/512",
+        "256095/262144",
+        "511/512",
+        "269217/262144",
+        "511/512",
+        "256095/262144"
+      ],
+      "profile": "mixed",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "1a488b906b43826b9f1d47eae4df95662e46c407340fcfabccaeb1de26dc3ebb",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "7630967/2097152",
+        "827425/262144",
+        "5449609/2097152",
+        "4869121/2097152",
+        "5449609/2097152",
+        "827425/262144",
+        "7630967/2097152",
+        "8159727/2097152"
+      ],
+      "profile": "irregular",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "1a488b906b43826b9f1d47eae4df95662e46c407340fcfabccaeb1de26dc3ebb",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "24479181/4194304",
+        "22892901/4194304",
+        "2482275/524288",
+        "16348827/4194304",
+        "14607363/4194304",
+        "16348827/4194304",
+        "2482275/524288",
+        "22892901/4194304"
+      ],
+      "profile": "irregular",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "1a488b906b43826b9f1d47eae4df95662e46c407340fcfabccaeb1de26dc3ebb",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "ring_8",
+      "output": [
+        "8159727/8388608",
+        "7630967/8388608",
+        "827425/1048576",
+        "5449609/8388608",
+        "4869121/8388608",
+        "5449609/8388608",
+        "827425/1048576",
+        "7630967/8388608"
+      ],
+      "profile": "irregular",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "e0d0a8f397fde6c3d9c3ad543ea9339b9bf8fdf15df21b02cafbe4b090a99813",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "530113/262144",
+        "85107/65536",
+        "4545/8192",
+        "12425/65536",
+        "85107/65536",
+        "26735/32768",
+        "21847/65536",
+        "861/8192",
+        "4545/8192",
+        "21847/65536",
+        "511/4096",
+        "2205/65536",
+        "12425/65536",
+        "861/8192",
+        "2205/65536",
+        "1799/262144"
+      ],
+      "profile": "impulse",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "e0d0a8f397fde6c3d9c3ad543ea9339b9bf8fdf15df21b02cafbe4b090a99813",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "5397/524288",
+        "6615/131072",
+        "2583/16384",
+        "37275/131072",
+        "6615/131072",
+        "1533/8192",
+        "65541/131072",
+        "13635/16384",
+        "2583/16384",
+        "65541/131072",
+        "80205/65536",
+        "255321/131072",
+        "37275/131072",
+        "13635/16384",
+        "255321/131072",
+        "1590339/524288"
+      ],
+      "profile": "impulse",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "e0d0a8f397fde6c3d9c3ad543ea9339b9bf8fdf15df21b02cafbe4b090a99813",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "1799/1048576",
+        "530113/1048576",
+        "85107/262144",
+        "4545/32768",
+        "12425/262144",
+        "85107/262144",
+        "26735/131072",
+        "21847/262144",
+        "861/32768",
+        "4545/32768",
+        "21847/262144",
+        "511/16384",
+        "2205/262144",
+        "12425/262144",
+        "861/32768",
+        "2205/262144"
+      ],
+      "profile": "impulse",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "464c326bc048a974dd24c75a9a69c6932c785491eb58ef7610f40e90c3e35eaa",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "10345765/2097152",
+        "8988845/2097152",
+        "7578419/2097152",
+        "6641403/2097152",
+        "10345765/2097152",
+        "8988845/2097152",
+        "7578419/2097152",
+        "6641403/2097152",
+        "10345765/2097152",
+        "8988845/2097152",
+        "7578419/2097152",
+        "6641403/2097152",
+        "10345765/2097152",
+        "8988845/2097152",
+        "7578419/2097152",
+        "6641403/2097152"
+      ],
+      "profile": "mixed",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "464c326bc048a974dd24c75a9a69c6932c785491eb58ef7610f40e90c3e35eaa",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "19924209/4194304",
+        "22735257/4194304",
+        "26966535/4194304",
+        "31037295/4194304",
+        "19924209/4194304",
+        "22735257/4194304",
+        "26966535/4194304",
+        "31037295/4194304",
+        "19924209/4194304",
+        "22735257/4194304",
+        "26966535/4194304",
+        "31037295/4194304",
+        "19924209/4194304",
+        "22735257/4194304",
+        "26966535/4194304",
+        "31037295/4194304"
+      ],
+      "profile": "mixed",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "464c326bc048a974dd24c75a9a69c6932c785491eb58ef7610f40e90c3e35eaa",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "6641403/8388608",
+        "10345765/8388608",
+        "8988845/8388608",
+        "7578419/8388608",
+        "6641403/8388608",
+        "10345765/8388608",
+        "8988845/8388608",
+        "7578419/8388608",
+        "6641403/8388608",
+        "10345765/8388608",
+        "8988845/8388608",
+        "7578419/8388608",
+        "6641403/8388608",
+        "10345765/8388608",
+        "8988845/8388608",
+        "7578419/8388608"
+      ],
+      "profile": "mixed",
+      "unit": "m/s"
+    },
+    {
+      "canonical_id": "86f870c5aeaff80faf4962ed92674498c4e474d78593080a3d11ecc535f34714",
+      "domain": "thermal",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "194177/65536",
+        "796901/262144",
+        "804437/262144",
+        "201725/65536",
+        "831659/262144",
+        "210463/65536",
+        "211683/65536",
+        "848411/262144",
+        "848411/262144",
+        "211683/65536",
+        "210463/65536",
+        "831659/262144",
+        "201725/65536",
+        "804437/262144",
+        "796901/262144",
+        "194177/65536"
+      ],
+      "profile": "irregular",
+      "unit": "K"
+    },
+    {
+      "canonical_id": "86f870c5aeaff80faf4962ed92674498c4e474d78593080a3d11ecc535f34714",
+      "domain": "electric_rc",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "582531/131072",
+        "2390703/524288",
+        "2413311/524288",
+        "605175/131072",
+        "2494977/524288",
+        "631389/131072",
+        "635049/131072",
+        "2545233/524288",
+        "2545233/524288",
+        "635049/131072",
+        "631389/131072",
+        "2494977/524288",
+        "605175/131072",
+        "2413311/524288",
+        "2390703/524288",
+        "582531/131072"
+      ],
+      "profile": "irregular",
+      "unit": "V"
+    },
+    {
+      "canonical_id": "86f870c5aeaff80faf4962ed92674498c4e474d78593080a3d11ecc535f34714",
+      "domain": "mechanical_dashpot",
+      "exact": true,
+      "geometry": "grid_4x4",
+      "output": [
+        "194177/262144",
+        "194177/262144",
+        "796901/1048576",
+        "804437/1048576",
+        "201725/262144",
+        "831659/1048576",
+        "210463/262144",
+        "211683/262144",
+        "848411/1048576",
+        "848411/1048576",
+        "211683/262144",
+        "210463/262144",
+        "831659/1048576",
+        "201725/262144",
+        "804437/1048576",
+        "796901/1048576"
+      ],
+      "profile": "irregular",
+      "unit": "m/s"
+    }
+  ],
+  "exact": 126,
+  "physical_validation": false,
+  "schema": "translatio.fixed.v1",
+  "separate_physical_edge_sweeps": 1008,
+  "separate_solves": 126,
+  "shared_solves": 42
+}

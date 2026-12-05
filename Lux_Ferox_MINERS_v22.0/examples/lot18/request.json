@@ -1,0 +1,1 @@
+{"template":"laminate_orientation","parameters":{"width":1.0,"thickness":0.1,"fraction":0.5,"k1":0.1,"k2":0.25,"cells":16},"direction":"decrease","min_effect":0.01}

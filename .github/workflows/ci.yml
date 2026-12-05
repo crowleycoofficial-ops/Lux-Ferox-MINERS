@@ -13,7 +13,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           echo '3352f1e69e2667a9428f01a7eee292625da7c3767234025c046da2e319a1cbe2  MAGNUM-OPUS-v22.0.zip' | sha256sum -c
-          unzip -q MAGNUM-OPUS-v22.0.zip
+          unzip -q MAGNUM-OPUS-v22.0.zip -d "$RUNNER_TEMP/archive"
+          diff -qr "$RUNNER_TEMP/archive/Lux_Ferox_MINERS_v22.0" Lux_Ferox_MINERS_v22.0
           cd Lux_Ferox_MINERS_v22.0
           sha256sum --strict --quiet -c SHA256SUMS.txt
       - uses: actions/setup-python@v5
@@ -21,7 +22,7 @@ jobs:
           python-version: "3.13"
       - working-directory: Lux_Ferox_MINERS_v22.0
         run: |
-          python -m pip install -r requirements.txt -r virtual_labs/requirements.txt 'PyMuPDF>=1.26,<2' 'jsonschema[format]>=4.22,<5'
+          python -m pip install -r ../requirements-ci.txt
           python -m pip check
           python -m magnum_opus replay | tee ../replay.txt
           python -m unittest discover -s tests -v > ../tests.txt 2>&1

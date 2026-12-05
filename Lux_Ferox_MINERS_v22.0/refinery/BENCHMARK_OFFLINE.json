@@ -1,0 +1,15 @@
+{
+  "corpus": "synthetic",
+  "metrics": {
+    "primitives": 2,
+    "profiles": 2,
+    "homogeneous_models": 2,
+    "relations": 1,
+    "intervals": 1,
+    "residues": 4,
+    "scientifically_validated": 0
+  },
+  "outbox_first": 4,
+  "outbox_replay": 0,
+  "verified_replay": true
+}

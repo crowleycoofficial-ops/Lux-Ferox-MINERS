@@ -1,0 +1,432 @@
+{
+  "criterion": "unique compatible full state within fixed catalog; no independent validation implied",
+  "profiles": {
+    "gradient": {
+      "examples": [
+        {
+          "candidates": [
+            [
+              6,
+              4,
+              "1/8"
+            ],
+            [
+              6,
+              4,
+              "1/4"
+            ]
+          ],
+          "count": 2,
+          "distinct_lineages": 2,
+          "readings": [
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total_copy",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0",
+              "value": "6"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0_copy",
+              "value": "6"
+            }
+          ],
+          "status": "AMBIGUOUS",
+          "truth_retained": true
+        },
+        {
+          "candidates": [
+            [
+              6,
+              4,
+              "1/4"
+            ]
+          ],
+          "count": 1,
+          "distinct_lineages": 2,
+          "readings": [
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0",
+              "value": "6"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a1",
+              "value": "11/2"
+            }
+          ],
+          "status": "UNIQUE_IN_CATALOG",
+          "truth_retained": true
+        },
+        {
+          "candidates": [
+            [
+              6,
+              4,
+              "1/4"
+            ]
+          ],
+          "count": 1,
+          "distinct_lineages": 4,
+          "readings": [
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total_copy",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0",
+              "value": "6"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0_copy",
+              "value": "6"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a1",
+              "value": "11/2"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_b",
+              "observer": "b0",
+              "value": "4"
+            },
+            {
+              "error": "0",
+              "lineage": "contrast",
+              "observer": "gap",
+              "value": "2"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_b",
+              "observer": "b1",
+              "value": "9/2"
+            }
+          ],
+          "status": "UNIQUE_IN_CATALOG",
+          "truth_retained": true
+        }
+      ],
+      "histogram": [
+        {
+          "observer_count": 0,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 1,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 2,
+          "unique_subsets": 10
+        },
+        {
+          "observer_count": 3,
+          "unique_subsets": 35
+        },
+        {
+          "observer_count": 4,
+          "unique_subsets": 55
+        },
+        {
+          "observer_count": 5,
+          "unique_subsets": 50
+        },
+        {
+          "observer_count": 6,
+          "unique_subsets": 27
+        },
+        {
+          "observer_count": 7,
+          "unique_subsets": 8
+        },
+        {
+          "observer_count": 8,
+          "unique_subsets": 1
+        }
+      ],
+      "minimal_sufficient_subsets": [
+        [
+          "total",
+          "a1"
+        ],
+        [
+          "total",
+          "b1"
+        ],
+        [
+          "total_copy",
+          "a1"
+        ],
+        [
+          "total_copy",
+          "b1"
+        ],
+        [
+          "a0",
+          "b1"
+        ],
+        [
+          "a0_copy",
+          "b1"
+        ],
+        [
+          "a1",
+          "b0"
+        ],
+        [
+          "a1",
+          "gap"
+        ],
+        [
+          "a1",
+          "b1"
+        ],
+        [
+          "gap",
+          "b1"
+        ]
+      ],
+      "minimum_count": 2
+    },
+    "uniform": {
+      "examples": [
+        {
+          "candidates": [
+            [
+              5,
+              5,
+              "1/8"
+            ],
+            [
+              5,
+              5,
+              "1/4"
+            ]
+          ],
+          "count": 2,
+          "distinct_lineages": 2,
+          "readings": [
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total_copy",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0",
+              "value": "5"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0_copy",
+              "value": "5"
+            }
+          ],
+          "status": "AMBIGUOUS",
+          "truth_retained": true
+        },
+        {
+          "candidates": [
+            [
+              5,
+              5,
+              "1/8"
+            ],
+            [
+              5,
+              5,
+              "1/4"
+            ]
+          ],
+          "count": 2,
+          "distinct_lineages": 2,
+          "readings": [
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0",
+              "value": "5"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a1",
+              "value": "5"
+            }
+          ],
+          "status": "AMBIGUOUS",
+          "truth_retained": true
+        },
+        {
+          "candidates": [
+            [
+              5,
+              5,
+              "1/8"
+            ],
+            [
+              5,
+              5,
+              "1/4"
+            ]
+          ],
+          "count": 2,
+          "distinct_lineages": 4,
+          "readings": [
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "calorimetry",
+              "observer": "total_copy",
+              "value": "10"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0",
+              "value": "5"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a0_copy",
+              "value": "5"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_a",
+              "observer": "a1",
+              "value": "5"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_b",
+              "observer": "b0",
+              "value": "5"
+            },
+            {
+              "error": "0",
+              "lineage": "contrast",
+              "observer": "gap",
+              "value": "0"
+            },
+            {
+              "error": "0",
+              "lineage": "thermometer_b",
+              "observer": "b1",
+              "value": "5"
+            }
+          ],
+          "status": "AMBIGUOUS",
+          "truth_retained": true
+        }
+      ],
+      "histogram": [
+        {
+          "observer_count": 0,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 1,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 2,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 3,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 4,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 5,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 6,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 7,
+          "unique_subsets": 0
+        },
+        {
+          "observer_count": 8,
+          "unique_subsets": 0
+        }
+      ],
+      "minimal_sufficient_subsets": [],
+      "minimum_count": null
+    }
+  },
+  "residues": [
+    {
+      "kind": "QUORUM_NOT_VOTE",
+      "scope": "redundant equations or observers do not establish uniqueness"
+    }
+  ],
+  "schema": "quorum_scientificum.report.v1",
+  "subsets_per_profile": 256
+}

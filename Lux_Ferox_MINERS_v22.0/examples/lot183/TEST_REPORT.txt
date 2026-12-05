@@ -1,0 +1,55 @@
+test_aggregate (test_stabilitas177_campaign.StabilityTests.test_aggregate) ... ok
+test_bad_trace (test_stabilitas177_campaign.StabilityTests.test_bad_trace) ... ok
+test_boundary (test_stabilitas177_campaign.StabilityTests.test_boundary) ... ok
+test_closed_form (test_stabilitas177_campaign.StabilityTests.test_closed_form) ... ok
+test_common (test_stabilitas177_campaign.StabilityTests.test_common) ... ok
+test_counts (test_stabilitas177_campaign.StabilityTests.test_counts) ... ok
+test_degraded (test_stabilitas177_campaign.StabilityTests.test_degraded) ... ok
+test_integration_count (test_stabilitas177_campaign.StabilityTests.test_integration_count) ... ok
+test_partition (test_stabilitas177_campaign.StabilityTests.test_partition) ... ok
+test_propagation (test_stabilitas177_campaign.StabilityTests.test_propagation) ... ok
+test_redundant (test_stabilitas177_campaign.StabilityTests.test_redundant) ... ok
+test_restore (test_stabilitas177_campaign.StabilityTests.test_restore) ... ok
+test_stable (test_stabilitas177_campaign.StabilityTests.test_stable) ... ok
+test_unknown (test_stabilitas177_campaign.StabilityTests.test_unknown) ... ok
+test_unstable (test_stabilitas177_campaign.StabilityTests.test_unstable) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.007s
+
+OK
+test_abstain (test_adaptatio180_campaign.AdaptatioTests.test_abstain) ... ok
+test_budget (test_adaptatio180_campaign.AdaptatioTests.test_budget) ... ok
+test_certain (test_adaptatio180_campaign.AdaptatioTests.test_certain) ... ok
+test_counts (test_adaptatio180_campaign.AdaptatioTests.test_counts) ... ok
+test_degraded (test_adaptatio180_campaign.AdaptatioTests.test_degraded) ... ok
+test_healthy (test_adaptatio180_campaign.AdaptatioTests.test_healthy) ... ok
+test_inconsistent (test_adaptatio180_campaign.AdaptatioTests.test_inconsistent) ... ok
+test_no_measurement (test_adaptatio180_campaign.AdaptatioTests.test_no_measurement) ... ok
+test_optimal (test_adaptatio180_campaign.AdaptatioTests.test_optimal) ... ok
+test_power (test_adaptatio180_campaign.AdaptatioTests.test_power) ... ok
+test_refinement (test_adaptatio180_campaign.AdaptatioTests.test_refinement) ... ok
+test_robust_bound (test_adaptatio180_campaign.AdaptatioTests.test_robust_bound) ... ok
+test_supply_ambiguity (test_adaptatio180_campaign.AdaptatioTests.test_supply_ambiguity) ... ok
+test_truth_retained (test_adaptatio180_campaign.AdaptatioTests.test_truth_retained) ... ok
+test_unknown_channel (test_adaptatio180_campaign.AdaptatioTests.test_unknown_channel) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.042s
+
+OK
+test_bounds (test_autonomia183_campaign.TestMaterial.test_bounds) ... ok
+test_crossed (test_autonomia183_campaign.TestMaterial.test_crossed) ... ok
+test_fabricate (test_autonomia183_campaign.TestMaterial.test_fabricate) ... ok
+test_grid (test_autonomia183_campaign.TestMaterial.test_grid) ... ok
+test_invalid (test_autonomia183_campaign.TestMaterial.test_invalid) ... ok
+test_no_actuation (test_autonomia183_campaign.TestMaterial.test_no_actuation) ... ok
+test_no_proof (test_autonomia183_campaign.TestMaterial.test_no_proof) ... ok
+test_prognosis_grid (test_autonomia183_campaign.TestMaterial.test_prognosis_grid) ... ok
+test_replace (test_autonomia183_campaign.TestMaterial.test_replace) ... ok
+test_unbounded (test_autonomia183_campaign.TestMaterial.test_unbounded) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.006s
+
+OK

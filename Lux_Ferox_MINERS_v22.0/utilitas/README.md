@@ -1,0 +1,4 @@
+# UTILITAS — lot 156
+54 configurations environnementales fixes : 3 variantes × 3 scénarios × 2 bases de performance × 3 facteurs carbone hypothétiques. Énergie utile économisée et émissions évitées sur 15 ans moins émissions initiales incrémentales hypothétiques (600, 1100, 2000 kg CO2e). Facteurs 0,05, 0,20, 0,30 kg CO2e/kWh utile ; seuil de neutralité = émissions initiales / chaleur économisée cumulée. Aucun facteur réel ni FDES/EPD, aucune ACV complète : transport, maintenance, fin de vie, effet rebond et évolution du mix ne sont pas modélisés séparément. Front de Pareto central nominal : maximiser VAN non endettée, énergie et émissions nettes évitées, sans score composite. Aucun classement universel ni autorisation.
+
+`python -m utilitas.campaign` rejoue la chaîne récente NIDUS. `python -m unittest discover -s tests -p test_realisatio156_campaign.py -v` teste les nouveaux organismes. Aucun équipement piloté, aucune opération financière ou juridique réelle.

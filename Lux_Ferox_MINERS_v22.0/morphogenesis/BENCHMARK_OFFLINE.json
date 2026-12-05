@@ -1,0 +1,90 @@
+{
+  "corpus": "synthetic",
+  "metrics": {
+    "candidates": 40,
+    "families": 5,
+    "pareto": 11,
+    "residues": 31,
+    "receipts_first": 71,
+    "receipts_replay": 0,
+    "same_snapshot": true,
+    "vertices": 19841,
+    "faces": 48798,
+    "edge_manifold_closed": false,
+    "selected": {
+      "generation": 1,
+      "genome": {
+        "family": "gyroid",
+        "frequency": 3,
+        "hierarchy": 0.2,
+        "seed": 1971028247,
+        "solid_fraction": 0.35007329711990387
+      },
+      "geometry_sha256": "3b009237b580d1803eeea2790631fd5ad1a15046a4fb30ff6748caef4fe1b48a",
+      "id": "80c44d78b9d446d5b6f2f695d49dcee2b0842468174a372e364e355cf8d2df63",
+      "metrics": {
+        "interface_area_proxy_per_unit_volume": 29.34375,
+        "interface_faces": 16902,
+        "porosity": 0.6499565972222222,
+        "solid_components": 31,
+        "solid_largest_fraction": 0.9886340152924158,
+        "void_components": 2,
+        "void_largest_fraction": 0.9977740678909294
+      },
+      "objectives": [
+        4.340277777781232e-05,
+        0.011365984707584209,
+        0.0022259321090706274
+      ],
+      "parents": [
+        "bd0ad909e2737d0bad7a972d5fc5dc5d5dcafee1b92cb6af7f3aaeda708f1a81",
+        "cf140fedd839b8435870334060371b596c70d70ef258aaca680e67f6f335d98d"
+      ],
+      "physical_validation": false,
+      "slot": 9
+    },
+    "physical_validations": 0
+  },
+  "history": [
+    {
+      "best_sum": 0.04315682870370374,
+      "front_size": 4,
+      "generation": 0
+    },
+    {
+      "best_sum": 0.013635319594432649,
+      "front_size": 7,
+      "generation": 1
+    },
+    {
+      "best_sum": 0.013635319594432649,
+      "front_size": 11,
+      "generation": 2
+    },
+    {
+      "best_sum": 0.013635319594432649,
+      "front_size": 11,
+      "generation": 3
+    }
+  ],
+  "report_sha256": "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3",
+  "regrade": {
+    "schema": "morphogenesis.regrade.v1",
+    "source_report": "40c2a21101927df09f08c408ccdecae80d1cd2aab9d226b39ced2a63b29f42b3",
+    "target_porosity": 0.45,
+    "front_ids": [
+      "488393b0b6a67ebad9fad3bad3a70f8c62bb2cf0c750cdd8335250dff797a18d",
+      "c649860bd08a45dd3551dedcdb641de88a83b49fc8685bcf612ef9053c83d0cd",
+      "0e9c07c28152403cb0836530949a61520ad7e18758b170bf4914b57590504fc9",
+      "c056d699c9ab7f3adad05f827669affd0a5f0d4bf19d9e5c0266afc640683fdc"
+    ],
+    "evaluated": 40,
+    "physical_validations": 0
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.13.5",
+    "scikit_image": "0.26.0",
+    "scipy": "1.17.0"
+  }
+}

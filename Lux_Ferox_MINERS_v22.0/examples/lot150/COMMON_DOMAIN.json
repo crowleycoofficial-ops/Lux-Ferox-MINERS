@@ -1,0 +1,16 @@
+{
+  "cases": [
+    "mono_half",
+    "mono_three_quarters",
+    "mono_five_eighths",
+    "mixture_equal",
+    "mixture_quarter",
+    "mixture_other_rates"
+  ],
+  "mean_absolute_error": {
+    "GEOMETRIC": "931253/25165824",
+    "TWO_MODES": "1833/65536"
+  },
+  "relative_reduction": "227381/931253",
+  "scope": "six applicable synthetic cases; not a CPU measure"
+}

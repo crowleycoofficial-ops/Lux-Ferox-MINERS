@@ -1,0 +1,162 @@
+{
+  "schema": "metrologia184.v1",
+  "provenance": "synthetic",
+  "rows": [
+    {
+      "slope": "1",
+      "offset": -2,
+      "raw": -1,
+      "status": "out_of_range"
+    },
+    {
+      "slope": "1",
+      "offset": -2,
+      "raw": 0,
+      "status": "in_range",
+      "value": "-2",
+      "resolution_bound": "1/2",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "1",
+      "offset": -2,
+      "raw": 50,
+      "status": "in_range",
+      "value": "48",
+      "resolution_bound": "1/2",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "1",
+      "offset": -2,
+      "raw": 100,
+      "status": "in_range",
+      "value": "98",
+      "resolution_bound": "1/2",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "1",
+      "offset": -2,
+      "raw": 101,
+      "status": "out_of_range"
+    },
+    {
+      "slope": "1",
+      "offset": 2,
+      "raw": -1,
+      "status": "out_of_range"
+    },
+    {
+      "slope": "1",
+      "offset": 2,
+      "raw": 0,
+      "status": "in_range",
+      "value": "2",
+      "resolution_bound": "1/2",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "1",
+      "offset": 2,
+      "raw": 50,
+      "status": "in_range",
+      "value": "52",
+      "resolution_bound": "1/2",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "1",
+      "offset": 2,
+      "raw": 100,
+      "status": "in_range",
+      "value": "102",
+      "resolution_bound": "1/2",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "1",
+      "offset": 2,
+      "raw": 101,
+      "status": "out_of_range"
+    },
+    {
+      "slope": "11/10",
+      "offset": -2,
+      "raw": -1,
+      "status": "out_of_range"
+    },
+    {
+      "slope": "11/10",
+      "offset": -2,
+      "raw": 0,
+      "status": "in_range",
+      "value": "-2",
+      "resolution_bound": "11/20",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "11/10",
+      "offset": -2,
+      "raw": 50,
+      "status": "in_range",
+      "value": "53",
+      "resolution_bound": "11/20",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "11/10",
+      "offset": -2,
+      "raw": 100,
+      "status": "in_range",
+      "value": "108",
+      "resolution_bound": "11/20",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "11/10",
+      "offset": -2,
+      "raw": 101,
+      "status": "out_of_range"
+    },
+    {
+      "slope": "11/10",
+      "offset": 2,
+      "raw": -1,
+      "status": "out_of_range"
+    },
+    {
+      "slope": "11/10",
+      "offset": 2,
+      "raw": 0,
+      "status": "in_range",
+      "value": "2",
+      "resolution_bound": "11/20",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "11/10",
+      "offset": 2,
+      "raw": 50,
+      "status": "in_range",
+      "value": "57",
+      "resolution_bound": "11/20",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "11/10",
+      "offset": 2,
+      "raw": 100,
+      "status": "in_range",
+      "value": "112",
+      "resolution_bound": "11/20",
+      "drift_bound": "1/2"
+    },
+    {
+      "slope": "11/10",
+      "offset": 2,
+      "raw": 101,
+      "status": "out_of_range"
+    }
+  ]
+}

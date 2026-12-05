@@ -1,0 +1,52 @@
+{
+  "catalog": [
+    {
+      "family": "digital",
+      "id": "cpu_scalar",
+      "status": "executed"
+    },
+    {
+      "family": "digital",
+      "id": "cpu_numpy",
+      "status": "executed"
+    },
+    {
+      "family": "digital",
+      "id": "cpu_fixed_point",
+      "status": "emulated_arithmetic"
+    },
+    {
+      "family": "digital",
+      "id": "gpu",
+      "status": "not_tested"
+    },
+    {
+      "family": "analog",
+      "id": "analog",
+      "status": "not_tested"
+    },
+    {
+      "family": "photonic",
+      "id": "photonic",
+      "status": "not_tested"
+    },
+    {
+      "family": "event_based",
+      "id": "neuromorphic",
+      "status": "not_tested"
+    },
+    {
+      "family": "quantum",
+      "id": "quantum",
+      "status": "not_tested"
+    },
+    {
+      "family": "storage_only",
+      "id": "dna_storage",
+      "status": "not_tested"
+    }
+  ],
+  "hardware_equivalence_claim": false,
+  "schema": "substrata.fixed.v1",
+  "workload": "lot84 fixed scalar decay"
+}

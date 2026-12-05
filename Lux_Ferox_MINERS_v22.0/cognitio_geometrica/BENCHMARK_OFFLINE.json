@@ -1,0 +1,113 @@
+{
+  "cyclic_counterexample": {
+    "a": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "autocorrelation_a": [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "autocorrelation_b": [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "b": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "canonical_a": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "canonical_b": [
+      0,
+      1,
+      3,
+      7
+    ],
+    "dihedral_equivalent": false,
+    "same_autocorrelation": true
+  },
+  "distinct_image_signatures": 3,
+  "exhaustive": {
+    "ambiguous_groups": [
+      [
+        [
+          0,
+          1,
+          3,
+          7
+        ],
+        [
+          0,
+          1,
+          4,
+          6
+        ]
+      ]
+    ],
+    "autocorrelation_classes": 28,
+    "dihedral_classes": 29,
+    "subsets": 495
+  },
+  "images": [
+    {
+      "dihedral_matches": 8,
+      "name": "ring",
+      "pixels": 400,
+      "signature": "62d80bad92de856dfa9a36a2b672db1e78528bf52dddb5ec72a563e5d555958c"
+    },
+    {
+      "dihedral_matches": 8,
+      "name": "cross",
+      "pixels": 372,
+      "signature": "81de289b1e1f3ddbd2dcf3bc79b85d49082f507a32e0e550fc063e452fb66f4b"
+    },
+    {
+      "dihedral_matches": 8,
+      "name": "stripes",
+      "pixels": 612,
+      "signature": "ac28fabdc87c8fa9ec5865b39d40b8303dccb7f7460821005a8cba2069f35523"
+    }
+  ],
+  "neural_validation": false,
+  "residues": [
+    {
+      "kind": "HOMOMETRIC_MOTIFS",
+      "scope": "equal cyclic autocorrelation does not establish congruence"
+    },
+    {
+      "kind": "NO_COGNITIVE_VALIDATION",
+      "scope": "geometric descriptors are not neural observations"
+    }
+  ],
+  "schema": "cognitio_geometrica.report.v1",
+  "synthetic": true
+}

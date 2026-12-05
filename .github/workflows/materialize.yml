@@ -1,0 +1,22 @@
+name: Import verified sources
+on:
+  push:
+    branches: [deploy/import-sources]
+    paths: [.github/workflows/materialize.yml]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo '3352f1e69e2667a9428f01a7eee292625da7c3767234025c046da2e319a1cbe2  MAGNUM-OPUS-v22.0.zip' | sha256sum -c
+          unzip -q MAGNUM-OPUS-v22.0.zip
+          (cd Lux_Ferox_MINERS_v22.0 && sha256sum --strict --quiet -c SHA256SUMS.txt)
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add -f Lux_Ferox_MINERS_v22.0
+          test "$(git ls-files Lux_Ferox_MINERS_v22.0 | wc -l)" = 1547
+          git commit -m 'Track all 1547 verified original distribution files'
+          git push origin HEAD:refs/heads/import/v22.0

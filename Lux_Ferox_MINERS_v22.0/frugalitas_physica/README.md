@@ -1,0 +1,3 @@
+# 87 — FRUGALITAS PHYSICA
+
+`engine.scenario()` calcule E = P t pour des puissances hypothétiques constantes de 5, 20, 50 W. Les temps muraux mesurés sont utilisés dans ENERGY_SCENARIOS.json; aucune puissance n’est mesurée. L’énergie par sortie qualifiée est indéfinie si aucune sortie n’est qualifiée. Pas de classement énergétique matériel ni de coût de cycle de vie. Le rapport déterministe est raccordé au rapport lot 84 et vérifié par rejeu dans NIDUS. La télémétrie et les scénarios dérivés sont exclus du rejeu. `python -m frugalitas_physica.campaign` lance le démonstrateur local fixe. Aucun déploiement, exécution distribuée ou validation physique.

@@ -1,0 +1,4 @@
+# UTILITAS — lot 156
+54 fixed environmental cases: 3 variants × 3 scenarios × 2 performance bases × 3 hypothetical carbon factors. Useful energy savings and avoided emissions over 15 years minus hypothetical incremental upfront embodied emissions (600, 1100, 2000 kg CO2e). Factors 0.05, 0.20, 0.30 kg CO2e per useful kWh; break-even intensity = upfront emissions / cumulative heat savings. No measured factors or EPD and no complete LCA: transport, maintenance, end of life, rebound and changing energy mix are not modeled separately. Central nominal Pareto front maximizes unlevered NPV, energy savings and net avoided emissions, without a composite score. No universal ranking or approval.
+
+`python -m utilitas.campaign` replays the recent NIDUS chain. `python -m unittest discover -s tests -p test_realisatio156_campaign.py -v` tests the new modules. No equipment control, actual financial transaction or legal action.

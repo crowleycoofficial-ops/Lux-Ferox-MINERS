@@ -1,0 +1,23 @@
+test_batch_counts (test_industrialisatio159_campaign.Industrial159Tests.test_batch_counts) ... ok
+test_capacity_and_demand (test_industrialisatio159_campaign.Industrial159Tests.test_capacity_and_demand) ... ok
+test_empty_batch (test_industrialisatio159_campaign.Industrial159Tests.test_empty_batch) ... ok
+test_expected_acceptance (test_industrialisatio159_campaign.Industrial159Tests.test_expected_acceptance) ... ok
+test_independent_outage (test_industrialisatio159_campaign.Industrial159Tests.test_independent_outage) ... ok
+test_inspection_boundaries (test_industrialisatio159_campaign.Industrial159Tests.test_inspection_boundaries) ... ok
+test_invalid_starts (test_industrialisatio159_campaign.Industrial159Tests.test_invalid_starts) ... ok
+test_material_balance (test_industrialisatio159_campaign.Industrial159Tests.test_material_balance) ... ok
+test_missing_prior (test_industrialisatio159_campaign.Industrial159Tests.test_missing_prior) ... ok
+test_normal_cost (test_industrialisatio159_campaign.Industrial159Tests.test_normal_cost) ... ok
+test_report_and_prior (test_industrialisatio159_campaign.Industrial159Tests.test_report_and_prior) ... ok
+test_scale_cost (test_industrialisatio159_campaign.Industrial159Tests.test_scale_cost) ... ok
+test_scale_rows (test_industrialisatio159_campaign.Industrial159Tests.test_scale_rows) ... ok
+test_scale_utilization_tradeoff (test_industrialisatio159_campaign.Industrial159Tests.test_scale_utilization_tradeoff) ... ok
+test_shared_outage (test_industrialisatio159_campaign.Industrial159Tests.test_shared_outage) ... ok
+test_supply_count (test_industrialisatio159_campaign.Industrial159Tests.test_supply_count) ... ok
+test_supply_total_balance (test_industrialisatio159_campaign.Industrial159Tests.test_supply_total_balance) ... ok
+test_weekly_balance (test_industrialisatio159_campaign.Industrial159Tests.test_weekly_balance) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 3.074s
+
+OK
