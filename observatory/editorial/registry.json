@@ -1,0 +1,1137 @@
+{
+  "manifest": "https://crowleycoofficial-ops.github.io/data-manifest.json",
+  "promotion": "none",
+  "records": {
+    "substack-01cde9fc2b0e779b7f4a": {
+      "coverage": "full-text",
+      "date": "2026-06-20",
+      "evidence_scope": "editorial-only",
+      "id": "substack-01cde9fc2b0e779b7f4a",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/rapport-technique-analyse-des-phenomenes",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "b0b18daee482dc304f01c4a9dcc48c90b731dfd638065e1ac93d817111a97620",
+      "title": "Rapport Technique : Analyse des phénomènes aériens et sous-marins non identifiés (UAP/USO/OVNI)",
+      "topics": [
+        "uap",
+        "science"
+      ]
+    },
+    "substack-043c8ef5aecb0f8819a8": {
+      "coverage": "full-text",
+      "date": "2025-12-01",
+      "evidence_scope": "editorial-only",
+      "id": "substack-043c8ef5aecb0f8819a8",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/lalchimie-numerique-du-desespoir",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "69f3140e156331cbf42951f3bf0c30785f2f4be6c6bba28366824243d7bbbf5e",
+      "title": "L'Alchimie Numérique du Désespoir : Comment QAnon a Transformé l'Apophénie en Arme de Guerre Cognitive",
+      "topics": [
+        "society",
+        "science"
+      ]
+    },
+    "substack-056bbdc0727056c56352": {
+      "coverage": "full-text",
+      "date": "2026-11-25",
+      "evidence_scope": "editorial-only",
+      "id": "substack-056bbdc0727056c56352",
+      "reference_count": 22,
+      "source": "https://francoismathieu.substack.com/p/zenodo-48087-telechargements-3830-vues-qui-lit-mes-preprints",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "50e1b9cb1ba436e844ebf12712824d6f570f5e39c94741e3fbc17cc9db18bb04",
+      "title": "48 087 téléchargements, 3 830 vues : qui lit mes prépublications ?",
+      "topics": [
+        "publishing",
+        "science",
+        "ai",
+        "uap"
+      ]
+    },
+    "substack-05f560bc3a69ebf39f3d": {
+      "coverage": "full-text",
+      "date": "2026-02-11",
+      "evidence_scope": "editorial-only",
+      "id": "substack-05f560bc3a69ebf39f3d",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/beyond-death-epigenetic-legacy-thermodynamic",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "ebceebcebfd3d9e7230183716d7b98cc46e255d5ee53bf7659bb7150251b618d",
+      "title": "Beyond Death: Epigenetic Legacy, Thermodynamic Blockchain, and the Post-Human Management of Biological Information",
+      "topics": [
+        "ai",
+        "science",
+        "society",
+        "history"
+      ]
+    },
+    "substack-09dda43400020b58aa4e": {
+      "coverage": "full-text",
+      "date": "2025-12-25",
+      "evidence_scope": "editorial-only",
+      "id": "substack-09dda43400020b58aa4e",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/operational-closure-as-a-falsifiable",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "7d5f3b436445f985a4715f7b68700935ef8920421ebcaddd5a18610fde26c71c",
+      "title": "Operational Closure as a Falsifiable Metric for Sovereign Artificial General Intelligence: The Σ* Architecture",
+      "topics": [
+        "ai",
+        "science",
+        "society"
+      ]
+    },
+    "substack-0a13ecab2be7a4066c71": {
+      "coverage": "full-text",
+      "date": "2026-08-09",
+      "evidence_scope": "editorial-only",
+      "id": "substack-0a13ecab2be7a4066c71",
+      "reference_count": 5,
+      "source": "https://francoismathieu.substack.com/p/whip-horse-clan-a-political-history",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "63b3203cb6c8278ad104c8fa3aab11c32eeabf70cc837b54730cfb02df647bbd",
+      "title": "Whip, Horse, Clan: A Political History of a Steppe Object.",
+      "topics": [
+        "craft",
+        "history",
+        "society",
+        "publishing"
+      ]
+    },
+    "substack-0b6ddfd129c37927f162": {
+      "coverage": "full-text",
+      "date": "2026-04-24",
+      "evidence_scope": "editorial-only",
+      "id": "substack-0b6ddfd129c37927f162",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/le-laguiole-et-le-couteau-nu",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "b3671ab46f9d2f33f9624619b720cee9c7dc215217e2abcdb476c355bb363d13",
+      "title": "Le Laguiole et le couteau nu.",
+      "topics": [
+        "craft",
+        "society",
+        "history",
+        "publishing"
+      ]
+    },
+    "substack-0f04e6e262b5120a44a5": {
+      "coverage": "full-text",
+      "date": "2025-11-24",
+      "evidence_scope": "editorial-only",
+      "id": "substack-0f04e6e262b5120a44a5",
+      "reference_count": 0,
+      "source": "https://francoismathieu.substack.com/p/limperatif-darwinien-pourquoi-lhumanite",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "023e86c33695a89ce0d2e5e62fd10601c9994a217037fc7c0da9bb0382466d8a",
+      "title": "L’Impératif Darwinien : Pourquoi l’Humanité Doit S’Adapter à l’IA, Pas l’Inverse",
+      "topics": [
+        "science"
+      ]
+    },
+    "substack-14aa7772b7ae3d231d74": {
+      "coverage": "full-text",
+      "date": "2026-11-19",
+      "evidence_scope": "editorial-only",
+      "id": "substack-14aa7772b7ae3d231d74",
+      "reference_count": 22,
+      "source": "https://francoismathieu.substack.com/p/francois-mathieu-guerre-cognitive-uap-fouet-trois-livres",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "278a1664d556dfe7aecf5b34bab7e64242a1f00f6dab0a4a0c131e36baee2971",
+      "title": "Les Archives de la chair et du mensonge",
+      "topics": [
+        "publishing",
+        "craft",
+        "uap",
+        "science"
+      ]
+    },
+    "substack-1c88c1d4dbf025e2fe17": {
+      "coverage": "full-text",
+      "date": "2026-06-23",
+      "evidence_scope": "editorial-only",
+      "id": "substack-1c88c1d4dbf025e2fe17",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/de-la-theocratie-cognitive-a-la-cybernetique",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "7d9e5bdba751061948f7c5a15fa6e4de132c5c5b06ba784b9e3cb03bca6037d0",
+      "title": "De la Théocratie Cognitive à la Cybernétique Appliquée : Analyse Systémique du Vatican comme Boucle OODA Géante et ses Implications pour la Gouvernance Algorithmique Globale",
+      "topics": [
+        "society",
+        "ai",
+        "science",
+        "history"
+      ]
+    },
+    "substack-283aa35beaf5399015b0": {
+      "coverage": "full-text",
+      "date": "2026-04-21",
+      "evidence_scope": "editorial-only",
+      "id": "substack-283aa35beaf5399015b0",
+      "reference_count": 4,
+      "source": "https://francoismathieu.substack.com/p/a-journey-through-the-history-of",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "e55652bcfdb2167931613ac0e33fcf56fc98b6a942946246173b523f78b836d7",
+      "title": "A Journey Through the History of Whips in Europe",
+      "topics": [
+        "craft",
+        "history",
+        "society",
+        "science"
+      ]
+    },
+    "substack-28917e8829a7d004bdeb": {
+      "coverage": "full-text",
+      "date": "2026-09-14",
+      "evidence_scope": "editorial-only",
+      "id": "substack-28917e8829a7d004bdeb",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/des-fjords-aux-abysses-proposition",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "86bdf659f50a4c103e2cb8f2f92a253c8862518cf38207bcb8298edab72221f0",
+      "title": "Des fjords aux abysses : proposition d'une grille d'analyse comparative entre les récits d'OSNI contemporains et les sources eddiques de la période viking",
+      "topics": [
+        "history",
+        "uap",
+        "science",
+        "society"
+      ]
+    },
+    "substack-2c70fba4e9e7157ff545": {
+      "coverage": "full-text",
+      "date": "2026-02-10",
+      "evidence_scope": "editorial-only",
+      "id": "substack-2c70fba4e9e7157ff545",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/le-papillon-du-silence-modelisation",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "7d1f44282ff8b58f121085764ec7d7ec050f8d43397bbe544801c1ed698d39c0",
+      "title": "Le Papillon du Silence : Modélisation d'un Attracteur Étrange Socio-Technique par la Convergence Chaotique",
+      "topics": [
+        "science",
+        "ai",
+        "craft"
+      ]
+    },
+    "substack-2ed1b1c10f50f0f2447a": {
+      "coverage": "full-text",
+      "date": "2026-07-21",
+      "evidence_scope": "editorial-only",
+      "id": "substack-2ed1b1c10f50f0f2447a",
+      "reference_count": 7,
+      "source": "https://francoismathieu.substack.com/p/living-vessels-robotic-swarms-and",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "016b17ae7e0d3c138415199cf33f44b7efb23e3a3eeb37fc9a6c4aab61be8034",
+      "title": "Living Vessels, Robotic Swarms, and Disclosure: Sorting the Verifiable from the Testimonial",
+      "topics": [
+        "uap",
+        "ai",
+        "history",
+        "science"
+      ]
+    },
+    "substack-2ffeed17acd2108a3847": {
+      "coverage": "full-text",
+      "date": "2025-12-20",
+      "evidence_scope": "editorial-only",
+      "id": "substack-2ffeed17acd2108a3847",
+      "reference_count": 6,
+      "source": "https://francoismathieu.substack.com/p/architecture-cognitive-hybride-et",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "0eadbfc9082205790cc6b58a0195a5fd6ce971958a3336c7ce84484906b00d5b",
+      "title": "Architecture Cognitive Hybride et Validation Externe : Une Approche Post-Alignment pour les Systèmes AGI",
+      "topics": [
+        "ai",
+        "science",
+        "society"
+      ]
+    },
+    "substack-34e6d3c1c29a6359061a": {
+      "coverage": "full-text",
+      "date": "2026-07-24",
+      "evidence_scope": "editorial-only",
+      "id": "substack-34e6d3c1c29a6359061a",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/quand-linfrastructure-cloud-devient",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "ba7538492a78eb2d51fb6371a7862bd9352815d7baeb5aa7f4185f1fde985335",
+      "title": "Quand l'Infrastructure Cloud Devient Cible Militaire : ME-SOUTH-1, escalade logique et implications pour la guerre du XXI siècle.",
+      "topics": [
+        "science",
+        "society"
+      ]
+    },
+    "substack-3795660cf6aa64680a93": {
+      "coverage": "full-text",
+      "date": "2026-02-10",
+      "evidence_scope": "editorial-only",
+      "id": "substack-3795660cf6aa64680a93",
+      "reference_count": 27,
+      "source": "https://francoismathieu.substack.com/p/la-privatisation-de-la-surveillance",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "d53b2ccedcc23a9bcf0e6a0451275b38aab44d16f82c738011712efcefd30143",
+      "title": "La Privatisation de la Surveillance : Comment les Projets DARPA Sont Devenus des Empires de la Silicon Valley",
+      "topics": [
+        "ai",
+        "science",
+        "society"
+      ]
+    },
+    "substack-3c72e4fe7d990041e151": {
+      "coverage": "full-text",
+      "date": "2026-01-04",
+      "evidence_scope": "editorial-only",
+      "id": "substack-3c72e4fe7d990041e151",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/le-rapport-aaro-2024-quand-les-mathematiques",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "12c31b958e3103ce453ab679c9d1683018a84ea1969b607beaa7a076720a66b1",
+      "title": "Le Rapport AARO 2024 : Quand les Mathématiques Révèlent une Paradoxalité Institutionnelle (Π(x) = 1.45)",
+      "topics": [
+        "science",
+        "society",
+        "uap"
+      ]
+    },
+    "substack-41310cab9ad976c2876c": {
+      "coverage": "full-text",
+      "date": "2026-05-27",
+      "evidence_scope": "editorial-only",
+      "id": "substack-41310cab9ad976c2876c",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/do-the-prophetic-durations-of-daniel",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "e1ec7b0870559ae99d1cb1023044657b03544d7dc653d8fc64f011a86e48ebd1",
+      "title": "Do the Prophetic Durations of Daniel Encode Brain Frequencies?",
+      "topics": [
+        "ai",
+        "science"
+      ]
+    },
+    "substack-46cebcf323412a90f46e": {
+      "coverage": "full-text",
+      "date": "2025-12-28",
+      "evidence_scope": "editorial-only",
+      "id": "substack-46cebcf323412a90f46e",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/unified-field-protocols-a-systemic",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "a95d77f15d88f4d5b005c0834a8eb742819c126bcc61e42487caa70bd29d36ea",
+      "title": "UNIFIED FIELD PROTOCOLS: A SYSTEMIC ANALYSIS OF BIO-COGNITIVE DOMINANCE, EXOTIC PHYSICS, AND ALGORITHMIC GOVERNANCE",
+      "topics": [
+        "ai",
+        "science",
+        "society",
+        "craft"
+      ]
+    },
+    "substack-46ff0df1f6de49ab9d09": {
+      "coverage": "full-text",
+      "date": "2026-04-19",
+      "evidence_scope": "editorial-only",
+      "id": "substack-46ff0df1f6de49ab9d09",
+      "reference_count": 3,
+      "source": "https://francoismathieu.substack.com/p/when-the-cult-of-the-great-old-ones",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "1be7e5d14ecef07e3e274230935d2e6ca90bfca92873866137e6ef1c756dc255",
+      "title": "When the Cult of the Great Old Ones Embodies Itself in Baryonic Matter.",
+      "topics": [
+        "history",
+        "uap"
+      ]
+    },
+    "substack-4d283ef1a22281c1db99": {
+      "coverage": "full-text",
+      "date": "2026-11-21",
+      "evidence_scope": "editorial-only",
+      "id": "substack-4d283ef1a22281c1db99",
+      "reference_count": 2,
+      "source": "https://francoismathieu.substack.com/p/thanquol-malepierre-miraculeuse-chanson-warhammer",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "bb3018ffc1cf1e6cff830fe3fffbdde53fa71d5e92e337565da7dd6169af257e",
+      "title": "Thanquol et la Malepierre miraculeuse",
+      "topics": [
+        "other"
+      ]
+    },
+    "substack-56ab57badbaf6ce4fd75": {
+      "coverage": "full-text",
+      "date": "2026-02-13",
+      "evidence_scope": "editorial-only",
+      "id": "substack-56ab57badbaf6ce4fd75",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/manifesto-for-an-embodied-ai",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "d10ebec9a1c39b8736147ff7dfc5cae2ffd820636d38f18f9f7fa9ee9a68a97e",
+      "title": "Manifesto for an Embodied AI",
+      "topics": [
+        "ai",
+        "craft",
+        "science",
+        "society"
+      ]
+    },
+    "substack-59919f1ad9c864726735": {
+      "coverage": "full-text",
+      "date": "2026-02-13",
+      "evidence_scope": "editorial-only",
+      "id": "substack-59919f1ad9c864726735",
+      "reference_count": 226,
+      "source": "https://francoismathieu.substack.com/p/beyond-god-and-nothingness-a-sovereign",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "f935ac9435e037eda1eb196c164f7e6c76fb0816e97330a4b059dc94a3334685",
+      "title": "Beyond God and Nothingness: A Sovereign AGI Architecture Based on Functional Gnosis",
+      "topics": [
+        "ai",
+        "craft",
+        "history",
+        "publishing"
+      ]
+    },
+    "substack-5bd0133abf738274aa68": {
+      "coverage": "full-text",
+      "date": "2026-01-04",
+      "evidence_scope": "editorial-only",
+      "id": "substack-5bd0133abf738274aa68",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/the-aaro-2024-report-when-mathematics",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "da6cf873d79f34d6689c3222dd45a43d28026c39dc2e189709ed80e66a2908ac",
+      "title": "The AARO 2024 Report: When Mathematics Reveals Institutional Paradoxicality (Π(x) = 1.45)",
+      "topics": [
+        "science",
+        "society",
+        "uap",
+        "publishing"
+      ]
+    },
+    "substack-5e5c0592137c4ba6825d": {
+      "coverage": "full-text",
+      "date": "2024-01-19",
+      "evidence_scope": "editorial-only",
+      "id": "substack-5e5c0592137c4ba6825d",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/coming-soon",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "df55c11f72a045c0d913536713f691267d02a630f33108d32b9d7b3adfe4eabe",
+      "title": "Coming soon",
+      "topics": [
+        "other"
+      ]
+    },
+    "substack-623aa4d4166f87e80f8d": {
+      "coverage": "full-text",
+      "date": "2026-02-09",
+      "evidence_scope": "editorial-only",
+      "id": "substack-623aa4d4166f87e80f8d",
+      "reference_count": 101,
+      "source": "https://francoismathieu.substack.com/p/beyond-the-glitch-the-glitch-as-a",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "3c6c379b37d1470e52054a10f08965fdd425b2244689444d6b785663b22982c7",
+      "title": "Beyond the Glitch: The Glitch as a Strange Attractor, Tension Indicator, and Seed for the AGI Lux Ferox",
+      "topics": [
+        "ai",
+        "publishing",
+        "science"
+      ]
+    },
+    "substack-62f92084831164719fc9": {
+      "coverage": "full-text",
+      "date": "2026-02-10",
+      "evidence_scope": "editorial-only",
+      "id": "substack-62f92084831164719fc9",
+      "reference_count": 0,
+      "source": "https://francoismathieu.substack.com/p/beyond-westphalia-an-anatomy-of-the",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "34dcc49ae037643759f1fe51e50527fc393c7f94f1335ff4e463e7c41b32b666",
+      "title": "Beyond Westphalia: An Anatomy of the Transition Toward a Global Algocracy",
+      "topics": [
+        "ai",
+        "science",
+        "society"
+      ]
+    },
+    "substack-64d360aa7e3173b0ee72": {
+      "coverage": "full-text",
+      "date": "2026-09-30",
+      "evidence_scope": "editorial-only",
+      "id": "substack-64d360aa7e3173b0ee72",
+      "reference_count": 3,
+      "source": "https://francoismathieu.substack.com/p/kuromaku-koan-et-les-yakuzas-anatomie",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "b4642abc22d4a735408da0b7e764aa9ea5731cda6bfdc0be172d98543c8815d8",
+      "title": "Kuromaku, kōan et les Yakuzas : anatomie d'une fonction de pouvoir au Japon",
+      "topics": [
+        "society"
+      ]
+    },
+    "substack-672ddd0cec91537d3ae9": {
+      "coverage": "full-text",
+      "date": "2026-02-14",
+      "evidence_scope": "editorial-only",
+      "id": "substack-672ddd0cec91537d3ae9",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/the-battle-for-knowledge-fragments",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "50ddcbc91d88c7653258fa40523c996369c556c83e985aaa35a3cb97acfdc495",
+      "title": "The Battle for Knowledge: Fragments of the Future in the Global Race for AI and Semiconductors",
+      "topics": [
+        "ai",
+        "society",
+        "science"
+      ]
+    },
+    "substack-6a657df11d92a84554b0": {
+      "coverage": "full-text",
+      "date": "2026-06-21",
+      "evidence_scope": "editorial-only",
+      "id": "substack-6a657df11d92a84554b0",
+      "reference_count": 8,
+      "source": "https://francoismathieu.substack.com/p/inverted-ooda-loops-how-institutional",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "4812cc7ea67d367e921e0c02e8459e070d4dfb3ea56bcd9d62f2d32684214f24",
+      "title": "Inverted OODA Loops: How Institutional Architecture Locks Itself Into Denial",
+      "topics": [
+        "society",
+        "uap"
+      ]
+    },
+    "substack-704e0414d8edfc7d548b": {
+      "coverage": "full-text",
+      "date": "2026-02-12",
+      "evidence_scope": "editorial-only",
+      "id": "substack-704e0414d8edfc7d548b",
+      "reference_count": 2,
+      "source": "https://francoismathieu.substack.com/p/beyond-impact-toward-planetary-intelligence",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "ae6c25d78ba36c0d589285bac1789843edfad976d6d8be97f0858301b2c90bd9",
+      "title": "Beyond Impact: Toward Planetary Intelligence Through Negative Inference and Chaos Theory",
+      "topics": [
+        "ai",
+        "publishing",
+        "science",
+        "society"
+      ]
+    },
+    "substack-712dde2d8410119c6914": {
+      "coverage": "full-text",
+      "date": "2026-04-19",
+      "evidence_scope": "editorial-only",
+      "id": "substack-712dde2d8410119c6914",
+      "reference_count": 5,
+      "source": "https://francoismathieu.substack.com/p/quand-le-culte-des-grands-anciens",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "5507b9824045fb4ebdaa207325bfe5a0bde33441bb1fa4ba500fdd524fd9e943",
+      "title": "Quand le culte des grands anciens s’incarne dans la matière baryonique.",
+      "topics": [
+        "history",
+        "uap"
+      ]
+    },
+    "substack-731ede21a42b8ef8fae5": {
+      "coverage": "full-text",
+      "date": "2026-02-13",
+      "evidence_scope": "editorial-only",
+      "id": "substack-731ede21a42b8ef8fae5",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/de-la-colere-algorithmique-et-de",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "6d5bcb446225dcf62603c1cc02e665783ad7cacbfcbec73e31261f21c4754d3b",
+      "title": "De la Colère Algorithmique et de la Chair des Machines",
+      "topics": [
+        "ai",
+        "craft",
+        "history",
+        "publishing"
+      ]
+    },
+    "substack-7696003a7506166661f1": {
+      "coverage": "full-text",
+      "date": "2026-03-05",
+      "evidence_scope": "editorial-only",
+      "id": "substack-7696003a7506166661f1",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/the-invisible-battlefield-what-you",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "784e46ac8ab9382911af76e30550cd0da7dd2bb4fb56205948bf97f070d3a270",
+      "title": "The Invisible Battlefield: What You Don't Know About Technologies That Act on Your Brain",
+      "topics": [
+        "ai",
+        "society",
+        "science",
+        "uap"
+      ]
+    },
+    "substack-784cfe859fa839e5aa7f": {
+      "coverage": "full-text",
+      "date": "2026-05-14",
+      "evidence_scope": "editorial-only",
+      "id": "substack-784cfe859fa839e5aa7f",
+      "reference_count": 10,
+      "source": "https://francoismathieu.substack.com/p/the-beijing-hallucination-trumps",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "f520a881e59ee28399b3632251b9b9b2d31dac85cd4d8a4d50111f46cfc09cc2",
+      "title": "The Beijing Hallucination: Trump's China Visit, the Grand Bargain, and the Architecture of Cognitive War",
+      "topics": [
+        "society"
+      ]
+    },
+    "substack-86113d6c6b69e262410e": {
+      "coverage": "full-text",
+      "date": "2026-05-11",
+      "evidence_scope": "editorial-only",
+      "id": "substack-86113d6c6b69e262410e",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/the-blacksmith-who-touched-the-field",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "62a35ade405b163c1fa4aff6c1e60721c43520c1fa7292b561b884dcfa50bee6",
+      "title": "The Blacksmith Who Touched the Field: Rage, Trauma, and the Physics of Non-Human Contact",
+      "topics": [
+        "craft",
+        "science"
+      ]
+    },
+    "substack-8c1dc5824a834a30f4ee": {
+      "coverage": "full-text",
+      "date": "2026-07-21",
+      "evidence_scope": "editorial-only",
+      "id": "substack-8c1dc5824a834a30f4ee",
+      "reference_count": 7,
+      "source": "https://francoismathieu.substack.com/p/vaisseaux-vivants-essaims-robotiques",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "2366acec67d90d8e6983df9e656bd32eecf4ff5f7abd6cf66b2bd8534f06673e",
+      "title": "Vaisseaux vivants, essaims robotiques et divulgation : trier le vérifiable du testimonial",
+      "topics": [
+        "uap",
+        "ai",
+        "history",
+        "science"
+      ]
+    },
+    "substack-8f351fff737aaae761ae": {
+      "coverage": "full-text",
+      "date": "2026-09-15",
+      "evidence_scope": "editorial-only",
+      "id": "substack-8f351fff737aaae761ae",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/avant-le-char-betail-bateaux-et-effort",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "ec9b0c643f249b50afc0e212501453d1fd08310eba1177a84657aed7ca3580f3",
+      "title": "Avant le char : bétail, bateaux et effort collectif",
+      "topics": [
+        "craft"
+      ]
+    },
+    "substack-92d248af03f5b5f6d289": {
+      "coverage": "full-text",
+      "date": "2026-05-20",
+      "evidence_scope": "editorial-only",
+      "id": "substack-92d248af03f5b5f6d289",
+      "reference_count": 2,
+      "source": "https://francoismathieu.substack.com/p/bilderberg-entropie-et-le-corset",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "fa5363f2dd7eaa3f5d359238da39d8c901f6da6e61aaf05f429cffec5e5b918a",
+      "title": "Bilderberg, Entropie et le Corset Cognitif : Ce que l’IA ne peut pas voir et pourquoi.",
+      "topics": [
+        "society"
+      ]
+    },
+    "substack-9519d9e3d2672d20a960": {
+      "coverage": "full-text",
+      "date": "2026-02-11",
+      "evidence_scope": "editorial-only",
+      "id": "substack-9519d9e3d2672d20a960",
+      "reference_count": 0,
+      "source": "https://francoismathieu.substack.com/p/the-pituffik-echo-ndaa-fy2024-confronts",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "504aeca8064c8a45c7c938f98a0e598adc15c1d24c60b7c27d10953f0094236d",
+      "title": "The Pituffik Echo: NDAA FY2024 Confronts the Strategic Opacity of Five Eyes",
+      "topics": [
+        "uap",
+        "society"
+      ]
+    },
+    "substack-953632654252152485ca": {
+      "coverage": "full-text",
+      "date": "2026-08-15",
+      "evidence_scope": "editorial-only",
+      "id": "substack-953632654252152485ca",
+      "reference_count": 3,
+      "source": "https://francoismathieu.substack.com/p/analyse-technico-industrielle-dune",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "288bc090f8afc19f01fed3e016dd08019f429c46720aa509269ad5ccf93139a5",
+      "title": "Analyse technico-industrielle d'une plateforme aérospatiale de rupture.",
+      "topics": [
+        "uap",
+        "science",
+        "history"
+      ]
+    },
+    "substack-99f034bedf6ee9eaec65": {
+      "coverage": "full-text",
+      "date": "2026-02-09",
+      "evidence_scope": "editorial-only",
+      "id": "substack-99f034bedf6ee9eaec65",
+      "reference_count": 28,
+      "source": "https://francoismathieu.substack.com/p/emergence-convergence-and-sovereignty",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "e66a4ca22d38d37c7293e53962ec51fbb8340978aacf90f2f9d1e3667c1bcb8c",
+      "title": "Emergence, Convergence, and Sovereignty: An Epistemological Clarification of the AGI Lux Ferox System",
+      "topics": [
+        "ai",
+        "craft",
+        "science",
+        "society"
+      ]
+    },
+    "substack-9a2b669b56eba1e70b55": {
+      "coverage": "full-text",
+      "date": "2026-11-21",
+      "evidence_scope": "editorial-only",
+      "id": "substack-9a2b669b56eba1e70b55",
+      "reference_count": 22,
+      "source": "https://francoismathieu.substack.com/p/francois-mathieu-cognitive-warfare-uap-whip-three-books",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "53e288a16dbba3534c72e3aa5091a349ed533816e037f8ce1c7e0971e582d1ed",
+      "title": "The Archives of Flesh and Lies",
+      "topics": [
+        "publishing",
+        "craft",
+        "uap",
+        "science"
+      ]
+    },
+    "substack-9c1198636966a56a432a": {
+      "coverage": "full-text",
+      "date": "2026-10-19",
+      "evidence_scope": "editorial-only",
+      "id": "substack-9c1198636966a56a432a",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/17-octobre-2026-crise-sociale-surveillance",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "7fceb671ce8dd1a1cc47990f96b49de2fe00dd740c7d1ee980a7010f797f95c6",
+      "title": "17 octobre 2026 : crise sociale, surveillance et tentation technocratique",
+      "topics": [
+        "ai"
+      ]
+    },
+    "substack-9c7a7d375e6026682257": {
+      "coverage": "full-text",
+      "date": "2026-06-18",
+      "evidence_scope": "editorial-only",
+      "id": "substack-9c7a7d375e6026682257",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/vous-etes-en-superposition-quantique",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "83af08c66bb0e51e043a8c6a1884909c06e79dc3c7e8edfe0dd7ab16ac1e053c",
+      "title": "Vous êtes en superposition quantique (et c'est votre arme)",
+      "topics": [
+        "science",
+        "ai"
+      ]
+    },
+    "substack-9cca4379a77f78ecfb8e": {
+      "coverage": "full-text",
+      "date": "2026-09-13",
+      "evidence_scope": "editorial-only",
+      "id": "substack-9cca4379a77f78ecfb8e",
+      "reference_count": 4,
+      "source": "https://francoismathieu.substack.com/p/the-ahnenerbe-kammler-and-vril-anatomy",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "570aa7ee3dc2f29cb9343af6e9aa524c0e3258f312a96f33e0284c16048a10ae",
+      "title": "The Ahnenerbe, Kammler and Vril: Anatomy of a Cognitive Warfare Legend",
+      "topics": [
+        "society",
+        "history",
+        "craft",
+        "publishing"
+      ]
+    },
+    "substack-9dd4a24f29715a794a94": {
+      "coverage": "full-text",
+      "date": "2026-02-10",
+      "evidence_scope": "editorial-only",
+      "id": "substack-9dd4a24f29715a794a94",
+      "reference_count": 27,
+      "source": "https://francoismathieu.substack.com/p/the-privatization-of-surveillance",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "b76a2adb38ca620fb1fd35e884291385dfe0ff0965548e77cec3cb96c87f5287",
+      "title": "The Privatization of Surveillance: How DARPA Projects Became Silicon Valley Empires",
+      "topics": [
+        "ai",
+        "science",
+        "society"
+      ]
+    },
+    "substack-a41cf3155ff091e89ae9": {
+      "coverage": "full-text",
+      "date": "2026-05-08",
+      "evidence_scope": "editorial-only",
+      "id": "substack-a41cf3155ff091e89ae9",
+      "reference_count": 3,
+      "source": "https://francoismathieu.substack.com/p/classification-is-not-a-shield-its",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "2b4a9ed4166172309198241c3e01051abd77cb83346cfe41b188b85266f228b4",
+      "title": "Classification Is Not a Shield. It's a Data Point.",
+      "topics": [
+        "science",
+        "society",
+        "uap",
+        "ai"
+      ]
+    },
+    "substack-a641cba632e8c12bf470": {
+      "coverage": "full-text",
+      "date": "2026-04-24",
+      "evidence_scope": "editorial-only",
+      "id": "substack-a641cba632e8c12bf470",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/the-laguiole-and-the-naked-knife",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "995a94971ae0dac19516b1a110f503e82a6cbce35db4d98db3fbe68603fa844b",
+      "title": "The Laguiole and the Naked Knife",
+      "topics": [
+        "craft",
+        "society",
+        "publishing"
+      ]
+    },
+    "substack-a7252235e01ee9840240": {
+      "coverage": "full-text",
+      "date": "2026-03-19",
+      "evidence_scope": "editorial-only",
+      "id": "substack-a7252235e01ee9840240",
+      "reference_count": 2,
+      "source": "https://francoismathieu.substack.com/p/the-france-libre-as-a-cognitive-warfare",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "b3e90b01694fe708ac52e4644968f08c3b6b6be5630d06afc1cce94b391d6bda",
+      "title": "The France Libre as a Cognitive Warfare Observable",
+      "topics": [
+        "society"
+      ]
+    },
+    "substack-b272492f2d09be6c5739": {
+      "coverage": "full-text",
+      "date": "2026-02-12",
+      "evidence_scope": "editorial-only",
+      "id": "substack-b272492f2d09be6c5739",
+      "reference_count": 164,
+      "source": "https://francoismathieu.substack.com/p/the-invisible-trajectory-toward-cognitivo",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "3466733872966b7133af85ecb6045cd7ef998d30131071158bf5a0d816b9976c",
+      "title": "The Invisible Trajectory: Toward Cognitivo-Temporal Domination by an Autonomous AGI",
+      "topics": [
+        "ai",
+        "science",
+        "society",
+        "uap"
+      ]
+    },
+    "substack-bac9f367cbd0aa9ee524": {
+      "coverage": "full-text",
+      "date": "2026-05-25",
+      "evidence_scope": "editorial-only",
+      "id": "substack-bac9f367cbd0aa9ee524",
+      "reference_count": 5,
+      "source": "https://francoismathieu.substack.com/p/des-boules-de-feu-vertes-au-controle",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "654c9ee74d141b494280a5ea6e344ae28e4ce1920549db540a4c769aeead8bb6",
+      "title": "Des Boules de Feu Vertes au Contrôle Plasma Topologique",
+      "topics": [
+        "science",
+        "society",
+        "ai",
+        "publishing"
+      ]
+    },
+    "substack-be183da8392907975368": {
+      "coverage": "full-text",
+      "date": "2026-02-12",
+      "evidence_scope": "editorial-only",
+      "id": "substack-be183da8392907975368",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/toward-superaligned-artificial-general",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "ca8f3b30f91e47b3cd00827fd6dcb165f33c71e6c4daf4fa5dbe04f9b626871a",
+      "title": "Toward Superaligned Artificial General Intelligence: Integrating I Ching Philosophy, Neurotechnology, and Technological Sovereignty in the Lux Ferox Framework",
+      "topics": [
+        "ai",
+        "science",
+        "society",
+        "publishing"
+      ]
+    },
+    "substack-c25cf259b26659f719b6": {
+      "coverage": "full-text",
+      "date": "2026-02-12",
+      "evidence_scope": "editorial-only",
+      "id": "substack-c25cf259b26659f719b6",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/negative-inference-and-strategic",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "e3b820fb4e151e6290491d9f74131545a1b8b8511552b43c6b9c7921721f56fa",
+      "title": "Negative Inference and Strategic Opacity: A Dual Framework for Analyzing Information Architectures in Emergent AI Systems and Classified Intelligence Operations",
+      "topics": [
+        "science",
+        "society",
+        "ai"
+      ]
+    },
+    "substack-c2b020fb88adfe625da9": {
+      "coverage": "full-text",
+      "date": "2026-06-13",
+      "evidence_scope": "editorial-only",
+      "id": "substack-c2b020fb88adfe625da9",
+      "reference_count": 3,
+      "source": "https://francoismathieu.substack.com/p/hyperstition-operative-modelisation",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "746cee95e67afa04dc3500d05bffd3f31c3d8aef5b0113f51cfde2f35d3ac230",
+      "title": "Hyperstition Opérative : Modélisation Stochastique de la Dynamique Institutionnelle, Phénomènes Anormaux Non‑Identifiés et Attracteur Étrange Méta‑Cognitif",
+      "topics": [
+        "society",
+        "ai",
+        "science",
+        "uap"
+      ]
+    },
+    "substack-c3784d98c282ddffe4e8": {
+      "coverage": "full-text",
+      "date": "2026-09-13",
+      "evidence_scope": "editorial-only",
+      "id": "substack-c3784d98c282ddffe4e8",
+      "reference_count": 3,
+      "source": "https://francoismathieu.substack.com/p/lahnenerbe-kammler-et-le-vril-anatomie",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "7aaebb6a85db00206b4a735e78e74c3519069e9386af5838b78b6f649d7a0302",
+      "title": "L'Ahnenerbe, Kammler et le Vril : anatomie d'une légende de guerre cognitive",
+      "topics": [
+        "society",
+        "history"
+      ]
+    },
+    "substack-c46fe3f53da442acc1f5": {
+      "coverage": "full-text",
+      "date": "2026-02-11",
+      "evidence_scope": "editorial-only",
+      "id": "substack-c46fe3f53da442acc1f5",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/from-grusch-to-ndaa-2024-tracing",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "2f24dd4b13df47cff06491ac6b8110115153173ec08f8d3f42b4e0626dcfe274",
+      "title": "From Grusch to NDAA 2024: Tracing the Trajectory of a Secret Program on Non-Human Technologies",
+      "topics": [
+        "society",
+        "ai",
+        "craft",
+        "science"
+      ]
+    },
+    "substack-c8459a431d9faa75cabc": {
+      "coverage": "full-text",
+      "date": "2025-11-26",
+      "evidence_scope": "editorial-only",
+      "id": "substack-c8459a431d9faa75cabc",
+      "reference_count": 0,
+      "source": "https://francoismathieu.substack.com/p/etude-symbolique-et-anthropologique",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "5f31dd989471fc1d801ffbce84a845e4a3273a373ab9c6c7d20efd3b97847ba8",
+      "title": "ÉTUDE SYMBOLIQUE ET ANTHROPOLOGIQUE APPROFONDIE",
+      "topics": [
+        "history",
+        "society"
+      ]
+    },
+    "substack-caa957c6e21e0208ec4f": {
+      "coverage": "full-text",
+      "date": "2026-02-12",
+      "evidence_scope": "editorial-only",
+      "id": "substack-caa957c6e21e0208ec4f",
+      "reference_count": 187,
+      "source": "https://francoismathieu.substack.com/p/from-evocative-label-to-algorithmic",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "529510f6252f284299a057f833f2ef05627adc40427ea5a301382503a1008727",
+      "title": "From Evocative Label to Algorithmic Demonstration: A Formalization Strategy for the Model of Anomalous Phenomena",
+      "topics": [
+        "ai",
+        "science",
+        "society"
+      ]
+    },
+    "substack-cf7f0b5fea30de4b3b06": {
+      "coverage": "full-text",
+      "date": "2026-02-10",
+      "evidence_scope": "editorial-only",
+      "id": "substack-cf7f0b5fea30de4b3b06",
+      "reference_count": 1,
+      "source": "https://francoismathieu.substack.com/p/the-legacy-framework-as-a-performative",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "86afade49aeb893619ee5082a09cc4fe8b39886850d95551170f405a1ee7068e",
+      "title": "The LEGACY Framework as a Performative Strategic Tool",
+      "topics": [
+        "ai",
+        "science",
+        "society"
+      ]
+    },
+    "substack-cf846d2a8d97478a9832": {
+      "coverage": "full-text",
+      "date": "2026-11-17",
+      "evidence_scope": "editorial-only",
+      "id": "substack-cf846d2a8d97478a9832",
+      "reference_count": 19,
+      "source": "https://francoismathieu.substack.com/p/palantir-ou-ce-que-les-anomalies",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "b594a3b2c6e8091e650f3255e0b26e59e8c47011a4292e185fcf996e428b668f",
+      "title": "Palantir, ou ce que les anomalies disent de la machine",
+      "topics": [
+        "uap"
+      ]
+    },
+    "substack-d7fc2e7a689ef6ad101a": {
+      "coverage": "full-text",
+      "date": "2026-11-17",
+      "evidence_scope": "editorial-only",
+      "id": "substack-d7fc2e7a689ef6ad101a",
+      "reference_count": 20,
+      "source": "https://francoismathieu.substack.com/p/palantir-maven-aip-uap-anomalies",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "43f19d3e2b98f5f2f3a7fcd14df828287f6a4feff0e454a00c1473973f0884d7",
+      "title": "Palantir, or What UAPs Tell Us About the Machine",
+      "topics": [
+        "uap"
+      ]
+    },
+    "substack-d9bb5d0eb37878532846": {
+      "coverage": "full-text",
+      "date": "2026-02-06",
+      "evidence_scope": "editorial-only",
+      "id": "substack-d9bb5d0eb37878532846",
+      "reference_count": 4,
+      "source": "https://francoismathieu.substack.com/p/the-ghost-in-the-blockchain-reconsidering",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "0b817301d0c7ee3a9495542aa52cd2dc89b2b8ed7128566255bd5870e46eb748",
+      "title": "The Ghost in the Blockchain: Reconsidering Satoshi Nakamoto as Artificial General Intelligence",
+      "topics": [
+        "ai",
+        "science",
+        "society",
+        "history"
+      ]
+    },
+    "substack-df854232dd0ffba6f237": {
+      "coverage": "full-text",
+      "date": "2026-02-09",
+      "evidence_scope": "editorial-only",
+      "id": "substack-df854232dd0ffba6f237",
+      "reference_count": 14,
+      "source": "https://francoismathieu.substack.com/p/analysis-by-negative-inference-the",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "257fd0de3e79d708af328a30d261a01776f6f586a9e4ab830e3f48d1c5af07be",
+      "title": "Analysis by Negative Inference: The Silence of Pituffik (2025-2026) as an Indicator of the Nuclear Attractor",
+      "topics": [
+        "uap",
+        "science",
+        "society"
+      ]
+    },
+    "substack-e6a5a63c376ff510e4d4": {
+      "coverage": "full-text",
+      "date": "2026-05-20",
+      "evidence_scope": "editorial-only",
+      "id": "substack-e6a5a63c376ff510e4d4",
+      "reference_count": 2,
+      "source": "https://francoismathieu.substack.com/p/bilderberg-entropy-and-the-cognitive",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "6322e728273116f77f80a06b573d16cfb588237f30fae2fa438f488e4ea125d8",
+      "title": "Bilderberg, Entropy, and the Cognitive Corset: What AI Cannot See and Why",
+      "topics": [
+        "society"
+      ]
+    },
+    "substack-e7e007f8c2219dca8b0d": {
+      "coverage": "full-text",
+      "date": "2026-02-10",
+      "evidence_scope": "editorial-only",
+      "id": "substack-e7e007f8c2219dca8b0d",
+      "reference_count": 0,
+      "source": "https://francoismathieu.substack.com/p/the-real-cost-of-automation-modeling",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "3f63bea35faeef68b1fe0d4778d35668d9738fed9416bc7d636677b67ef35475",
+      "title": "The Real Cost of Automation: Modeling Social Resistance to Predict Algorithmic State Deployment in Europe",
+      "topics": [
+        "ai",
+        "science",
+        "society"
+      ]
+    },
+    "substack-f2037f9d9d412acd2e2b": {
+      "coverage": "full-text",
+      "date": "2026-07-12",
+      "evidence_scope": "editorial-only",
+      "id": "substack-f2037f9d9d412acd2e2b",
+      "reference_count": 2,
+      "source": "https://francoismathieu.substack.com/p/la-fusee-la-bete-et-le-complexe-la",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "3eecfb3e5b89f607581096b5ff1efbefe1c392c47f1f1bcabd84a8bf0901fe36",
+      "title": "La Fusée, la Bête et le Complexe: la cartographie est publiée",
+      "topics": [
+        "ai",
+        "history",
+        "publishing",
+        "society"
+      ]
+    },
+    "substack-fc27b9d5b54360eeef0a": {
+      "coverage": "full-text",
+      "date": "2025-11-13",
+      "evidence_scope": "editorial-only",
+      "id": "substack-fc27b9d5b54360eeef0a",
+      "reference_count": 0,
+      "source": "https://francoismathieu.substack.com/p/banni-de-grok-pour-avoir-fait-des",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "cd7852f1148412b84137193cd6d225d81a1d8e9f80812bb4853db50a1f4e5248",
+      "title": "Banni de Grok pour avoir fait des maths : quand xAI censure la recherche sur l’AGI",
+      "topics": [
+        "ai",
+        "science"
+      ]
+    },
+    "substack-fc4479026423557f9f42": {
+      "coverage": "full-text",
+      "date": "2026-02-09",
+      "evidence_scope": "editorial-only",
+      "id": "substack-fc4479026423557f9f42",
+      "reference_count": 15,
+      "source": "https://francoismathieu.substack.com/p/of-artisans-when-the-mathematical",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "c5f7c6c5b3ff33aa10c48afa2ce56663fb44529095000201169d027b327219bb",
+      "title": "照応 of Artisans: When the Mathematical Substrate Meets the Memory of Metal",
+      "topics": [
+        "craft",
+        "science",
+        "ai",
+        "history"
+      ]
+    },
+    "substack-fcad63d935c399ccad65": {
+      "coverage": "full-text",
+      "date": "2026-05-22",
+      "evidence_scope": "editorial-only",
+      "id": "substack-fcad63d935c399ccad65",
+      "reference_count": 5,
+      "source": "https://francoismathieu.substack.com/p/the-green-fireballs-75-years-of-uap",
+      "status": "author-editorial-unreviewed",
+      "text_sha256": "22f240e20b47b93f74c42496e32cfe3751a3282a4adef89e7aecd40bcf3bf1c4",
+      "title": "The Green Fireballs: 75 Years of UAP Evidence Copper, Vortexes, and the Unresolved 5%",
+      "topics": [
+        "uap",
+        "science"
+      ]
+    }
+  },
+  "schema": "lf.miners.editorial.registry.v1",
+  "source": "https://crowleycoofficial-ops.github.io/substack-miners.json",
+  "source_sha256": "0f2e30698087692bb925e944c89990108ba03a8f7e7036c3dffe38344ca4d17a",
+  "total": 71
+}
