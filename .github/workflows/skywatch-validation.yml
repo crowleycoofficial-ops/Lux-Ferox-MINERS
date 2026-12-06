@@ -1,0 +1,23 @@
+name: SKYWatch documentary validation
+on:
+  push:
+    paths:
+      - 'operations/**'
+      - 'observatory/skywatch/public-sources.json'
+      - '.github/workflows/skywatch-validation.yml'
+  pull_request:
+    paths:
+      - 'operations/**'
+      - 'observatory/skywatch/public-sources.json'
+      - '.github/workflows/skywatch-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest -v operations.test_skywatch_sources operations.test_claim_audit operations.test_collect_editorial
+      - run: python3 -m py_compile operations/collect.py operations/claim_audit.py
+      - run: python3 operations/skywatch_sources.py
