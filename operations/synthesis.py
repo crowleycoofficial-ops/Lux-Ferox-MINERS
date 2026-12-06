@@ -1,6 +1,7 @@
 """Unified, offline documentary audit with explicit coverage and no truth verdict."""
 import hashlib
 import json
+import math
 import sys
 from pathlib import Path
 from collections import Counter
@@ -21,7 +22,9 @@ def pairs_hook(items):
 def load(raw):
     require(len(raw)<=MAX_BYTES,"Input size limit")
     def invalid(x):raise ValueError("Nonfinite JSON number")
-    return json.loads(raw.decode("utf-8"),object_pairs_hook=pairs_hook,parse_constant=invalid)
+    def finite(x):
+        n=float(x);require(math.isfinite(n),"Nonfinite JSON number");return n
+    return json.loads(raw.decode("utf-8"),object_pairs_hook=pairs_hook,parse_constant=invalid,parse_float=finite)
 def envelope(schema,**fields):return dict(schema=schema,**fields)
 def audit(data):
     require(isinstance(data,dict) and set(data)=={"schema","case_id","sources","claims","chronology","propagation","hermeneutica","correlation","laboratory","hypothesis_review","limitations"} and data["schema"]==SCHEMA,"Invalid synthesis envelope")
@@ -94,6 +97,8 @@ def audit(data):
         elif name=="correlation":
             flags=dict(Counter(f for x in r["claims"] for pair in x["pairs"] for f in pair["review_flags"]))
             flags["unknown-independence"]=sum(x["pair_states"].get("unknown",0) for x in r["claims"])
+        elif name=="hypothesis_review":
+            flags["untested-hypotheses"]=sum(not x["test_states"] for x in r["hypotheses"])
         queues[name]={k:v for k,v in sorted(flags.items()) if v}
     # Report summary only: no source excerpts, speaker names, laboratory
     # values, private identifiers, user-supplied limitations or full reports.

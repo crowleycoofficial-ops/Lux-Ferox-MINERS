@@ -1,5 +1,6 @@
 """Offline documentary claim audit. Never infer physical truth from circulation."""
 import re
+import ipaddress
 from collections import Counter
 from datetime import date
 from urllib.parse import urlsplit
@@ -22,9 +23,17 @@ def nonempty(x):
     return isinstance(x,str) and bool(x.strip())
 def check_public_url(url):
     require(nonempty(url),"Missing source URL")
+    require(not any(c.isspace() or ord(c)<32 or ord(c)==127 for c in url) and "\\" not in url,"Invalid URL characters")
     u=urlsplit(url)
-    require(u.scheme=="https" and u.hostname and not u.username and not u.password and not u.query and not u.fragment,"Use clean HTTPS source link")
-    require(u.hostname not in {"drive.google.com","docs.google.com","mail.google.com","signal.org","signal.me"},"Restricted communication or shared storage locator")
+    require(u.scheme=="https" and u.hostname and u.username is None and u.password is None and not u.query and not u.fragment and u.port in (None,443),"Use clean HTTPS source link")
+    host=u.hostname.rstrip(".").lower()
+    require(re.fullmatch(r"[a-z0-9-]+(?:\.[a-z0-9-]+)+",host) is not None,"Use a DNS hostname")
+    try:
+        ipaddress.ip_address(host)
+    except ValueError:pass
+    else:raise ValueError("IP address locators not supported")
+    blocked={"drive.google.com","docs.google.com","mail.google.com","googleusercontent.com","signal.org","signal.me","sharepoint.com","onedrive.live.com","dropbox.com","dropboxusercontent.com","localhost","local","internal","onion"}
+    require(not any(host==x or host.endswith("."+x) for x in blocked),"Restricted communication or shared storage locator")
 def audit(data):
     require(set(data)=={"schema","sources","claims"} and data["schema"]=="lf.skywatch.claims.v1","Invalid envelope")
     require(isinstance(data["sources"],list) and isinstance(data["claims"],list),"Invalid lists")

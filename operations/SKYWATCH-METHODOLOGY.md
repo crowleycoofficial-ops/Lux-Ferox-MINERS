@@ -41,3 +41,15 @@ Run `python3 -m unittest -v operations.test_skywatch_sources` and `python3 opera
 ## SYNTHESIS (offline)
 
 `python -m operations.synthesis INPUT.json` accepts lf.skywatch.synthesis.v1 with case_id, sources, claims, limitations and six nullable sections: chronology (events, relations), propagation (mentions, transmissions), hermeneutica (snapshots, annotations, proposals), correlation (dependencies, comparisons), laboratory (measurements), hypothesis_review (hypotheses, tests, results). One shared source registry and one claim list are injected into the component envelopes. Propagation requires chronology; hermeneutica and correlation require propagation. Other sections are independent and are not automatically linked to a claim. Null means not supplied, an empty section is distinct from an evaluated section. The summary records canonical JSON SHA-256 digests of the input and component reports, coverage and module-local review queues. No global truth score is computed and all cases require human review. Full reports are not included; hashes do not authenticate sources or permissions. JSON loading rejects duplicate fields and nonfinite numbers and limits input to 16 MiB. No automatic publication, private corpus import, or operational sensor processing. Only synthetic tests are committed.
+
+## PERFECTIO — release verification
+
+Run from the repository root with Python 3 (standard library only):
+
+```sh
+python3 -m unittest -v operations.test_skywatch_sources operations.test_claim_audit operations.test_collect_editorial operations.test_chronology operations.test_propagation operations.test_hermeneutica operations.test_correlation operations.test_lab_metrology operations.test_falsificatio operations.test_synthesis operations.test_perfectio
+python3 -m operations.perfectio /tmp/skywatch-perfectio
+python3 -m operations.synthesis /tmp/skywatch-perfectio/synthetic-input.json
+```
+
+The committed example is entirely synthetic. The replay generates its snapshot hashes and checks seven nonempty modules, expected warnings, one documentary pair and an untested hypothesis. Two isolated CLI runs with different hash seeds must produce identical output, matching the API result. The CI artifact contains only this generated synthetic input and the replay report. The source URL shape filter rejects additional obvious private-storage locators, nonstandard ports, IP literals and ambiguous URL characters; it does not prove a URL is public or authorized. Do not treat a syntactically valid URL as permission to publish. The synthesis report now lists untested hypotheses and rejects overflowing JSON floating-point values. These are structural audits, not a UAP finding or validation of a real dataset. Actual corpus preparation, rights review, source authentication and semantic annotations remain human tasks. No private Drive or Signal corpus is exported, no website deployment is performed by this workflow, and the historical MAGNUM OPUS distribution is unchanged.
