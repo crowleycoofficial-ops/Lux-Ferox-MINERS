@@ -1,0 +1,345 @@
+{
+  "schema": "lf.skywatch.synthesis.v1",
+  "case_id": "perfectio-synthetic-demo",
+  "sources": [
+    {
+      "id": "report",
+      "url": "https://example.org/report",
+      "title": "Synthetic report",
+      "publication_date": null,
+      "kind": "primary-document",
+      "visibility": "public",
+      "origin_group": "origin-a",
+      "origin_status": "traced"
+    },
+    {
+      "id": "review",
+      "url": "https://example.org/review",
+      "title": "Synthetic review",
+      "publication_date": null,
+      "kind": "secondary-report",
+      "visibility": "public",
+      "origin_group": "origin-a",
+      "origin_status": "traced"
+    },
+    {
+      "id": "lab",
+      "url": "https://example.org/lab",
+      "title": "Synthetic lab",
+      "publication_date": null,
+      "kind": "instrumental-study",
+      "visibility": "public",
+      "origin_group": "origin-b",
+      "origin_status": "traced"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-a",
+      "statement": "A synthetic report states that a result is possible.",
+      "layer": "information",
+      "event_date": null,
+      "status": "unassessed",
+      "evidence": [
+        {
+          "source_id": "report",
+          "locator": "p. 1",
+          "relation": "supports"
+        },
+        {
+          "source_id": "review",
+          "locator": "p. 1",
+          "relation": "supports"
+        }
+      ],
+      "limitations": [
+        "Synthetic case; no real finding."
+      ],
+      "alternatives": []
+    }
+  ],
+  "limitations": [
+    "Synthetic case. No real-world claim evaluated."
+  ],
+  "chronology": {
+    "events": [
+      {
+        "id": "release",
+        "claim_id": "claim-a",
+        "stage": "public-release",
+        "label": "Synthetic public-release",
+        "dates": [
+          {
+            "date": {
+              "precision": "day",
+              "value": "2025-01-01"
+            },
+            "source_id": "report",
+            "locator": "p. 1"
+          }
+        ]
+      },
+      {
+        "id": "review-date",
+        "claim_id": "claim-a",
+        "stage": "media-report",
+        "label": "Synthetic media-report",
+        "dates": [
+          {
+            "date": {
+              "precision": "day",
+              "value": "2025-01-02"
+            },
+            "source_id": "review",
+            "locator": "p. 1"
+          }
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "earlier": "release",
+        "later": "review-date",
+        "source_id": "review",
+        "locator": "p. 2"
+      }
+    ]
+  },
+  "propagation": {
+    "mentions": [
+      {
+        "id": "m1",
+        "source_id": "report",
+        "claim_id": "claim-a",
+        "event_id": "release",
+        "locator": "p. 1",
+        "modality": "possible",
+        "stance": "neutral"
+      },
+      {
+        "id": "m2",
+        "source_id": "review",
+        "claim_id": "claim-a",
+        "event_id": "review-date",
+        "locator": "p. 1",
+        "modality": "asserted",
+        "stance": "neutral"
+      }
+    ],
+    "transmissions": [
+      {
+        "from": "m1",
+        "to": "m2",
+        "kind": "paraphrase",
+        "citation_source_id": "review",
+        "citation_locator": "p. 2"
+      }
+    ]
+  },
+  "hermeneutica": {
+    "snapshots": [
+      {
+        "source_id": "report",
+        "text": "The result might be possible. No evidence is conclusive.",
+        "sha256": null
+      },
+      {
+        "source_id": "review",
+        "text": "The result exists. This is a synthetic review.",
+        "sha256": null
+      }
+    ],
+    "annotations": [
+      {
+        "mention_id": "m1",
+        "span": [
+          0,
+          29
+        ],
+        "context_span": [
+          0,
+          56
+        ],
+        "frame": {
+          "claim_id": "claim-a",
+          "speaker_chain": [
+            "synthetic-report"
+          ],
+          "voice": "author",
+          "modality": "possible",
+          "polarity": "positive",
+          "stance": "neutral",
+          "qualifiers": []
+        }
+      },
+      {
+        "mention_id": "m2",
+        "span": [
+          0,
+          18
+        ],
+        "context_span": [
+          0,
+          46
+        ],
+        "frame": {
+          "claim_id": "claim-a",
+          "speaker_chain": [
+            "synthetic-review"
+          ],
+          "voice": "author",
+          "modality": "asserted",
+          "polarity": "positive",
+          "stance": "neutral",
+          "qualifiers": []
+        }
+      }
+    ],
+    "proposals": [
+      {
+        "id": "proposal-a",
+        "mention_id": "m1",
+        "mode": "summary",
+        "text": "The result exists.",
+        "frame": {
+          "claim_id": "claim-a",
+          "speaker_chain": [
+            "synthetic-report"
+          ],
+          "voice": "author",
+          "modality": "asserted",
+          "polarity": "positive",
+          "stance": "neutral",
+          "qualifiers": []
+        }
+      }
+    ]
+  },
+  "correlation": {
+    "dependencies": [],
+    "comparisons": []
+  },
+  "laboratory": {
+    "measurements": [
+      {
+        "id": "mass-a",
+        "quantity": "mass",
+        "value": 10,
+        "unit": "g",
+        "resolution": null,
+        "uncertainty": null,
+        "measurement_date": null,
+        "calibration": null,
+        "citation": {
+          "source_id": "lab",
+          "locator": "p. 1"
+        },
+        "limitations": [
+          "Synthetic only"
+        ],
+        "reported_flags": []
+      }
+    ]
+  },
+  "hypothesis_review": {
+    "hypotheses": [
+      {
+        "id": "h1",
+        "statement": "Synthetic hypothesis h1",
+        "scope": "Ordinary laboratory benchmark",
+        "assumptions": [
+          "Synthetic conditions"
+        ],
+        "limitations": [
+          "Synthetic only"
+        ],
+        "citation": {
+          "source_id": "lab",
+          "locator": "p. 1"
+        }
+      },
+      {
+        "id": "h2",
+        "statement": "Synthetic hypothesis h2",
+        "scope": "Ordinary laboratory benchmark",
+        "assumptions": [
+          "Synthetic conditions"
+        ],
+        "limitations": [
+          "Synthetic only"
+        ],
+        "citation": {
+          "source_id": "lab",
+          "locator": "p. 1"
+        }
+      },
+      {
+        "id": "h3",
+        "statement": "Synthetic hypothesis h3",
+        "scope": "Ordinary laboratory benchmark",
+        "assumptions": [
+          "Synthetic conditions"
+        ],
+        "limitations": [
+          "Synthetic only"
+        ],
+        "citation": {
+          "source_id": "lab",
+          "locator": "p. 1"
+        }
+      }
+    ],
+    "tests": [
+      {
+        "id": "t1",
+        "kind": "laboratory-benchmark",
+        "question": "Synthetic outcome present?",
+        "criteria_date": "2025-01-01",
+        "citation": {
+          "source_id": "lab",
+          "locator": "p. 1"
+        },
+        "predictions": [
+          {
+            "hypothesis_id": "h1",
+            "expected": [
+              "present"
+            ],
+            "refuting": [
+              "absent"
+            ]
+          },
+          {
+            "hypothesis_id": "h2",
+            "expected": [
+              "absent"
+            ],
+            "refuting": [
+              "present"
+            ]
+          }
+        ],
+        "limitations": [
+          "Synthetic only"
+        ]
+      }
+    ],
+    "results": [
+      {
+        "test_id": "t1",
+        "outcome": "inconclusive",
+        "observation_date": "2025-01-02",
+        "criteria_followed": "yes",
+        "assumptions_status": "met-as-reported",
+        "quality_status": "adequate-as-reported",
+        "citation": {
+          "source_id": "lab",
+          "locator": "p. 1"
+        },
+        "limitations": [
+          "Synthetic only"
+        ]
+      }
+    ]
+  }
+}
