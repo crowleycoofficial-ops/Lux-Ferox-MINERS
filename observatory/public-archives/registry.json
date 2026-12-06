@@ -1,0 +1,37 @@
+{
+  "promotion": "none",
+  "records": {
+    "nara-foia-fy2023-q2": {
+      "accession": "NARA filename identifier 31231",
+      "country": "US",
+      "coverage": "metadata-only",
+      "edition": "FY2023-Q2",
+      "evidence_scope": "bibliographic-only",
+      "id": "nara-foia-fy2023-q2",
+      "institution": "National Archives and Records Administration",
+      "release": "official-publication",
+      "release_date": null,
+      "source_url": "https://www.archives.gov/files/foia/31231-nara-2023-q2-quarterly-foia-report.pdf",
+      "status": "reference-only",
+      "title": "National Archives and Records Administration Quarterly FOIA Report — FY2023-Q2"
+    },
+    "nara-foia-fy2024-q1": {
+      "accession": "NARA filename identifier 31211",
+      "country": "US",
+      "coverage": "metadata-only",
+      "edition": "FY2024-Q1",
+      "evidence_scope": "bibliographic-only",
+      "id": "nara-foia-fy2024-q1",
+      "institution": "National Archives and Records Administration",
+      "release": "official-publication",
+      "release_date": null,
+      "source_url": "https://www.archives.gov/files/foia/31211-nara-2024-q1-quarterly-foia-report.pdf",
+      "status": "reference-only",
+      "title": "National Archives and Records Administration Quarterly FOIA Report — FY2024-Q1"
+    }
+  },
+  "schema": "lf.miners.public-archives.registry.v1",
+  "source": "https://crowleycoofficial-ops.github.io/archiva-publica-exchange.json",
+  "source_sha256": "84999425211bd9ae6187887240c1e079ee0deb95b0579faa782d04622c36a1c6",
+  "total": 2
+}
