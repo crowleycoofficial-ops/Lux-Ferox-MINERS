@@ -11,6 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "Lux_Ferox_MINERS_v22.0"))
 from deep_mining.adapters import BASE, parse, url_for
 from mining.engine import http_fetch
+from skywatch_sources import SEARCHES, PATH as SOURCE_PATH, validate as validate_sources
 
 ROOT = Path(__file__).resolve().parents[1] / "observatory" / "skywatch"
 # Search public catalogues for sources a reader can inspect and cite.
@@ -45,6 +46,8 @@ def collection_plan(now):
         if source == "arxiv":
             topic, query = PLATFORM_SEARCHES[((now.date().toordinal() - 1) // 7) % len(PLATFORM_SEARCHES)]
         yield source, topic, query, False
+    for source, topic, query in SEARCHES:
+        yield source, topic, query, True
     for topic, expression in PLATFORM_SEARCHES:
         query = expression.replace('all:', '').replace(' AND ', ' ').replace('"', '')
         yield "crossref", topic, query, True
@@ -57,6 +60,7 @@ def write_json(path, value):
     tmp.replace(path)
 
 def collect():
+    validate_sources(json.loads(SOURCE_PATH.read_text(encoding='utf-8')))
     ROOT.mkdir(exist_ok=True)
     file = ROOT / "registry.json"
     registry = json.loads(file.read_text()) if file.exists() else {}
@@ -66,10 +70,13 @@ def collect():
     now = datetime.now(timezone.utc)
     at = now.isoformat()
     platform_results = []
+    method_results = []
+    method_topics={topic for _,topic,_ in SEARCHES}
     deferred_sources = set()
     for source, topic, query, platform_search in collection_plan(now):
         if platform_search:
             time.sleep(BASE[source][1])
+        bucket=method_results if topic in method_topics else (platform_results if platform_search else results)
         progress_key = f"{source}:{query}"
         state = progress.get(progress_key, {})
         page = state.get("page", 1)
@@ -83,7 +90,7 @@ def collect():
         result = dict(source=source, topic=topic, query=query, url=url, received=None, added=0, http=None)
         if source in deferred_sources:
             result.update(status="deferred_after_rate_limit", total=len(known))
-            (platform_results if platform_search else results).append(result)
+            bucket.append(result)
             continue
         try:
             status, _, body = http_fetch(url, {}, 40 if source == "europepmc" else 15)
@@ -115,12 +122,12 @@ def collect():
         except (ValueError, KeyError, TypeError, OSError, AttributeError) as error:
             result["status"] = type(error).__name__
         result["total"] = len(known)
-        (platform_results if platform_search else results).append(result)
+        bucket.append(result)
     for result in results:
         result["total"] = len(registry[result["source"]])
     write_json(progress_file, progress)
     write_json(file, registry)
-    write_json(ROOT / "latest.json", dict(schema=1, campaign="skywatch", collected_at=at, sources=results, platform_searches=platform_results,
+    write_json(ROOT / "latest.json", dict(schema=1, campaign="skywatch", collected_at=at, sources=results, platform_searches=platform_results, methodology_searches=method_results,
                run_id=os.environ.get("GITHUB_RUN_ID"), total=sum(map(len, registry.values()))))
 
 if __name__ == "__main__":

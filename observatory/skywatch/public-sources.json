@@ -1,0 +1,61 @@
+{
+  "schema": "lf.skywatch.public-sources.v1",
+  "scope": "Public institutional source pointers. No private documents, testimony or validated claims.",
+  "records": [
+    {
+      "id": "nasa-uap",
+      "publisher": "NASA",
+      "title": "UAP Independent Study",
+      "url": "https://science.nasa.gov/uap/",
+      "layer": "methodology",
+      "kind": "institutional-publication",
+      "visibility": "public",
+      "status": "SOURCE_POINTER_ONLY",
+      "claim_validation": "not-assessed"
+    },
+    {
+      "id": "geipan-method",
+      "publisher": "CNES / GEIPAN",
+      "title": "Méthodologie de classification",
+      "url": "https://www.cnes-geipan.fr/fr/actualites/methodologie-classification-geipan",
+      "layer": "methodology",
+      "kind": "institutional-publication",
+      "visibility": "public",
+      "status": "SOURCE_POINTER_ONLY",
+      "claim_validation": "not-assessed"
+    },
+    {
+      "id": "aaro-congress",
+      "publisher": "AARO",
+      "title": "Congressional and press products",
+      "url": "https://www.aaro.mil/Congressional-Press-Products/",
+      "layer": "institutional",
+      "kind": "institutional-statement",
+      "visibility": "public",
+      "status": "SOURCE_POINTER_ONLY",
+      "claim_validation": "not-assessed"
+    },
+    {
+      "id": "aaro-trends",
+      "publisher": "AARO",
+      "title": "UAP reporting trends",
+      "url": "https://www.aaro.mil/UAP-Cases/UAP-Reporting-Trends/",
+      "layer": "institutional",
+      "kind": "aggregate-report",
+      "visibility": "public",
+      "status": "SOURCE_POINTER_ONLY",
+      "claim_validation": "not-assessed"
+    },
+    {
+      "id": "dia-reading-room",
+      "publisher": "DIA",
+      "title": "FOIA electronic reading room",
+      "url": "https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FOIAReadingRoomDefenseIntelligenceAgencyi/",
+      "layer": "institutional",
+      "kind": "archive-catalogue",
+      "visibility": "public",
+      "status": "SOURCE_POINTER_ONLY",
+      "claim_validation": "not-assessed"
+    }
+  ]
+}
