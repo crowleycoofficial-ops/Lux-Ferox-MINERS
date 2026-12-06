@@ -18,6 +18,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest -v operations.test_skywatch_sources operations.test_claim_audit operations.test_collect_editorial
-      - run: python3 -m py_compile operations/collect.py operations/claim_audit.py
+      - run: python3 -m unittest -v operations.test_skywatch_sources operations.test_claim_audit operations.test_collect_editorial operations.test_chronology
+      - run: python3 -m py_compile operations/collect.py operations/claim_audit.py operations/chronology.py
       - run: python3 operations/skywatch_sources.py
