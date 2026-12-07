@@ -1,54 +1,54 @@
 {
   "campaign": "skywatch",
-  "collected_at": "2026-12-06T12:43:10.950293+00:00",
+  "collected_at": "2026-12-07T20:10:07.924306+00:00",
   "methodology_searches": [
     {
       "added": 3,
       "http": 200,
       "query": "science communication framing uncertainty unidentified aerial phenomena",
       "received": 3,
-      "sha256": "9c9f816d850362a19568e19ce4f97dbab74177ff3f054c7c03266c19e820c060",
+      "sha256": "a04fbfb725e49a84346c03298496337cec30fc2bd931c3ef3f963c48f9aa1d15",
       "source": "crossref",
       "status": "ok",
       "topic": "information-mediation",
-      "total": 83,
-      "url": "https://api.crossref.org/works?query=science+communication+framing+uncertainty+unidentified+aerial+phenomena&rows=3&offset=0"
+      "total": 113,
+      "url": "https://api.crossref.org/works?query=science+communication+framing+uncertainty+unidentified+aerial+phenomena&rows=3&offset=3"
     },
     {
-      "added": 3,
+      "added": 2,
       "http": 200,
       "query": "media framing scientific uncertainty source credibility",
       "received": 3,
-      "sha256": "67040bf0ab599c64dcc59afc32c2cc46a0e9317996139b9b2b1c8aa0bb30414c",
+      "sha256": "75e40d773c7bfb7017aa028914e49633f4d0ee582561a87ddbe6e5d46320a0ae",
       "source": "openalex",
       "status": "ok",
       "topic": "information-mediation",
-      "total": 19,
-      "url": "https://api.openalex.org/works?search=media+framing+scientific+uncertainty+source+credibility&per_page=3&page=1"
+      "total": 26,
+      "url": "https://api.openalex.org/works?search=media+framing+scientific+uncertainty+source+credibility&per_page=3&page=2"
     },
     {
       "added": 3,
       "http": 200,
       "query": "astronomical transient observation measurement uncertainty reproducibility",
       "received": 3,
-      "sha256": "e77036c6b4ba5e784e92446a046382a77a92ef5d3dbc36d76080b82f3eac98d7",
+      "sha256": "c3bc195f9d1db5c36b7337e7fa1c157b074cb4ba76b949282dd076836d56fd73",
       "source": "crossref",
       "status": "ok",
       "topic": "observation-methodology",
-      "total": 86,
-      "url": "https://api.crossref.org/works?query=astronomical+transient+observation+measurement+uncertainty+reproducibility&rows=3&offset=0"
+      "total": 116,
+      "url": "https://api.crossref.org/works?query=astronomical+transient+observation+measurement+uncertainty+reproducibility&rows=3&offset=3"
     },
     {
       "added": 3,
       "http": 200,
       "query": "government records archival provenance source criticism",
       "received": 3,
-      "sha256": "f098903e517ef93abd685926186eef90e4626c0c90eb8fa6cd6230d137167204",
+      "sha256": "fbc20eafe8192d1f2932cb27e38763278fdf9f3f13bca475347c5229b284c92b",
       "source": "openalex",
       "status": "ok",
       "topic": "institutional-provenance",
-      "total": 22,
-      "url": "https://api.openalex.org/works?search=government+records+archival+provenance+source+criticism&per_page=3&page=1"
+      "total": 29,
+      "url": "https://api.openalex.org/works?search=government+records+archival+provenance+source+criticism&per_page=3&page=2"
     }
   ],
   "platform_searches": [
@@ -57,45 +57,47 @@
       "http": 200,
       "query": "unmanned aerial vehicle environmental monitoring",
       "received": 3,
-      "sha256": "920290269b2a5862719e7bb08eb6111106c32d34eedd339a7ad5054352916b9c",
+      "sha256": "4d36804dcd8bd107fa77ac083418a7f8feefe78fac63afb4174484ecd38ff1e4",
       "source": "crossref",
       "status": "ok",
       "topic": "uav",
-      "total": 89,
-      "url": "https://api.crossref.org/works?query=unmanned+aerial+vehicle+environmental+monitoring&rows=3&offset=9"
-    },
-    {
-      "added": 0,
-      "http": null,
-      "query": "\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)",
-      "received": null,
-      "source": "zenodo",
-      "status": "TimeoutError",
-      "topic": "uav",
-      "total": 52,
-      "url": "https://zenodo.org/api/records?q=%22unmanned+aerial+vehicle%22+AND+%28dataset+OR+measurements+OR+observations%29&size=3&page=3"
+      "total": 119,
+      "url": "https://api.crossref.org/works?query=unmanned+aerial+vehicle+environmental+monitoring&rows=3&offset=12"
     },
     {
       "added": 3,
       "http": 200,
+      "query": "\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)",
+      "received": 3,
+      "sha256": "e4ca7e4c6f932650f6c6ccfd87fc144cd1ee6cbbaf02334d2681749e53fff556",
+      "source": "zenodo",
+      "status": "ok",
+      "topic": "uav",
+      "total": 58,
+      "url": "https://zenodo.org/api/records?q=%22unmanned+aerial+vehicle%22+AND+%28dataset+OR+measurements+OR+observations%29&size=3&page=3"
+    },
+    {
+      "added": 2,
+      "http": 200,
       "query": "autonomous underwater vehicle ocean",
       "received": 3,
-      "sha256": "57fa6277a819e06116873f783c1db2cfa8b398b5812fc47a8f203b4fddaf3fad",
+      "sha256": "b860d7cd4c04070131a53fd68c972e24457913e7912be0d4ae5cd50562f20ec5",
       "source": "crossref",
       "status": "ok",
       "topic": "auv",
-      "total": 92,
-      "url": "https://api.crossref.org/works?query=autonomous+underwater+vehicle+ocean&rows=3&offset=9"
+      "total": 121,
+      "url": "https://api.crossref.org/works?query=autonomous+underwater+vehicle+ocean&rows=3&offset=12"
     },
     {
-      "added": 0,
-      "http": null,
+      "added": 2,
+      "http": 200,
       "query": "\"autonomous underwater vehicle\" AND (dataset OR measurements OR observations)",
-      "received": null,
+      "received": 3,
+      "sha256": "fcd288f9e45300632907a2024dbc3bb224519466ce7d5205e8710597f87a3727",
       "source": "zenodo",
-      "status": "TimeoutError",
+      "status": "ok",
       "topic": "auv",
-      "total": 52,
+      "total": 60,
       "url": "https://zenodo.org/api/records?q=%22autonomous+underwater+vehicle%22+AND+%28dataset+OR+measurements+OR+observations%29&size=3&page=3"
     },
     {
@@ -103,22 +105,23 @@
       "http": 200,
       "query": "unmanned surface vehicle ocean",
       "received": 3,
-      "sha256": "ab339066c597d8ea273d2b970d115836b2d9c3ae135cae9d9cecd65796b8bcce",
+      "sha256": "1f20f2b4862f606a1ecc0b67d68c108a74080269ead46cf5b0a268ce8b43b2d7",
       "source": "crossref",
       "status": "ok",
       "topic": "usv",
-      "total": 95,
-      "url": "https://api.crossref.org/works?query=unmanned+surface+vehicle+ocean&rows=3&offset=9"
+      "total": 124,
+      "url": "https://api.crossref.org/works?query=unmanned+surface+vehicle+ocean&rows=3&offset=12"
     },
     {
-      "added": 0,
-      "http": null,
+      "added": 3,
+      "http": 200,
       "query": "\"unmanned surface vehicle\" AND (dataset OR measurements OR observations)",
-      "received": null,
+      "received": 3,
+      "sha256": "b84ce270e856870c82345c02b7042cf6a00ba56b7fb7d14d920d35d25fe941ff",
       "source": "zenodo",
-      "status": "TimeoutError",
+      "status": "ok",
       "topic": "usv",
-      "total": 52,
+      "total": 63,
       "url": "https://zenodo.org/api/records?q=%22unmanned+surface+vehicle%22+AND+%28dataset+OR+measurements+OR+observations%29&size=3&page=3"
     },
     {
@@ -126,22 +129,23 @@
       "http": 200,
       "query": "unmanned underwater vehicle survey",
       "received": 3,
-      "sha256": "c36df5b0d1ed2dc442d0b6a3c9912e6b4d3f82bb3783d717321e57e0f484907e",
+      "sha256": "050633f47c52274f6cdf47ddc06a02e017c10790c6c1c8e474da99545c1c0532",
       "source": "crossref",
       "status": "ok",
       "topic": "uuv",
-      "total": 98,
-      "url": "https://api.crossref.org/works?query=unmanned+underwater+vehicle+survey&rows=3&offset=9"
+      "total": 127,
+      "url": "https://api.crossref.org/works?query=unmanned+underwater+vehicle+survey&rows=3&offset=12"
     },
     {
       "added": 0,
-      "http": null,
+      "http": 200,
       "query": "\"unmanned underwater vehicle\" AND (dataset OR measurements OR observations)",
-      "received": null,
+      "received": 3,
+      "sha256": "91ec31a87e884e2259770526a9ae9d11fa1d8d80c82f226069fcb79dde4ee203",
       "source": "zenodo",
-      "status": "TimeoutError",
+      "status": "ok",
       "topic": "uuv",
-      "total": 52,
+      "total": 63,
       "url": "https://zenodo.org/api/records?q=%22unmanned+underwater+vehicle%22+AND+%28dataset+OR+measurements+OR+observations%29&size=3&page=1"
     },
     {
@@ -149,22 +153,23 @@
       "http": 200,
       "query": "remotely operated vehicle marine",
       "received": 3,
-      "sha256": "38921b38319975b018c859f490726da7b106a98cbd54488359bb0bf4f907aa58",
+      "sha256": "9ae434f40b7bb1e6b4990a2d55fc6da3f9e894947b68036fc1614f68dbda1dd1",
       "source": "crossref",
       "status": "ok",
       "topic": "rov",
-      "total": 101,
-      "url": "https://api.crossref.org/works?query=remotely+operated+vehicle+marine&rows=3&offset=9"
+      "total": 130,
+      "url": "https://api.crossref.org/works?query=remotely+operated+vehicle+marine&rows=3&offset=12"
     },
     {
-      "added": 0,
-      "http": null,
+      "added": 3,
+      "http": 200,
       "query": "\"remotely operated vehicle\" AND (dataset OR measurements OR observations)",
-      "received": null,
+      "received": 3,
+      "sha256": "8e9c8e69992a39feb8071d0d5615e68eaf59baa3bde5103defa052ad42c5e5a6",
       "source": "zenodo",
-      "status": "TimeoutError",
+      "status": "ok",
       "topic": "rov",
-      "total": 52,
+      "total": 66,
       "url": "https://zenodo.org/api/records?q=%22remotely+operated+vehicle%22+AND+%28dataset+OR+measurements+OR+observations%29&size=3&page=3"
     },
     {
@@ -172,22 +177,23 @@
       "http": 200,
       "query": "autonomous surface vehicle monitoring",
       "received": 3,
-      "sha256": "daaf6aee1268ebbe648597cc884fa749d3ee43cf2fd184fe4e459cfb59f6806d",
+      "sha256": "2481bdfecb31dbb2ee03c349928be805c7149a4f423c2f9a96c49ef8407305c2",
       "source": "crossref",
       "status": "ok",
       "topic": "asv",
-      "total": 104,
-      "url": "https://api.crossref.org/works?query=autonomous+surface+vehicle+monitoring&rows=3&offset=9"
+      "total": 133,
+      "url": "https://api.crossref.org/works?query=autonomous+surface+vehicle+monitoring&rows=3&offset=12"
     },
     {
-      "added": 0,
-      "http": null,
+      "added": 3,
+      "http": 200,
       "query": "\"autonomous surface vehicle\" AND (dataset OR measurements OR observations)",
-      "received": null,
+      "received": 3,
+      "sha256": "bf4e110e82b8d3aeb93d48a35b19869752681c0ac27e6748a602630eb35b65e6",
       "source": "zenodo",
-      "status": "TimeoutError",
+      "status": "ok",
       "topic": "asv",
-      "total": 52,
+      "total": 69,
       "url": "https://zenodo.org/api/records?q=%22autonomous+surface+vehicle%22+AND+%28dataset+OR+measurements+OR+observations%29&size=3&page=3"
     },
     {
@@ -195,26 +201,27 @@
       "http": 200,
       "query": "underwater glider",
       "received": 3,
-      "sha256": "af3a09d7179d4971281f6fa80689be970742d7ee8c55ed3a8198d49b3618c33f",
+      "sha256": "302d553cb9fb60514d4a901884426d01a6f57e2a146a07126adebbd5e4c7c0cc",
       "source": "crossref",
       "status": "ok",
       "topic": "glider",
-      "total": 107,
-      "url": "https://api.crossref.org/works?query=underwater+glider&rows=3&offset=9"
+      "total": 136,
+      "url": "https://api.crossref.org/works?query=underwater+glider&rows=3&offset=12"
     },
     {
-      "added": 0,
-      "http": null,
+      "added": 2,
+      "http": 200,
       "query": "\"underwater glider\" AND (dataset OR measurements OR observations)",
-      "received": null,
+      "received": 3,
+      "sha256": "bd0145bff1aef7967b0d6dab8f983b774040930e4fe0d33f52923c51905e4e85",
       "source": "zenodo",
-      "status": "TimeoutError",
+      "status": "ok",
       "topic": "glider",
-      "total": 52,
+      "total": 71,
       "url": "https://zenodo.org/api/records?q=%22underwater+glider%22+AND+%28dataset+OR+measurements+OR+observations%29&size=3&page=3"
     }
   ],
-  "run_id": "47650839829",
+  "run_id": "47908144003",
   "schema": 1,
   "sources": [
     {
@@ -222,55 +229,57 @@
       "http": 200,
       "query": "military industrial complex history",
       "received": 3,
-      "sha256": "a56003dc1d6f8fc15c76501d0cb88fc8d874aefe8ffbc320e2070f97b7658bfa",
+      "sha256": "72511d84237c545bafbcdaae2252a86a5e5ef7819291d4dc95526de87d3f8fb5",
       "source": "crossref",
       "status": "ok",
       "topic": "institutional-history",
-      "total": 107,
-      "url": "https://api.crossref.org/works?query=military+industrial+complex+history&rows=3&offset=15"
+      "total": 136,
+      "url": "https://api.crossref.org/works?query=military+industrial+complex+history&rows=3&offset=18"
     },
     {
       "added": 2,
       "http": 200,
       "query": "history intelligence community congressional oversight",
       "received": 3,
-      "sha256": "14b0598d4dce9211823979153af0455148aa82f698a41c0309d64d8abc6f7bc0",
+      "sha256": "fa044ed79292df1fce8cd4ef0137b392d31eefa7344c2bbc04f39a377a325841",
       "source": "openalex",
       "status": "ok",
       "topic": "intelligence-oversight",
-      "total": 22,
-      "url": "https://api.openalex.org/works?search=history+intelligence+community+congressional+oversight&per_page=3&page=6"
+      "total": 29,
+      "url": "https://api.openalex.org/works?search=history+intelligence+community+congressional+oversight&per_page=3&page=7"
     },
     {
-      "added": 0,
-      "http": null,
+      "added": 3,
+      "http": 200,
       "query": "autonomous underwater vehicle oceanography",
-      "received": null,
+      "received": 3,
+      "sha256": "d89d43e1ae1249ea825f5d32d5a0bfde1269d6fedcedec86d29de1d743ff544f",
       "source": "zenodo",
-      "status": "TimeoutError",
+      "status": "ok",
       "topic": "underwater-platforms",
-      "total": 52,
+      "total": 71,
       "url": "https://zenodo.org/api/records?q=autonomous+underwater+vehicle+oceanography&size=3&page=6"
     },
     {
       "added": 3,
       "http": 200,
-      "query": "all:\"unmanned aerial vehicle\" AND all:\"environmental monitoring\"",
+      "query": "all:\"autonomous underwater vehicle\" AND all:\"ocean\"",
       "received": 3,
-      "sha256": "08d4cd8b94da086293d130d858fcac01c65ef234a251adf04e4026460f5762f4",
+      "sha256": "f4e327a301b9de7ae406e5c3dbafb0ca990eede8f60ac384fe541468192549cf",
       "source": "arxiv",
       "status": "ok",
-      "topic": "uav",
-      "total": 21,
-      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22unmanned+aerial+vehicle%22+AND+all%3A%22environmental+monitoring%22&start=15&max_results=3"
+      "topic": "auv",
+      "total": 24,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22autonomous+underwater+vehicle%22+AND+all%3A%22ocean%22&start=0&max_results=3"
     },
     {
       "added": 0,
-      "http": null,
+      "http": 200,
       "query": "autonomous surface vehicle oceanography",
-      "received": null,
+      "received": 3,
+      "sha256": "61bc80be6cd8fceb321169a41db5bb4511b009534a646f625daa9b1c3d309a4f",
       "source": "hal",
-      "status": "URLError",
+      "status": "ok",
       "topic": "surface-platforms",
       "total": 6,
       "url": "https://api.archives-ouvertes.fr/search/?q=autonomous+surface+vehicle+oceanography&rows=3&start=3&wt=json&fl=docid%2Ctitle_s%2Curi_s%2CdoiId_s%2Cabstract_s"
@@ -280,36 +289,36 @@
       "http": 200,
       "query": "remotely operated vehicle marine ecology",
       "received": 3,
-      "sha256": "584679b1cf93ed686e719039bc97707d26ea96fb8a99a71337a7d8d06ead93b4",
+      "sha256": "8cc36d40c3c3b08fe7c9f82f85d04635002910e1cb4160dc44671c548751b2df",
       "source": "europepmc",
       "status": "ok",
       "topic": "underwater-observation",
-      "total": 18,
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=remotely+operated+vehicle+marine+ecology&format=json&pageSize=3&cursorMark=AoIIQJOkFCg1NTk1MDQ1Ng%3D%3D&resultType=lite"
+      "total": 21,
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=remotely+operated+vehicle+marine+ecology&format=json&pageSize=3&cursorMark=AoIIQI0yGSg1NTU5NDcwNg%3D%3D&resultType=lite"
     },
     {
-      "added": 1,
+      "added": 0,
       "http": 200,
       "query": "archival metadata provenance",
-      "received": 1,
-      "sha256": "3a43c7edf717caf752c147110501a549897255a239d8aa25a4af986f95b5120f",
+      "received": 3,
+      "sha256": "7afb91eb5626cedb3e33658922a0a880430a83b79a37264116dc2a39b7f984ac",
       "source": "github",
       "status": "ok",
       "topic": "documentary-methods",
       "total": 16,
-      "url": "https://api.github.com/search/repositories?q=archival+metadata+provenance&per_page=3&page=6"
+      "url": "https://api.github.com/search/repositories?q=archival+metadata+provenance&per_page=3&page=1"
     },
     {
-      "added": 3,
+      "added": 2,
       "http": 200,
       "query": "\"Church Committee\"",
       "received": 3,
-      "sha256": "6acfc0f5f492965912899a7be5b6c6b29b64e2b0d208a8ed46ce261ce287e3cf",
+      "sha256": "3e63d50122764b806a327438392f55998e945c07a8ecc5d983c1eb7617b6b60f",
       "source": "internetarchive",
       "status": "ok",
       "topic": "intelligence-oversight",
-      "total": 18,
-      "url": "https://archive.org/advancedsearch.php?q=%22Church+Committee%22&output=json&rows=3&page=6&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=licenseurl"
+      "total": 20,
+      "url": "https://archive.org/advancedsearch.php?q=%22Church+Committee%22&output=json&rows=3&page=7&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=description&fl%5B%5D=licenseurl"
     },
     {
       "added": 0,
@@ -321,14 +330,14 @@
       "status": "ok",
       "topic": "documentary-methods",
       "total": 3,
-      "url": "https://archive.softwareheritage.org/api/1/origin/search/openalex/?limit=3&offset=15"
+      "url": "https://archive.softwareheritage.org/api/1/origin/search/openalex/?limit=3&offset=18"
     },
     {
       "added": 0,
       "http": 200,
       "query": "unidentified anomalous phenomena",
       "received": 0,
-      "sha256": "30607cde56cf2312e48fa6c2add4633bf51a2e2302b51f448cadc196db920d5b",
+      "sha256": "8b5f6b8ebbc254da54ae876a3f9c47399fee668047fc58b94d06773cb0f19821",
       "source": "nasa",
       "status": "ok",
       "topic": "uap",
@@ -336,5 +345,5 @@
       "url": "https://ntrs.nasa.gov/api/pubspace/search?q=unidentified+anomalous+phenomena&page.size=3&page.from=0"
     }
   ],
-  "total": 263
+  "total": 326
 }
