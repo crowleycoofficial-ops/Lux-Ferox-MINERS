@@ -8,7 +8,7 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
 
-BASE="https://crowleycoofficial-ops.github.io/"
+BASE="https://www.luxferox.eu/"
 SOURCE="https://francoismathieu.substack.com"
 MAX=8*1024*1024
 TOPICS={"ai","uap","history","craft","science","society","publishing","other"}
