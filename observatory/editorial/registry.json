@@ -1,5 +1,5 @@
 {
-  "manifest": "https://crowleycoofficial-ops.github.io/data-manifest.json",
+  "manifest": "https://www.luxferox.eu/data-manifest.json",
   "promotion": "none",
   "records": {
     "substack-01cde9fc2b0e779b7f4a": {
@@ -913,11 +913,35 @@
     "substack-c46fe3f53da442acc1f5": {
       "coverage": "full-text",
       "date": "2026-02-11",
+      "erratum": {
+        "date": "2026-12-13",
+        "id": "ndaa-fy2024",
+        "sources": [
+          {
+            "title": "Public Law 118-31, §§ 1841–1843",
+            "url": "https://www.govinfo.gov/content/pkg/PLAW-118publ31/pdf/PLAW-118publ31.pdf"
+          },
+          {
+            "title": "FY2024 NDAA Joint Explanatory Statement, p. 1330",
+            "url": "https://www.armed-services.senate.gov/imo/media/doc/fy24_ndaa_joint_explanatory_statement.pdf"
+          }
+        ],
+        "status": "corrected",
+        "text": {
+          "en": "The Senate proposal contemplated an independent UAP review board and eminent domain authority. The enacted FY2024 NDAA (Public Law 118-31, §§ 1841–1843) establishes a records collection, requires transfer and review of records and governs disclosure. The final law omitted the review board and eminent domain authority. Conclusions in the article that rely on their enactment should be read in light of this correction.",
+          "fr": "La proposition du Sénat envisageait une commission indépendante de révision et un pouvoir d’expropriation concernant les UAP. Le NDAA FY2024 promulgué (Public Law 118-31, §§ 1841–1843) établit une collection d’archives, prévoit le transfert et l’examen des dossiers et encadre leur divulgation. La commission et le pouvoir d’expropriation ont été écartés du texte final. Toute conclusion de l’article fondée sur leur adoption doit être relue à la lumière de cette correction."
+        },
+        "title": {
+          "en": "Erratum · FY2024 NDAA",
+          "fr": "Erratum · NDAA FY2024"
+        }
+      },
       "evidence_scope": "editorial-only",
       "id": "substack-c46fe3f53da442acc1f5",
       "reference_count": 1,
       "source": "https://francoismathieu.substack.com/p/from-grusch-to-ndaa-2024-tracing",
       "status": "author-editorial-unreviewed",
+      "text_scope": "historical-original",
       "text_sha256": "2f24dd4b13df47cff06491ac6b8110115153173ec08f8d3f42b4e0626dcfe274",
       "title": "From Grusch to NDAA 2024: Tracing the Trajectory of a Secret Program on Non-Human Technologies",
       "topics": [
@@ -961,11 +985,31 @@
     "substack-cf7f0b5fea30de4b3b06": {
       "coverage": "full-text",
       "date": "2026-02-10",
+      "erratum": {
+        "date": "2026-12-13",
+        "id": "jqtm",
+        "sources": [
+          {
+            "title": "AGI Lux Ferox — ZENODO_INDEX.md",
+            "url": "https://github.com/crowleycoofficial-ops/AGI-Lux-Ferox/blob/c4db85ceb2485e2582b7a6cddd70ea6854ce591b/ZENODO_INDEX.md"
+          }
+        ],
+        "status": "awaiting-author-confirmation",
+        "text": {
+          "en": "The French and English expansions in the historical article do not correspond to the initials JQTM. Janusian Quantum Topology appears as a title in the author's index, which does not establish the full expansion of the acronym. The original definition awaits the author's confirmation.",
+          "fr": "Les développements français et anglais donnés dans l’article historique ne correspondent pas aux initiales JQTM. Le titre Janusian Quantum Topology figure dans l’index de l’auteur, qui ne suffit pas à établir le développement complet de l’acronyme. La définition originale reste à confirmer par l’auteur."
+        },
+        "title": {
+          "en": "Terminology note · JQTM",
+          "fr": "Note terminologique · JQTM"
+        }
+      },
       "evidence_scope": "editorial-only",
       "id": "substack-cf7f0b5fea30de4b3b06",
       "reference_count": 1,
       "source": "https://francoismathieu.substack.com/p/the-legacy-framework-as-a-performative",
       "status": "author-editorial-unreviewed",
+      "text_scope": "historical-original",
       "text_sha256": "86afade49aeb893619ee5082a09cc4fe8b39886850d95551170f405a1ee7068e",
       "title": "The LEGACY Framework as a Performative Strategic Tool",
       "topics": [
@@ -1131,7 +1175,7 @@
     }
   },
   "schema": "lf.miners.editorial.registry.v1",
-  "source": "https://crowleycoofficial-ops.github.io/substack-miners.json",
-  "source_sha256": "0f2e30698087692bb925e944c89990108ba03a8f7e7036c3dffe38344ca4d17a",
+  "source": "https://www.luxferox.eu/substack-miners.json",
+  "source_sha256": "735d5f4fbe4dcbcc099dd10ae45b55c1374f1b0752dc2c48e1527ef158bf67f3",
   "total": 71
 }

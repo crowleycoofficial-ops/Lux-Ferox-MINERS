@@ -12,6 +12,8 @@ BASE="https://www.luxferox.eu/"
 SOURCE="https://francoismathieu.substack.com"
 MAX=8*1024*1024
 TOPICS={"ai","uap","history","craft","science","society","publishing","other"}
+FIELDS={"id","source","title","date","topics","coverage","text_sha256","reference_count","status","evidence_scope"}
+ERRATUM_FIELDS={"erratum","text_scope"}
 ROOT=Path(__file__).resolve().parents[1]/"observatory"/"editorial"
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kw): return None
@@ -22,6 +24,33 @@ def fetch(path):
         raw=r.read(MAX+1)
     if len(raw)>MAX:raise ValueError("Document too large")
     return raw
+def bounded_text(value,limit):
+    return isinstance(value,str) and bool(value.strip()) and len(value)<=limit
+
+def validate_erratum(record):
+    erratum=record["erratum"]
+    if (record["text_scope"]!="historical-original" or record["coverage"]!="full-text"
+        or not isinstance(erratum,dict) or set(erratum)!={"id","date","status","title","text","sources"}
+        or not bounded_text(erratum["id"],100) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",erratum["id"])
+        or not bounded_text(erratum["date"],10) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}",erratum["date"])
+        or erratum["status"] not in ("corrected","awaiting-author-confirmation")):
+        raise ValueError("Invalid editorial erratum")
+    date.fromisoformat(erratum["date"])
+    for key,limit in (("title",600),("text",10000)):
+        item=erratum[key]
+        if not isinstance(item,dict) or set(item)!={"fr","en"} or not all(bounded_text(v,limit) for v in item.values()):
+            raise ValueError("Invalid bilingual erratum")
+    sources=erratum["sources"]
+    if not isinstance(sources,list) or not 1<=len(sources)<=20:raise ValueError("Invalid erratum sources")
+    for source in sources:
+        if (not isinstance(source,dict) or set(source)!={"title","url"}
+            or not bounded_text(source["title"],600) or not bounded_text(source["url"],2048)
+            or any(ch.isspace() or ord(ch)<32 for ch in source["url"])):
+            raise ValueError("Invalid erratum source")
+        url=urlsplit(source["url"])
+        if url.scheme!="https" or not url.hostname or url.username is not None or url.password is not None:
+            raise ValueError("Invalid erratum source URL")
+
 def validate(raw,manifest):
     checks=json.loads(manifest)
     if checks.get("algorithm")!="SHA-256":raise ValueError("Invalid manifest algorithm")
@@ -34,7 +63,9 @@ def validate(raw,manifest):
     if not isinstance(records,list) or len(records)>10000:raise ValueError("Invalid records")
     result={}
     for x in records:
-        if set(x)!={"id","source","title","date","topics","coverage","text_sha256","reference_count","status","evidence_scope"}:raise ValueError("Unexpected record fields")
+        if not isinstance(x,dict) or set(x) not in (FIELDS,FIELDS|ERRATUM_FIELDS):
+            raise ValueError("Unexpected record fields")
+        if "erratum" in x:validate_erratum(x)
         u=urlsplit(x["source"])
         if u.scheme!="https" or u.netloc!="francoismathieu.substack.com" or not re.fullmatch(r"/p/[a-zA-Z0-9_-]+",u.path) or u.query or u.fragment:raise ValueError("Invalid source URL")
         ident="substack-"+hashlib.sha256(x["source"].encode()).hexdigest()[:20]

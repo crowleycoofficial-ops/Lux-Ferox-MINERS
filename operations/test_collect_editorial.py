@@ -16,6 +16,44 @@ class EditorialTests(unittest.TestCase):
         result=c.validate(*self.pack(self.fixture()))
         self.assertEqual(result["total"],1)
         self.assertEqual(result["promotion"],"none")
+    def with_erratum(self):
+        p=self.fixture(); row=p["records"][0]
+        row.update(text_scope="historical-original",erratum={
+            "id":"test-correction","date":"2026-12-13","status":"corrected",
+            "title":{"fr":"Erratum","en":"Correction"},
+            "text":{"fr":"Texte corrigé.","en":"Corrected text."},
+            "sources":[{"title":"Public source","url":"https://example.org/correction"}],
+        })
+        return p,row
+    def test_preserve_erratum_without_promotion(self):
+        p,row=self.with_erratum()
+        for status in ("corrected","awaiting-author-confirmation"):
+            with self.subTest(status=status):
+                row["erratum"]["status"]=status
+                result=c.validate(*self.pack(p))
+                self.assertEqual(result["records"][row["id"]],row)
+                self.assertEqual(result["promotion"],"none")
+    def test_reject_partial_or_unknown_extension(self):
+        for key in ("text_scope","erratum","unknown"):
+            with self.subTest(key=key):
+                p,row=self.with_erratum()
+                if key=="unknown": row[key]=True
+                else: del row[key]
+                with self.assertRaises(ValueError):c.validate(*self.pack(p))
+    def test_reject_malformed_erratum(self):
+        mutations=[
+            lambda row: row.update(text_scope="corrected"),
+            lambda row: row.update(coverage="metadata",text_sha256=None),
+            lambda row: row["erratum"].update(status="verified"),
+            lambda row: row["erratum"].update(date="2026-02-31"),
+            lambda row: row["erratum"]["text"].pop("fr"),
+            lambda row: row["erratum"]["sources"][0].update(url="javascript:alert(1)"),
+            lambda row: row.update(evidence_scope="verified"),
+        ]
+        for index, mutate in enumerate(mutations):
+            with self.subTest(index=index):
+                p,row=self.with_erratum(); mutate(row)
+                with self.assertRaises(ValueError):c.validate(*self.pack(p))
     def test_tampering(self):
         raw,manifest=self.pack(self.fixture())
         with self.assertRaises(ValueError):c.validate(raw+b" ",manifest)
