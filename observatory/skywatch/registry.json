@@ -54,6 +54,24 @@
       "title": "Feedback Motion Planning for Long-Range Autonomous Underwater Vehicles",
       "topic": "auv"
     },
+    "2007.01691v3": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://arxiv.org/abs/2007.01691v3",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/feed/entry/1",
+          "query": "all:\"unmanned surface vehicle\" AND all:\"ocean\"",
+          "response_sha256": "e6b964004ef5db2a7c94d20ab0dd1dc801fab570ca9bb1d374e014e1c5c8f492"
+        }
+      },
+      "pointer": "/feed/entry/1",
+      "query": "all:\"unmanned surface vehicle\" AND all:\"ocean\"",
+      "response_sha256": "e6b964004ef5db2a7c94d20ab0dd1dc801fab570ca9bb1d374e014e1c5c8f492",
+      "status": "METADATA_ONLY",
+      "title": "Unmanned Surface Vehicle Path Planning from the Perspective of Multi-Modality Constraints: A Comprehensive Analysis",
+      "topic": "usv"
+    },
     "2008.02115v1": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://arxiv.org/abs/2008.02115v1",
@@ -107,6 +125,42 @@
       "status": "METADATA_ONLY",
       "title": "Deep Learning for UAV-based Object Detection and Tracking: A Survey",
       "topic": "uav"
+    },
+    "2112.03685v1": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://arxiv.org/abs/2112.03685v1",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/feed/entry/0",
+          "query": "all:\"unmanned surface vehicle\" AND all:\"ocean\"",
+          "response_sha256": "e6b964004ef5db2a7c94d20ab0dd1dc801fab570ca9bb1d374e014e1c5c8f492"
+        }
+      },
+      "pointer": "/feed/entry/0",
+      "query": "all:\"unmanned surface vehicle\" AND all:\"ocean\"",
+      "response_sha256": "e6b964004ef5db2a7c94d20ab0dd1dc801fab570ca9bb1d374e014e1c5c8f492",
+      "status": "METADATA_ONLY",
+      "title": "A low-cost wave-solar powered Unmanned Surface Vehicle",
+      "topic": "usv"
+    },
+    "2204.10826v2": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://arxiv.org/abs/2204.10826v2",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/feed/entry/2",
+          "query": "all:\"unmanned surface vehicle\" AND all:\"ocean\"",
+          "response_sha256": "e6b964004ef5db2a7c94d20ab0dd1dc801fab570ca9bb1d374e014e1c5c8f492"
+        }
+      },
+      "pointer": "/feed/entry/2",
+      "query": "all:\"unmanned surface vehicle\" AND all:\"ocean\"",
+      "response_sha256": "e6b964004ef5db2a7c94d20ab0dd1dc801fab570ca9bb1d374e014e1c5c8f492",
+      "status": "METADATA_ONLY",
+      "title": "A Fully-autonomous Framework of Unmanned Surface Vehicles in Maritime Environments using Gaussian Process Motion Planning",
+      "topic": "usv"
     },
     "2303.08672v1": {
       "first_seen": "2026-12-05T14:41:09.418947+00:00",
@@ -400,6 +454,16 @@
       "title": "UFOs",
       "topic": "information-mediation"
     },
+    "10.1007/978-3-031-34398-8_10": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1007/978-3-031-34398-8_10",
+      "pointer": "/message/items/0",
+      "query": "science communication framing uncertainty unidentified aerial phenomena",
+      "response_sha256": "aa65eb0080b0a1a836549df3466673f1ac1cf85f08205fb8aa8f115f91792bc1",
+      "status": "METADATA_ONLY",
+      "title": "Are UFOs Cargo?",
+      "topic": "information-mediation"
+    },
     "10.1007/978-3-031-34398-8_13": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://doi.org/10.1007/978-3-031-34398-8_13",
@@ -418,6 +482,26 @@
       "response_sha256": "a04fbfb725e49a84346c03298496337cec30fc2bd931c3ef3f963c48f9aa1d15",
       "status": "METADATA_ONLY",
       "title": "Some Flight Characteristics",
+      "topic": "information-mediation"
+    },
+    "10.1007/978-3-031-34398-8_8": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1007/978-3-031-34398-8_8",
+      "pointer": "/message/items/1",
+      "query": "science communication framing uncertainty unidentified aerial phenomena",
+      "response_sha256": "aa65eb0080b0a1a836549df3466673f1ac1cf85f08205fb8aa8f115f91792bc1",
+      "status": "METADATA_ONLY",
+      "title": "Abductions and Experiences",
+      "topic": "information-mediation"
+    },
+    "10.1007/978-3-031-34398-8_9": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1007/978-3-031-34398-8_9",
+      "pointer": "/message/items/2",
+      "query": "science communication framing uncertainty unidentified aerial phenomena",
+      "response_sha256": "aa65eb0080b0a1a836549df3466673f1ac1cf85f08205fb8aa8f115f91792bc1",
+      "status": "METADATA_ONLY",
+      "title": "Crash Retreivals and UFO Materials",
       "topic": "information-mediation"
     },
     "10.1007/978-3-319-16649-0_14": {
@@ -455,6 +539,24 @@
       "status": "METADATA_ONLY",
       "title": "Autonomous Underwater Vehicle Docking",
       "topic": "auv"
+    },
+    "10.1007/978-3-319-60137-3_4": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1007/978-3-319-60137-3_4",
+      "platform_queries": {
+        "asv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/2",
+          "query": "autonomous surface vehicle monitoring",
+          "response_sha256": "0efb6a08a8691c12154a715dbaed9698e49c5ae9b00416e505a8682e65cc1e30"
+        }
+      },
+      "pointer": "/message/items/2",
+      "query": "autonomous surface vehicle monitoring",
+      "response_sha256": "0efb6a08a8691c12154a715dbaed9698e49c5ae9b00416e505a8682e65cc1e30",
+      "status": "METADATA_ONLY",
+      "title": "A Path Planning Approach of an Autonomous Surface Vehicle for Water Quality Monitoring Using Evolutionary Computation",
+      "topic": "asv"
     },
     "10.1007/978-981-10-6946-8_300051": {
       "first_seen": "2026-12-05T20:44:49.140817+00:00",
@@ -654,6 +756,24 @@
       "title": "Simulation of Remotely Operated Vehicle",
       "topic": "rov"
     },
+    "10.1007/978-981-15-6511-3_3": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1007/978-981-15-6511-3_3",
+      "platform_queries": {
+        "rov": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/1",
+          "query": "remotely operated vehicle marine",
+          "response_sha256": "d36bf4ad4337bf2613bde80abde809ef042f6088c014d81161348ae1c603c9fe"
+        }
+      },
+      "pointer": "/message/items/1",
+      "query": "remotely operated vehicle marine",
+      "response_sha256": "d36bf4ad4337bf2613bde80abde809ef042f6088c014d81161348ae1c603c9fe",
+      "status": "METADATA_ONLY",
+      "title": "Identification of Remotely Operated Vehicle and Benchmark ROV Model",
+      "topic": "rov"
+    },
     "10.1007/978-981-15-6511-3_4": {
       "first_seen": "2026-12-06T12:43:10.950293+00:00",
       "locator": "https://doi.org/10.1007/978-981-15-6511-3_4",
@@ -671,6 +791,16 @@
       "status": "METADATA_ONLY",
       "title": "Control Systems Design of Remotely Operated Vehicle",
       "topic": "rov"
+    },
+    "10.1007/s00769-008-0371-0": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1007/s00769-008-0371-0",
+      "pointer": "/message/items/2",
+      "query": "astronomical transient observation measurement uncertainty reproducibility",
+      "response_sha256": "68cae2a123decbeabeb9477634c5876219988c53870d795ea3bd8cc6af43135a",
+      "status": "METADATA_ONLY",
+      "title": "Measurement uncertainty is not synonym of measurement repeatability or measurement reproducibility...",
+      "topic": "observation-methodology"
     },
     "10.1007/s11804-013-1215-9": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
@@ -728,6 +858,24 @@
       "title": "Military–Industrial Complex, Organization and History",
       "topic": "institutional-history"
     },
+    "10.1016/j.apor.2021.102799": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1016/j.apor.2021.102799",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/1",
+          "query": "unmanned surface vehicle ocean",
+          "response_sha256": "11f8cbf499bf50af602f2f25286dc20d9fb88ed950fa62a7884db8292a8b241e"
+        }
+      },
+      "pointer": "/message/items/1",
+      "query": "unmanned surface vehicle ocean",
+      "response_sha256": "11f8cbf499bf50af602f2f25286dc20d9fb88ed950fa62a7884db8292a8b241e",
+      "status": "METADATA_ONLY",
+      "title": "Collision avoidance guidance and control scheme for vector propulsion unmanned surface vehicle with disturbance",
+      "topic": "usv"
+    },
     "10.1016/j.langcom.2022.11.005": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://doi.org/10.1016/j.langcom.2022.11.005",
@@ -737,6 +885,34 @@
       "status": "METADATA_ONLY",
       "title": "“I don't mean extradimensional in a woo-woo sense”: Doing non-explanation in discussions of unidentified aerial phenomena",
       "topic": "information-mediation"
+    },
+    "10.1016/j.measen.2021.100075": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1016/j.measen.2021.100075",
+      "pointer": "/message/items/0",
+      "query": "astronomical transient observation measurement uncertainty reproducibility",
+      "response_sha256": "68cae2a123decbeabeb9477634c5876219988c53870d795ea3bd8cc6af43135a",
+      "status": "METADATA_ONLY",
+      "title": "Uncertainty assessments based on observation and measurement equations",
+      "topic": "observation-methodology"
+    },
+    "10.1016/j.oceaneng.2005.11.012": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1016/j.oceaneng.2005.11.012",
+      "platform_queries": {
+        "auv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/0",
+          "query": "autonomous underwater vehicle ocean",
+          "response_sha256": "c36d49d0f4c8af238abff7166d725961145b80afcf2d690c7a0b09e38b0eefc2"
+        }
+      },
+      "pointer": "/message/items/0",
+      "query": "autonomous underwater vehicle ocean",
+      "response_sha256": "c36d49d0f4c8af238abff7166d725961145b80afcf2d690c7a0b09e38b0eefc2",
+      "status": "METADATA_ONLY",
+      "title": "A waypoint-tracking controller for a biomimetic autonomous underwater vehicle",
+      "topic": "auv"
     },
     "10.1016/j.oceaneng.2012.07.022": {
       "first_seen": "2026-12-05T20:44:49.140817+00:00",
@@ -844,6 +1020,24 @@
       "response_sha256": "d61921f5894e9b26a8acbebca9adbefc390037e3f0b231e4e713ad56e8131d4b",
       "status": "METADATA_ONLY",
       "title": "Underwater surface scan utilizing an unmanned underwater vehicle with sampled range information",
+      "topic": "usv"
+    },
+    "10.1016/j.oceaneng.2020.107973": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1016/j.oceaneng.2020.107973",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/2",
+          "query": "unmanned surface vehicle ocean",
+          "response_sha256": "11f8cbf499bf50af602f2f25286dc20d9fb88ed950fa62a7884db8292a8b241e"
+        }
+      },
+      "pointer": "/message/items/2",
+      "query": "unmanned surface vehicle ocean",
+      "response_sha256": "11f8cbf499bf50af602f2f25286dc20d9fb88ed950fa62a7884db8292a8b241e",
+      "status": "METADATA_ONLY",
+      "title": "Optimal motion controllers for an unmanned surface vehicle to track a maneuvering underwater target based on coarse range-bearing measurements",
       "topic": "usv"
     },
     "10.1016/j.oceaneng.2021.109890": {
@@ -1036,6 +1230,16 @@
       "title": "‘Navigating sovereignty under a Cold War military industrial colonial complex: US military empire and Marshallese decolonization’",
       "topic": "institutional-history"
     },
+    "10.1080/14682745.2020.1842876": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1080/14682745.2020.1842876",
+      "pointer": "/message/items/2",
+      "query": "military industrial complex history",
+      "response_sha256": "97482c6da5a61cd1ba7b83fd96650d99cb5e0f7cf172688cf9bff42c9b424f57",
+      "status": "METADATA_ONLY",
+      "title": "Experiencing the Cold War at Shanghai’s secret military industrial complex",
+      "topic": "institutional-history"
+    },
     "10.1088/978-0-7503-6462-1ch13": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://doi.org/10.1088/978-0-7503-6462-1ch13",
@@ -1164,6 +1368,24 @@
       "title": "Integrated mission planning architectures for unmanned underwater vehicles",
       "topic": "uuv"
     },
+    "10.1109/auv.1994.518598": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1109/auv.1994.518598",
+      "platform_queries": {
+        "auv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/2",
+          "query": "autonomous underwater vehicle ocean",
+          "response_sha256": "c36d49d0f4c8af238abff7166d725961145b80afcf2d690c7a0b09e38b0eefc2"
+        }
+      },
+      "pointer": "/message/items/2",
+      "query": "autonomous underwater vehicle ocean",
+      "response_sha256": "c36d49d0f4c8af238abff7166d725961145b80afcf2d690c7a0b09e38b0eefc2",
+      "status": "METADATA_ONLY",
+      "title": "1994 Symposium on Autonomous Underwater Vehicle Technology",
+      "topic": "auv"
+    },
     "10.1109/auv.1996.532394": {
       "first_seen": "2026-12-06T12:43:10.950293+00:00",
       "locator": "https://doi.org/10.1109/auv.1996.532394",
@@ -1236,6 +1458,24 @@
       "title": "Autonomous Underwater Vehicle Model-Based High-Gain Observer for Ocean Current Estimation",
       "topic": "auv"
     },
+    "10.1109/auv.2018.8729776": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1109/auv.2018.8729776",
+      "platform_queries": {
+        "asv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/1",
+          "query": "autonomous surface vehicle monitoring",
+          "response_sha256": "0efb6a08a8691c12154a715dbaed9698e49c5ae9b00416e505a8682e65cc1e30"
+        }
+      },
+      "pointer": "/message/items/1",
+      "query": "autonomous surface vehicle monitoring",
+      "response_sha256": "0efb6a08a8691c12154a715dbaed9698e49c5ae9b00416e505a8682e65cc1e30",
+      "status": "METADATA_ONLY",
+      "title": "Design of a Reconfigurable Autonomous Underwater Vehicle for Offshore Platform Monitoring and Intervention",
+      "topic": "asv"
+    },
     "10.1109/auv.2018.8729815": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://doi.org/10.1109/auv.2018.8729815",
@@ -1253,6 +1493,24 @@
       "status": "METADATA_ONLY",
       "title": "Guidance of an Autonomous Surface Vehicle for Underwater Navigation Aid",
       "topic": "asv"
+    },
+    "10.1109/auv61864.2024.11030790": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1109/auv61864.2024.11030790",
+      "platform_queries": {
+        "auv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/1",
+          "query": "autonomous underwater vehicle ocean",
+          "response_sha256": "c36d49d0f4c8af238abff7166d725961145b80afcf2d690c7a0b09e38b0eefc2"
+        }
+      },
+      "pointer": "/message/items/1",
+      "query": "autonomous underwater vehicle ocean",
+      "response_sha256": "c36d49d0f4c8af238abff7166d725961145b80afcf2d690c7a0b09e38b0eefc2",
+      "status": "METADATA_ONLY",
+      "title": "Ocean state estimation via interior-plus-surface quasigeostrophy integrated with measurements onboard an autonomous underwater vehicle",
+      "topic": "auv"
     },
     "10.1109/icacc.2009.50": {
       "first_seen": "2026-12-05T15:44:55.741349+00:00",
@@ -1326,6 +1584,34 @@
       "title": "Autonomous Surface Vehicle for Real-time Monitoring of Water Bodies in Bangladesh",
       "topic": "asv"
     },
+    "10.1109/isemc.2005.1513578": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1109/isemc.2005.1513578",
+      "pointer": "/message/items/1",
+      "query": "astronomical transient observation measurement uncertainty reproducibility",
+      "response_sha256": "68cae2a123decbeabeb9477634c5876219988c53870d795ea3bd8cc6af43135a",
+      "status": "METADATA_ONLY",
+      "title": "Controling measurement reproducibility and uncertainty in reverberation chambers",
+      "topic": "observation-methodology"
+    },
+    "10.1109/oceans.1981.1151687": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1109/oceans.1981.1151687",
+      "platform_queries": {
+        "uuv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/1",
+          "query": "unmanned underwater vehicle survey",
+          "response_sha256": "7dacd3e30b301aeaca367426c69e781ab2fdf179dbb656a634287c2046d2066f"
+        }
+      },
+      "pointer": "/message/items/1",
+      "query": "unmanned underwater vehicle survey",
+      "response_sha256": "7dacd3e30b301aeaca367426c69e781ab2fdf179dbb656a634287c2046d2066f",
+      "status": "METADATA_ONLY",
+      "title": "Robot II, A Small Unmanned Untethered Underwater Vehicle",
+      "topic": "uuv"
+    },
     "10.1109/oceans.1994.363965": {
       "first_seen": "2026-12-06T12:43:10.950293+00:00",
       "locator": "https://doi.org/10.1109/oceans.1994.363965",
@@ -1397,6 +1683,24 @@
       "status": "METADATA_ONLY",
       "title": "Experimental evaluation of an Autonomous Surface Vehicle for water quality and greenhouse gas emission monitoring",
       "topic": "asv"
+    },
+    "10.1109/ut.2015.7108223": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1109/ut.2015.7108223",
+      "platform_queries": {
+        "uuv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/0",
+          "query": "unmanned underwater vehicle survey",
+          "response_sha256": "7dacd3e30b301aeaca367426c69e781ab2fdf179dbb656a634287c2046d2066f"
+        }
+      },
+      "pointer": "/message/items/0",
+      "query": "unmanned underwater vehicle survey",
+      "response_sha256": "7dacd3e30b301aeaca367426c69e781ab2fdf179dbb656a634287c2046d2066f",
+      "status": "METADATA_ONLY",
+      "title": "Embedded Wireless Data Acquisition system for unmanned vehicle in underwater environment",
+      "topic": "uuv"
     },
     "10.1109/ut.2015.7108311": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
@@ -1742,6 +2046,42 @@
       "title": "The JASON Remotely Operated Vehicle System",
       "topic": "rov"
     },
+    "10.21236/ada333996": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.21236/ada333996",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/0",
+          "query": "unmanned surface vehicle ocean",
+          "response_sha256": "11f8cbf499bf50af602f2f25286dc20d9fb88ed950fa62a7884db8292a8b241e"
+        }
+      },
+      "pointer": "/message/items/0",
+      "query": "unmanned surface vehicle ocean",
+      "response_sha256": "11f8cbf499bf50af602f2f25286dc20d9fb88ed950fa62a7884db8292a8b241e",
+      "status": "METADATA_ONLY",
+      "title": "Deep Ocean Unmanned Vehicle Program",
+      "topic": "usv"
+    },
+    "10.21236/ada467041": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.21236/ada467041",
+      "platform_queries": {
+        "glider": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/0",
+          "query": "underwater glider",
+          "response_sha256": "3757373a1e1cf55d3e172ed88edbabdb24422b84d2bc35a480e1a0f82dcca709"
+        }
+      },
+      "pointer": "/message/items/0",
+      "query": "underwater glider",
+      "response_sha256": "3757373a1e1cf55d3e172ed88edbabdb24422b84d2bc35a480e1a0f82dcca709",
+      "status": "METADATA_ONLY",
+      "title": "Research on Operational Aspects of Large Autonomous Underwater Glider Fleets",
+      "topic": "glider"
+    },
     "10.21236/ada496168": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
       "locator": "https://doi.org/10.21236/ada496168",
@@ -1946,6 +2286,24 @@
       "title": "Counterintuitive Mothering in the Media-Military-Industrial Complex",
       "topic": "institutional-history"
     },
+    "10.23860/thesis-hara-scott-2018": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.23860/thesis-hara-scott-2018",
+      "platform_queries": {
+        "asv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/0",
+          "query": "autonomous surface vehicle monitoring",
+          "response_sha256": "0efb6a08a8691c12154a715dbaed9698e49c5ae9b00416e505a8682e65cc1e30"
+        }
+      },
+      "pointer": "/message/items/0",
+      "query": "autonomous surface vehicle monitoring",
+      "response_sha256": "0efb6a08a8691c12154a715dbaed9698e49c5ae9b00416e505a8682e65cc1e30",
+      "status": "METADATA_ONLY",
+      "title": "DEVELOPMENT OF A PUMP-DRIVEN VERTICAL PROFILER FOR AN AUTONOMOUS SURFACE VEHICLE",
+      "topic": "asv"
+    },
     "10.23860/thesis-perkins-matthew-2018": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
       "locator": "https://doi.org/10.23860/thesis-perkins-matthew-2018",
@@ -2000,6 +2358,16 @@
       "title": "Dynamic Autonomous Surface Vehicle Control and Applications in Environmental Monitoring",
       "topic": "asv"
     },
+    "10.24415/9789400604551-059": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.24415/9789400604551-059",
+      "pointer": "/message/items/1",
+      "query": "military industrial complex history",
+      "response_sha256": "97482c6da5a61cd1ba7b83fd96650d99cb5e0f7cf172688cf9bff42c9b424f57",
+      "status": "METADATA_ONLY",
+      "title": "58 Capitalism after Military Intervention: Vehbi Koç and the Military-Industrial Complex",
+      "topic": "institutional-history"
+    },
     "10.24868/11073": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
       "locator": "https://doi.org/10.24868/11073",
@@ -2017,6 +2385,24 @@
       "status": "METADATA_ONLY",
       "title": "Naval Autonomous Surface Vehicle Recoverability",
       "topic": "asv"
+    },
+    "10.26226/morressier.606f15dd30a2e980041f2390": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.26226/morressier.606f15dd30a2e980041f2390",
+      "platform_queries": {
+        "uuv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/2",
+          "query": "unmanned underwater vehicle survey",
+          "response_sha256": "7dacd3e30b301aeaca367426c69e781ab2fdf179dbb656a634287c2046d2066f"
+        }
+      },
+      "pointer": "/message/items/2",
+      "query": "unmanned underwater vehicle survey",
+      "response_sha256": "7dacd3e30b301aeaca367426c69e781ab2fdf179dbb656a634287c2046d2066f",
+      "status": "METADATA_ONLY",
+      "title": "1aSPa1 - Passive acoustic detection and tracking of an unmanned underwater vehicle from motor noise",
+      "topic": "uuv"
     },
     "10.26748/ksoe.2020.036": {
       "first_seen": "2026-12-05T15:44:55.741349+00:00",
@@ -2053,6 +2439,24 @@
       "status": "METADATA_ONLY",
       "title": "Design of a Low-Cost Open-Source Underwater Glider",
       "topic": "glider"
+    },
+    "10.3390/jmse10040485": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.3390/jmse10040485",
+      "platform_queries": {
+        "rov": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/0",
+          "query": "remotely operated vehicle marine",
+          "response_sha256": "d36bf4ad4337bf2613bde80abde809ef042f6088c014d81161348ae1c603c9fe"
+        }
+      },
+      "pointer": "/message/items/0",
+      "query": "remotely operated vehicle marine",
+      "response_sha256": "d36bf4ad4337bf2613bde80abde809ef042f6088c014d81161348ae1c603c9fe",
+      "status": "METADATA_ONLY",
+      "title": "Underwater Absorber for a Remotely Operated Vehicle",
+      "topic": "rov"
     },
     "10.3403/03076532": {
       "first_seen": "2026-12-06T12:43:10.950293+00:00",
@@ -2123,6 +2527,24 @@
       "status": "METADATA_ONLY",
       "title": "2. Counterintuitive Mothering in the Media-Military- Industrial Complex",
       "topic": "institutional-history"
+    },
+    "10.36227/techrxiv.19753780": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.36227/techrxiv.19753780",
+      "platform_queries": {
+        "glider": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/2",
+          "query": "underwater glider",
+          "response_sha256": "3757373a1e1cf55d3e172ed88edbabdb24422b84d2bc35a480e1a0f82dcca709"
+        }
+      },
+      "pointer": "/message/items/2",
+      "query": "underwater glider",
+      "response_sha256": "3757373a1e1cf55d3e172ed88edbabdb24422b84d2bc35a480e1a0f82dcca709",
+      "status": "METADATA_ONLY",
+      "title": "Electronics System Design of a Compact Underwater Glider",
+      "topic": "glider"
     },
     "10.36227/techrxiv.20480262": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
@@ -2231,6 +2653,24 @@
       "status": "METADATA_ONLY",
       "title": "Intelligent Condition Monitoring System (ICMS) for Oceanic Unmanned Air Vehicle (UAV), Unmanned Surface Vehicle (USV) and Autonomous Underwater Vehicle (AUV), Robots: a feasibility study",
       "topic": "asv"
+    },
+    "10.36535/0869-4176-2022-06-9": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.36535/0869-4176-2022-06-9",
+      "platform_queries": {
+        "uav": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/0",
+          "query": "unmanned aerial vehicle environmental monitoring",
+          "response_sha256": "e4540e2d1bd8086f9200142fc78d852bb620760939acbcc0ffd672a34276ee07"
+        }
+      },
+      "pointer": "/message/items/0",
+      "query": "unmanned aerial vehicle environmental monitoring",
+      "response_sha256": "e4540e2d1bd8086f9200142fc78d852bb620760939acbcc0ffd672a34276ee07",
+      "status": "METADATA_ONLY",
+      "title": "UNMANNED AERIAL VEHICLE COMPLEXES FOR ENVIRONMENTAL MONITORING AND GEOPHYSICAL EXPLORATION",
+      "topic": "uav"
     },
     "10.3724/sp.j.1218.2011.00360": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
@@ -2356,6 +2796,24 @@
       "title": "Has President Eisenhower’s Warning About The Military-Industrial Complex Come True?",
       "topic": "institutional-history"
     },
+    "10.5220/0005019102000207": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5220/0005019102000207",
+      "platform_queries": {
+        "rov": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/2",
+          "query": "remotely operated vehicle marine",
+          "response_sha256": "d36bf4ad4337bf2613bde80abde809ef042f6088c014d81161348ae1c603c9fe"
+        }
+      },
+      "pointer": "/message/items/2",
+      "query": "remotely operated vehicle marine",
+      "response_sha256": "d36bf4ad4337bf2613bde80abde809ef042f6088c014d81161348ae1c603c9fe",
+      "status": "METADATA_ONLY",
+      "title": "Observer-based controller Design for Remotely Operated Vehicle ROV",
+      "topic": "rov"
+    },
     "10.5220/0012696400003702": {
       "first_seen": "2026-12-06T12:43:10.950293+00:00",
       "locator": "https://doi.org/10.5220/0012696400003702",
@@ -2391,6 +2849,24 @@
       "status": "METADATA_ONLY",
       "title": "Enhancing Functional Reliability of Autonomous Vehicle Safety Monitoring in Curves",
       "topic": "asv"
+    },
+    "10.52293/wes.2025.4.1066": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.52293/wes.2025.4.1066",
+      "platform_queries": {
+        "uav": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/2",
+          "query": "unmanned aerial vehicle environmental monitoring",
+          "response_sha256": "e4540e2d1bd8086f9200142fc78d852bb620760939acbcc0ffd672a34276ee07"
+        }
+      },
+      "pointer": "/message/items/2",
+      "query": "unmanned aerial vehicle environmental monitoring",
+      "response_sha256": "e4540e2d1bd8086f9200142fc78d852bb620760939acbcc0ffd672a34276ee07",
+      "status": "METADATA_ONLY",
+      "title": "3D mapping with Unmanned Aerial Vehicle",
+      "topic": "uav"
     },
     "10.5296/npa.v9i3-4.12021": {
       "first_seen": "2026-12-05T20:44:49.140817+00:00",
@@ -2464,6 +2940,24 @@
       "title": "INTELLIGENT COMPLEX MONITORING SYSTEM USING UNMANNED AERIAL  VEHICLES",
       "topic": "uav"
     },
+    "10.5772/24750": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5772/24750",
+      "platform_queries": {
+        "glider": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/message/items/1",
+          "query": "underwater glider",
+          "response_sha256": "3757373a1e1cf55d3e172ed88edbabdb24422b84d2bc35a480e1a0f82dcca709"
+        }
+      },
+      "pointer": "/message/items/1",
+      "query": "underwater glider",
+      "response_sha256": "3757373a1e1cf55d3e172ed88edbabdb24422b84d2bc35a480e1a0f82dcca709",
+      "status": "METADATA_ONLY",
+      "title": "Hydrodynamic Characteristics of the Main Parts of a Hybrid-Driven Underwater Glider PETREL",
+      "topic": "glider"
+    },
     "10.5772/63795": {
       "first_seen": "2026-12-05T20:44:49.140817+00:00",
       "locator": "https://doi.org/10.5772/63795",
@@ -2517,6 +3011,16 @@
       "status": "METADATA_ONLY",
       "title": "Perspective Chapter: Advances in Vegetation Indices, Vegetation Dynamics and Multisensor Mini-UAV Technologies for Environmental Monitoring",
       "topic": "uav"
+    },
+    "10.59962/9780774868976-003": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.59962/9780774868976-003",
+      "pointer": "/message/items/0",
+      "query": "military industrial complex history",
+      "response_sha256": "97482c6da5a61cd1ba7b83fd96650d99cb5e0f7cf172688cf9bff42c9b424f57",
+      "status": "METADATA_ONLY",
+      "title": "Introduction: A Canadian Military-Industrial Complex?",
+      "topic": "institutional-history"
     },
     "10.70149/000000328400": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
@@ -3024,6 +3528,26 @@
       "title": "What In The World Are They Spraying? [Full video]",
       "topic": "intelligence-oversight"
     },
+    "cia-readingroom-document-cia-rdp74b00415r000600090013-9": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://archive.org/details/cia-readingroom-document-cia-rdp74b00415r000600090013-9",
+      "pointer": "/response/docs/1",
+      "query": "\"Church Committee\"",
+      "response_sha256": "33291a8a0a1772d0b25ad0e4d1531a2fa4fd76465b7233e3b53d3e738a9716b8",
+      "status": "METADATA_ONLY",
+      "title": "CIA Reading Room cia-rdp74b00415r000600090013-9: TUNNEY AMENDMENT ON MILITARY ASSISTANCE",
+      "topic": "intelligence-oversight"
+    },
+    "cia-readingroom-document-cia-rdp77m00144r000400050026-8": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://archive.org/details/cia-readingroom-document-cia-rdp77m00144r000400050026-8",
+      "pointer": "/response/docs/0",
+      "query": "\"Church Committee\"",
+      "response_sha256": "33291a8a0a1772d0b25ad0e4d1531a2fa4fd76465b7233e3b53d3e738a9716b8",
+      "status": "METADATA_ONLY",
+      "title": "CIA Reading Room cia-rdp77m00144r000400050026-8: CABLE(Sanitized)",
+      "topic": "intelligence-oversight"
+    },
     "cia-readingroom-document-cia-rdp81m00980r000600310064-2": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://archive.org/details/cia-readingroom-document-cia-rdp81m00980r000600310064-2",
@@ -3102,6 +3626,16 @@
       "response_sha256": "3e63d50122764b806a327438392f55998e945c07a8ecc5d983c1eb7617b6b60f",
       "status": "METADATA_ONLY",
       "title": "CIA Reading Room cia-rdp91-00561r000100160007-7: CARLUCCI LAUNCHED CIA OPERATION IN YEMEN THAT COLLAPSED",
+      "topic": "intelligence-oversight"
+    },
+    "cia-readingroom-document-cia-rdp99-01448r000301250002-6": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://archive.org/details/cia-readingroom-document-cia-rdp99-01448r000301250002-6",
+      "pointer": "/response/docs/2",
+      "query": "\"Church Committee\"",
+      "response_sha256": "33291a8a0a1772d0b25ad0e4d1531a2fa4fd76465b7233e3b53d3e738a9716b8",
+      "status": "METADATA_ONLY",
+      "title": "CIA Reading Room cia-rdp99-01448r000301250002-6: TEXT OF SPEECH AT HARVARD BY DEPUTY CIA DIRECTOR OUTLINING POLICY SHIFTS",
       "topic": "intelligence-oversight"
     },
     "gangstalkingthechurchcommitteecults": {
@@ -3187,6 +3721,16 @@
   },
   "nasa": {},
   "openalex": {
+    "https://doi.org/10.1002/sce.21855": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1002/sce.21855",
+      "pointer": "/results/2",
+      "query": "media framing scientific uncertainty source credibility",
+      "response_sha256": "d364279df6839a1e32b92437fde15a632075727850dfc67704d78db23da9c6f6",
+      "status": "METADATA_ONLY",
+      "title": "Students' credibility criteria for evaluating scientific information: The case of climate change on social media",
+      "topic": "information-mediation"
+    },
     "https://doi.org/10.1007/978-1-349-05828-0_22": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
       "locator": "https://doi.org/10.1007/978-1-349-05828-0_22",
@@ -3267,6 +3811,16 @@
       "title": "Rethinking Historical Methods in Organization Studies: Organizational Source Criticism",
       "topic": "institutional-provenance"
     },
+    "https://doi.org/10.12759/hsr.45.2020.3.270-287": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.12759/hsr.45.2020.3.270-287",
+      "pointer": "/results/1",
+      "query": "government records archival provenance source criticism",
+      "response_sha256": "b07a9459d383dccbfb6dfe268df0f3e3ddfeaf088187ecc7ffe617f6e936a16e",
+      "status": "METADATA_ONLY",
+      "title": "Source Criticism of Data Platform Logics on the Internet",
+      "topic": "institutional-provenance"
+    },
     "https://doi.org/10.1609/icwsm.v17i1.22161": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://doi.org/10.1609/icwsm.v17i1.22161",
@@ -3276,6 +3830,16 @@
       "status": "METADATA_ONLY",
       "title": "Images, Emotions, and Credibility: Effect of Emotional Facial Expressions on Perceptions of News Content Bias and Source Credibility in Social Media",
       "topic": "information-mediation"
+    },
+    "https://doi.org/10.18716/bbp/4": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.18716/bbp/4",
+      "pointer": "/results/2",
+      "query": "government records archival provenance source criticism",
+      "response_sha256": "b07a9459d383dccbfb6dfe268df0f3e3ddfeaf088187ecc7ffe617f6e936a16e",
+      "status": "METADATA_ONLY",
+      "title": "Thinking about the archive & provenance research",
+      "topic": "institutional-provenance"
     },
     "https://doi.org/10.22146/gamaijb.5352": {
       "first_seen": "2026-12-06T12:43:10.950293+00:00",
@@ -3296,6 +3860,16 @@
       "status": "METADATA_ONLY",
       "title": "CONGRESSIONAL OVERSIGHT: EYES ON SPIES",
       "topic": "intelligence-oversight"
+    },
+    "https://doi.org/10.3389/fcomm.2019.00006": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.3389/fcomm.2019.00006",
+      "pointer": "/results/1",
+      "query": "media framing scientific uncertainty source credibility",
+      "response_sha256": "d364279df6839a1e32b92437fde15a632075727850dfc67704d78db23da9c6f6",
+      "status": "METADATA_ONLY",
+      "title": "Framing Climate Change: Economics, Ideology, and Uncertainty in American News Media Content From 1988 to 2014",
+      "topic": "information-mediation"
     },
     "https://doi.org/10.4324/9780203894965-19": {
       "first_seen": "2026-12-06T12:43:10.950293+00:00",
@@ -3356,6 +3930,16 @@
       "status": "METADATA_ONLY",
       "title": "\"Gang of Four\" Congressional Intelligence Notifications",
       "topic": "intelligence-oversight"
+    },
+    "https://openalex.org/W1814921015": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://openalex.org/W1814921015",
+      "pointer": "/results/0",
+      "query": "government records archival provenance source criticism",
+      "response_sha256": "b07a9459d383dccbfb6dfe268df0f3e3ddfeaf088187ecc7ffe617f6e936a16e",
+      "status": "METADATA_ONLY",
+      "title": "The Power of the Principle of Provenance",
+      "topic": "institutional-provenance"
     },
     "https://openalex.org/W1959722053": {
       "first_seen": "2026-12-05T15:44:55.741349+00:00",
@@ -3447,6 +4031,16 @@
       "title": "Transfer of FEMA to the Department of Homeland Security: Issues for Congressional Oversight",
       "topic": "intelligence-oversight"
     },
+    "https://openalex.org/W2992242650": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://openalex.org/W2992242650",
+      "pointer": "/results/2",
+      "query": "history intelligence community congressional oversight",
+      "response_sha256": "e42f53e6ceb346a09b313dc15169aa7181d68ccb142cc2e3b186c3f6b2bd6b1b",
+      "status": "METADATA_ONLY",
+      "title": "Congressional Power to Demand Disclosure of Foreign Intelligence Agreements",
+      "topic": "intelligence-oversight"
+    },
     "https://openalex.org/W2992683231": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://openalex.org/W2992683231",
@@ -3508,9 +4102,73 @@
       "status": "METADATA_ONLY",
       "title": "https://github.com/waterfirst/openalexR",
       "topic": "documentary-methods"
+    },
+    "https://www.npmjs.com/package/@univ-lehavre/atlas-fetch-openalex": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://www.npmjs.com/package/@univ-lehavre/atlas-fetch-openalex",
+      "pointer": "/2",
+      "query": "openalex",
+      "response_sha256": "1e88900560de0762a8de8a16a62af1b0e04d41285fc57b89d41bb9297574fad8",
+      "status": "METADATA_ONLY",
+      "title": "https://www.npmjs.com/package/@univ-lehavre/atlas-fetch-openalex",
+      "topic": "documentary-methods"
     }
   },
   "zenodo": {
+    "10.1109/IEEEDATA.2026.3683037": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1109/IEEEDATA.2026.3683037",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/0",
+          "query": "\"unmanned surface vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "44a7e1fbc9d1b178b4d7191531b23212bb2453db035a09041575b976e29f92f9"
+        }
+      },
+      "pointer": "/hits/hits/0",
+      "query": "\"unmanned surface vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "44a7e1fbc9d1b178b4d7191531b23212bb2453db035a09041575b976e29f92f9",
+      "status": "METADATA_ONLY",
+      "title": "Forward-Looking Multibeam - Marine Litter Detection and Tracking Dataset (FLM-MLDT)",
+      "topic": "usv"
+    },
+    "10.1109/TRO.2024.3521865": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.1109/TRO.2024.3521865",
+      "platform_queries": {
+        "auv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/1",
+          "query": "\"autonomous underwater vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "09fbb0da7ab1550bdfbdb715afed176842ecbb512f7fd107be2a9e0a71f6bca5"
+        }
+      },
+      "pointer": "/hits/hits/1",
+      "query": "\"autonomous underwater vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "09fbb0da7ab1550bdfbdb715afed176842ecbb512f7fd107be2a9e0a71f6bca5",
+      "status": "METADATA_ONLY",
+      "title": "On Lie Group IMU and Linear Velocity Preintegration for Autonomous Navigation Considering the Earth Rotation Compensation",
+      "topic": "auv"
+    },
+    "10.11591/ijece.v14i1.pp22-30": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.11591/ijece.v14i1.pp22-30",
+      "platform_queries": {
+        "uav": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/1",
+          "query": "\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "8bffd0e47ee1893a64f4965fed9ceab46e540f43f948fc7c0307246ca9f20df8"
+        }
+      },
+      "pointer": "/hits/hits/1",
+      "query": "\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "8bffd0e47ee1893a64f4965fed9ceab46e540f43f948fc7c0307246ca9f20df8",
+      "status": "METADATA_ONLY",
+      "title": "Unconsidered but influencing interference in unmanned aerial vehicle cabling system",
+      "topic": "uav"
+    },
     "10.11591/ijeecs.v27.i3.pp1397-1403": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://doi.org/10.11591/ijeecs.v27.i3.pp1397-1403",
@@ -3594,6 +4252,16 @@
       "status": "METADATA_ONLY",
       "title": "NAVIGATION AND MOTION CONTROL SYSTEMS OF THE AUTONOMOUS UNDERWATER VEHICLE",
       "topic": "auv"
+    },
+    "10.21303/978-9908-9706-4-6.ch7": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.21303/978-9908-9706-4-6.ch7",
+      "pointer": "/hits/hits/1",
+      "query": "autonomous underwater vehicle oceanography",
+      "response_sha256": "0d6bbf5dd9f9b8a701401421f7be3ffd64375b90df3936d60e919f04523134b5",
+      "status": "METADATA_ONLY",
+      "title": "Chapter 7. Analysis of modern underwater navigation and design capabilities of underwater cargo vessels",
+      "topic": "underwater-platforms"
     },
     "10.23919/EuCAP60739.2024.10501017": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
@@ -3789,6 +4457,24 @@
       "title": "Consequences of Self-Driving Undersea Vehicles",
       "topic": "underwater-platforms"
     },
+    "10.5281/zenodo.1165642": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.1165642",
+      "platform_queries": {
+        "asv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/2",
+          "query": "\"autonomous surface vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "6cfce1b37779f905758a16998d837579df8f7b775df175a0d109ee1df7bde2a7"
+        }
+      },
+      "pointer": "/hits/hits/2",
+      "query": "\"autonomous surface vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "6cfce1b37779f905758a16998d837579df8f7b775df175a0d109ee1df7bde2a7",
+      "status": "METADATA_ONLY",
+      "title": "Assessment of diversity and distribution of benthic communities in Hopavågen Bay, Sletvik area (Norway)",
+      "topic": "asv"
+    },
     "10.5281/zenodo.1203309": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
       "locator": "https://doi.org/10.5281/zenodo.1203309",
@@ -3798,6 +4484,24 @@
       "status": "METADATA_ONLY",
       "title": "International conference on Robotics and Artificial Intelligence",
       "topic": "underwater-platforms"
+    },
+    "10.5281/zenodo.12666132": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.12666132",
+      "platform_queries": {
+        "auv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/2",
+          "query": "\"autonomous underwater vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "09fbb0da7ab1550bdfbdb715afed176842ecbb512f7fd107be2a9e0a71f6bca5"
+        }
+      },
+      "pointer": "/hits/hits/2",
+      "query": "\"autonomous underwater vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "09fbb0da7ab1550bdfbdb715afed176842ecbb512f7fd107be2a9e0a71f6bca5",
+      "status": "METADATA_ONLY",
+      "title": "SubPipe: A Submarine Pipeline Inspection Dataset for Segmentation and Visual-inertial Localization",
+      "topic": "auv"
     },
     "10.5281/zenodo.12759675": {
       "first_seen": "2026-12-05T20:44:49.140817+00:00",
@@ -3818,6 +4522,24 @@
       "status": "METADATA_ONLY",
       "title": "Underwater Transportation as a Reality?",
       "topic": "underwater-platforms"
+    },
+    "10.5281/zenodo.13709938": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.13709938",
+      "platform_queries": {
+        "uav": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/2",
+          "query": "\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "8bffd0e47ee1893a64f4965fed9ceab46e540f43f948fc7c0307246ca9f20df8"
+        }
+      },
+      "pointer": "/hits/hits/2",
+      "query": "\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "8bffd0e47ee1893a64f4965fed9ceab46e540f43f948fc7c0307246ca9f20df8",
+      "status": "METADATA_ONLY",
+      "title": "MLL768020/RTDETR-20231127: v1.0",
+      "topic": "uav"
     },
     "10.5281/zenodo.13846638": {
       "first_seen": "2026-12-05T20:44:49.140817+00:00",
@@ -3903,6 +4625,24 @@
       "title": "OWC-Based for Communication Autonomous Vehicles",
       "topic": "underwater-platforms"
     },
+    "10.5281/zenodo.15314578": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.15314578",
+      "platform_queries": {
+        "uav": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/0",
+          "query": "\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "8bffd0e47ee1893a64f4965fed9ceab46e540f43f948fc7c0307246ca9f20df8"
+        }
+      },
+      "pointer": "/hits/hits/0",
+      "query": "\"unmanned aerial vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "8bffd0e47ee1893a64f4965fed9ceab46e540f43f948fc7c0307246ca9f20df8",
+      "status": "METADATA_ONLY",
+      "title": "Unmanned aerial vehicle data of Qiyi Glacier for 2023",
+      "topic": "uav"
+    },
     "10.5281/zenodo.16677320": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
       "locator": "https://doi.org/10.5281/zenodo.16677320",
@@ -3938,6 +4678,42 @@
       "status": "METADATA_ONLY",
       "title": "Area estimation methods in underwater video surveys: biases, errors and their impacts on density estimates - full R code and data",
       "topic": "uuv"
+    },
+    "10.5281/zenodo.17004073": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.17004073",
+      "platform_queries": {
+        "rov": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/2",
+          "query": "\"remotely operated vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "65ff1adc42fd3b6b168bb749ea84af7a42b67eee18eb6a23bbea74b0b0be325b"
+        }
+      },
+      "pointer": "/hits/hits/2",
+      "query": "\"remotely operated vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "65ff1adc42fd3b6b168bb749ea84af7a42b67eee18eb6a23bbea74b0b0be325b",
+      "status": "METADATA_ONLY",
+      "title": "F I G U R E 6 in Gaidropsarus mauritanicus (Gadiformes, Gaidropsaridae) a new three-bearded rockling from a deep-water coral ecosystem with a genetically verified biogeographical distribution of the genus and notes to its ecology and behavior",
+      "topic": "rov"
+    },
+    "10.5281/zenodo.17053918": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.17053918",
+      "platform_queries": {
+        "glider": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/0",
+          "query": "\"underwater glider\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "a2137ddf4f5bca5e279df8a6e39df4efeba9a0fa5f3753cb56ab504b354a2c94"
+        }
+      },
+      "pointer": "/hits/hits/0",
+      "query": "\"underwater glider\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "a2137ddf4f5bca5e279df8a6e39df4efeba9a0fa5f3753cb56ab504b354a2c94",
+      "status": "METADATA_ONLY",
+      "title": "Hydrophysical data collected with SeaExplorer glider in South-Western Black Sea, July 2024",
+      "topic": "glider"
     },
     "10.5281/zenodo.17281322": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
@@ -4011,6 +4787,24 @@
       "title": "F I G U R E 2 in Cost of migration and migratory timing in Western Australian humpback whales",
       "topic": "uav"
     },
+    "10.5281/zenodo.21615875": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.21615875",
+      "platform_queries": {
+        "glider": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/1",
+          "query": "\"underwater glider\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "a2137ddf4f5bca5e279df8a6e39df4efeba9a0fa5f3753cb56ab504b354a2c94"
+        }
+      },
+      "pointer": "/hits/hits/1",
+      "query": "\"underwater glider\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "a2137ddf4f5bca5e279df8a6e39df4efeba9a0fa5f3753cb56ab504b354a2c94",
+      "status": "METADATA_ONLY",
+      "title": "GliderADCP.jl: pure-Julia processing of glider-mounted ADCP data into absolute ocean velocity profiles",
+      "topic": "glider"
+    },
     "10.5281/zenodo.21888899": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
       "locator": "https://doi.org/10.5281/zenodo.21888899",
@@ -4028,6 +4822,24 @@
       "status": "METADATA_ONLY",
       "title": "Supporting data for \"Vertical-Plane Trajectory and Maneuverability of a Positively Buoyant Unmanned Underwater Vehicle: Reduced-Order Modeling, CFD, and Laboratory-Scale Corroboration",
       "topic": "uuv"
+    },
+    "10.5281/zenodo.22074798": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.22074798",
+      "platform_queries": {
+        "rov": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/0",
+          "query": "\"remotely operated vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "65ff1adc42fd3b6b168bb749ea84af7a42b67eee18eb6a23bbea74b0b0be325b"
+        }
+      },
+      "pointer": "/hits/hits/0",
+      "query": "\"remotely operated vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "65ff1adc42fd3b6b168bb749ea84af7a42b67eee18eb6a23bbea74b0b0be325b",
+      "status": "METADATA_ONLY",
+      "title": "Trawl and ROV survey data supporting \"Long-term decline and changing drivers of drift macroalgae in a nutrient-limited embayment\"",
+      "topic": "rov"
     },
     "10.5281/zenodo.22230680": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
@@ -4093,6 +4905,42 @@
       "title": "Resilient and Energy-Efficient Multi-Agent Autonomy for Marine Environmental Monitoring",
       "topic": "underwater-platforms"
     },
+    "10.5281/zenodo.22868897": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.22868897",
+      "platform_queries": {
+        "rov": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/1",
+          "query": "\"remotely operated vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "65ff1adc42fd3b6b168bb749ea84af7a42b67eee18eb6a23bbea74b0b0be325b"
+        }
+      },
+      "pointer": "/hits/hits/1",
+      "query": "\"remotely operated vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "65ff1adc42fd3b6b168bb749ea84af7a42b67eee18eb6a23bbea74b0b0be325b",
+      "status": "METADATA_ONLY",
+      "title": "Reduced-DMD corrected constrained NMPC for ROV trajectory tracking: simulation code, fitted operators and measurement output",
+      "topic": "rov"
+    },
+    "10.5281/zenodo.22911373": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.22911373",
+      "platform_queries": {
+        "auv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/0",
+          "query": "\"autonomous underwater vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "09fbb0da7ab1550bdfbdb715afed176842ecbb512f7fd107be2a9e0a71f6bca5"
+        }
+      },
+      "pointer": "/hits/hits/0",
+      "query": "\"autonomous underwater vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "09fbb0da7ab1550bdfbdb715afed176842ecbb512f7fd107be2a9e0a71f6bca5",
+      "status": "METADATA_ONLY",
+      "title": "Operational records of MASS Pump, a full-ocean-depth-capable large-volume in situ filtration system for environmental DNA sampling (2020–2025)",
+      "topic": "auv"
+    },
     "10.5281/zenodo.23046205": {
       "first_seen": "2026-12-05T20:44:49.140817+00:00",
       "locator": "https://doi.org/10.5281/zenodo.23046205",
@@ -4116,6 +4964,24 @@
       "status": "METADATA_ONLY",
       "title": "NOAA Fisheries Glider Rodeo 2026 Preliminary Hackathon Dataset",
       "topic": "auv"
+    },
+    "10.5281/zenodo.23601024": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.23601024",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/2",
+          "query": "\"unmanned surface vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "44a7e1fbc9d1b178b4d7191531b23212bb2453db035a09041575b976e29f92f9"
+        }
+      },
+      "pointer": "/hits/hits/2",
+      "query": "\"unmanned surface vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "44a7e1fbc9d1b178b4d7191531b23212bb2453db035a09041575b976e29f92f9",
+      "status": "METADATA_ONLY",
+      "title": "Forward-Looking Multibeam - Marine Litter Detection and Tracking Dataset (FLM-MLDT)",
+      "topic": "usv"
     },
     "10.5281/zenodo.23794441": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
@@ -4152,6 +5018,42 @@
       "status": "METADATA_ONLY",
       "title": "Factsheet | Data Integration: Field Measurements, Remote Sensing and Modelling",
       "topic": "uav"
+    },
+    "10.5281/zenodo.24106105": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.24106105",
+      "platform_queries": {
+        "asv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/0",
+          "query": "\"autonomous surface vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "6cfce1b37779f905758a16998d837579df8f7b775df175a0d109ee1df7bde2a7"
+        }
+      },
+      "pointer": "/hits/hits/0",
+      "query": "\"autonomous surface vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "6cfce1b37779f905758a16998d837579df8f7b775df175a0d109ee1df7bde2a7",
+      "status": "METADATA_ONLY",
+      "title": "UMD (Unified Maritime Dataset)",
+      "topic": "asv"
+    },
+    "10.5281/zenodo.24371343": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.24371343",
+      "platform_queries": {
+        "usv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/1",
+          "query": "\"unmanned surface vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "44a7e1fbc9d1b178b4d7191531b23212bb2453db035a09041575b976e29f92f9"
+        }
+      },
+      "pointer": "/hits/hits/1",
+      "query": "\"unmanned surface vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "44a7e1fbc9d1b178b4d7191531b23212bb2453db035a09041575b976e29f92f9",
+      "status": "METADATA_ONLY",
+      "title": "Descriptor: Forward-Looking Multibeam—Marine Litter Detection and Tracking Dataset (FLM-MLDT)",
+      "topic": "usv"
     },
     "10.5281/zenodo.24753076": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
@@ -4297,6 +5199,24 @@
       "title": "DO data  underwater glider",
       "topic": "glider"
     },
+    "10.5281/zenodo.3750468": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.3750468",
+      "platform_queries": {
+        "glider": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/2",
+          "query": "\"underwater glider\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "a2137ddf4f5bca5e279df8a6e39df4efeba9a0fa5f3753cb56ab504b354a2c94"
+        }
+      },
+      "pointer": "/hits/hits/2",
+      "query": "\"underwater glider\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "a2137ddf4f5bca5e279df8a6e39df4efeba9a0fa5f3753cb56ab504b354a2c94",
+      "status": "METADATA_ONLY",
+      "title": "ALOHA Wirewalker dataset",
+      "topic": "glider"
+    },
     "10.5281/zenodo.4245727": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
       "locator": "https://doi.org/10.5281/zenodo.4245727",
@@ -4386,6 +5306,24 @@
       "status": "METADATA_ONLY",
       "title": "Stenopodidae Claus 1872",
       "topic": "rov"
+    },
+    "10.5281/zenodo.6359469": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.6359469",
+      "platform_queries": {
+        "asv": {
+          "first_seen": "2026-12-15T02:37:40.499859+00:00",
+          "pointer": "/hits/hits/1",
+          "query": "\"autonomous surface vehicle\" AND (dataset OR measurements OR observations)",
+          "response_sha256": "6cfce1b37779f905758a16998d837579df8f7b775df175a0d109ee1df7bde2a7"
+        }
+      },
+      "pointer": "/hits/hits/1",
+      "query": "\"autonomous surface vehicle\" AND (dataset OR measurements OR observations)",
+      "response_sha256": "6cfce1b37779f905758a16998d837579df8f7b775df175a0d109ee1df7bde2a7",
+      "status": "METADATA_ONLY",
+      "title": "Identification of key environmental drivers influencing macroalgal communities in high Arctic fjords",
+      "topic": "asv"
     },
     "10.5281/zenodo.6362356": {
       "first_seen": "2026-12-05T15:51:26.291210+00:00",
@@ -4612,6 +5550,16 @@
       "status": "METADATA_ONLY",
       "title": "AUTONOMOUS VEHICLE FOR POLLUTED WATER QUALITY MONITORING AND CONTROLLING STRATEGIES",
       "topic": "usv"
+    },
+    "10.5281/zenodo.8063918": {
+      "first_seen": "2026-12-15T02:37:40.499859+00:00",
+      "locator": "https://doi.org/10.5281/zenodo.8063918",
+      "pointer": "/hits/hits/2",
+      "query": "autonomous underwater vehicle oceanography",
+      "response_sha256": "0d6bbf5dd9f9b8a701401421f7be3ffd64375b90df3936d60e919f04523134b5",
+      "status": "METADATA_ONLY",
+      "title": "RLforUTracking",
+      "topic": "underwater-platforms"
     },
     "10.5281/zenodo.8070453": {
       "first_seen": "2026-12-07T20:10:07.924306+00:00",
