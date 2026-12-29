@@ -11,3 +11,7 @@ Cumulative distribution of lots 1–210. Extract the archive and read `magnum_op
 
 Les pages du portail présentent le projet ; les archives de distribution et les rapports de tests de ce dépôt restent les références techniques de la version publiée.
 The portal provides project context; this repository's distribution archives and test reports remain the technical references for the published version.
+
+## Citation et attribution / Citation and attribution
+
+François Mathieu · Lux Ferox Independent Research · [ORCID](https://orcid.org/0009-0008-9301-9793). Voir [CITATION.cff](CITATION.cff) pour les métadonnées de citation du dépôt.
